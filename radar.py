@@ -19,6 +19,10 @@ EXCLUDED_PLATFORMS = (
     "bugrap", "guardian", "auditone", "remedy", "certik", "hackerone",
     "bugcrowd", "intigriti", "yeswehack", "code4rena", "hats.finance",
     "hatsfinance", "skynet.certik", "r.xyz",
+    "make.fun", "gitcoin", "bountycaster", "algora.io", "superteam",
+    "dorahacks", "devpost", "ethglobal", "taikai", "dework", "layer3",
+    "galxe", "zealy", "questn", "onlydust", "issuehunt", "polar.sh",
+    "bounty0x", "farcaster", "warpcast",
 )
 
 IGNORED_ORGS = {
@@ -29,16 +33,30 @@ IGNORED_ORGS = {
     "apple", "aws", "apache", "kubernetes",
 }
 
-REWARD_RE = re.compile(
-    r"(bug\s*bounty|bounty\s*program|monetary\s*reward|financial\s*reward|"
-    r"cash\s*reward|reward\s*pool|payout|up\s*to\s*\$?\s?\d|"
-    r"\$\s?\d[\d,\.]*\s?[kKmM]?|\d[\d,\.]*\s?(usd|usdc|usdt|dai|eth|btc|sol)\b)",
+ALLOWED_REPO_LANGUAGES = {
+    "solidity", "vyper", "move", "cairo", "clarity", "rust", "go",
+    "c", "c++", "c#", "java", "kotlin", "zig", "nim", "elixir",
+    "ocaml", "circom", "noir", "sway", "tact", "func", "yul", "leo",
+}
+
+SECURITY_CONTEXT_RE = re.compile(
+    r"(vulnerabilit|exploit|critical\s+(bug|severity|impact)|responsible\s+disclosure|"
+    r"security\s+advisory|private\s+vulnerability|smart\s+contract\s+(bug|security)|"
+    r"zero[- ]?day|fund[s]?\s+at\s+risk|loss\s+of\s+funds|bug\s+bounty\s+program)",
+    re.I,
+)
+
+MONEY_RE = re.compile(
+    r"(\$\s?[1-9]\d{2,}(?:,\d{3})*(?:\.\d+)?\s?[kKmM]?|"
+    r"\$\s?[1-9]\d*(?:\.\d+)?\s?[kKmM]\b|"
+    r"\b[1-9]\d{2,}(?:,\d{3})*\s?(?:usd|usdc|usdt|dai)\b|"
+    r"\b[1-9]\d*(?:\.\d+)?\s?(?:eth|btc|sol)\b)",
     re.I,
 )
 
 EMAIL_RE = re.compile(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b")
-FORM_RE = re.compile(
-    r"https?://[^\s\)\]>\"']+(?:bounty|security|report|disclosure|vuln|submit|tally\.so|typeform|forms\.gle|airtable\.com/app)[^\s\)\]>\"']*",
+SECURITY_FORM_RE = re.compile(
+    r"https?://[^\s\)\]>\"']+(?:security|bug-bounty|bugbounty|vulnerability|disclosure)[^\s\)\]>\"']*",
     re.I,
 )
 
@@ -50,7 +68,7 @@ BAD_EMAIL_DOMAINS = (
 
 SECURITY_EMAIL_HINTS = (
     "security", "bounty", "audit", "sec", "vuln", "disclosure",
-    "bug", "trust", "safety", "psirt", "csirt",
+    "psirt", "csirt",
 )
 
 SMART_CONTRACT_EXTS = (
@@ -103,7 +121,7 @@ SEARCH_REMAINING = 30
 
 def http_get(url, accept="application/vnd.github+json", etag=None, timeout=15):
     global CORE_REMAINING, SEARCH_REMAINING
-    headers = {"User-Agent": "web3-ozel-radar/2.1", "Accept": accept}
+    headers = {"User-Agent": "web3-ozel-radar/3.0", "Accept": accept}
     is_gh_api = "api.github.com" in url
     is_search = "api.github.com/search/" in url
     if GITHUB_TOKEN and is_gh_api:
@@ -216,34 +234,32 @@ def check_pvr(full_name, state):
 
 
 def get_security_text(full_name, branch):
-    texts = []
-    for path in (
-        "SECURITY.md",
-        ".github/SECURITY.md",
-        "docs/SECURITY.md",
-        "security.md",
-        "README.md",
-    ):
+    for path in ("SECURITY.md", ".github/SECURITY.md", "docs/SECURITY.md", "security.md"):
         code, raw, _ = http_get(
             f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}",
             accept="text/plain",
             timeout=10,
         )
         if code == 200 and raw:
-            texts.append(raw[:14000])
-            if "security" in path.lower():
-                break
-    return "\n".join(texts)
+            return raw[:14000], True
+    code, raw, _ = http_get(
+        f"https://raw.githubusercontent.com/{full_name}/{branch}/README.md",
+        accept="text/plain",
+        timeout=10,
+    )
+    if code == 200 and raw:
+        return raw[:14000], False
+    return "", False
 
 
 def analyze_channel_and_reward(full_name, branch, homepage, state):
-    text = get_security_text(full_name, branch)
+    text, has_security_md = get_security_text(full_name, branch)
     if not text:
         return None
     low = text.lower()
     if any(p in low for p in EXCLUDED_PLATFORMS):
         return None
-    if not REWARD_RE.search(text):
+    if not SECURITY_CONTEXT_RE.search(text) or not MONEY_RE.search(text):
         return None
 
     pvr = check_pvr(full_name, state)
@@ -252,17 +268,23 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
         if not any(e.lower().endswith("@" + d) for d in BAD_EMAIL_DOMAINS)
         and any(k in e.lower() for k in SECURITY_EMAIL_HINTS)
     ]
-    forms = [
-        u.rstrip(".,;:") for u in set(FORM_RE.findall(text))
-        if not any(p in u.lower() for p in EXCLUDED_PLATFORMS)
-    ]
+    forms = []
+    if has_security_md:
+        forms = [
+            u.rstrip(".,;:") for u in set(SECURITY_FORM_RE.findall(text))
+            if not any(p in u.lower() for p in EXCLUDED_PLATFORMS)
+            and "github.com" not in u.lower()
+            and not u.lower().endswith((".svg", ".png", ".jpg", ".pdf"))
+        ]
     if homepage and homepage.startswith("http"):
         hp_low = homepage.lower()
         if not any(p in hp_low for p in EXCLUDED_PLATFORMS) and any(
-            k in hp_low for k in ("bounty", "security", "report")
+            k in hp_low for k in ("bug-bounty", "bugbounty", "security")
         ):
             forms.append(homepage)
 
+    if not has_security_md and not pvr and not emails:
+        return None
     if not pvr and not emails and not forms:
         return None
 
@@ -275,7 +297,7 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
         channels.append("Site/Form: " + ", ".join(sorted(set(forms))[:2]))
 
     reward_hits = re.findall(
-        r"[^\n]{0,80}(?:bounty|reward|payout|\$\s?\d[\d,\.]*[kKmM]?)[^\n]{0,80}",
+        r"[^\n]{0,80}(?:\$\s?[1-9]\d[\d,\.]*\s?[kKmM]?|\b[1-9]\d[\d,\.]*\s?(?:usd|usdc|usdt|eth|btc|sol)\b)[^\n]{0,80}",
         text,
         re.I,
     )
@@ -284,6 +306,7 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
         "pvr": pvr,
         "has_email": bool(emails),
         "has_form": bool(forms),
+        "has_security_md": has_security_md,
         "reward_snippet": " | ".join(h.strip() for h in reward_hits[:2])[:300],
     }
 
@@ -360,7 +383,7 @@ def get_fresh_diff_summary(full_name, sha):
 def compute_ev(event_type, info, kw_hits, repo_size_kb):
     score = 0
     if event_type == "newrepo":
-        score += 34
+        score += 30
     elif event_type == "release":
         score += 28
     else:
@@ -368,25 +391,28 @@ def compute_ev(event_type, info, kw_hits, repo_size_kb):
 
     if info.get("pvr"):
         score += 22
-    elif info.get("has_form"):
-        score += 14
     elif info.get("has_email"):
+        score += 14
+    elif info.get("has_form"):
         score += 10
 
-    score += min(24, len(kw_hits) * 4)
+    if info.get("has_security_md"):
+        score += 8
+
+    score += min(20, len(kw_hits) * 4)
 
     if repo_size_kb <= 50000:
-        score += 15
+        score += 12
     elif repo_size_kb <= 150000:
-        score += 10
+        score += 8
     else:
-        score += 5
+        score += 4
 
-    if re.search(r"\$\s?(?:[1-9]\d{5,}|[1-9]\d{2,}k|[1-9]m)", info.get("reward_snippet", ""), re.I):
+    if re.search(r"\$\s?(?:[1-9]\d{4,}|[1-9]\d+k|[1-9]m)", info.get("reward_snippet", ""), re.I):
         score += 10
 
     score = min(100, score)
-    tier = "S" if score >= 80 else "A" if score >= 60 else "B" if score >= 40 else "C"
+    tier = "S" if score >= 80 else "A" if score >= 60 else "B" if score >= 45 else "C"
     return score, tier
 
 
@@ -418,6 +444,19 @@ def sync_defillama_zero_tvl(state):
     return list(dict.fromkeys(orgs))[:25]
 
 
+def is_allowed_repo(repo):
+    fn = repo.get("full_name", "")
+    owner = fn.split("/")[0].lower() if "/" in fn else ""
+    if not fn or owner in IGNORED_ORGS or repo.get("fork") or repo.get("archived"):
+        return False
+    if repo.get("size", 0) > 400000:
+        return False
+    lang = (repo.get("language") or "").lower()
+    if lang and lang not in ALLOWED_REPO_LANGUAGES:
+        return False
+    return True
+
+
 def discover_candidates(state):
     now = datetime.now(timezone.utc)
     since_2d = (now - timedelta(days=2)).strftime("%Y-%m-%d")
@@ -426,22 +465,22 @@ def discover_candidates(state):
 
     query_buckets = [
         [
-            f'solidity "bug bounty" pushed:>{since_2d}',
-            f'smart contract "bug bounty" created:>{since_7d}',
-            f'"private vulnerability" solidity OR rust OR move pushed:>{since_2d}',
-            f'defi "bug bounty" pushed:>{since_2d}',
+            f'language:Solidity "bug bounty" pushed:>{since_2d}',
+            f'language:Solidity "vulnerability" "bounty" created:>{since_7d}',
+            f'language:Rust "bug bounty" (blockchain OR defi OR solana OR cosmwasm) pushed:>{since_7d}',
+            f'language:Move "bug bounty" pushed:>{since_7d}',
         ],
         [
-            f'move OR cairo OR starknet OR aptos OR sui "bug bounty" pushed:>{since_7d}',
-            f'solana OR anchor OR cosmwasm "bug bounty" pushed:>{since_7d}',
-            f'circom OR noir OR zk "bug bounty" pushed:>{since_7d}',
-            f'blockchain OR rollup OR bridge "bug bounty" created:>{since_7d}',
+            f'language:Cairo "bug bounty" pushed:>{since_7d}',
+            f'language:Go "bug bounty" (blockchain OR consensus OR rollup OR bridge) pushed:>{since_7d}',
+            f'language:Vyper "bug bounty" pushed:>{since_7d}',
+            f'language:Solidity created:>{since_2d} "SECURITY.md" OR "bounty"',
         ],
         [
-            f'language:Solidity created:>{since_2d} bounty OR security',
-            f'language:Rust created:>{since_7d} blockchain OR defi bounty',
-            f'language:Go created:>{since_7d} blockchain OR consensus bounty',
-            f'vyper OR tact OR func OR clarity OR sway "bounty" pushed:>{since_7d}',
+            f'(circom OR noir OR tact OR func OR clarity OR sway) "bug bounty" pushed:>{since_7d}',
+            f'"private vulnerability reporting" (solidity OR defi OR smart contract) pushed:>{since_7d}',
+            f'language:Rust created:>{since_7d} (defi OR vault OR bridge OR zk) bounty',
+            f'language:C++ "bug bounty" (blockchain OR node OR zk) pushed:>{since_7d}',
         ],
     ]
     queries = query_buckets[cycle % len(query_buckets)]
@@ -459,17 +498,14 @@ def discover_candidates(state):
         if code != 200 or not res:
             continue
         for repo in res.get("items", []):
-            fn = repo.get("full_name", "")
-            owner = fn.split("/")[0].lower() if "/" in fn else ""
-            if not fn or owner in IGNORED_ORGS or repo.get("fork") or repo.get("archived"):
+            if not is_allowed_repo(repo):
                 continue
-            if repo.get("size", 0) > 400000:
-                continue
+            fn = repo["full_name"]
             candidates[fn] = {
                 "branch": repo.get("default_branch", "main"),
                 "size": repo.get("size", 0),
                 "homepage": repo.get("homepage") or "",
-                "created_at": repo.get("created_at", ""),
+                "lang": (repo.get("language") or "").lower(),
             }
 
     for org in sync_defillama_zero_tvl(state):
@@ -483,14 +519,14 @@ def discover_candidates(state):
         if code != 200 or not isinstance(repos, list):
             continue
         for repo in repos:
-            fn = repo.get("full_name", "")
-            if not fn or repo.get("fork") or repo.get("archived") or repo.get("size", 0) > 400000:
+            if not is_allowed_repo(repo):
                 continue
+            fn = repo["full_name"]
             candidates[fn] = {
                 "branch": repo.get("default_branch", "main"),
                 "size": repo.get("size", 0),
                 "homepage": repo.get("homepage") or "",
-                "created_at": repo.get("created_at", ""),
+                "lang": (repo.get("language") or "").lower(),
             }
 
     return candidates
@@ -515,6 +551,9 @@ def check_repo_activity(fn, meta, state, first_run):
     now = datetime.now(timezone.utc)
     branch = meta.get("branch", "main")
     if not PROD_BRANCH_RE.match(branch):
+        return None
+    lang = (meta.get("lang") or "").lower()
+    if lang and lang not in ALLOWED_REPO_LANGUAGES:
         return None
 
     etag_key = f"commit:{fn}:{branch}"
@@ -554,6 +593,7 @@ def check_repo_activity(fn, meta, state, first_run):
         "branch": branch,
         "size": meta.get("size", 0),
         "homepage": meta.get("homepage", ""),
+        "lang": lang,
     }
 
     if first_run:
@@ -580,7 +620,7 @@ def check_repo_activity(fn, meta, state, first_run):
 
     ev_score, tier = compute_ev(event_type, info, kw_hits, meta.get("size", 0))
     state["seen_events"][event_key] = now.isoformat()
-    if ev_score < 24 and event_type != "newrepo":
+    if ev_score < 45:
         return None
 
     return {
@@ -607,7 +647,7 @@ def main():
     targets = {}
     for fn, meta in list(state["watched"].items()):
         if isinstance(meta, str):
-            meta = {"branch": meta, "size": 0, "homepage": ""}
+            meta = {"branch": meta, "size": 0, "homepage": "", "lang": ""}
         targets[fn] = meta
 
     discovered = discover_candidates(state)
@@ -631,7 +671,7 @@ def main():
 
     alerts.sort(key=lambda x: x["ev"], reverse=True)
     sent = 0
-    for a in alerts[:6]:
+    for a in alerts[:2]:
         rel_line = f"Release Tag: {a['rel_tag']}\n" if a["rel_tag"] else ""
         body = (
             f"Sinif / EV Puani: {a['tier']} ({a['ev']}/100)\n"
