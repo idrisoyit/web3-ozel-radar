@@ -179,7 +179,8 @@
     "Goton-Labs/.github@d9f2f3932cbda753ec9ec260d5356587a5c599cb": "2026-12-18T13:48:25.454203+00:00",
     "bower-stake/program@2d4ab00c4057b1e12bb8951c69bf32902838d9b8": "2026-12-18T13:48:25.594087+00:00",
     "L2PASS/audit@a661866fed2ed26c146610a17a55dfebc174e67c": "2026-12-18T13:48:25.676992+00:00",
-    "L2PASS/rfp@961fd53b78b85e7690222feccd2d2d6d43f28af6": "2026-12-18T13:48:25.736396+00:00"
+    "L2PASS/rfp@961fd53b78b85e7690222feccd2d2d6d43f28af6": "2026-12-18T13:48:25.736396+00:00",
+    "0xCurvy/rs-core@4f15fdebeee8dc023a96c7cf19a4d2293bdae189": "2026-12-18T14:26:41.664612+00:00"
   },
   "etags": {
     "commit:edumar111/trueka-contract:main": "\"dcfc5e0d00637473ed839e040a1736405482bf38041354be934e1d184cd60b2f\"",
@@ -204,18 +205,18 @@
     "commit:sapparen/pe-renovate-secret-victim-lab-20261213:main": "\"a6ef0c7194fff58b2afdef1afbd988322cd9703e5822f40edcc47a86e238b1f2\"",
     "commit:sapparen/pe-renovate-secret-module-lab-20261213:main": "\"0ebe955404f60bf9615d591f3046306b844b76bcdd43dcfd4111561e1dabd6fb\"",
     "commit:danielhutapea36/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460-entry:main": "\"ae36d521ead8a7e9673b22ecdbf25486cf1687d886c158d695eb03e5ab76d828\"",
-    "commit:zyy2169969551-hash/mf-group-chat-reply:main": "\"6456235d18dc29f72d2779f568c18336995f3a37d0d9123bd9504c3ba86ebe3b\"",
-    "commit:nguyenhuong74/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364:main": "\"20f12661b91c6b129d408db1c1cdd8c174366a13e693f1d857479f620636ef2d\"",
-    "commit:Vallneedmoney/alarm-cat-entry:main": "\"6491e543162ee92a949ace00f359e41f0a085b06eabbd3570429862f2ef6740f\"",
-    "commit:gonewiththesakura-creator/sakura-velvet-gambit:main": "\"d445e735245c9e0b2860766740bf700c9bcdac8b8e3bd860a8020773338e2828\"",
-    "commit:nguyenhuong74/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3:main": "\"b4a8e002b133eb40a191184f62669a12932115ec8232c314a8b6f62bc6c4d28f\"",
+    "commit:zyy2169969551-hash/mf-group-chat-reply:main": "\"a8fdb17b338e898e3f56f6433f7ae5f922fa473868f8ea68e3d1ff4486c2b509\"",
+    "commit:nguyenhuong74/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364:main": "\"97a1893a0521af1773a5d50f15fc0caf7c4fa89a03f1941a45bce9131a756f0f\"",
+    "commit:Vallneedmoney/alarm-cat-entry:main": "\"e2a23e210df38bb426e0f3a9e5dd876e3951d75987fc74b531e790a0ca953e07\"",
+    "commit:gonewiththesakura-creator/sakura-velvet-gambit:main": "\"36aecae669a71cca7e18cfc3e9f28e4533077b6f21caceae2ce57e3a37b83f30\"",
+    "commit:nguyenhuong74/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3:main": "\"ca455e09771b194c54ef4e10e84ab6b15c5dd30946dc78ef33cdc2beecbb2412\"",
     "commit:Maden091/cold-brew:main": "\"0bebebf5b22028f881db497236b5391938f221aac23383e0776cb9d95cb2d374\"",
     "commit:usb-star001/cold-brew-concentrate:main": "\"91eda2ba2bf7e82efe4b8be8b19d289c4f90bfefb0f130dde53cf2d900b60ae9\"",
-    "commit:SuperKumiGuru/cato-mf-crisp-walrus-32-your-pillow-texts-you-at-midnigh-20261218:main": "\"490f92abf62cb233a26b6c5855cc643bd31a5f5001759661e36652a03002eae7\"",
+    "commit:SuperKumiGuru/cato-mf-crisp-walrus-32-your-pillow-texts-you-at-midnigh-20261218:main": "\"ad0cb33bd5d3280e4b6c5aa00031381073bf9a5a254ccef4dba9f948e4be2063\"",
     "commit:dtai93/exposure-hotel-velvet:main": "\"f647d226f326c381fbb0380b554260191e65c13676565733e331c7c96b4f8e11\"",
     "commit:Qolbyadha14/panen-raya:main": "\"1f55471df5940ba3dc5c7d551dd21cfff660cf28f099f29e18d84fd0e317636d\"",
-    "commit:pisangcoklat28/desk-spec-rego-2:main": "\"24758a18c9d015bec989e5e17e1e3d64f74d44160e17245aa66a6ac62bae77b2\"",
-    "commit:bsvbox/pumpfun-dec17-third-wave:main": "\"803bd60b448c7f1b5405d71777d67992b3acf282c6dabcafa224e3b52e1eeaad\"",
+    "commit:pisangcoklat28/desk-spec-rego-2:main": "\"a459654263d97a3ab8407d139f07c2ea7889f0ec406881503840a1fc0b4237be\"",
+    "commit:bsvbox/pumpfun-dec17-third-wave:main": "\"9d8957797132e4fe2037b356255ac6d9f3b3623886ac7ba2db2c560aad28ea7a\"",
     "commit:Maden091/fridge-judge:main": "\"e5a923d56eab527b781cccbe816589301169973e543023d6993c12492bb3f33d\"",
     "commit:kapalapi66100-cmyk/bounty-stack:main": "\"03d29478a63f515ebe3a3503f7a7ba7b61e4827ced9c9d38a534bff22a7080e1\"",
     "commit:sfr-development/WonderSuite-Ai-Bug-Bounty:main": "\"4ca1d01d097c37e7a41647ed95c4dda083fca2cd5c5aba13fc6b336efebca57d\"",
@@ -247,7 +248,8 @@
     "commit:bower-stake/program:main": "\"68e87bd62a042ab7975201998c61d18e203834e770db25c765a521349390f086\"",
     "commit:BulmoLabs/bulmo-multisend-contracts:main": "\"612df9e9c8fade8645ec0cb6dda2a2d55ae0a865798371bbf9410aac07fe3c8f\"",
     "commit:L2PASS/audit:main": "\"f9dbce5b617122474e7d10bbbe7fe0afe8c6eaec71e1b6cf1286e79fb1229642\"",
-    "commit:L2PASS/rfp:main": "\"50c88fb9ba8c478ffd571bb23d08a4e9b378fbe85e8d0a3a010b79c3aed89188\""
+    "commit:L2PASS/rfp:main": "\"50c88fb9ba8c478ffd571bb23d08a4e9b378fbe85e8d0a3a010b79c3aed89188\"",
+    "commit:0xCurvy/rs-core:main": "\"afe4e356fdcd2c78477adce1c85af666e425cbdd826f8ee922f0beec6d032816\""
   },
   "org_checked": {
     "taoshidev": "2026-12-18T13:48:14.234003+00:00",
@@ -277,5 +279,5 @@
     "L2PASS": "2026-12-18T13:48:14.234003+00:00"
   },
   "last_defillama_sync": "2026-12-18T13:48:15.898424+00:00",
-  "cycle": 4
+  "cycle": 5
 }
