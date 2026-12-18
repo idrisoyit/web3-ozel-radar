@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """
-Web3 Ozel Radar (Birlesik, Firsatci, Dogrudan Kanal Odakli)
-Tek script, sifir harici bagimlilik (Python 3.10+ stdlib).
+Web3 Ozel Radar v5 (Tam Kapsamli, Firsatci, Thread-Safe, Dogrudan Kanal Odakli)
+Her 5 dakikalik turda tum Web3 dillerini (Solidity, Rust, Go, Move, Cairo, Vyper,
+Circom/Noir/Tact/Clarity/Sway) + DeFiLlama yeni protokollerini eszamanli tarar.
+Sifir harici bagimlilik (Python 3.10+ stdlib).
 """
 
 import concurrent.futures
@@ -11,6 +13,7 @@ import re
 import smtplib
 import ssl
 import sys
+import threading
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -23,6 +26,7 @@ GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").s
 NOTIFY_EMAIL = os.environ.get("NOTIFY_EMAIL", "").strip() or GMAIL_USER
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 MAX_EMAILS_PER_RUN = int(os.environ.get("MAX_EMAILS_PER_RUN", "5"))
+MAX_REPOS_PER_RUN = int(os.environ.get("MAX_REPOS_PER_RUN", "250"))
 DRY_RUN = "--dry-run" in sys.argv or os.environ.get("DRY_RUN", "").lower() == "true"
 
 EXCLUDED_PLATFORM_RE = re.compile(
@@ -64,7 +68,7 @@ WEB3_SIGNAL_RE = re.compile(
     r"snark|stark|merkle|keccak|blockchain|layer[\s_-]?[12]|sequencer|consensus|"
     r"solana|anchor|cosmwasm|soroban|starknet|cairo|move|sui|aptos|cosmos|tendermint|"
     r"cometbft|foundry|hardhat|web3|protocol|oracle|liquidation|perpetual|orderbook|"
-    r"mev|mempool|flashloan|multisig|timelock|governor|dao|dex|yield|stablecoin)\b",
+    r"mev|mempool|flashloan|multisig|timelock|governor|dao|dex|yield|stablecoin|ton)\b",
     re.I,
 )
 
@@ -162,6 +166,7 @@ SECURITY_KEYWORDS = (
     "share", "convertto", "preview", "redeem", "claim", "escrow",
 )
 
+LOCK = threading.Lock()
 CORE_REMAINING = 1000
 SEARCH_REMAINING = 30
 STATS = {
@@ -175,9 +180,14 @@ STATS = {
 }
 
 
+def inc_stat(key):
+    with LOCK:
+        STATS[key] = STATS.get(key, 0) + 1
+
+
 def http_get(url, accept="application/vnd.github+json", etag=None, timeout=12):
     global CORE_REMAINING, SEARCH_REMAINING
-    headers = {"User-Agent": "web3-ozel-radar/4.0", "Accept": accept}
+    headers = {"User-Agent": "web3-ozel-radar/5.0", "Accept": accept}
     is_gh_api = "api.github.com" in url
     is_search = "api.github.com/search/" in url
     if GITHUB_TOKEN and is_gh_api:
@@ -189,18 +199,20 @@ def http_get(url, accept="application/vnd.github+json", etag=None, timeout=12):
         with urllib.request.urlopen(r, timeout=timeout) as resp:
             rem = resp.headers.get("X-RateLimit-Remaining")
             if is_gh_api and rem and rem.isdigit():
-                if is_search:
-                    SEARCH_REMAINING = int(rem)
-                else:
-                    CORE_REMAINING = int(rem)
+                with LOCK:
+                    if is_search:
+                        SEARCH_REMAINING = int(rem)
+                    else:
+                        CORE_REMAINING = int(rem)
             return resp.status, resp.read().decode("utf-8", errors="ignore"), resp.headers.get("ETag")
     except urllib.error.HTTPError as e:
         rem = e.headers.get("X-RateLimit-Remaining") if e.headers else None
         if is_gh_api and rem and rem.isdigit():
-            if is_search:
-                SEARCH_REMAINING = int(rem)
-            else:
-                CORE_REMAINING = int(rem)
+            with LOCK:
+                if is_search:
+                    SEARCH_REMAINING = int(rem)
+                else:
+                    CORE_REMAINING = int(rem)
         if e.code == 304:
             return 304, "", etag
         return e.code, "", None
@@ -226,6 +238,7 @@ def load_state():
         "seen_events": {},
         "watched": {},
         "pvr_cache": {},
+        "policy_cache": {},
         "etags": {},
         "org_checked": {},
         "last_defillama_sync": "",
@@ -261,7 +274,8 @@ def parse_iso(ts):
 
 def check_pvr(full_name, state):
     now = datetime.now(timezone.utc)
-    cached = state["pvr_cache"].get(full_name)
+    with LOCK:
+        cached = state["pvr_cache"].get(full_name)
     if cached:
         exp = parse_iso(cached.get("exp"))
         if exp and now < exp:
@@ -284,7 +298,8 @@ def check_pvr(full_name, state):
     else:
         is_open = False
         ttl = timedelta(minutes=15)
-    state["pvr_cache"][full_name] = {"open": is_open, "exp": (now + ttl).isoformat()}
+    with LOCK:
+        state["pvr_cache"][full_name] = {"open": is_open, "exp": (now + ttl).isoformat()}
     return is_open
 
 
@@ -351,17 +366,35 @@ def extract_valid_emails(text):
 
 
 def analyze_channel_and_reward(full_name, branch, homepage, state):
-    text, has_security_md, policy_url = get_security_text(full_name, branch)
-    if not text:
-        STATS["no_reward_signal"] += 1
+    now = datetime.now(timezone.utc)
+    with LOCK:
+        cached = state["policy_cache"].get(full_name)
+    if cached:
+        exp = parse_iso(cached.get("exp"))
+        if exp and now < exp:
+            if not cached.get("ok"):
+                inc_stat(cached.get("reason", "no_reward_signal"))
+                return None
+            return cached.get("info")
+
+    def cache_fail(reason_key):
+        with LOCK:
+            state["policy_cache"][full_name] = {
+                "ok": False,
+                "reason": reason_key,
+                "exp": (now + timedelta(hours=12)).isoformat(),
+            }
+        inc_stat(reason_key)
         return None
 
+    text, has_security_md, policy_url = get_security_text(full_name, branch)
+    if not text:
+        return cache_fail("no_reward_signal")
+
     if EXCLUDED_PLATFORM_RE.search(text):
-        STATS["platform"] += 1
-        return None
+        return cache_fail("platform")
     if NO_BOUNTY_RE.search(text):
-        STATS["no_bounty"] += 1
-        return None
+        return cache_fail("no_bounty")
 
     has_money = bool(MONEY_RE.search(text))
     has_bounty_prog = bool(BOUNTY_PROGRAM_RE.search(text))
@@ -391,15 +424,13 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
                 web_snippet = web_text
 
     if not (has_money or has_bounty_prog) or not (has_sec_ctx or has_security_md):
-        STATS["no_reward_signal"] += 1
-        return None
+        return cache_fail("no_reward_signal")
 
     pvr = check_pvr(full_name, state)
     emails = extract_valid_emails(text + " " + web_snippet)
 
     if not pvr and not emails and not forms:
-        STATS["no_channel"] += 1
-        return None
+        return cache_fail("no_channel")
 
     channels = []
     if pvr:
@@ -421,7 +452,7 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
         prog_hit = re.search(r"[^\n]{0,80}(?:bug\s+bounty|bounty\s+program|security\s+reward|bounty)[^\n]{0,80}", combined, re.I)
         reward_snippet = (prog_hit.group(0).strip()[:280] if prog_hit else "Odul programi mevcut (miktar web sitesinde/iletisimde)")
 
-    return {
+    info = {
         "channels": channels,
         "pvr": pvr,
         "has_email": bool(emails),
@@ -432,6 +463,13 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
         "homepage": homepage,
         "reward_snippet": reward_snippet,
     }
+    with LOCK:
+        state["policy_cache"][full_name] = {
+            "ok": True,
+            "info": info,
+            "exp": (now + timedelta(hours=24)).isoformat(),
+        }
+    return info
 
 
 def is_contract_file(fn):
@@ -563,7 +601,7 @@ def compute_ev(event_type, info, kw_hits, repo_size_kb):
 def sync_defillama_protocols(state):
     now = datetime.now(timezone.utc)
     last = parse_iso(state.get("last_defillama_sync"))
-    if last and (now - last) < timedelta(hours=6):
+    if last and (now - last) < timedelta(hours=3):
         return []
     code, body, _ = http_get("https://api.llama.fi/protocols", accept="application/json", timeout=20)
     if code != 200 or not body:
@@ -575,7 +613,7 @@ def sync_defillama_protocols(state):
     state["last_defillama_sync"] = now.isoformat()
     protocols.sort(key=lambda p: p.get("listedAt") or 0, reverse=True)
     orgs = []
-    for p in protocols[:100]:
+    for p in protocols[:120]:
         if (p.get("category") or "").lower() == "cex":
             continue
         gh = p.get("github") or []
@@ -585,7 +623,7 @@ def sync_defillama_protocols(state):
             org = org.strip().strip("/")
             if org and "/" not in org and org.lower() not in IGNORED_ORGS:
                 orgs.append(org)
-    return list(dict.fromkeys(orgs))[:30]
+    return list(dict.fromkeys(orgs))[:40]
 
 
 def is_allowed_repo(repo):
@@ -607,32 +645,22 @@ def is_allowed_repo(repo):
 
 def discover_candidates(state):
     now = datetime.now(timezone.utc)
-    since_6h = (now - timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    since_2d = (now - timedelta(days=2)).strftime("%Y-%m-%d")
+    since_1d = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+    since_3d = (now - timedelta(days=3)).strftime("%Y-%m-%d")
     since_7d = (now - timedelta(days=7)).strftime("%Y-%m-%d")
-    cycle = state.get("cycle", 0)
 
-    query_buckets = [
-        [
-            f'language:Solidity pushed:>{since_6h} archived:false fork:false stars:>2',
-            f'language:Solidity "bug bounty" pushed:>{since_2d}',
-            f'language:Rust (topic:defi OR topic:ethereum OR topic:solana OR topic:zk OR topic:blockchain OR topic:cosmwasm) pushed:>{since_6h} stars:>3',
-            f'language:Move pushed:>{since_2d} archived:false fork:false',
-        ],
-        [
-            f'language:Cairo pushed:>{since_2d} archived:false fork:false',
-            f'language:Vyper pushed:>{since_2d} archived:false fork:false',
-            f'language:Go (topic:blockchain OR topic:ethereum OR topic:cosmos OR topic:rollup OR topic:evm) pushed:>{since_6h} stars:>5',
-            f'("bug bounty" OR "security reward" OR "private vulnerability reporting") (solidity OR defi OR smart-contracts OR zk OR rollup) pushed:>{since_2d}',
-        ],
-        [
-            f'language:Solidity created:>{since_2d} archived:false fork:false stars:>1',
-            f'(circom OR noir OR tact OR func OR clarity OR sway) pushed:>{since_7d} archived:false fork:false',
-            f'language:Rust ("bug bounty" OR "SECURITY.md") (defi OR vault OR bridge OR zk OR solana) pushed:>{since_7d}',
-            f'language:Solidity ("SECURITY.md" OR "bounty") pushed:>{since_7d} stars:>2',
-        ],
+    queries = [
+        f'language:Solidity pushed:>={since_1d} archived:false fork:false stars:>1',
+        f'language:Solidity created:>={since_3d} archived:false fork:false',
+        f'language:Rust defi OR solana OR ethereum OR zk OR cosmwasm pushed:>={since_1d} archived:false fork:false stars:>1',
+        f'language:Rust defi OR solana OR zk OR bridge OR vault created:>={since_3d} archived:false fork:false',
+        f'language:Go blockchain OR ethereum OR cosmos OR rollup OR evm pushed:>={since_1d} archived:false fork:false stars:>2',
+        f'language:Move pushed:>={since_3d} archived:false fork:false',
+        f'language:Cairo pushed:>={since_3d} archived:false fork:false',
+        f'language:Vyper pushed:>={since_7d} archived:false fork:false',
+        f'circom OR noir OR tact OR clarity OR sway pushed:>={since_3d} archived:false fork:false',
+        f'"bug bounty" solidity OR defi OR blockchain OR web3 OR zk pushed:>={since_3d} archived:false fork:false',
     ]
-    queries = query_buckets[cycle % len(query_buckets)]
     candidates = {}
 
     for q in queries:
@@ -641,7 +669,7 @@ def discover_candidates(state):
         url = (
             "https://api.github.com/search/repositories?q="
             + urllib.parse.quote(q)
-            + "&sort=updated&order=desc&per_page=25"
+            + "&sort=updated&order=desc&per_page=30"
         )
         code, res, _ = gh_json(url)
         if code != 200 or not res:
@@ -662,7 +690,7 @@ def discover_candidates(state):
         if CORE_REMAINING < 150:
             break
         checked_at = parse_iso(state["org_checked"].get(org))
-        if checked_at and (now - checked_at) < timedelta(days=3):
+        if checked_at and (now - checked_at) < timedelta(days=2):
             continue
         code, repos, _ = gh_json(f"https://api.github.com/orgs/{org}/repos?sort=pushed&per_page=5")
         state["org_checked"][org] = now.isoformat()
@@ -712,15 +740,18 @@ def check_repo_activity(fn, meta, state, first_run):
         return None
 
     etag_key = f"commit:{fn}:{branch}"
+    with LOCK:
+        old_etag = state["etags"].get(etag_key)
     code, commits, new_etag = gh_json(
         f"https://api.github.com/repos/{fn}/commits?sha={branch}&per_page=1",
-        etag=state["etags"].get(etag_key),
+        etag=old_etag,
     )
     if code == 304:
-        STATS["seen_or_old"] += 1
+        inc_stat("seen_or_old")
         return None
     if new_etag:
-        state["etags"][etag_key] = new_etag
+        with LOCK:
+            state["etags"][etag_key] = new_etag
     if code != 200 or not commits or not isinstance(commits, list):
         return None
 
@@ -731,37 +762,44 @@ def check_repo_activity(fn, meta, state, first_run):
     if not sha:
         return None
 
-    is_new_repo = fn not in state["watched"]
     event_key = f"{fn}@{sha}"
-    if event_key in state["seen_events"]:
-        STATS["seen_or_old"] += 1
+    with LOCK:
+        is_new_repo = fn not in state["watched"]
+        already_seen = event_key in state["seen_events"]
+    if already_seen:
+        inc_stat("seen_or_old")
         return None
 
     if not is_new_repo and (not commit_dt or (now - commit_dt) > timedelta(hours=12)):
-        state["seen_events"][event_key] = now.isoformat()
-        STATS["seen_or_old"] += 1
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
+        inc_stat("seen_or_old")
         return None
 
     info = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), state)
     if not info:
-        state["seen_events"][event_key] = now.isoformat()
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
         return None
 
     if is_new_repo and not repo_has_core_code(fn, branch):
-        state["seen_events"][event_key] = now.isoformat()
-        STATS["no_core_code"] += 1
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
+        inc_stat("no_core_code")
         return None
 
-    state["watched"][fn] = {
-        "branch": branch,
-        "size": meta.get("size", 0),
-        "homepage": meta.get("homepage", ""),
-        "lang": lang,
-        "stars": meta.get("stars", 0),
-    }
+    with LOCK:
+        state["watched"][fn] = {
+            "branch": branch,
+            "size": meta.get("size", 0),
+            "homepage": meta.get("homepage", ""),
+            "lang": lang,
+            "stars": meta.get("stars", 0),
+        }
 
     if first_run:
-        state["seen_events"][event_key] = now.isoformat()
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
         return None
 
     files_kept, diff_text, kw_hits = get_fresh_diff_summary(fn, sha)
@@ -773,20 +811,25 @@ def check_repo_activity(fn, meta, state, first_run):
         rel_dt = parse_iso(rel_data.get("published_at"))
         tag = rel_data.get("tag_name", "")
         rel_key = f"{fn}@rel:{tag}"
-        if tag and rel_dt and (now - rel_dt) <= timedelta(hours=12) and rel_key not in state["seen_events"]:
+        with LOCK:
+            rel_seen = rel_key in state["seen_events"]
+        if tag and rel_dt and (now - rel_dt) <= timedelta(hours=12) and not rel_seen:
             event_type = "release"
             rel_tag = tag
-            state["seen_events"][rel_key] = now.isoformat()
+            with LOCK:
+                state["seen_events"][rel_key] = now.isoformat()
 
     if event_type == "commit" and not files_kept:
-        state["seen_events"][event_key] = now.isoformat()
-        STATS["no_core_code"] += 1
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
+        inc_stat("no_core_code")
         return None
 
     ev_score, tier = compute_ev(event_type, info, kw_hits, meta.get("size", 0))
-    state["seen_events"][event_key] = now.isoformat()
+    with LOCK:
+        state["seen_events"][event_key] = now.isoformat()
     if ev_score < 35:
-        STATS["low_ev"] += 1
+        inc_stat("low_ev")
         return None
 
     return {
@@ -805,6 +848,19 @@ def check_repo_activity(fn, meta, state, first_run):
     }
 
 
+def prune_state(state):
+    now = datetime.now(timezone.utc)
+    if len(state["seen_events"]) > 2500:
+        items = sorted(state["seen_events"].items(), key=lambda x: x[1])[-2500:]
+        state["seen_events"] = dict(items)
+    if len(state["policy_cache"]) > 3000:
+        fresh = {
+            k: v for k, v in state["policy_cache"].items()
+            if (parse_iso(v.get("exp")) or now) > now
+        }
+        state["policy_cache"] = fresh
+
+
 def main():
     state = load_state()
     first_run = not state.get("initialized", False)
@@ -821,9 +877,9 @@ def main():
         targets.setdefault(fn, meta)
 
     alerts = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
         futs = []
-        for fn, meta in list(targets.items())[:120]:
+        for fn, meta in list(targets.items())[:MAX_REPOS_PER_RUN]:
             if CORE_REMAINING < 80:
                 break
             futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run))
@@ -861,10 +917,7 @@ def main():
         send_mail(subj, body)
         sent += 1
 
-    if len(state["seen_events"]) > 2000:
-        items = sorted(state["seen_events"].items(), key=lambda x: x[1])[-2000:]
-        state["seen_events"] = dict(items)
-
+    prune_state(state)
     state["initialized"] = True
     save_state(state)
     print(
