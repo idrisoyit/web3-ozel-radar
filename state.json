@@ -44,6 +44,13 @@
       "branch": "main",
       "size": 0,
       "homepage": "https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123"
+    },
+    "solana-program/pq-key-registry": {
+      "branch": "main",
+      "size": 264,
+      "homepage": "",
+      "lang": "rust",
+      "stars": 2
     }
   },
   "pvr_cache": {
@@ -106,6 +113,18 @@
     "bsvbox/pumpfun-dec17-third-wave": {
       "open": false,
       "exp": "2026-12-21T07:38:31.028545+00:00"
+    },
+    "0xNoramiya/exhibita": {
+      "open": false,
+      "exp": "2026-12-21T14:40:47.410876+00:00"
+    },
+    "solana-program/pq-key-registry": {
+      "open": false,
+      "exp": "2026-12-21T14:40:48.136155+00:00"
+    },
+    "qntx/r402": {
+      "open": false,
+      "exp": "2026-12-21T14:40:48.590951+00:00"
     }
   },
   "seen_events": {
@@ -180,7 +199,173 @@
     "bower-stake/program@2d4ab00c4057b1e12bb8951c69bf32902838d9b8": "2026-12-18T13:48:25.594087+00:00",
     "L2PASS/audit@a661866fed2ed26c146610a17a55dfebc174e67c": "2026-12-18T13:48:25.676992+00:00",
     "L2PASS/rfp@961fd53b78b85e7690222feccd2d2d6d43f28af6": "2026-12-18T13:48:25.736396+00:00",
-    "0xCurvy/rs-core@4f15fdebeee8dc023a96c7cf19a4d2293bdae189": "2026-12-18T14:26:41.664612+00:00"
+    "0xCurvy/rs-core@4f15fdebeee8dc023a96c7cf19a4d2293bdae189": "2026-12-18T14:26:41.664612+00:00",
+    "flaplaunchpad/flap-sh@944c6bff29626ae980fab4b8cde975d33a9c6c0a": "2026-12-18T14:40:41.819422+00:00",
+    "PracticalParticle/Bloxchain-Protocol@83a3cda8e346ebf26efe34582648f0dca8464296": "2026-12-18T14:40:42.146492+00:00",
+    "tenor-labs/tenor-contracts@af494049db822af0ab1ee7316719a15959c73875": "2026-12-18T14:40:41.823476+00:00",
+    "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@e15a05dd36e5f9eab717d86705a76ccb99c68c86": "2026-12-18T14:40:42.137313+00:00",
+    "morpho-org/bundles@010c8eed57df2a1231d401d2471419a35d710334": "2026-12-18T14:40:42.147428+00:00",
+    "sky-ecosystem/spells-mainnet@6ab3130b2e4e8cbbfde56dd6735288d8ebf08cee": "2026-12-18T14:40:42.145208+00:00",
+    "linglanttian/AI-Driven-Code-Reviewer@20b7561726e96e64f7589d61639b046ecdbbb02d": "2026-12-18T14:40:42.188440+00:00",
+    "Perfect-Abstractions/Compose@2c702bd852238c12fdb0ecd1bf340d046bca7f12": "2026-12-18T14:40:42.638291+00:00",
+    "VinuChain/Vinuchain-Lists@d87b2ca464e34f55de7cb95c57a134171f1293f8": "2026-12-18T14:40:42.141140+00:00",
+    "6529-Collections/nftdelegation@c427798d683b91227e77c94e54ab872d805788a2": "2026-12-18T14:40:42.303896+00:00",
+    "0xProject/0x-settler@3ad38c59b8fb19ca00a1dbd1a60758a9ba2e0e51": "2026-12-18T14:40:42.154348+00:00",
+    "catunderrain/catunderrain@52ab0a26a561c5e82d0736d5d1c4c1558c22d9f6": "2026-12-18T14:40:42.171680+00:00",
+    "Aneesh495/valence@10b8565711228a33edb2729f81651330323054cd": "2026-12-18T14:40:43.304295+00:00",
+    "aave-dao/aave-proposals-v3@ac4395d8d65e134989bed0e9f493a2fcc7114d70": "2026-12-18T14:40:42.808014+00:00",
+    "lista-dao/lista-new-contracts@0e38c245c584e03ea5312a1dfba8377b359f0caf": "2026-12-18T14:40:43.205882+00:00",
+    "evmts/evm-benchmarks@018cbc726d745593de22be3080c531d1a00f89a9": "2026-12-18T14:40:43.341755+00:00",
+    "M3tering/Rollup@454c424a080e69a9d7f94684cb6259943c8237e9": "2026-12-18T14:40:43.131587+00:00",
+    "21pounder/rust-chain@e925f4356bb9be2cf81876e69cd8c517552fab83": "2026-12-18T14:40:43.244066+00:00",
+    "xochi-fi/ERC-8262@bf2d8bcae237c5d7925bd25634d003b2ed1cfab1": "2026-12-18T14:40:43.242139+00:00",
+    "grove-labs/grove-spells@2b7176474dc1439414f7256789ecfb56cb7ef258": "2026-12-18T14:40:43.192239+00:00",
+    "celo-org/celo-monorepo@34a8e768d077b5f38789259f484959ea653ce19b": "2026-12-18T14:40:43.367524+00:00",
+    "ed3k-protocol/ed3k-spec@025dac9a0f912d5cd50956d1c7293c26562a1f78": "2026-12-18T14:40:43.324778+00:00",
+    "MauroFonseca/zkidenaa-public@58966ff41b8ba351b935aebaffefc9e177de5c63": "2026-12-18T14:40:44.023315+00:00",
+    "arrheniusquark-sudo/foundry-vault-practice@00e7594234d4544f170c9c2e6100ec3f04ea6869": "2026-12-18T14:40:44.193280+00:00",
+    "Gyurmatag/potemkin@4b400c35e742cb9f99b925f2a181cd7b1e915b76": "2026-12-18T14:40:44.300727+00:00",
+    "Samer-Gassouma/avaxcrew@dce1b816a9aeabd85b4d84a036b65cc89b338080": "2026-12-18T14:40:44.244989+00:00",
+    "d347h-eth/terraforms-fanpack@6110bc17c757a5987fad5216bc983b3a9a496e21": "2026-12-18T14:40:43.881201+00:00",
+    "EvilzCoder/foundry-staking-rewards@5f91d50a6444e5692ca9f09f78324b0d17d5e3b8": "2026-12-18T14:40:44.352556+00:00",
+    "identity-md-launches/goal-3791-build-audit-deploy-via@dd16b0142c759a1b897bae34a37ae56bfc527e02": "2026-12-18T14:40:44.345180+00:00",
+    "FogLaunch/FogLaunch@93a39fa417a6f879048d81e41cf353599e9234b5": "2026-12-18T14:40:44.316417+00:00",
+    "rahaman786mys/envel@122979d6d8cd2dde9ea631472f2e0fcd1a7310e4": "2026-12-18T14:40:44.424816+00:00",
+    "ArifinLabs/quicklend-security-review@21e985f37b4ebafbe5744b8db9c7a0a700d365eb": "2026-12-18T14:40:44.433277+00:00",
+    "azmaintkb/agentperp-dex@8ce068de197e735fac2bf65778a1c26bae6a8c31": "2026-12-18T14:40:45.388485+00:00",
+    "uzairbaigdev/multiSignatureWallet@25af76b35ce41a1da22ce6f7bbc13e46bf0729c7": "2026-12-18T14:40:45.127925+00:00",
+    "jontykuan/gamefi_dev_space@10519fd03f7edd0827fbe3db0fa775200fd966fd": "2026-12-18T14:40:45.066724+00:00",
+    "sktgtk051010-pixel/Redeemable-Guarded-Smart-Account@9eeb40e99205dc89d29ee1353c5a509d997cec6b": "2026-12-18T14:40:45.245850+00:00",
+    "huyhoangt251/arc-split@3958f48b5bec8fcb3a109c23dd42fbe55d3a918b": "2026-12-18T14:40:45.331770+00:00",
+    "zzmillann/ERC721-NftCollection@7e611ecf52dc2e32eb7e960c542e844a58311982": "2026-12-18T14:40:45.351086+00:00",
+    "rexysinaga/laurelboard@54e8f839a0db98f93533a88a3e974bcda0f6abfa": "2026-12-18T14:40:45.269871+00:00",
+    "aras-2277/balance-snapshot@fb88fdab201d29d3b722af15dfc57a9b987c0682": "2026-12-18T14:40:45.503370+00:00",
+    "PetarIliev22/unibank-dapp@64fdf9422ce7c23e906dac1575325cf965be8468": "2026-12-18T14:40:45.276038+00:00",
+    "eistow/dutch-auction-sol@e882c5b6007f4b2469b50461212b55aff4e6e317": "2026-12-18T14:40:45.459430+00:00",
+    "ighrw/prepaid-sub@233d3a965374ae6946de3d76501c6c2d8bf55724": "2026-12-18T14:40:45.891830+00:00",
+    "rtpsz/impl-registry@5af7eed1a0dad6e9514c329adb36d8cd2a83a419": "2026-12-18T14:40:46.111586+00:00",
+    "adik-tarabrin/pause-guard@7bf9dcab6fece82670a94e616c06316621d1fccd": "2026-12-18T14:40:46.185677+00:00",
+    "RafayImraan/KARE@4a5c1643e235bebc1e155cb850b830e2991e18b6": "2026-12-18T14:40:46.230688+00:00",
+    "Protogen2-0/nedvijimost@5f0cc9b774a8189f7174f6e111991acb3436e4f8": "2026-12-18T14:40:46.268018+00:00",
+    "Sagiri00/Understanding-DeFi-Stablecoin@2f5cda19910838019ea8f5ca3f0fe5ef15e5df50": "2026-12-18T14:40:46.313688+00:00",
+    "jewgoy2026/niftyconnect-drain@7db00c91d77309a9692c83bacbcb55c5839a76dc": "2026-12-18T14:40:46.423180+00:00",
+    "mrkanchwala/safu_solidity@fe49dd44e9badf4f7092fd59f6edc6bcd9a21629": "2026-12-18T14:40:46.463878+00:00",
+    "RaphaelC4/zaku@87e399523b5ee81d2fcffa5d52186a3809f8f81e": "2026-12-18T14:40:46.517074+00:00",
+    "a16z/jolt@36f3f7af1315b638f84dc9f592fab31e73fe4206": "2026-12-18T14:40:47.156831+00:00",
+    "genoryn/genoryn@04ea554dc46a8d06de8aade87a85311c8b0320df": "2026-12-18T14:40:47.243295+00:00",
+    "DCorax/bridges@b38d275e436107ed47b6124fc49476312b6baa28": "2026-12-18T14:40:46.829521+00:00",
+    "0xNoramiya/exhibita@f1b046c21034d621acba0807dc3cb84a20aa0d0d": "2026-12-18T14:40:46.289066+00:00",
+    "ranajahanzaib/hyperliquid-portfolio-stress-tester@e96f22c9738a84952e078a3d7a8f0e7183dfadd0": "2026-12-18T14:40:47.387813+00:00",
+    "blueshift-gg/vector@4e729eb07b3ceb7a26a729abe6234cafba893927": "2026-12-18T14:40:47.062458+00:00",
+    "BowTiedDevil/degenbot@62fa8641780630405e5599040cecfc3ec2bf04cb": "2026-12-18T14:40:47.282724+00:00",
+    "CryptoGnome/hivedex@ecce629767d7c5be943ebcb888acc48558d47a5c": "2026-12-18T14:40:47.799031+00:00",
+    "Zerovant-Labs/tokenscope@d712f539682d04eec3b80bb02848d834e9072ae7": "2026-12-18T14:40:47.933541+00:00",
+    "asymmetric-research/crucible@1edb139154e3dbeabd26eb8ff1835ef35cd85451": "2026-12-18T14:40:47.554932+00:00",
+    "yieldenjoyoors/podseq@4793cb46b72f87a661bb80f111a9ebbe4b91e1b3": "2026-12-18T14:40:47.464416+00:00",
+    "AlephTX/aleph-tx@8b45093148dd403ee06c89163b4d432669e6c73a": "2026-12-18T14:40:47.696536+00:00",
+    "qntx/r402@9643df89383b05e2ce73da8ad9e0e964bc452c2a": "2026-12-18T14:40:47.588577+00:00",
+    "roberthgnz/nacar@e86f2b4368d22969e3c490ed174dd084ac7c0854": "2026-12-18T14:40:48.617383+00:00",
+    "darkrenaissance/darkfi@55ee72fce25d82d1d3f1db9d42ab67cc4cec113f": "2026-12-18T14:40:48.224630+00:00",
+    "lgalabru/machine-trading@f65030d027f50fb3ed2e88a8ab6de0ac321b457b": "2026-12-18T14:40:48.013265+00:00",
+    "taikoxyz/taiko-mono@c97a7243d2b0d5dccfdfc6de2134f633527649ca": "2026-12-18T14:40:48.114242+00:00",
+    "solana-playground/solana-playground@6de6da90329295eea28b50641233dbc830a716af": "2026-12-18T14:40:48.288998+00:00",
+    "amodelaweb/proton-mail-mcp@79147dcacacce6a033b77a24c1349be035adbee6": "2026-12-18T14:40:49.041243+00:00",
+    "frostwire/frostwire-i2p@68c09a8e3aafff7f96015ebb6501ed23d0fefe28": "2026-12-18T14:40:48.566955+00:00",
+    "rhseung/vault@49b34cc9ca778834c7e3578d3c1bfb8aefce258d": "2026-12-18T14:40:48.750140+00:00",
+    "solana-program/pq-key-registry@a20a3948d3e052a5790e646ea21c637c905facf8": "2026-12-18T14:40:47.643288+00:00",
+    "novovm/supervm@cb23354aa3e6f989153f8eb6aaa350c1284815e3": "2026-12-18T14:40:48.413856+00:00",
+    "arturormk/sideband@26d3572306b07b80067cc765f65e79b43c29d802": "2026-12-18T14:40:49.384262+00:00",
+    "edisonthedev/canal@8b60b3124753d552d6c5ec0e0b90cf0a40b8275c": "2026-12-18T14:40:49.098676+00:00",
+    "Brainwires/chromium-rtci@4f12d61bc295d99695d10723bdbb0eabffefedef": "2026-12-18T14:40:49.270810+00:00",
+    "SECOTRON/azure-key-vault-key-storage-provider@14a53ff3f5cc1695e3e2924bd06a249d78ca81db": "2026-12-18T14:40:49.885396+00:00",
+    "Ernarsan/lan-bridge@e1c7b1e2ffafbeed0acf9b9541c2a8bbef2b23ce": "2026-12-18T14:40:49.403453+00:00",
+    "devutils-org/fsbridge@bdffa20e11d9ba377fda35bb008bf1468ec886d5": "2026-12-18T14:40:49.350367+00:00",
+    "freiberg-roman/inflow-source-template@b49f702913142f829797aa584374f8753ef081ad": "2026-12-18T14:40:49.575962+00:00",
+    "LinkSyne/horizon-bridge@643cf0112569b35a9d0a1e8c1bd3087a5e62b63e": "2026-12-18T14:40:49.701365+00:00",
+    "afterlife0x/XMRail@e2dca21517efb17003ae79e5f72f2cd877c95e1a": "2026-12-18T14:40:50.220323+00:00",
+    "michahoiting/tibber-victron-ems@cdde4f67d44c7e07a761f8e0ca00b921ccd7521b": "2026-12-18T14:40:49.604962+00:00",
+    "NightlyElf/nyamote-releases@95fcd7ab228539968e84970c8a5abc66ce4d4a48": "2026-12-18T14:40:49.726436+00:00",
+    "NathanJMF/keeper-unified@a8bca1162290c541c251ffe662918c1536df5c84": "2026-12-18T14:40:49.814736+00:00",
+    "wtcrowe4/herdr-buzz-bridge@365aab2a3b5a4c385fb1acc18f2047d673a8e1c4": "2026-12-18T14:40:50.375654+00:00",
+    "TrungPQ15/lumora-vault@066030312e6957a624661d2784bc6d30cf7a2f05": "2026-12-18T14:40:50.591789+00:00",
+    "corbet-cal/calg@a6bed9579d59e52e2e0b4193b30f7c644c859865": "2026-12-18T14:40:50.681834+00:00",
+    "gordlea/f02mqtt@3bc6f2dfce4238b9f2201e40b22b5f8bb13b656e": "2026-12-18T14:40:50.162639+00:00",
+    "whoyoujoshin/aether@7d4f899ec0acf37d96440f84b13a932c4e99143d": "2026-12-18T14:40:50.921662+00:00",
+    "nishantnkumar-cell/travel-center@b71bd86c60f949f37edcced32a11a0e88a74b2b6": "2026-12-18T14:40:50.349941+00:00",
+    "sorotrail/SoroBeacon@cc40cb97ae8b83bd135dd96eae6e19a41dc38b9c": "2026-12-18T14:40:51.063760+00:00",
+    "Perelyn-sama/seda-solana-fast-verifier@cc8422837cb6c0692b948e2006239da22d40fbe2": "2026-12-18T14:40:50.679339+00:00",
+    "Aporrhia/archive-vault@3bf84d378b1de876420695e909df460523166fb4": "2026-12-18T14:40:50.515240+00:00",
+    "o3ku/agent-browse-bridge@656a4e5f27208003b29f9baa69562dbca8c1774e": "2026-12-18T14:40:50.777685+00:00",
+    "bsv-blockchain/teranode@e67f30c6c92db9bece3235fdd131785d876da5fc": "2026-12-18T14:40:50.814930+00:00",
+    "LFDT-Lineth/lineth-monorepo@6ac5e8efaef970586b56407ce933e88e3aa6c906": "2026-12-18T14:40:50.854019+00:00",
+    "erpc/erpc@dee8f46f20869230038128ae6f2aebc041c82680": "2026-12-18T14:40:51.517688+00:00",
+    "electroneum/electroneum-sc@675e64b5e85d67eca0d0cc1df110b80c1f2872d9": "2026-12-18T14:40:51.726208+00:00",
+    "blinklabs-io/dingo@704a1b89a4e6b1d39322018b1f2a07f72078827d": "2026-12-18T14:40:51.334122+00:00",
+    "adamdecaf/hardest-blocks@21469f3ef666550de75ba4e0988a886ae5aa5693": "2026-12-18T14:40:51.301724+00:00",
+    "ArkEcosystem/go-crypto@373162e90775906cba3632b9f472195f0afa7ebe": "2026-12-18T14:40:51.371857+00:00",
+    "ArkEcosystem/go-client@f4bc42c8a744f79adcb7bc30d11f2fc32de3b781": "2026-12-18T14:40:51.429486+00:00",
+    "LFDT-Panurus/panurus@70f1de510b5f349fa1c3be5cd0d5ff76323f44e3": "2026-12-18T14:40:52.055952+00:00",
+    "blinklabs-io/bursa@60e2c6dcc11132d5de2b372cdb8d858e0c83c245": "2026-12-18T14:40:51.750968+00:00",
+    "0xsoniclabs/sonic@6d662dfd0fdc27f6f9cf29158ccaae0fe215d79e": "2026-12-18T14:40:51.668831+00:00",
+    "blinklabs-io/adder@ccf2cd4b59be1d8eb2f67e137eb9b4ebddfd8a5b": "2026-12-18T14:40:51.843952+00:00",
+    "openfort-xyz/opensigner@1f89b31ca83d07b9a6e65c0d2201ece440bcc695": "2026-12-18T14:40:52.376745+00:00",
+    "blinklabs-io/nview@9b5a8708a9b8fd52bcd8babdf1e060e393698a58": "2026-12-18T14:40:52.070976+00:00",
+    "sorotrail/SoroTrail@8da809a7c15643363b24bc50ef650a57907ab7cf": "2026-12-18T14:40:52.483426+00:00",
+    "blinklabs-io/gouroboros@1b3096a8ba4f33c7b6d595504065c791eb619d9b": "2026-12-18T14:40:52.450079+00:00",
+    "blinklabs-io/bluefin@11a91258cd5ff3233401a3ffb7c932bb6cc1239e": "2026-12-18T14:40:52.277078+00:00",
+    "blinklabs-io/tx-submit-api@762442e1d17ebf983ec414c5bc42a3bd97ff21e2": "2026-12-18T14:40:52.510303+00:00",
+    "upshift-protocol/sui-upshift-vault-contracts@67059e67d383c6f969d3d79df9086b43d93ebc70": "2026-12-18T14:40:53.110404+00:00",
+    "interest-protocol/blast-v2-contracts@64233928321db4b0872917ab409d0cb842b79c44": "2026-12-18T14:40:52.796250+00:00",
+    "blinklabs-io/txtop@706b4f2ba1b204fbe4ba73d03cd9b9f6f3a442a5": "2026-12-18T14:40:52.675056+00:00",
+    "blinklabs-io/cardano-models@50865632bdaf31c39f86305f46becb940bcc1094": "2026-12-18T14:40:52.566172+00:00",
+    "DynexusLabs/dynexus-swap@236136f1a734074cecafb6cbe619d82afcb52ba2": "2026-12-18T14:40:53.354336+00:00",
+    "aptos-foundation/mainnet-proposals@4097d1cba78babf0b947e4504e7d85eb6bef2f5e": "2026-12-18T14:40:52.859245+00:00",
+    "DynexusLabs/dynexus-forge@028b5ef2594794c4b13d34518b7a1421eba664f0": "2026-12-18T14:40:53.502063+00:00",
+    "aptos-labs/aptos-framework@6622771fc6dd0a09c57295dfba5428125852be1d": "2026-12-18T14:40:53.008225+00:00",
+    "hoglet-DAO/supra-ecosystem@1948b39a754731140991c92a19bdbef820306fbc": "2026-12-18T14:40:53.052907+00:00",
+    "subhaintdead/suicrowdfund@b985953bccc482dd1757786c3976f9b8e9d8ad0c": "2026-12-18T14:40:53.313122+00:00",
+    "aptos-labs/aptos-networks@1621aee5821d2b8e00e075d4019ef7519b9f1a96": "2026-12-18T14:40:53.631689+00:00",
+    "loash-industries/armature@3935a2f4027bf5d70d894c72594f980cae3a52d6": "2026-12-18T14:40:53.678437+00:00",
+    "francisnaga/layerzero-audit@8819060dd1aecde7c4d81fbf5ca2f691cb972322": "2026-12-18T14:40:53.644229+00:00",
+    "ibonon/Sigui@48f968b1c43dfc89eb594021cfc1c46653b9ee42": "2026-12-18T14:40:53.588823+00:00",
+    "evefrontier/world-contracts@69a6bb361757ec60e8b64d7fd450526e9ef2ff3f": "2026-12-18T14:40:54.024593+00:00",
+    "gradaom/aptos-escrow-contract@a00aa1d7212a52b9c858a286671ea48f1132e2e1": "2026-12-18T14:40:53.868475+00:00",
+    "Turbos-Protocol/Luckystar-Turbos-PreSale-Move@d0caa47ced5b37a6ee293f0d66e9b5c4cf570385": "2026-12-18T14:40:54.077916+00:00",
+    "Turbos-Protocol/turbos-oracle@22f926c934e156bc02df9bbbb4f2d699322914f9": "2026-12-18T14:40:54.039258+00:00",
+    "Turbos-Protocol/turbos-sui-move-interface@cff693265bfc41c7de2233afe31c9d7428adc9e1": "2026-12-18T14:40:54.252453+00:00",
+    "Turbos-Protocol/turbos-clmm-public@24382fb904282d1f09b11cb516fef00a3e7c9af3": "2026-12-18T14:40:54.829677+00:00",
+    "Turbos-Protocol/turbos-fun-public@5947dd57e2a57a4fa46834447d417f9fc6a26eec": "2026-12-18T14:40:54.713361+00:00",
+    "Turbos-Protocol/turbos-presale-public@e22fa2c7db8827e49742d48f73cd16f84742dd2d": "2026-12-18T14:40:54.752501+00:00",
+    "Turbos-Protocol/turbos-farming-public@2fa36be99e054a5c7e082d4d85b23da431bdfb47": "2026-12-18T14:40:54.528945+00:00",
+    "Turbos-Protocol/turbos-liquidity-vault-public@52edf2c4401e357c965aeab17e54dd62c2a54acf": "2026-12-18T14:40:54.754913+00:00",
+    "MystenLabs/deepbookv3@93700b224fb3c2d6866fc2b9a3e62efb4925f454": "2026-12-18T14:40:55.351573+00:00",
+    "loash-industries/cred@04cb0acf53e55f34ce4d1a36b3a72c861b5a6985": "2026-12-18T14:40:55.114068+00:00",
+    "loash-industries/trinary-exchange@a992aacfdeba582e519f6a8dd79378a76d113d6a": "2026-12-18T14:40:55.051300+00:00",
+    "MystenLabs/suins-contracts@8992da1ff2f887d4b8880c8b2888ea7e39940b76": "2026-12-18T14:40:55.161870+00:00",
+    "HarshKochar9008/starknet-cairo@6ce1e3bfe2afb76be212767007e3d38fa06df5af": "2026-12-18T14:40:55.499629+00:00",
+    "Obibalabs/obiba-starknet-confidential@d9804333166ee4d856c98fb51555370dad70b7fb": "2026-12-18T14:40:55.498130+00:00",
+    "0xZyrick/cipher-contract@b418668b89bf232001c4bd08baf2daf11033ee09": "2026-12-18T14:40:55.504057+00:00",
+    "lindy-labs/opus_interfaces@e0d4b6877f99c9d1c961505912f03d18dd8c5144": "2026-12-18T14:40:55.500450+00:00",
+    "chandanjha34/Repo-Exchange@bb0a0e63a7dc496076390adf55a51e8f31950fc9": "2026-12-18T14:40:55.431327+00:00",
+    "lindy-labs/wadray@eb062275a27694bd8dc9e391fa0dffdf0ce1d560": "2026-12-18T14:40:55.501720+00:00",
+    "software-mansion/cairo-oracle@99cce51916d9345f5ea7c46b04a185e9e03e1539": "2026-12-18T14:40:56.279434+00:00",
+    "lindy-labs/opus_contracts@4ccc10828e12c6b67269ef5e56c4309c8e4f489f": "2026-12-18T14:40:55.792418+00:00",
+    "Aether-Base/contracts@61e9aef65b725a90ae4db5823592802d99c282c4": "2026-12-18T14:40:56.213598+00:00",
+    "nullpoolscom/nullpools-starknet@781da16a6eff8b5069ff548dca0865d94a57e494": "2026-12-18T14:40:56.203512+00:00",
+    "adrianvrj/etp-launchpad@c4cf9101c60e8eb57b146aa5e57de1865076dcf8": "2026-12-18T14:40:56.638893+00:00",
+    "emrhnyz/starknet-commitment-vault@f450cdebee483b105739ec766b1c393c152b7ac5": "2026-12-18T14:40:56.537603+00:00",
+    "lindy-labs/access_control@18a698a994854a3a8c160a5e52921356caa8fdc6": "2026-12-18T14:40:56.564282+00:00",
+    "vukagba/starkswap-cairo-contracts@92202225dbb319b1c5f19f881f33b42573a65a83": "2026-12-18T14:40:56.767008+00:00",
+    "zstark-eth/Abstark@16f7d893d2b2beabe1fa3d76b242e1cd918c2ec6": "2026-12-18T14:40:56.659180+00:00",
+    "Qubytfun/qubyt-contracts@428bcf80c2f2c300cfbb129c62055920012c99f4": "2026-12-18T14:40:56.882442+00:00",
+    "Alfonova-Node/gaspay-starknet@7e406525f03add36040c10ef8f6b48f93024a649": "2026-12-18T14:40:56.695241+00:00",
+    "modeofO/stwo-starknet-verifier@edced3445d9565f1253e4c78ab59f654098cea17": "2026-12-18T14:40:57.040372+00:00",
+    "Faang21/warga-contracts@7abbbba3a0f0b4b4c173d2851ac59f4b8f8e612d": "2026-12-18T14:40:57.744570+00:00",
+    "Aneesh495/aegis@24c8c1e53e26b877be083bd2d36c52ff20963055": "2026-12-18T14:40:57.865510+00:00",
+    "SolarisConnexus/solar-connexus-contracts@284bd054681920b9b12cea0b597ed2caaf68dab4": "2026-12-18T14:40:57.269497+00:00",
+    "potassiumdichromate/kult-starknet-agent@a92281531c4422f3daef1fbd5f0b39b995a2cdc6": "2026-12-18T14:40:57.320854+00:00",
+    "broody/templar@e8825e851d31665d4bd24ad9ff6b22196d8d669b": "2026-12-18T14:40:57.722352+00:00",
+    "curvefi/curve-xgov@d53900c77384434c526788a38971cb9514029f90": "2026-12-18T14:40:57.789624+00:00"
   },
   "etags": {
     "commit:edumar111/trueka-contract:main": "\"dcfc5e0d00637473ed839e040a1736405482bf38041354be934e1d184cd60b2f\"",
@@ -205,18 +390,18 @@
     "commit:sapparen/pe-renovate-secret-victim-lab-20261213:main": "\"a6ef0c7194fff58b2afdef1afbd988322cd9703e5822f40edcc47a86e238b1f2\"",
     "commit:sapparen/pe-renovate-secret-module-lab-20261213:main": "\"0ebe955404f60bf9615d591f3046306b844b76bcdd43dcfd4111561e1dabd6fb\"",
     "commit:danielhutapea36/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460-entry:main": "\"ae36d521ead8a7e9673b22ecdbf25486cf1687d886c158d695eb03e5ab76d828\"",
-    "commit:zyy2169969551-hash/mf-group-chat-reply:main": "\"a8fdb17b338e898e3f56f6433f7ae5f922fa473868f8ea68e3d1ff4486c2b509\"",
-    "commit:nguyenhuong74/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364:main": "\"97a1893a0521af1773a5d50f15fc0caf7c4fa89a03f1941a45bce9131a756f0f\"",
-    "commit:Vallneedmoney/alarm-cat-entry:main": "\"e2a23e210df38bb426e0f3a9e5dd876e3951d75987fc74b531e790a0ca953e07\"",
-    "commit:gonewiththesakura-creator/sakura-velvet-gambit:main": "\"36aecae669a71cca7e18cfc3e9f28e4533077b6f21caceae2ce57e3a37b83f30\"",
-    "commit:nguyenhuong74/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3:main": "\"ca455e09771b194c54ef4e10e84ab6b15c5dd30946dc78ef33cdc2beecbb2412\"",
+    "commit:zyy2169969551-hash/mf-group-chat-reply:main": "\"9a8cb23189df4a5d97a2d2e6265b047933dd1de1ca48dfd2af895de45754bd60\"",
+    "commit:nguyenhuong74/u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364:main": "\"c3b29bfafb64c8fac0cdbfd1e34b859705f4ded8c42a8442d7634b4701876962\"",
+    "commit:Vallneedmoney/alarm-cat-entry:main": "\"4a8738f79deefc36c0287ceedab4a902db0e11fb338d2411565ddb4178855a47\"",
+    "commit:gonewiththesakura-creator/sakura-velvet-gambit:main": "\"23d622ad82efd42e9d8132bed53529487bd86e805af5b6946b92b10c4160e1b3\"",
+    "commit:nguyenhuong74/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3:main": "\"3abdd22d4dfc4bd14dfdb67dd7072e583eb8896232240a9ab25eed35b7a9d081\"",
     "commit:Maden091/cold-brew:main": "\"0bebebf5b22028f881db497236b5391938f221aac23383e0776cb9d95cb2d374\"",
     "commit:usb-star001/cold-brew-concentrate:main": "\"91eda2ba2bf7e82efe4b8be8b19d289c4f90bfefb0f130dde53cf2d900b60ae9\"",
-    "commit:SuperKumiGuru/cato-mf-crisp-walrus-32-your-pillow-texts-you-at-midnigh-20261218:main": "\"ad0cb33bd5d3280e4b6c5aa00031381073bf9a5a254ccef4dba9f948e4be2063\"",
+    "commit:SuperKumiGuru/cato-mf-crisp-walrus-32-your-pillow-texts-you-at-midnigh-20261218:main": "\"28e7708a647e7737d5f68a5cc55b1975fd49b1045aeed20cd192d4c284a8669e\"",
     "commit:dtai93/exposure-hotel-velvet:main": "\"f647d226f326c381fbb0380b554260191e65c13676565733e331c7c96b4f8e11\"",
     "commit:Qolbyadha14/panen-raya:main": "\"1f55471df5940ba3dc5c7d551dd21cfff660cf28f099f29e18d84fd0e317636d\"",
-    "commit:pisangcoklat28/desk-spec-rego-2:main": "\"a459654263d97a3ab8407d139f07c2ea7889f0ec406881503840a1fc0b4237be\"",
-    "commit:bsvbox/pumpfun-dec17-third-wave:main": "\"9d8957797132e4fe2037b356255ac6d9f3b3623886ac7ba2db2c560aad28ea7a\"",
+    "commit:pisangcoklat28/desk-spec-rego-2:main": "\"4ad0811c1c99845c9c457aed2b49b2f4ab66c3539c1b822c3af9269671422b96\"",
+    "commit:bsvbox/pumpfun-dec17-third-wave:main": "\"215e315e34fc822191fcec85484ed7f0d7c771917b6f85c0e713d025f26d9ab9\"",
     "commit:Maden091/fridge-judge:main": "\"e5a923d56eab527b781cccbe816589301169973e543023d6993c12492bb3f33d\"",
     "commit:kapalapi66100-cmyk/bounty-stack:main": "\"03d29478a63f515ebe3a3503f7a7ba7b61e4827ced9c9d38a534bff22a7080e1\"",
     "commit:sfr-development/WonderSuite-Ai-Bug-Bounty:main": "\"4ca1d01d097c37e7a41647ed95c4dda083fca2cd5c5aba13fc6b336efebca57d\"",
@@ -232,7 +417,7 @@
     "commit:zwanski2019/routez:main": "\"3f741a9c83dacf666b3758557e7d81999c3ccb3c13139bcfe832b78699ce48bb\"",
     "commit:projectdiscovery/public-bugbounty-programs:main": "\"4601502af2205d851fd2c9b8edb496944e4f701bb90668be095f095762b56692\"",
     "commit:intigriti/misconfig-mapper:main": "\"359489c01520b122aca2f30a76481f98c7429e9eee2654f968eaea33db76445d\"",
-    "commit:Samer-Gassouma/avaxcrew:main": "\"576774deacd44fa0cf53b16324c033916540a53f1b46dfb8d057c1590e1d1a68\"",
+    "commit:Samer-Gassouma/avaxcrew:main": "\"3f160977496a094401044d62deb817f0a33ebd08aa05653f3fd4cef41a361823\"",
     "commit:0xPugal/fuzz4bounty:master": "\"78155f19d67b35016688c68728bb35e6844e891e99e2ee3a61e59c1cf72fd0f6\"",
     "commit:kaaangumus/palm:main": "\"cc16a89375be175ceccf87cc92e66840c5c49de6697a6308e5dac2d7ce0d581a\"",
     "commit:starkware-libs/cairo:main": "\"783acbc9674d3540fcbbbcc1fbe864f250453185159d3501743f7637805ca5af\"",
@@ -249,7 +434,172 @@
     "commit:BulmoLabs/bulmo-multisend-contracts:main": "\"612df9e9c8fade8645ec0cb6dda2a2d55ae0a865798371bbf9410aac07fe3c8f\"",
     "commit:L2PASS/audit:main": "\"f9dbce5b617122474e7d10bbbe7fe0afe8c6eaec71e1b6cf1286e79fb1229642\"",
     "commit:L2PASS/rfp:main": "\"50c88fb9ba8c478ffd571bb23d08a4e9b378fbe85e8d0a3a010b79c3aed89188\"",
-    "commit:0xCurvy/rs-core:main": "\"afe4e356fdcd2c78477adce1c85af666e425cbdd826f8ee922f0beec6d032816\""
+    "commit:0xCurvy/rs-core:main": "\"6a5b452d35cb3442ec8a530239509ee30abc26ee5d80aa39fe2607a3ff288e7c\"",
+    "commit:flaplaunchpad/flap-sh:main": "\"e147555dab1f62105d3f2285a865d7b76cdf16553a120fa7c2e77cac71cc046c\"",
+    "commit:tenor-labs/tenor-contracts:main": "\"19b9a54f6e19ed44c2cfa1c40188f2e49566989baedad5efb2c8497d4c27168b\"",
+    "commit:Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans:main": "\"3bf76a5c2b9a60ae41193875840f61abcf1df56399db598c7cb8acf54eb7ba7c\"",
+    "commit:morpho-org/bundles:main": "\"442ddc5405a6c2ea2e5d0587f96b2fbccd6a68f6b81d6cbb0414eb14baa09dc9\"",
+    "commit:PracticalParticle/Bloxchain-Protocol:main": "\"9ab74e784949bf8269d90288dbd99bf50853040a2ed31882b400e4bc84845d79\"",
+    "commit:0xProject/0x-settler:master": "\"552e62a01a8654446cb7527b191ce318af21fa9e228067168314d250e6f1f6a9\"",
+    "commit:VinuChain/Vinuchain-Lists:main": "\"551a187e79d520364a67d51cbafcaf7c971d6fe7e577473b8a9b64246d7b6cfe\"",
+    "commit:sky-ecosystem/spells-mainnet:master": "\"14cda7699fb47e12532a04890e3adba502613e9e92f6343a1fd73c351d7cb62d\"",
+    "commit:linglanttian/AI-Driven-Code-Reviewer:main": "\"6e3bfac90156d9b5b64448b55076fc30a8a8cdb0d7dc362f9748eec10d9b90e3\"",
+    "commit:catunderrain/catunderrain:main": "\"ad71bce1bd1fcd4360042a83962f36968bf279e499ef5d7679cbd9f9c7184d7c\"",
+    "commit:6529-Collections/nftdelegation:main": "\"cff75f3b2f13a979b7857badfacd3f53c681c5de464b4d3d9916bc51969c6095\"",
+    "commit:Perfect-Abstractions/Compose:main": "\"fd818cf8771554c6d1f1e7cc90a5212e47274e7c87b58876ef377212976c8faa\"",
+    "commit:aave-dao/aave-proposals-v3:main": "\"424c45ff8861db7b21feb38f048028fd3788386f0f59893c19307ce62616ffda\"",
+    "commit:lista-dao/lista-new-contracts:master": "\"883649e56838f66558ec88a0a0821f02919c0e7a96c4406e14a8e6631d0d4531\"",
+    "commit:M3tering/Rollup:main": "\"6b6347d4d1025253a1ca6b0e7c3a17f9da0146b131ae80f04b9f00ad548638dd\"",
+    "commit:xochi-fi/ERC-8262:main": "\"d8981a08023d45163eaa420861274d592189613cb196b35ae5a67a7d9fc8afdc\"",
+    "commit:evmts/evm-benchmarks:main": "\"ab6eaad43e38514ad804b607c6fa99e730f7e3312cf944a91349a04538f74462\"",
+    "commit:grove-labs/grove-spells:main": "\"1844631ddbb65d73c286e8e76366af1510b83e852b4ddbc0ba570f0c678ff7db\"",
+    "commit:21pounder/rust-chain:main": "\"996cf5cb52895732b08c87982a42f46e5a64abb10bbe987ff4939a97fc9a1c12\"",
+    "commit:Aneesh495/valence:main": "\"c328fee61bdc64eb085fc0a06344be906d4e26809947cdcce3bbe05fb5004ab1\"",
+    "commit:ed3k-protocol/ed3k-spec:main": "\"54b0116c594aaa69ed680f7d1d49290dc35f2e3db5a1ba3dcab8b1e97efcf22b\"",
+    "commit:celo-org/celo-monorepo:master": "\"12dea1bc8e96e7443cca55490ea323cd7429ee2db12fd0afb90392a7620f698f\"",
+    "commit:MauroFonseca/zkidenaa-public:master": "\"08a424115b15048b9cfaee5388b76eb971c8ade315954b01e9cd67c30e300245\"",
+    "commit:d347h-eth/terraforms-fanpack:main": "\"7b66be97fae8fff584dd71aed83bea418fd1b3e292b5489e1f883be9bbc7a2f3\"",
+    "commit:arrheniusquark-sudo/foundry-vault-practice:main": "\"946467f7129d4197419fb08e4a95742ab405620cf42945c97eb660c0e132864c\"",
+    "commit:Gyurmatag/potemkin:main": "\"3586e5082bb7baab2de74d5299a0733947b155613bfb27f236e1d08fd23e7713\"",
+    "commit:EvilzCoder/foundry-staking-rewards:master": "\"0805e0fb3f714f8c0143b936c42cc10cbec938b9d9b6906e5e0321bb8a5cb003\"",
+    "commit:FogLaunch/FogLaunch:main": "\"2e9831cd4ef94638113ed6b8d58fbc9f70a93e27e03b8671969a53eb4791cae6\"",
+    "commit:identity-md-launches/goal-3791-build-audit-deploy-via:main": "\"5faaae1488734e458944d594b2d73d8a0ec9f99d2d8036b7e43580a0213704ac\"",
+    "commit:rahaman786mys/envel:main": "\"9c5c10eeaf6155e06a0309aa4c99653c837f2f019436ca1e57f096a53d447ac9\"",
+    "commit:ArifinLabs/quicklend-security-review:main": "\"46403e659450db813be8603a93bc0853f6a0418a2b6d6cfa49910809c023b827\"",
+    "commit:jontykuan/gamefi_dev_space:main": "\"b4d5c4e664df9cf309d741f4bacdb75c33705b46c5a8f34cabfb3b7984fe7d69\"",
+    "commit:uzairbaigdev/multiSignatureWallet:main": "\"430270760a3c96bdd79f2aefdc137099f9e37621049e1ee6466cad928960d77f\"",
+    "commit:sktgtk051010-pixel/Redeemable-Guarded-Smart-Account:main": "\"1c55229e3249aab8ad6a7f802bee71e3757f930e0bb671520493b6649a89a01a\"",
+    "commit:huyhoangt251/arc-split:main": "\"29fb5a508018c56b0a832048a3cf220db5695f47809364077c61f6d3ef9ff847\"",
+    "commit:rexysinaga/laurelboard:main": "\"6bd46bb0a28a1f585b856af007ea416f72af7016da4f6763120f062cab4bfd43\"",
+    "commit:zzmillann/ERC721-NftCollection:main": "\"dc55bbb46178d3585830870b05b2abb3b72977f11cda1f50d8e2319c479bb896\"",
+    "commit:azmaintkb/agentperp-dex:main": "\"4f4aae0e4452405b317c30976b66b3d5bcb35ffe3855fe4c7f2a4581c8b50ee0\"",
+    "commit:eistow/dutch-auction-sol:main": "\"3654c7cb43667078ce4283235c3bee9c532aafcdb1a4bc2a84cf9c7625917bc4\"",
+    "commit:PetarIliev22/unibank-dapp:main": "\"000699d4aa40b5c3d282f9426e0f8c2b2b20ed370d95658a490bee3dfac94c30\"",
+    "commit:aras-2277/balance-snapshot:main": "\"880d0f82536ca392d03ad2f292604afccf8f611bc699c006bb2152af28dabb52\"",
+    "commit:ighrw/prepaid-sub:main": "\"c75b4298d55ec143e7985d7e51b3d17fa1dec3836c979e483b4cd0a59d8b6f70\"",
+    "commit:rtpsz/impl-registry:main": "\"82017a5fe8b5d5f7ffd1219cebb2c3df314a53f8a429453e6be967de5e94dddc\"",
+    "commit:adik-tarabrin/pause-guard:main": "\"bef2c546a412790e66ee27f4d435cdddca8829a9e69fc5191f64692b5d015561\"",
+    "commit:RafayImraan/KARE:main": "\"a3fa728cc2e3be88894f4c97a6275a5c2a8cc0f53cbddf13a830c6a8f90578fc\"",
+    "commit:Protogen2-0/nedvijimost:master": "\"17b3510bd57a25cadc5a2b51c8884badf43d75ab8fb2d9e28fbfcee84c7c1eab\"",
+    "commit:0xNoramiya/exhibita:master": "\"0b175007eb7b241179aba18721777c11931e57e50bca234b0e1cfc56ca85b261\"",
+    "commit:Sagiri00/Understanding-DeFi-Stablecoin:main": "\"2173164f584f0b8442d675ac1bff50fdd5abcc5390e60696048744b39a000ad1\"",
+    "commit:jewgoy2026/niftyconnect-drain:main": "\"abf2a28704f2615617f8007ecd1234fa3bbc36d7152247f77064f54e45348b26\"",
+    "commit:RaphaelC4/zaku:main": "\"437607dff00e849d778b916abed31ea7e73930f608ef3d4bfb7065aeedbbafa7\"",
+    "commit:mrkanchwala/safu_solidity:main": "\"7bb3b921ab468165dccbe11921954b0b1c1cfb7874338917dbd0305bebf0684e\"",
+    "commit:DCorax/bridges:main": "\"d44377e28d74929d698c52440f843fc61e9b24dab18182e496bef1d7f2d76004\"",
+    "commit:blueshift-gg/vector:master": "\"6236873f958c8d8a9dfebd9abd64e0b32e9896a9547b74a9f59b6fe3720afe5b\"",
+    "commit:a16z/jolt:main": "\"74fed60a4e256c14a8f4cb11a6f218b3391255f3f70ea1e244ea9809ca0b4857\"",
+    "commit:genoryn/genoryn:main": "\"e603d214b1e4f4b6c6b4314bc47c5cefb596371c161dc57411ef142716c540db\"",
+    "commit:BowTiedDevil/degenbot:main": "\"0dc488b3d1af882b0fc93cbe3c8b0b9e418a6bd96d43a40593c7eec204b427bf\"",
+    "commit:ranajahanzaib/hyperliquid-portfolio-stress-tester:main": "\"9870e596a1b8f2bed7930dfd923a3a71f44b9e6000ef8f49e934218e28ee0160\"",
+    "commit:asymmetric-research/crucible:main": "\"22a4fe28332c5f06f86e958258e87cf9abdccf280caba70501d64c31dde604b8\"",
+    "commit:yieldenjoyoors/podseq:main": "\"010b8765b5be6565f15347d6f46098ad27e2ba36faa74ebb495f0953775278d6\"",
+    "commit:qntx/r402:main": "\"f6004b46db03aafc07f67fb713aedadb116487bccd2df9aaa607bf7705a5f642\"",
+    "commit:solana-program/pq-key-registry:main": "\"6499d4f035a16e1384e952b1d94cf183b74df3dc094e347bfe82f965df92b9de\"",
+    "commit:AlephTX/aleph-tx:main": "\"51cb44e9282f28b67fb9210d8077995ad1fd05813a7464cf05de26f49654499a\"",
+    "commit:CryptoGnome/hivedex:main": "\"026a2a4983188d1474c78a30befc4dd0385905bb146199495542c9cc060077c3\"",
+    "commit:Zerovant-Labs/tokenscope:main": "\"d7d8dcbc679ed3dd46a852205885ab8da7941e9a0af50fae7f56ddd42024ee5c\"",
+    "commit:darkrenaissance/darkfi:master": "\"a049cd7aafd731404427a9603c93dcb445ecc392ebfe10c4289d748ae730318b\"",
+    "commit:lgalabru/machine-trading:main": "\"8940e426e5dc5ba38d895d643a23692515337793e45e19d6fde94a66f0cebf6c\"",
+    "commit:solana-playground/solana-playground:master": "\"7ecd4ed56b451e9c4607e4db926ca2805a128eb9c4153374a4c909cd01ad38bf\"",
+    "commit:taikoxyz/taiko-mono:main": "\"f53ce9f49822ba9b8d7c8a76920737d8be793a3af88df61331152b87ec9d04cb\"",
+    "commit:frostwire/frostwire-i2p:main": "\"4578e41f02694a13690f03df5ab70e604a27e21c77ef501df1b17d3fc69cb76a\"",
+    "commit:roberthgnz/nacar:main": "\"e837626b6a3a3f630a48f943d7ee81aacc6d97fa87f5bb158999282e0c7f38a4\"",
+    "commit:rhseung/vault:main": "\"ba171851af49ab851d635dae71e81978910e03f9a9edf694bd0c9ea62c28f596\"",
+    "commit:novovm/supervm:main": "\"45ce235d3df5499f0f2a388307424baccb15a6d84c89f1c50fad2769d9109789\"",
+    "commit:amodelaweb/proton-mail-mcp:main": "\"9ffb6ad7452ae3d317762072ac1f7cfc3cc85e1d3c5e1a058b922b2c7f2cb4cf\"",
+    "commit:edisonthedev/canal:main": "\"8f2a4c8317e9e547c1f578bed77e1f377ec4496e8a614b12013776cc6d8ebee9\"",
+    "commit:Brainwires/chromium-rtci:main": "\"16f6800183557a23365310b88899b18d69a04b800133a91da2972ee68174c66e\"",
+    "commit:arturormk/sideband:main": "\"dcb46fe1b95d4d9b0e9d17884b57636ba676922fc4956a9198c51dcfbe2a7ae3\"",
+    "commit:devutils-org/fsbridge:main": "\"90b8d20ae5d03905944de6fe3bf963f1d35adb7904e95513d2eb16585aea303e\"",
+    "commit:Ernarsan/lan-bridge:main": "\"73972539829c40afb08bd4a3d01c010613adfc04d891c89342f14baf3f32d236\"",
+    "commit:freiberg-roman/inflow-source-template:main": "\"870e5219a1517abffa1b87a566b001e41f14e7877bffd2cacd90cbe584180fd2\"",
+    "commit:michahoiting/tibber-victron-ems:main": "\"02434b0121c27f3b4ecc232c7c210e8e4335c1bbadf7f102a1e58e4ed7749abe\"",
+    "commit:LinkSyne/horizon-bridge:main": "\"87986ba3bdf5d3a5d6dbd14ab9b821758b3c880cb2460269237f0bf3a661a832\"",
+    "commit:NightlyElf/nyamote-releases:main": "\"a79d4e704e35d40cd78a14c173ddd194ffb9ba71fc27a53bf9f73c84f9b62ed0\"",
+    "commit:NathanJMF/keeper-unified:main": "\"a19058d5266b6361e1269badad595ddd96218e49a0a3784d6409d3bffa664e2c\"",
+    "commit:SECOTRON/azure-key-vault-key-storage-provider:main": "\"92711443373627854d0077f4ebb083250ffa679e1f020b8b8b4c3f7ecdffc57e\"",
+    "commit:gordlea/f02mqtt:main": "\"59795a29b12086fa3de87a9bf2c630681e83e00ca88a5d13fa88670d56cadade\"",
+    "commit:afterlife0x/XMRail:main": "\"5952ab2a5334b73831ab6db875c4f374259b4b3ece5158a0e0208a62baa16b0c\"",
+    "commit:nishantnkumar-cell/travel-center:main": "\"30029acc796322d2167baff1d0011d3b9d03724c4e613bfb7574528b610bd7e5\"",
+    "commit:wtcrowe4/herdr-buzz-bridge:main": "\"f48dead1ddb235ea377ed665387c67f34e3e7914680cdd85c61a36f9570d2303\"",
+    "commit:Aporrhia/archive-vault:master": "\"2c2d7cb232835adae903fb4fc9bce80106b60f80fed07affca7021938debb9f7\"",
+    "commit:TrungPQ15/lumora-vault:main": "\"b108a762eab5e33fc7d87003a18cbc5e95a633991bd914787e6daabb4959363a\"",
+    "commit:Perelyn-sama/seda-solana-fast-verifier:main": "\"fa31c37231136c68461b0f2d247bdd23a2f74ed1b6bf93d43fad301aa6fd5573\"",
+    "commit:corbet-cal/calg:main": "\"98a14219d54f62ae6ab33d8426f44c035d034c9f44f8010cfb5e469f51cbd3c4\"",
+    "commit:o3ku/agent-browse-bridge:main": "\"acb6729c4edee6e9065c8381aa1ec0a0cc8c33a1d3974eafe9bb0b121275c1df\"",
+    "commit:bsv-blockchain/teranode:main": "\"e190090f58c533c98eeae1f936e0c0b9cd60baed014e5d24a3a0e435d50c6eaf\"",
+    "commit:LFDT-Lineth/lineth-monorepo:main": "\"28085b44d564f141d9624db59ea2258a78d0e3280cd502d5662d851faf8b31a1\"",
+    "commit:whoyoujoshin/aether:main": "\"96af142df7f552660d7aecfc783157c861df2d71b7bbac9368a56d39d16a2706\"",
+    "commit:sorotrail/SoroBeacon:main": "\"f9f9a6a0a120eae0eb717557c85676964a3be4526d061f96bdc251dd383282cf\"",
+    "commit:adamdecaf/hardest-blocks:master": "\"606037228f999cd95180ca4cc6949c71092a8aa6bc1ed74ac1416c5b83dbf525\"",
+    "commit:blinklabs-io/dingo:main": "\"eb9461eb7c1d2eaa0b7d7c4cab6f87f111b51e224c9dc783148356abee946dd8\"",
+    "commit:ArkEcosystem/go-crypto:master": "\"b2816bd664860b88a9ed09a085f0126496cf6b61e837bbf36d716e1190a0c7fb\"",
+    "commit:ArkEcosystem/go-client:master": "\"d91ff523e5510723aa00d20e35d96612ab84efe3ed6abaeb85ce37a52653eb46\"",
+    "commit:erpc/erpc:main": "\"631d403dbde849d8b5464e45e7843a763c62caf5320c3ad52c1791c34cda0c50\"",
+    "commit:0xsoniclabs/sonic:main": "\"9296a180541727e3419c7cf0f1f4df7164872d2bfa90cfc39b010da61c8b4076\"",
+    "commit:blinklabs-io/bursa:main": "\"861998d04fded7b99b24a53d04315e0dc16ad45c3af445ba66f935cf5eeeb442\"",
+    "commit:electroneum/electroneum-sc:master": "\"9bfa7dbd29cd672fe0e3906f5d168b6c9af1cf3c80368574618636c94b6839db\"",
+    "commit:blinklabs-io/adder:main": "\"346c963947749b1cf6bb0d5c1d2fc4fee20bb01e594d52b3292fea073953ca5d\"",
+    "commit:LFDT-Panurus/panurus:main": "\"853c42c9b7dd72c5eaa8ab5c3ba45ff13d5292d5fff2adeb90f2819f1cdc1414\"",
+    "commit:blinklabs-io/nview:main": "\"7ea94289e1243f721a955b9e9a9def327bd1b99576d1c8cfb9d5493e72f476e6\"",
+    "commit:openfort-xyz/opensigner:main": "\"f97bd98a1a22590a9fb3de75cd80edb8b6e3e9c00bf18418bb40faa7261e9cd8\"",
+    "commit:blinklabs-io/bluefin:main": "\"dff29464ee98d1053e21bbb984740f9ab0794eea1e14e9ab23fffcdffa5e845c\"",
+    "commit:blinklabs-io/gouroboros:main": "\"f29b003bbb894e47b36963ef22d0d4596e0119cf319f349dabb282d28cc9efb5\"",
+    "commit:blinklabs-io/tx-submit-api:main": "\"10ea90e00f33abfd07077666da7a1d7f82051fb093643e39f3c4c9a646d83563\"",
+    "commit:sorotrail/SoroTrail:main": "\"8319aa0117904498edc78fa4652599faf2df188c8ca4385dc5a8948be8c8b1d6\"",
+    "commit:blinklabs-io/txtop:main": "\"d13075a985fc83e1f89b53462f27c3ec6beacffd014ef56191846837f8d5d82b\"",
+    "commit:blinklabs-io/cardano-models:main": "\"ce03654550e3bb4cace990743053b49e24f2b2a1b01e8e13a3521fcc7fd73caa\"",
+    "commit:interest-protocol/blast-v2-contracts:main": "\"8d6cbfe7466ad04e18b675f43ffaf0e2b2e015387a47272cc9fb74d22e7a6458\"",
+    "commit:aptos-foundation/mainnet-proposals:main": "\"89ca4965f7f178aa0ed8e96eb09159e1ac3fa1ebdc1ad3447a56c13be0af967e\"",
+    "commit:aptos-labs/aptos-framework:main": "\"cb0e4feb3656dcfa1eea6e8a588b089cb0ca41352ccedfdf0b7742ae352bbaff\"",
+    "commit:hoglet-DAO/supra-ecosystem:main": "\"ead3d58db58d6b92e9b2c22af19e4e6730eb9086f70f93c1a79c6a4d88219a70\"",
+    "commit:upshift-protocol/sui-upshift-vault-contracts:main": "\"33d98c6d25b70c65378426c9a4c2fcc222393a0a9aaf7d3cf6e6376bd1848624\"",
+    "commit:DynexusLabs/dynexus-swap:main": "\"d6bea85e2dfb1f0339bed67898676bba645f2293022932c507bfa2ea06a7a4f1\"",
+    "commit:subhaintdead/suicrowdfund:master": "\"4565538bcccb6c7a3fd57498219ed6c1862d1f0470ee8b5ea9f52e2bcb84b8fe\"",
+    "commit:DynexusLabs/dynexus-forge:main": "\"3a6afd16a38084d37c026c708dc388a69a70ce60ca8f9cedfec354d1e0c1c72f\"",
+    "commit:aptos-labs/aptos-networks:main": "\"1285cbb264aacc094b5bb2373056caa5ab7f21bd93746c5b65cc8cd7d5c0b5f1\"",
+    "commit:ibonon/Sigui:master": "\"ad3094190996fef9fcceeaa85bffeade2236e0ba3789a58425096206640b89ad\"",
+    "commit:loash-industries/armature:main": "\"f92920ed32be234e50c0bdc095135e5ed32fd2037e849aa48f4c146635b1ec71\"",
+    "commit:francisnaga/layerzero-audit:main": "\"f35bcb8400e4194f4aacf507ecb042bd612585444975581297ee8d0192dca26a\"",
+    "commit:gradaom/aptos-escrow-contract:master": "\"a3457ced3fd93c1a250aa8c6094f24d653cd932996dda12e400a04fc26fc0d19\"",
+    "commit:evefrontier/world-contracts:main": "\"7b9fdcacc3f55f18ae114a8830554a58c169bff33ef55af88365b5289ab6ee9c\"",
+    "commit:Turbos-Protocol/turbos-oracle:main": "\"0f7fe3b362b974c87d40b97af9d5936baa97c3b7df4b1b51ca6e4dab0af7cd6e\"",
+    "commit:Turbos-Protocol/Luckystar-Turbos-PreSale-Move:main": "\"ff40dd9b8a29258efc507d626e90ab9823eeb79c0d44e9e4907dd763479a651b\"",
+    "commit:Turbos-Protocol/turbos-sui-move-interface:main": "\"cee4283cf114baba984b2f348f83e9acf29953003b4dc0b6cb39e76d21da5dd4\"",
+    "commit:Turbos-Protocol/turbos-farming-public:main": "\"e759f137d5c44fc44a26ccc94e753dc5ed70210aa1da699c354d8c41dc4804f6\"",
+    "commit:Turbos-Protocol/turbos-fun-public:main": "\"13daab9f16a00b35b4de7666d1d7f9ea07c9b5e5d92a66baaea05402811759a5\"",
+    "commit:Turbos-Protocol/turbos-presale-public:main": "\"51c56b8a54b751d62fdd794b58a72fd5c351b375dbd6ae236f8d09a6a2a50547\"",
+    "commit:Turbos-Protocol/turbos-liquidity-vault-public:main": "\"4d4989278cf852e440221355f0bd5a4a16665aca16532741c9a0a0b78d5870b9\"",
+    "commit:Turbos-Protocol/turbos-clmm-public:main": "\"f9de413dbba0ada825aa5c6a5e1a86ef2b72872a75eb9b061cb6bd657e276b7b\"",
+    "commit:loash-industries/trinary-exchange:main": "\"f864874ddc77ec68e22869f84398528ce9c7733eb1eea239810f5ff27e04b25e\"",
+    "commit:loash-industries/cred:main": "\"329a3895576dfaf88fbf89895515ea426fcc65547b4d7a92d95f3518909add5e\"",
+    "commit:MystenLabs/suins-contracts:main": "\"3ad63bfde871dab381086118ac1147a729f50c9673b762140b466edc9762ca09\"",
+    "commit:MystenLabs/deepbookv3:main": "\"fee3ecb2a00a518b772b0efa15e5d715a98835fbba030fc7b7c3deb5d32bb3e3\"",
+    "commit:chandanjha34/Repo-Exchange:main": "\"ece451684093c19a7202f2a381ff9c10c5afd07c997d36cfe9afb651f137a00f\"",
+    "commit:HarshKochar9008/starknet-cairo:main": "\"b96af60ac5346628499325e9c4acc0046d0e8fa8b9b2a6f03a82cc4d56f2232a\"",
+    "commit:0xZyrick/cipher-contract:main": "\"b5ec87b133df85f262108e04d1c8aed8d693fd500842339542d52c1dc0f7d1f0\"",
+    "commit:Obibalabs/obiba-starknet-confidential:main": "\"b2a1153db8d66ec3309becf1ae287ae80f80581c6d2659c7002b3d6e1a147980\"",
+    "commit:lindy-labs/opus_interfaces:main": "\"d7ec6168052646c0b468a66888616f688e2c1b01adedd811c25bcb16af1f5342\"",
+    "commit:lindy-labs/wadray:main": "\"126b451db1da4523f9c8f41e04a0a7810d5484b0d1ed3352dac16733e0a191c5\"",
+    "commit:lindy-labs/opus_contracts:main": "\"28347d747504dffdd4f1aeadc2298053e871e7ebd6735a5cb14dd8f651073c10\"",
+    "commit:nullpoolscom/nullpools-starknet:main": "\"11c4740af300318568ce5a9b02ff5b900c3f1cdeaa5fbe46ac4c81b5467f3128\"",
+    "commit:Aether-Base/contracts:main": "\"13dc527bc9223657bc4b962a4aa858c1b3746ea5157729f5457a7db6de816949\"",
+    "commit:software-mansion/cairo-oracle:main": "\"fd41464bc5e7297d876861429a0b718c532568af3aecc24e0d688423118b1092\"",
+    "commit:emrhnyz/starknet-commitment-vault:main": "\"bd25bdaa66315f98359768c01350e9e48645ee6376fdf1650aed065d412327b7\"",
+    "commit:lindy-labs/access_control:main": "\"e3d7b37e373404d20046c2819a03ae7fcec105a71f74237b854da5b84ea3af5f\"",
+    "commit:adrianvrj/etp-launchpad:main": "\"3a511e5ada40c973422e57f6fed9e272b0ec5511eb9f03cc49fd1beb8af5f4e5\"",
+    "commit:Alfonova-Node/gaspay-starknet:master": "\"3c32b476e1103bca846a9102198095f759691f9b71f2f161cd6d196e7ab9fbb6\"",
+    "commit:zstark-eth/Abstark:main": "\"a62090a668dac09ba46c77eadb4c5a90379d4e148eaaad6f9c35dfc43e1e7db3\"",
+    "commit:vukagba/starkswap-cairo-contracts:main": "\"e0953eb2903b47290c45a680f0627b514214dd050f315b43627ece3be1ef6be1\"",
+    "commit:Qubytfun/qubyt-contracts:main": "\"0b154005fbe57e7c28ad1726656b10aaf913925ec9a65830fe6c86c988b2219e\"",
+    "commit:modeofO/stwo-starknet-verifier:main": "\"33338f91810d9262d4e6972121c310fc300ce2ce7861f6fd179003fe4a36241e\"",
+    "commit:SolarisConnexus/solar-connexus-contracts:main": "\"6f61e535274285b18bd804fd435354811c35b6d33e9b69549a8043e941066a4a\"",
+    "commit:potassiumdichromate/kult-starknet-agent:main": "\"acd3a8c853f9e722129a519bafed28ffefcc64f7ee4d065f445ac310dc075ba8\"",
+    "commit:broody/templar:main": "\"8745321933398eb01de23830e199fc00d921ccca4ce7c343a85bf5ad867fdb4c\"",
+    "commit:curvefi/curve-xgov:master": "\"b7fb2808a8ec59799381f624bd46f47c086c427bb529ea5e37a1298ec9d27404\"",
+    "commit:Faang21/warga-contracts:main": "\"6d34b53aed3bb0962d7f2bbd7c41a0686d33121df628be363efd821a56f41b6f\"",
+    "commit:Aneesh495/aegis:main": "\"c72babff3f70b6b9a50c3109707c8d22b457219be23894909ac9314ba694c626\""
   },
   "org_checked": {
     "taoshidev": "2026-12-18T13:48:14.234003+00:00",
@@ -279,5 +629,849 @@
     "L2PASS": "2026-12-18T13:48:14.234003+00:00"
   },
   "last_defillama_sync": "2026-12-18T13:48:15.898424+00:00",
-  "cycle": 5
+  "cycle": 6,
+  "policy_cache": {
+    "flaplaunchpad/flap-sh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.116152+00:00"
+    },
+    "PracticalParticle/Bloxchain-Protocol": {
+      "ok": false,
+      "reason": "no_bounty",
+      "exp": "2026-12-19T02:40:42.495829+00:00"
+    },
+    "tenor-labs/tenor-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.151719+00:00"
+    },
+    "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.439617+00:00"
+    },
+    "morpho-org/bundles": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.477580+00:00"
+    },
+    "sky-ecosystem/spells-mainnet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.532370+00:00"
+    },
+    "linglanttian/AI-Driven-Code-Reviewer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.545554+00:00"
+    },
+    "Perfect-Abstractions/Compose": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.065552+00:00"
+    },
+    "VinuChain/Vinuchain-Lists": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.506866+00:00"
+    },
+    "6529-Collections/nftdelegation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.669361+00:00"
+    },
+    "0xProject/0x-settler": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.499918+00:00"
+    },
+    "catunderrain/catunderrain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:42.588725+00:00"
+    },
+    "Aneesh495/valence": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.677791+00:00"
+    },
+    "aave-dao/aave-proposals-v3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.181888+00:00"
+    },
+    "lista-dao/lista-new-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.543186+00:00"
+    },
+    "evmts/evm-benchmarks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.632218+00:00"
+    },
+    "M3tering/Rollup": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.561720+00:00"
+    },
+    "21pounder/rust-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.664739+00:00"
+    },
+    "xochi-fi/ERC-8262": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.630950+00:00"
+    },
+    "grove-labs/grove-spells": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.638226+00:00"
+    },
+    "celo-org/celo-monorepo": {
+      "ok": false,
+      "reason": "platform",
+      "exp": "2026-12-19T02:40:43.757822+00:00"
+    },
+    "ed3k-protocol/ed3k-spec": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:43.688148+00:00"
+    },
+    "MauroFonseca/zkidenaa-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.326516+00:00"
+    },
+    "arrheniusquark-sudo/foundry-vault-practice": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.479322+00:00"
+    },
+    "Gyurmatag/potemkin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.625960+00:00"
+    },
+    "Samer-Gassouma/avaxcrew": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.570611+00:00"
+    },
+    "d347h-eth/terraforms-fanpack": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.460072+00:00"
+    },
+    "EvilzCoder/foundry-staking-rewards": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.649334+00:00"
+    },
+    "identity-md-launches/goal-3791-build-audit-deploy-via": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.704269+00:00"
+    },
+    "FogLaunch/FogLaunch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.672245+00:00"
+    },
+    "rahaman786mys/envel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.735549+00:00"
+    },
+    "ArifinLabs/quicklend-security-review": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:44.744693+00:00"
+    },
+    "azmaintkb/agentperp-dex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.714064+00:00"
+    },
+    "uzairbaigdev/multiSignatureWallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.460559+00:00"
+    },
+    "jontykuan/gamefi_dev_space": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.359381+00:00"
+    },
+    "sktgtk051010-pixel/Redeemable-Guarded-Smart-Account": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.565934+00:00"
+    },
+    "huyhoangt251/arc-split": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.620310+00:00"
+    },
+    "zzmillann/ERC721-NftCollection": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.671296+00:00"
+    },
+    "rexysinaga/laurelboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.662525+00:00"
+    },
+    "aras-2277/balance-snapshot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.848564+00:00"
+    },
+    "PetarIliev22/unibank-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.812536+00:00"
+    },
+    "eistow/dutch-auction-sol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:45.788801+00:00"
+    },
+    "ighrw/prepaid-sub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.216340+00:00"
+    },
+    "rtpsz/impl-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.458446+00:00"
+    },
+    "adik-tarabrin/pause-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.538154+00:00"
+    },
+    "RafayImraan/KARE": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.573022+00:00"
+    },
+    "Protogen2-0/nedvijimost": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.603595+00:00"
+    },
+    "Sagiri00/Understanding-DeFi-Stablecoin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.667974+00:00"
+    },
+    "jewgoy2026/niftyconnect-drain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.749054+00:00"
+    },
+    "mrkanchwala/safu_solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.845254+00:00"
+    },
+    "RaphaelC4/zaku": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:46.831926+00:00"
+    },
+    "a16z/jolt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.488544+00:00"
+    },
+    "genoryn/genoryn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.583484+00:00"
+    },
+    "DCorax/bridges": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.170258+00:00"
+    },
+    "0xNoramiya/exhibita": {
+      "ok": false,
+      "reason": "no_channel",
+      "exp": "2026-12-19T02:40:46.636548+00:00"
+    },
+    "ranajahanzaib/hyperliquid-portfolio-stress-tester": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.755964+00:00"
+    },
+    "blueshift-gg/vector": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.413623+00:00"
+    },
+    "BowTiedDevil/degenbot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.606689+00:00"
+    },
+    "CryptoGnome/hivedex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.117834+00:00"
+    },
+    "Zerovant-Labs/tokenscope": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.283895+00:00"
+    },
+    "asymmetric-research/crucible": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.843172+00:00"
+    },
+    "yieldenjoyoors/podseq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:47.877862+00:00"
+    },
+    "solana-program/pq-key-registry": {
+      "ok": true,
+      "info": {
+        "channels": [
+          "E-posta: security@anza.xyz"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/solana-program/pq-key-registry/blob/main/SECURITY.md",
+        "homepage": "",
+        "reward_snippet": "Note: This section is a placeholder. The bounty program is not active until this repository is production ready."
+      },
+      "exp": "2026-12-19T14:40:48.014626+00:00"
+    },
+    "AlephTX/aleph-tx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.044083+00:00"
+    },
+    "qntx/r402": {
+      "ok": false,
+      "reason": "no_channel",
+      "exp": "2026-12-19T02:40:47.959033+00:00"
+    },
+    "roberthgnz/nacar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.947495+00:00"
+    },
+    "darkrenaissance/darkfi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.547029+00:00"
+    },
+    "lgalabru/machine-trading": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.619387+00:00"
+    },
+    "taikoxyz/taiko-mono": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.740188+00:00"
+    },
+    "solana-playground/solana-playground": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.707721+00:00"
+    },
+    "amodelaweb/proton-mail-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.436200+00:00"
+    },
+    "frostwire/frostwire-i2p": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:48.899261+00:00"
+    },
+    "rhseung/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.053533+00:00"
+    },
+    "novovm/supervm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.074234+00:00"
+    },
+    "arturormk/sideband": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.710314+00:00"
+    },
+    "edisonthedev/canal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.466461+00:00"
+    },
+    "Brainwires/chromium-rtci": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.583364+00:00"
+    },
+    "SECOTRON/azure-key-vault-key-storage-provider": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.198727+00:00"
+    },
+    "Ernarsan/lan-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.756020+00:00"
+    },
+    "devutils-org/fsbridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.749592+00:00"
+    },
+    "freiberg-roman/inflow-source-template": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.897776+00:00"
+    },
+    "LinkSyne/horizon-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.022151+00:00"
+    },
+    "afterlife0x/XMRail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.524935+00:00"
+    },
+    "michahoiting/tibber-victron-ems": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:49.987691+00:00"
+    },
+    "NightlyElf/nyamote-releases": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.044318+00:00"
+    },
+    "NathanJMF/keeper-unified": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.094642+00:00"
+    },
+    "wtcrowe4/herdr-buzz-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.700092+00:00"
+    },
+    "TrungPQ15/lumora-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.942906+00:00"
+    },
+    "corbet-cal/calg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.036166+00:00"
+    },
+    "gordlea/f02mqtt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.481940+00:00"
+    },
+    "whoyoujoshin/aether": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.235888+00:00"
+    },
+    "nishantnkumar-cell/travel-center": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.640694+00:00"
+    },
+    "sorotrail/SoroBeacon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.358035+00:00"
+    },
+    "Perelyn-sama/seda-solana-fast-verifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.987512+00:00"
+    },
+    "Aporrhia/archive-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:50.837938+00:00"
+    },
+    "o3ku/agent-browse-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.083055+00:00"
+    },
+    "bsv-blockchain/teranode": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.125662+00:00"
+    },
+    "LFDT-Lineth/lineth-monorepo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.196643+00:00"
+    },
+    "erpc/erpc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.878203+00:00"
+    },
+    "electroneum/electroneum-sc": {
+      "ok": false,
+      "reason": "platform",
+      "exp": "2026-12-19T02:40:52.116351+00:00"
+    },
+    "blinklabs-io/dingo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.679815+00:00"
+    },
+    "adamdecaf/hardest-blocks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.675478+00:00"
+    },
+    "ArkEcosystem/go-crypto": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.707057+00:00"
+    },
+    "ArkEcosystem/go-client": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:51.714329+00:00"
+    },
+    "LFDT-Panurus/panurus": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.396907+00:00"
+    },
+    "blinklabs-io/bursa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.089969+00:00"
+    },
+    "0xsoniclabs/sonic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.029421+00:00"
+    },
+    "blinklabs-io/adder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.259898+00:00"
+    },
+    "openfort-xyz/opensigner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.713787+00:00"
+    },
+    "blinklabs-io/nview": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.511594+00:00"
+    },
+    "sorotrail/SoroTrail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.942185+00:00"
+    },
+    "blinklabs-io/gouroboros": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.828317+00:00"
+    },
+    "blinklabs-io/bluefin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.801680+00:00"
+    },
+    "blinklabs-io/tx-submit-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:52.934420+00:00"
+    },
+    "upshift-protocol/sui-upshift-vault-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.447550+00:00"
+    },
+    "interest-protocol/blast-v2-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.165949+00:00"
+    },
+    "blinklabs-io/txtop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.087767+00:00"
+    },
+    "blinklabs-io/cardano-models": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.160447+00:00"
+    },
+    "DynexusLabs/dynexus-swap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.700331+00:00"
+    },
+    "aptos-foundation/mainnet-proposals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.250724+00:00"
+    },
+    "DynexusLabs/dynexus-forge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.867557+00:00"
+    },
+    "aptos-labs/aptos-framework": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.349826+00:00"
+    },
+    "hoglet-DAO/supra-ecosystem": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.423726+00:00"
+    },
+    "subhaintdead/suicrowdfund": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.763559+00:00"
+    },
+    "aptos-labs/aptos-networks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.997770+00:00"
+    },
+    "loash-industries/armature": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.007041+00:00"
+    },
+    "francisnaga/layerzero-audit": {
+      "ok": false,
+      "reason": "platform",
+      "exp": "2026-12-19T02:40:54.033949+00:00"
+    },
+    "ibonon/Sigui": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:53.999977+00:00"
+    },
+    "evefrontier/world-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.371494+00:00"
+    },
+    "gradaom/aptos-escrow-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.319046+00:00"
+    },
+    "Turbos-Protocol/Luckystar-Turbos-PreSale-Move": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.426189+00:00"
+    },
+    "Turbos-Protocol/turbos-oracle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.415008+00:00"
+    },
+    "Turbos-Protocol/turbos-sui-move-interface": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.611137+00:00"
+    },
+    "Turbos-Protocol/turbos-clmm-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.166415+00:00"
+    },
+    "Turbos-Protocol/turbos-fun-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.049302+00:00"
+    },
+    "Turbos-Protocol/turbos-presale-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.067972+00:00"
+    },
+    "Turbos-Protocol/turbos-farming-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:54.901018+00:00"
+    },
+    "Turbos-Protocol/turbos-liquidity-vault-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.076402+00:00"
+    },
+    "MystenLabs/deepbookv3": {
+      "ok": false,
+      "reason": "platform",
+      "exp": "2026-12-19T02:40:55.651097+00:00"
+    },
+    "loash-industries/cred": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.525292+00:00"
+    },
+    "loash-industries/trinary-exchange": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.468670+00:00"
+    },
+    "MystenLabs/suins-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.557769+00:00"
+    },
+    "HarshKochar9008/starknet-cairo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.835211+00:00"
+    },
+    "Obibalabs/obiba-starknet-confidential": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.839755+00:00"
+    },
+    "0xZyrick/cipher-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.838477+00:00"
+    },
+    "lindy-labs/opus_interfaces": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.869268+00:00"
+    },
+    "chandanjha34/Repo-Exchange": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.800025+00:00"
+    },
+    "lindy-labs/wadray": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:55.954580+00:00"
+    },
+    "software-mansion/cairo-oracle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.703999+00:00"
+    },
+    "lindy-labs/opus_contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.221450+00:00"
+    },
+    "Aether-Base/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.538510+00:00"
+    },
+    "nullpoolscom/nullpools-starknet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.526152+00:00"
+    },
+    "adrianvrj/etp-launchpad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.029030+00:00"
+    },
+    "emrhnyz/starknet-commitment-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.887421+00:00"
+    },
+    "lindy-labs/access_control": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:56.991865+00:00"
+    },
+    "vukagba/starkswap-cairo-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.139738+00:00"
+    },
+    "zstark-eth/Abstark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.104893+00:00"
+    },
+    "Qubytfun/qubyt-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.224145+00:00"
+    },
+    "Alfonova-Node/gaspay-starknet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.082971+00:00"
+    },
+    "modeofO/stwo-starknet-verifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.419595+00:00"
+    },
+    "Faang21/warga-contracts": {
+      "ok": false,
+      "reason": "platform",
+      "exp": "2026-12-19T02:40:58.138846+00:00"
+    },
+    "Aneesh495/aegis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:58.218019+00:00"
+    },
+    "SolarisConnexus/solar-connexus-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.637442+00:00"
+    },
+    "potassiumdichromate/kult-starknet-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:57.670679+00:00"
+    },
+    "broody/templar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:58.033791+00:00"
+    },
+    "curvefi/curve-xgov": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "exp": "2026-12-19T02:40:58.122954+00:00"
+    }
+  }
 }
