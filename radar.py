@@ -1,3 +1,4 @@
+import concurrent.futures
 import json
 import os
 import re
@@ -17,60 +18,148 @@ EXCLUDED_PLATFORMS = (
     "immunefi", "cantina", "sherlock", "hackenproof", "codehawks",
     "bugrap", "guardian", "auditone", "remedy", "certik", "hackerone",
     "bugcrowd", "intigriti", "yeswehack", "code4rena", "hats.finance",
-    "hatsfinance",
+    "hatsfinance", "skynet.certik", "r.xyz",
 )
 
 IGNORED_ORGS = {
-    "ethereum", "solana-labs", "bitcoin", "coinbase", "binance",
+    "ethereum", "solana-labs", "anza-xyz", "bitcoin", "coinbase", "binance",
     "openzeppelin", "foundry-rs", "paradigmxyz", "ethers-io", "wevm",
+    "trufflesuite", "nomicfoundation", "consensys", "web3", "rust-lang",
+    "golang", "torvalds", "microsoft", "google", "meta", "facebook",
+    "apple", "aws", "apache", "kubernetes",
 }
 
 REWARD_RE = re.compile(
     r"(bug\s*bounty|bounty\s*program|monetary\s*reward|financial\s*reward|"
-    r"rewards?\s*(up\s*to|of|:)|\$\s?\d[\d,\.]*[kKmM]?|\d[\d,\.]*\s?(usd|usdc|usdt|eth)\b)",
+    r"cash\s*reward|reward\s*pool|payout|up\s*to\s*\$?\s?\d|"
+    r"\$\s?\d[\d,\.]*\s?[kKmM]?|\d[\d,\.]*\s?(usd|usdc|usdt|dai|eth|btc|sol)\b)",
     re.I,
 )
+
 EMAIL_RE = re.compile(r"\b[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}\b")
-FORM_RE = re.compile(r"https?://[^\s\)\]>\"']+(?:bounty|security|report|disclosure|form|tally\.so|typeform|forms\.gle)[^\s\)\]>\"']*", re.I)
+FORM_RE = re.compile(
+    r"https?://[^\s\)\]>\"']+(?:bounty|security|report|disclosure|vuln|submit|tally\.so|typeform|forms\.gle|airtable\.com/app)[^\s\)\]>\"']*",
+    re.I,
+)
 
 BAD_EMAIL_DOMAINS = (
     "noreply.github.com", "users.noreply.github.com", "example.com",
-    "gmail.com", "yahoo.com", "hotmail.com", "outlook.com", "proton.me",
+    "domain.com", "email.com", "gmail.com", "yahoo.com", "hotmail.com",
+    "outlook.com", "proton.me", "protonmail.com", "icloud.com",
 )
 
-CODE_EXTS = (
-    ".sol", ".vy", ".clar", ".move", ".cairo", ".func", ".tact",
-    ".circom", ".nr", ".sway", ".fe", ".rs", ".go", ".cpp", ".c",
+SECURITY_EMAIL_HINTS = (
+    "security", "bounty", "audit", "sec", "vuln", "disclosure",
+    "bug", "trust", "safety", "psirt", "csirt",
+)
+
+SMART_CONTRACT_EXTS = (
+    ".sol", ".vy", ".yul", ".clar", ".move", ".cairo", ".daml",
+    ".fc", ".func", ".tact", ".oscript", ".circom", ".nr", ".sw",
+    ".sway", ".fe", ".leo", ".compact", ".mligo", ".jsligo", ".ligo",
+)
+
+CORE_PROTOCOL_EXTS = (
+    ".rs", ".go", ".c", ".cc", ".cpp", ".h", ".hpp",
+    ".cs", ".java", ".kt", ".zig", ".nim", ".ex", ".ml",
+)
+
+ALL_CODE_EXTS = SMART_CONTRACT_EXTS + CORE_PROTOCOL_EXTS
+
+CONTRACT_PATH_HINTS = (
+    "/contract", "/contracts", "/program", "/programs", "/pallet",
+    "/pallets", "/circuit", "/circuits", "/zk", "/defi", "/vault",
+    "/bridge", "/pool", "/amm", "/lending", "/staking", "/module",
+    "/modules", "/sources", "/src", "/core", "/protocol",
 )
 
 EXCLUDED_PATHS = (
-    "/test/", "/tests/", "/mock/", "/mocks/", "/script/", "/scripts/",
-    "/deploy/", "/docs/", "/doc/", "/frontend/", "/ui/", "/sdk/",
-    "/cli/", "/bench/", "/fuzz/", "readme", ".lock", ".md",
+    "/test/", "/tests/", "/__tests__/", "/spec/", "/mock/", "/mocks/",
+    "/script/", "/scripts/", "/deploy/", "/deployments/", "/docs/",
+    "/doc/", "/frontend/", "/web/", "/ui/", "/app/", "/sdk/", "/cli/",
+    "/bench/", "/benchmark/", "/fuzz/", "/cuda/", "/gpu/", "/ffi/",
+    "/mobile/", "/ios/", "/android/", "/telemetry/", "/proto/",
+    "/example/", "/examples/", "/demo/", "/prototype/", "/hackathon/",
+    "/node_modules/", "/vendor/", "/lib/forge-std/", "/lib/openzeppelin",
+    "readme", ".lock", ".md", ".json", ".toml", ".yaml", ".yml",
 )
 
-def req(url, accept="application/vnd.github+json", timeout=15):
-    headers = {"User-Agent": "web3-ozel-radar/1.0", "Accept": accept}
+PROD_BRANCH_RE = re.compile(r"^(main|master|production|prod|mainnet|release/.+|v\d+(\.\d+)*)$", re.I)
+
+SECURITY_KEYWORDS = (
+    "withdraw", "deposit", "liquidat", "borrow", "repay", "collateral",
+    "oracle", "price", "twap", "bridge", "relay", "merkle", "proof",
+    "verify", "mint", "burn", "swap", "flash", "delegatecall", "upgrade",
+    "proxy", "signature", "ecrecover", "permit", "nonce", "zk", "prover",
+    "verifier", "consensus", "validator", "slash", "stake", "unstake",
+    "governance", "timelock", "fee", "reward", "slippage", "reentran",
+    "owner", "admin", "role", "pause", "transfer", "approve", "vault",
+    "share", "convertto", "preview", "redeem", "claim", "escrow",
+)
+
+RATE_REMAINING = 1000
+
+
+def http_get(url, accept="application/vnd.github+json", etag=None, timeout=15):
+    global RATE_REMAINING
+    headers = {"User-Agent": "web3-ozel-radar/2.0", "Accept": accept}
     if GITHUB_TOKEN and "api.github.com" in url:
         headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+    if etag:
+        headers["If-None-Match"] = etag
     r = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(r, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
-
-def gh_json(url):
     try:
-        return json.loads(req(url))
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            rem = resp.headers.get("X-RateLimit-Remaining")
+            if rem and rem.isdigit():
+                RATE_REMAINING = int(rem)
+            new_etag = resp.headers.get("ETag")
+            return resp.status, resp.read().decode("utf-8", errors="ignore"), new_etag
+    except urllib.error.HTTPError as e:
+        rem = e.headers.get("X-RateLimit-Remaining") if e.headers else None
+        if rem and rem.isdigit():
+            RATE_REMAINING = int(rem)
+        if e.code == 304:
+            return 304, "", etag
+        return e.code, "", None
     except Exception:
-        return None
+        return 0, "", None
+
+
+def gh_json(url, etag=None):
+    code, body, new_etag = http_get(url, etag=etag)
+    if code == 304:
+        return 304, None, new_etag
+    if code == 200 and body:
+        try:
+            return 200, json.loads(body), new_etag
+        except Exception:
+            return code, None, None
+    return code, None, None
+
 
 def load_state():
+    default = {
+        "initialized": False,
+        "seen_events": {},
+        "watched": {},
+        "pvr_cache": {},
+        "etags": {},
+        "org_checked": {},
+        "last_defillama_sync": "",
+        "cycle": 0,
+    }
     if os.path.exists(STATE_FILE):
         try:
             with open(STATE_FILE, "r", encoding="utf-8") as f:
-                return json.load(f)
+                data = json.load(f)
+            for k, v in default.items():
+                data.setdefault(k, v)
+            return data
         except Exception:
             pass
-    return {"initialized": False, "seen_commits": {}, "watched": {}, "pvr_cache": {}}
+    return default
+
 
 def save_state(state):
     tmp = STATE_FILE + ".tmp"
@@ -78,45 +167,67 @@ def save_state(state):
         json.dump(state, f, indent=2, ensure_ascii=False)
     os.replace(tmp, STATE_FILE)
 
+
+def parse_iso(ts):
+    if not ts:
+        return None
+    try:
+        return datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
 def check_pvr(full_name, state):
     now = datetime.now(timezone.utc)
     cached = state["pvr_cache"].get(full_name)
     if cached:
-        try:
-            exp = datetime.fromisoformat(cached["exp"])
-            if now < exp:
-                return cached["open"]
-        except Exception:
-            pass
-    is_open = False
-    try:
-        html = req(f"https://github.com/{full_name}/security/advisories/new", accept="text/html")
+        exp = parse_iso(cached.get("exp"))
+        if exp and now < exp:
+            return bool(cached.get("open", False))
+    code, html, _ = http_get(
+        f"https://github.com/{full_name}/security/advisories/new",
+        accept="text/html",
+        timeout=12,
+    )
+    if code == 200:
         low = html.lower()
-        is_open = ("report a vulnerability" in low or "private vulnerability reporting" in low) and "not enabled" not in low
+        is_open = (
+            ("report a vulnerability" in low or "private vulnerability reporting" in low)
+            and "not enabled" not in low
+        )
         ttl = timedelta(hours=24 if is_open else 72)
-    except urllib.error.HTTPError as e:
+    elif code in (403, 404):
         is_open = False
-        ttl = timedelta(hours=72 if e.code in (403, 404) else 0.2)
-    except Exception:
+        ttl = timedelta(hours=72)
+    else:
         is_open = False
         ttl = timedelta(minutes=15)
     state["pvr_cache"][full_name] = {"open": is_open, "exp": (now + ttl).isoformat()}
     return is_open
 
+
 def get_security_text(full_name, branch):
     texts = []
-    for path in ("SECURITY.md", ".github/SECURITY.md", "docs/SECURITY.md", "README.md"):
-        try:
-            raw = req(f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}", accept="text/plain")
-            if raw:
-                texts.append(raw[:12000])
-                if "SECURITY" in path:
-                    break
-        except Exception:
-            continue
+    for path in (
+        "SECURITY.md",
+        ".github/SECURITY.md",
+        "docs/SECURITY.md",
+        "security.md",
+        "README.md",
+    ):
+        code, raw, _ = http_get(
+            f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}",
+            accept="text/plain",
+            timeout=10,
+        )
+        if code == 200 and raw:
+            texts.append(raw[:14000])
+            if "security" in path.lower():
+                break
     return "\n".join(texts)
 
-def analyze_channel_and_reward(full_name, branch, state):
+
+def analyze_channel_and_reward(full_name, branch, homepage, state):
     text = get_security_text(full_name, branch)
     if not text:
         return None
@@ -125,55 +236,256 @@ def analyze_channel_and_reward(full_name, branch, state):
         return None
     if not REWARD_RE.search(text):
         return None
+
     pvr = check_pvr(full_name, state)
     emails = [
         e for e in set(EMAIL_RE.findall(text))
         if not any(e.lower().endswith("@" + d) for d in BAD_EMAIL_DOMAINS)
-        and any(k in e.lower() for k in ("security", "bounty", "audit", "sec", "vuln", "disclosure"))
+        and any(k in e.lower() for k in SECURITY_EMAIL_HINTS)
     ]
     forms = [
-        u for u in set(FORM_RE.findall(text))
+        u.rstrip(".,;:") for u in set(FORM_RE.findall(text))
         if not any(p in u.lower() for p in EXCLUDED_PLATFORMS)
     ]
+    if homepage and homepage.startswith("http"):
+        hp_low = homepage.lower()
+        if not any(p in hp_low for p in EXCLUDED_PLATFORMS) and any(
+            k in hp_low for k in ("bounty", "security", "report")
+        ):
+            forms.append(homepage)
+
     if not pvr and not emails and not forms:
         return None
+
     channels = []
     if pvr:
         channels.append(f"GitHub PVR (https://github.com/{full_name}/security/advisories/new)")
     if emails:
         channels.append("E-posta: " + ", ".join(sorted(emails)[:3]))
     if forms:
-        channels.append("Site/Form: " + ", ".join(sorted(forms)[:2]))
-    reward_hits = re.findall(r"[^\n]{0,80}(?:bounty|reward|\$\s?\d[\d,\.]*[kKmM]?)[^\n]{0,80}", text, re.I)
+        channels.append("Site/Form: " + ", ".join(sorted(set(forms))[:2]))
+
+    reward_hits = re.findall(
+        r"[^\n]{0,80}(?:bounty|reward|payout|\$\s?\d[\d,\.]*[kKmM]?)[^\n]{0,80}",
+        text,
+        re.I,
+    )
     return {
         "channels": channels,
         "pvr": pvr,
-        "reward_snippet": " | ".join(h.strip() for h in reward_hits[:2])[:280],
+        "has_email": bool(emails),
+        "has_form": bool(forms),
+        "reward_snippet": " | ".join(h.strip() for h in reward_hits[:2])[:300],
     }
 
+
+def is_contract_file(fn):
+    low = "/" + fn.lower()
+    if fn.lower().endswith(SMART_CONTRACT_EXTS):
+        return True
+    if fn.lower().endswith(".rs") and any(h in low for h in CONTRACT_PATH_HINTS):
+        return True
+    return False
+
+
+def filter_meaningful_lines(patch):
+    added = []
+    removed = set()
+    for line in patch.splitlines():
+        if line.startswith("---") or line.startswith("+++") or line.startswith("@@"):
+            continue
+        if line.startswith("-"):
+            s = line[1:].strip()
+            if s:
+                removed.add(s)
+        elif line.startswith("+"):
+            s = line[1:].strip()
+            if not s:
+                continue
+            if s.startswith(("//", "/*", "*", "#", "import ", "use ", "pragma ", "package ", "event ", "error ", "log")):
+                continue
+            if re.fullmatch(r"[\{\}\(\)\[\];,\.]+", s):
+                continue
+            added.append(s)
+    return [s for s in added if s not in removed]
+
+
 def get_fresh_diff_summary(full_name, sha):
-    data = gh_json(f"https://api.github.com/repos/{full_name}/commits/{sha}")
-    if not data or "files" not in data:
-        return [], ""
+    code, data, _ = gh_json(f"https://api.github.com/repos/{full_name}/commits/{sha}")
+    if code != 200 or not data or "files" not in data:
+        return [], "", []
     files_kept = []
     patches = []
+    kw_hits = set()
     for f in data.get("files", []):
         fn = f.get("filename", "")
         low = "/" + fn.lower()
-        if not fn.lower().endswith(CODE_EXTS):
+        if not fn.lower().endswith(ALL_CODE_EXTS):
             continue
         if any(p in low for p in EXCLUDED_PATHS):
             continue
         patch = f.get("patch", "")
         if not patch:
             continue
-        added = [line for line in patch.splitlines() if line.startswith("+") and not line.startswith("+++")]
-        meaningful = [l for l in added if l[1:].strip() and not l[1:].strip().startswith(("//", "/*", "*", "#", "import ", "pragma ", "event ", "error "))]
-        if len(meaningful) < 2:
-            continue
+        meaningful = filter_meaningful_lines(patch)
+        joined = " ".join(meaningful).lower()
+        file_kws = [k for k in SECURITY_KEYWORDS if k in joined]
+        status = f.get("status", "modified")
+        contract = is_contract_file(fn)
+
+        if contract:
+            min_lines = 4 if status == "added" else (1 if file_kws else 2)
+            if len(meaningful) < min_lines:
+                continue
+        else:
+            min_lines = 15 if status == "added" else 10
+            if len(meaningful) < min_lines or not file_kws:
+                continue
+
+        kw_hits.update(file_kws)
         files_kept.append(fn)
-        patches.append(f"--- {fn} ---\n" + "\n".join(patch.splitlines()[:60]))
-    return files_kept[:10], "\n\n".join(patches)[:6000]
+        patches.append(f"--- {fn} ({status}, +{len(meaningful)} mantik) ---\n" + "\n".join(patch.splitlines()[:65]))
+    return files_kept[:12], "\n\n".join(patches)[:7000], sorted(kw_hits)[:12]
+
+
+def compute_ev(event_type, info, kw_hits, repo_size_kb):
+    score = 0
+    if event_type == "newrepo":
+        score += 34
+    elif event_type == "release":
+        score += 28
+    else:
+        score += 18
+
+    if info.get("pvr"):
+        score += 22
+    elif info.get("has_form"):
+        score += 14
+    elif info.get("has_email"):
+        score += 10
+
+    score += min(24, len(kw_hits) * 4)
+
+    if repo_size_kb <= 50000:
+        score += 15
+    elif repo_size_kb <= 150000:
+        score += 10
+    else:
+        score += 5
+
+    if re.search(r"\$\s?(?:[1-9]\d{5,}|[1-9]\d{2,}k|[1-9]m)", info.get("reward_snippet", ""), re.I):
+        score += 10
+
+    score = min(100, score)
+    tier = "S" if score >= 80 else "A" if score >= 60 else "B" if score >= 40 else "C"
+    return score, tier
+
+
+def sync_defillama_zero_tvl(state):
+    now = datetime.now(timezone.utc)
+    last = parse_iso(state.get("last_defillama_sync"))
+    if last and (now - last) < timedelta(hours=6):
+        return []
+    code, body, _ = http_get("https://api.llama.fi/protocols", accept="application/json", timeout=20)
+    if code != 200 or not body:
+        return []
+    try:
+        protocols = json.loads(body)
+    except Exception:
+        return []
+    state["last_defillama_sync"] = now.isoformat()
+    protocols.sort(key=lambda p: p.get("listedAt") or 0, reverse=True)
+    orgs = []
+    for p in protocols[:80]:
+        if (p.get("category") or "").lower() == "cex":
+            continue
+        gh = p.get("github") or []
+        if isinstance(gh, str):
+            gh = [gh]
+        for org in gh:
+            org = org.strip().strip("/")
+            if org and "/" not in org and org.lower() not in IGNORED_ORGS:
+                orgs.append(org)
+    return list(dict.fromkeys(orgs))[:25]
+
+
+def discover_candidates(state):
+    now = datetime.now(timezone.utc)
+    since_2d = (now - timedelta(days=2)).strftime("%Y-%m-%d")
+    since_7d = (now - timedelta(days=7)).strftime("%Y-%m-%d")
+    cycle = state.get("cycle", 0)
+
+    query_buckets = [
+        [
+            f'solidity "bug bounty" pushed:>{since_2d}',
+            f'smart contract "bug bounty" created:>{since_7d}',
+            f'"private vulnerability" solidity OR rust OR move pushed:>{since_2d}',
+            f'defi "bug bounty" pushed:>{since_2d}',
+        ],
+        [
+            f'move OR cairo OR starknet OR aptos OR sui "bug bounty" pushed:>{since_7d}',
+            f'solana OR anchor OR cosmwasm "bug bounty" pushed:>{since_7d}',
+            f'circom OR noir OR zk "bug bounty" pushed:>{since_7d}',
+            f'blockchain OR rollup OR bridge "bug bounty" created:>{since_7d}',
+        ],
+        [
+            f'language:Solidity created:>{since_2d} bounty OR security',
+            f'language:Rust created:>{since_7d} blockchain OR defi bounty',
+            f'language:Go created:>{since_7d} blockchain OR consensus bounty',
+            f'vyper OR tact OR func OR clarity OR sway "bounty" pushed:>{since_7d}',
+        ],
+    ]
+    queries = query_buckets[cycle % len(query_buckets)]
+    candidates = {}
+
+    for q in queries:
+        if RATE_REMAINING < 150:
+            break
+        url = (
+            "https://api.github.com/search/repositories?q="
+            + urllib.parse.quote(q)
+            + "&sort=updated&order=desc&per_page=15"
+        )
+        code, res, _ = gh_json(url)
+        if code != 200 or not res:
+            continue
+        for repo in res.get("items", []):
+            fn = repo.get("full_name", "")
+            owner = fn.split("/")[0].lower() if "/" in fn else ""
+            if not fn or owner in IGNORED_ORGS or repo.get("fork") or repo.get("archived"):
+                continue
+            if repo.get("size", 0) > 400000:
+                continue
+            candidates[fn] = {
+                "branch": repo.get("default_branch", "main"),
+                "size": repo.get("size", 0),
+                "homepage": repo.get("homepage") or "",
+                "created_at": repo.get("created_at", ""),
+            }
+
+    for org in sync_defillama_zero_tvl(state):
+        if RATE_REMAINING < 150:
+            break
+        checked_at = parse_iso(state["org_checked"].get(org))
+        if checked_at and (now - checked_at) < timedelta(days=3):
+            continue
+        code, repos, _ = gh_json(f"https://api.github.com/orgs/{org}/repos?sort=pushed&per_page=5")
+        state["org_checked"][org] = now.isoformat()
+        if code != 200 or not isinstance(repos, list):
+            continue
+        for repo in repos:
+            fn = repo.get("full_name", "")
+            if not fn or repo.get("fork") or repo.get("archived") or repo.get("size", 0) > 400000:
+                continue
+            candidates[fn] = {
+                "branch": repo.get("default_branch", "main"),
+                "size": repo.get("size", 0),
+                "homepage": repo.get("homepage") or "",
+                "created_at": repo.get("created_at", ""),
+            }
+
+    return candidates
+
 
 def send_mail(subject, body):
     if not (GMAIL_USER and GMAIL_APP_PASSWORD):
@@ -189,132 +501,158 @@ def send_mail(subject, body):
         smtp.send_message(msg)
     print("Mail gonderildi:", subject)
 
+
+def check_repo_activity(fn, meta, state, first_run):
+    now = datetime.now(timezone.utc)
+    branch = meta.get("branch", "main")
+    if not PROD_BRANCH_RE.match(branch):
+        return None
+
+    etag_key = f"commit:{fn}:{branch}"
+    code, commits, new_etag = gh_json(
+        f"https://api.github.com/repos/{fn}/commits?sha={branch}&per_page=1",
+        etag=state["etags"].get(etag_key),
+    )
+    if code == 304:
+        return None
+    if new_etag:
+        state["etags"][etag_key] = new_etag
+    if code != 200 or not commits or not isinstance(commits, list):
+        return None
+
+    head = commits[0]
+    sha = head.get("sha", "")
+    commit_date_str = head.get("commit", {}).get("committer", {}).get("date", "")
+    commit_dt = parse_iso(commit_date_str)
+    if not sha:
+        return None
+
+    is_new_repo = fn not in state["watched"]
+    event_key = f"{fn}@{sha}"
+    if event_key in state["seen_events"]:
+        return None
+
+    if not is_new_repo and (not commit_dt or (now - commit_dt) > timedelta(hours=6)):
+        state["seen_events"][event_key] = now.isoformat()
+        return None
+
+    info = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), state)
+    if not info:
+        state["seen_events"][event_key] = now.isoformat()
+        return None
+
+    state["watched"][fn] = {
+        "branch": branch,
+        "size": meta.get("size", 0),
+        "homepage": meta.get("homepage", ""),
+    }
+
+    if first_run:
+        state["seen_events"][event_key] = now.isoformat()
+        return None
+
+    files_kept, diff_text, kw_hits = get_fresh_diff_summary(fn, sha)
+    event_type = "newrepo" if is_new_repo else "commit"
+
+    rel_code, rel_data, _ = gh_json(f"https://api.github.com/repos/{fn}/releases/latest")
+    rel_tag = ""
+    if rel_code == 200 and isinstance(rel_data, dict):
+        rel_dt = parse_iso(rel_data.get("published_at"))
+        tag = rel_data.get("tag_name", "")
+        rel_key = f"{fn}@rel:{tag}"
+        if tag and rel_dt and (now - rel_dt) <= timedelta(hours=6) and rel_key not in state["seen_events"]:
+            event_type = "release"
+            rel_tag = tag
+            state["seen_events"][rel_key] = now.isoformat()
+
+    if event_type == "commit" and not files_kept:
+        state["seen_events"][event_key] = now.isoformat()
+        return None
+
+    ev_score, tier = compute_ev(event_type, info, kw_hits, meta.get("size", 0))
+    state["seen_events"][event_key] = now.isoformat()
+    if ev_score < 24 and event_type != "newrepo":
+        return None
+
+    return {
+        "ev": ev_score,
+        "tier": tier,
+        "event_type": event_type,
+        "fn": fn,
+        "branch": branch,
+        "sha": sha,
+        "rel_tag": rel_tag,
+        "commit_date": commit_date_str,
+        "info": info,
+        "files_kept": files_kept,
+        "diff_text": diff_text,
+        "kw_hits": kw_hits,
+    }
+
+
 def main():
     state = load_state()
     first_run = not state.get("initialized", False)
-    since = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%Y-%m-%d")
+    state["cycle"] = state.get("cycle", 0) + 1
 
-    queries = [
-        f'solidity "bug bounty" pushed:>{since}',
-        f'smart contract "bug bounty" reward pushed:>{since}',
-        f'defi "bug bounty" security.md pushed:>{since}',
-        f'solidity "private vulnerability" pushed:>{since}',
-    ]
+    targets = {}
+    for fn, meta in list(state["watched"].items()):
+        if isinstance(meta, str):
+            meta = {"branch": meta, "size": 0, "homepage": ""}
+        targets[fn] = meta
 
-    candidates = {}
-    for q in queries:
-        url = "https://api.github.com/search/repositories?q=" + urllib.parse.quote(q) + "&sort=updated&order=desc&per_page=15"
-        res = gh_json(url)
-        if not res:
-            continue
-        for repo in res.get("items", []):
-            fn = repo.get("full_name", "")
-            owner = fn.split("/")[0].lower() if "/" in fn else ""
-            if not fn or owner in IGNORED_ORGS or repo.get("fork") or repo.get("archived"):
+    discovered = discover_candidates(state)
+    for fn, meta in discovered.items():
+        targets.setdefault(fn, meta)
+
+    alerts = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        futs = []
+        for fn, meta in list(targets.items())[:120]:
+            if RATE_REMAINING < 80:
+                break
+            futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run))
+        for fut in concurrent.futures.as_completed(futs):
+            try:
+                res = fut.result()
+                if res:
+                    alerts.append(res)
+            except Exception:
                 continue
-            if repo.get("size", 0) > 400000:
-                continue
-            candidates[fn] = repo
 
-    alerts = 0
-    for fn, repo in candidates.items():
-        if alerts >= 5:
-            break
-        branch = repo.get("default_branch", "main")
-        commits = gh_json(f"https://api.github.com/repos/{fn}/commits?sha={branch}&per_page=1")
-        if not commits or not isinstance(commits, list):
-            continue
-        head = commits[0]
-        sha = head.get("sha", "")
-        if not sha:
-            continue
-        key = f"{fn}@{sha}"
-        if key in state["seen_commits"]:
-            continue
-
-        info = analyze_channel_and_reward(fn, branch, state)
-        if not info:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-
-        is_new_repo = fn not in state["watched"]
-        state["watched"][fn] = branch
-
-        if first_run:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-
-        files_kept, diff_text = get_fresh_diff_summary(fn, sha)
-        event_type = "newrepo" if is_new_repo else "commit"
-        if event_type == "commit" and not files_kept:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-
-        commit_date = head.get("commit", {}).get("committer", {}).get("date", "")
+    alerts.sort(key=lambda x: x["ev"], reverse=True)
+    sent = 0
+    for a in alerts[:6]:
+        rel_line = f"Release Tag: {a['rel_tag']}\n" if a["rel_tag"] else ""
         body = (
-            f"Olay Tipi: {event_type}\n"
-            f"Proje / Repo: https://github.com/{fn}\n"
-            f"Dal: {branch}\n"
-            f"Commit: {sha}\n"
-            f"Commit Tarihi: {commit_date}\n"
-            f"Bildirim Kanali: {' | '.join(info['channels'])}\n"
-            f"Odul Ozeti: {info['reward_snippet']}\n"
-            f"Degisen Dosyalar: {', '.join(files_kept) if files_kept else '(yeni repo - cekirdek kontratlari tara)'}\n\n"
-            f"=== TAZE DIFF OZETI ===\n{diff_text or '(Yeni repo lansmani - dogrudan cekirdek kontratlara odaklan)'}\n"
+            f"Sinif / EV Puani: {a['tier']} ({a['ev']}/100)\n"
+            f"Olay Tipi: {a['event_type']}\n"
+            f"Proje / Repo: https://github.com/{a['fn']}\n"
+            f"Dal: {a['branch']}\n"
+            f"Commit: {a['sha']}\n"
+            f"{rel_line}"
+            f"Commit Tarihi: {a['commit_date']}\n"
+            f"Bildirim Kanali: {' | '.join(a['info']['channels'])}\n"
+            f"Odul Ozeti: {a['info']['reward_snippet']}\n"
+            f"Saldiri Yuzeyi Sinyalleri: {', '.join(a['kw_hits']) or 'genel'}\n"
+            f"Degisen Dosyalar: {', '.join(a['files_kept']) if a['files_kept'] else '(yeni repo - cekirdek kontratlari tara)'}\n\n"
+            f"=== TAZE DIFF OZETI ===\n{a['diff_text'] or '(Yeni proje lansmani - dogrudan cekirdek kontratlara odaklan)'}\n"
         )
-        send_mail(f"[RADAR-HEDEF] {event_type.upper()} | {fn} ({sha[:7]})", body)
-        state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-        alerts += 1
+        subj = f"[RADAR-HEDEF] [{a['tier']}-{a['ev']}] {a['event_type'].upper()} | {a['fn']} ({a['sha'][:7]})"
+        send_mail(subj, body)
+        sent += 1
 
-    # Watchlist'teki bilinen repolarda yeni commit kontrolu
-    for fn, branch in list(state["watched"].items())[:40]:
-        if alerts >= 5:
-            break
-        if fn in candidates:
-            continue
-        commits = gh_json(f"https://api.github.com/repos/{fn}/commits?sha={branch}&per_page=1")
-        if not commits or not isinstance(commits, list):
-            continue
-        head = commits[0]
-        sha = head.get("sha", "")
-        key = f"{fn}@{sha}"
-        if not sha or key in state["seen_commits"]:
-            continue
-        if first_run:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-        files_kept, diff_text = get_fresh_diff_summary(fn, sha)
-        if not files_kept:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-        info = analyze_channel_and_reward(fn, branch, state)
-        if not info:
-            state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-            continue
-        commit_date = head.get("commit", {}).get("committer", {}).get("date", "")
-        body = (
-            f"Olay Tipi: commit\n"
-            f"Proje / Repo: https://github.com/{fn}\n"
-            f"Dal: {branch}\n"
-            f"Commit: {sha}\n"
-            f"Commit Tarihi: {commit_date}\n"
-            f"Bildirim Kanali: {' | '.join(info['channels'])}\n"
-            f"Odul Ozeti: {info['reward_snippet']}\n"
-            f"Degisen Dosyalar: {', '.join(files_kept)}\n\n"
-            f"=== TAZE DIFF OZETI ===\n{diff_text}\n"
-        )
-        send_mail(f"[RADAR-HEDEF] COMMIT | {fn} ({sha[:7]})", body)
-        state["seen_commits"][key] = datetime.now(timezone.utc).isoformat()
-        alerts += 1
-
-    # Eski kayitlari temizle (hafif tutmak icin son 400 kayit)
-    if len(state["seen_commits"]) > 400:
-        keys = sorted(state["seen_commits"].items(), key=lambda x: x[1])[-400:]
-        state["seen_commits"] = dict(keys)
+    if len(state["seen_events"]) > 1500:
+        items = sorted(state["seen_events"].items(), key=lambda x: x[1])[-1500:]
+        state["seen_events"] = dict(items)
 
     state["initialized"] = True
     save_state(state)
-    print(f"Tarama bitti. Gonderilen bildirim: {alerts}, izlenen repo: {len(state['watched'])}")
+    print(
+        f"Tarama tamamlandi | Gonderilen: {sent} | Izlenen: {len(state['watched'])} | "
+        f"Kalan GitHub kota: {RATE_REMAINING}"
+    )
+
 
 if __name__ == "__main__":
     main()
