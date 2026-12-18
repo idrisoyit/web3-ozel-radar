@@ -97,13 +97,16 @@ SECURITY_KEYWORDS = (
     "share", "convertto", "preview", "redeem", "claim", "escrow",
 )
 
-RATE_REMAINING = 1000
+CORE_REMAINING = 1000
+SEARCH_REMAINING = 30
 
 
 def http_get(url, accept="application/vnd.github+json", etag=None, timeout=15):
-    global RATE_REMAINING
-    headers = {"User-Agent": "web3-ozel-radar/2.0", "Accept": accept}
-    if GITHUB_TOKEN and "api.github.com" in url:
+    global CORE_REMAINING, SEARCH_REMAINING
+    headers = {"User-Agent": "web3-ozel-radar/2.1", "Accept": accept}
+    is_gh_api = "api.github.com" in url
+    is_search = "api.github.com/search/" in url
+    if GITHUB_TOKEN and is_gh_api:
         headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
     if etag:
         headers["If-None-Match"] = etag
@@ -111,14 +114,20 @@ def http_get(url, accept="application/vnd.github+json", etag=None, timeout=15):
     try:
         with urllib.request.urlopen(r, timeout=timeout) as resp:
             rem = resp.headers.get("X-RateLimit-Remaining")
-            if rem and rem.isdigit():
-                RATE_REMAINING = int(rem)
+            if is_gh_api and rem and rem.isdigit():
+                if is_search:
+                    SEARCH_REMAINING = int(rem)
+                else:
+                    CORE_REMAINING = int(rem)
             new_etag = resp.headers.get("ETag")
             return resp.status, resp.read().decode("utf-8", errors="ignore"), new_etag
     except urllib.error.HTTPError as e:
         rem = e.headers.get("X-RateLimit-Remaining") if e.headers else None
-        if rem and rem.isdigit():
-            RATE_REMAINING = int(rem)
+        if is_gh_api and rem and rem.isdigit():
+            if is_search:
+                SEARCH_REMAINING = int(rem)
+            else:
+                CORE_REMAINING = int(rem)
         if e.code == 304:
             return 304, "", etag
         return e.code, "", None
@@ -439,7 +448,7 @@ def discover_candidates(state):
     candidates = {}
 
     for q in queries:
-        if RATE_REMAINING < 150:
+        if SEARCH_REMAINING < 3:
             break
         url = (
             "https://api.github.com/search/repositories?q="
@@ -464,7 +473,7 @@ def discover_candidates(state):
             }
 
     for org in sync_defillama_zero_tvl(state):
-        if RATE_REMAINING < 150:
+        if CORE_REMAINING < 150:
             break
         checked_at = parse_iso(state["org_checked"].get(org))
         if checked_at and (now - checked_at) < timedelta(days=3):
@@ -609,7 +618,7 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         futs = []
         for fn, meta in list(targets.items())[:120]:
-            if RATE_REMAINING < 80:
+            if CORE_REMAINING < 80:
                 break
             futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run))
         for fut in concurrent.futures.as_completed(futs):
@@ -649,8 +658,8 @@ def main():
     state["initialized"] = True
     save_state(state)
     print(
-        f"Tarama tamamlandi | Gonderilen: {sent} | Izlenen: {len(state['watched'])} | "
-        f"Kalan GitHub kota: {RATE_REMAINING}"
+        f"Tarama tamamlandi | Aday: {len(targets)} | Gonderilen: {sent} | "
+        f"Izlenen: {len(state['watched'])} | Core kota: {CORE_REMAINING} | Search kota: {SEARCH_REMAINING}"
     )
 
 
