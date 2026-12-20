@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Web3 Ozel Radar v7 (Limitsiz Watchlist + Genis Kesif + Sifir Gurultu)
+Web3 Ozel Radar v7.1 (Limitsiz Watchlist + Genis Kesif + PAT 5000/saat + Sifir Gurultu)
 - Limitsiz dogrulanmis izleme havuzu (verified_watched) ETag/304 ile 0 kota harcar.
-- Yeni proje kesfi (discovery) watchlist'ten tamamen bagimsizdir, 250 siniri yoktur.
-- TypeScript/JS/Python monorepo destegi (Foundry/Hardhat/Anchor/Move/Cairo/Circom/Noir).
-- Tam DeFiLlama rotasyon havuzu (tum aktif CEX-disi protokoller kademeli taranir).
+- Yeni proje kesfi: per_page=100 + 2. sayfa taramasi (sorgu basina 200 adaya kadar).
+- Genisletilmis DeFiLlama rotasyon partisi (varsayilan 80 org/tur, org basina 15 repo).
+- GH_RADAR_TOKEN (PAT, 5.000 istek/saat) oncelikli; tanimli degilse GITHUB_TOKEN yedegi.
+- TypeScript/JS monorepo destegi (Foundry/Hardhat/Anchor/Move/Cairo/Circom/Noir).
 - Coklu commit push'larinda compare/{old}...{new} ile ara commit kacirmaz.
 - Baglamli odul/bounty + gelismis negatif filtre + web sitesi/docs kesfi + policy_hash onbellegi.
 Sifir harici bagimlilik (Python 3.10+ stdlib).
@@ -26,7 +27,10 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 
-GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_RADAR_TOKEN") or ""
+GH_RADAR_TOKEN = os.environ.get("GH_RADAR_TOKEN", "").strip()
+GITHUB_TOKEN = GH_RADAR_TOKEN or os.environ.get("GITHUB_TOKEN", "").strip()
+USING_PAT = bool(GH_RADAR_TOKEN)
+
 GMAIL_USER = os.environ.get("GMAIL_USER", "").strip()
 GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
 NOTIFY_EMAIL = os.environ.get("NOTIFY_EMAIL", "").strip() or GMAIL_USER
@@ -34,9 +38,14 @@ STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 
 # Suni repo siniri YOK; yalnizca gercek API kotasi ve Actions zaman butcesi korunur.
 MAX_EMAILS_PER_RUN = int(os.environ.get("MAX_EMAILS_PER_RUN", "15"))
-TIME_BUDGET_SEC = int(os.environ.get("TIME_BUDGET_SEC", "220"))
+TIME_BUDGET_SEC = int(os.environ.get("TIME_BUDGET_SEC", "230"))
 MIN_CORE_REMAINING = int(os.environ.get("MIN_CORE_REMAINING", "60"))
-DEFILLAMA_ORGS_PER_RUN = int(os.environ.get("DEFILLAMA_ORGS_PER_RUN", "35"))
+DEFILLAMA_ORGS_PER_RUN = int(os.environ.get("DEFILLAMA_ORGS_PER_RUN", "80"))
+DEFILLAMA_REPOS_PER_ORG = int(os.environ.get("DEFILLAMA_REPOS_PER_ORG", "15"))
+SEARCH_PER_PAGE = max(1, min(100, int(os.environ.get("SEARCH_PER_PAGE", "100"))))
+SEARCH_MAX_PAGES = max(1, min(3, int(os.environ.get("SEARCH_MAX_PAGES", "2"))))
+QUERIES_PER_RUN = max(1, int(os.environ.get("QUERIES_PER_RUN", "12")))
+MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "16" if USING_PAT else "12"))
 DRY_RUN = "--dry-run" in sys.argv or os.environ.get("DRY_RUN", "").lower() == "true"
 
 SCHEMA_VERSION = 7
@@ -114,12 +123,12 @@ WEB3_SIGNAL_RE = re.compile(
     re.I,
 )
 
-# Gelismis negatif odul filtresi (don't/doesn't dahil — xOneSH, mobymarket, credit-only, VDP-only vb. eler)
+# Gelismis negatif odul filtresi (no standing bounty, credit-only, VDP-only vb. kesin eler)
 NO_BOUNTY_RE = re.compile(
     r"\b("
-    r"no\s+(?:active\s+|paid\s+|monetary\s+|financial\s+|formal\s+)?(?:bug\s+)?bounty(?:\s+program)?|"
-    r"(?:do(?:es)?\s+not|don't|doesn't)\s+(?:currently\s+)?(?:run|offer|have|maintain|operate|provide)\s+(?:a\s+|an\s+|any\s+)?(?:active\s+|formal\s+|paid\s+|monetary\s+|public\s+)?(?:bug\s+)?bounty|"
-    r"not\s+currently\s+(?:offering|running|operating|maintaining)\s+(?:a\s+|an\s+)?(?:paid\s+|formal\s+)?(?:bug\s+)?bounty|"
+    r"no\s+(?:active\s+|paid\s+|monetary\s+|financial\s+|formal\s+|standing\s+)?(?:bug\s+)?bounty(?:\s+program)?|"
+    r"do(?:es)?\s+not\s+(?:currently\s+)?(?:run|offer|have|maintain|operate|provide)\s+(?:a\s+|an\s+|any\s+)?(?:active\s+|formal\s+|paid\s+|monetary\s+|public\s+|standing\s+)?(?:bug\s+)?bounty|"
+    r"not\s+currently\s+(?:offering|running|operating|maintaining)\s+(?:a\s+|an\s+)?(?:paid\s+|formal\s+|standing\s+)?(?:bug\s+)?bounty|"
     r"no\s+monetary\s+(?:reward|bounty|compensation)|"
     r"no\s+financial\s+(?:reward|bounty|compensation)|"
     r"without\s+monetary\s+(?:reward|compensation)|"
@@ -250,7 +259,7 @@ SECURITY_KEYWORDS = (
 )
 
 LOCK = threading.Lock()
-CORE_REMAINING = 1000
+CORE_REMAINING = 5000 if USING_PAT else 1000
 SEARCH_REMAINING = 30
 STATS = {
     "blacklist": 0,
@@ -281,7 +290,7 @@ def sha256_short(text):
 
 def http_get(url, accept="application/vnd.github+json", etag=None, timeout=12):
     global CORE_REMAINING, SEARCH_REMAINING
-    headers = {"User-Agent": "web3-ozel-radar/7.0", "Accept": accept}
+    headers = {"User-Agent": "web3-ozel-radar/7.1", "Accept": accept}
     is_gh_api = "api.github.com" in url
     is_search = "api.github.com/search/" in url
     if GITHUB_TOKEN and is_gh_api:
@@ -348,6 +357,7 @@ def load_state():
         try:
             with open(STATE_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
+            # v5/v6 -> v7 temiz gecis: eski watched ve policy_cache sifirlanip yeniden dogrulanir
             if data.get("schema_version", 0) < SCHEMA_VERSION:
                 old_watched = data.get("watched") or {}
                 pending = {}
@@ -420,6 +430,7 @@ def check_pvr(full_name, state):
 
 
 def extract_security_section(readme):
+    """README.md icinden yalnizca Security / Bug Bounty bolumunu cikarir (fiyat/TVL gurultusunu keser)."""
     if not readme:
         return ""
     sections = re.split(r"(?m)^(?=#{1,4}\s+)", readme)
@@ -481,6 +492,7 @@ def peek_website_for_bounty(url):
 
 
 def build_homepage_bounty_probes(homepage):
+    """Projenin homepage URL'sinden olasi /bounty ve docs.<domain>/bounty sayfalarini uretir."""
     if not homepage or not homepage.startswith("http"):
         return []
     if EXCLUDED_PLATFORM_RE.search(homepage) or BAD_FORM_HOST_RE.search(homepage):
@@ -508,6 +520,7 @@ def build_homepage_bounty_probes(homepage):
 
 
 def has_contextual_money_reward(text):
+    """Dolar/token tutarinin gercekten odul baglaminda olup olmadigini kontrol eder."""
     if not text:
         return False, ""
     for m in MONEY_RE.finditer(text):
@@ -522,6 +535,7 @@ def has_contextual_money_reward(text):
 
 
 def has_valid_bounty_program(text):
+    """Pozitif odul sinyali + negatif pencere + takdiri odul istisnasini birlikte degerlendirir."""
     if not text:
         return False, False, ""
     has_discretionary = bool(DISCRETIONARY_REWARD_RE.search(text))
@@ -623,6 +637,7 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
     web_snippet = ""
     web_source_url = ""
 
+    # SECURITY.md sade ise explicit form linklerini + homepage /bounty & docs.<domain>/bounty yollarini yokla
     if not ok_bounty:
         probe_urls = list(forms) + build_homepage_bounty_probes(homepage)
         seen_urls = set()
@@ -636,6 +651,8 @@ def analyze_channel_and_reward(full_name, branch, homepage, state):
             if EXCLUDED_PLATFORM_RE.search(wt):
                 return cache_fail("platform", days=14)
             w_ok, w_money, w_snip = has_valid_bounty_program(wt)
+            if w_snip == "no_bounty":
+                return cache_fail("no_bounty", days=14)
             if w_ok:
                 ok_bounty = True
                 has_money = w_money
@@ -743,6 +760,7 @@ def filter_meaningful_lines(patch):
 
 
 def get_fresh_diff_summary(full_name, sha, prev_sha=""):
+    """Birden fazla commit push'landiysa compare/{prev}...{sha} ile tum araligi tarar."""
     data = None
     commit_range_label = ""
     if prev_sha and prev_sha != sha:
@@ -827,6 +845,7 @@ def compute_ev(event_type, info, kw_hits, repo_size_kb):
 
 
 def get_defillama_org_batch(state):
+    """Tum aktif DeFiLlama protokollerini 12 saatte bir yeniler ve genis rotasyonla tamamini tarar."""
     now = datetime.now(timezone.utc)
     last = parse_iso(state.get("last_defillama_sync"))
     orgs_all = state.get("defillama_orgs") or []
@@ -889,6 +908,7 @@ def discover_candidates(state):
     since_3d = (now - timedelta(days=3)).strftime("%Y-%m-%d")
     since_7d = (now - timedelta(days=7)).strftime("%Y-%m-%d")
 
+    # 16 yuksek sinyalli sorgu: 0 yildizli taze projeler + aktif push'lar + TS/JS monorepolar + tum Web3 dilleri
     all_queries = [
         f'language:Solidity created:>={since_3d} archived:false fork:false',
         f'language:Solidity pushed:>={since_1d} archived:false fork:false',
@@ -908,7 +928,8 @@ def discover_candidates(state):
         f'topic:bug-bounty solidity OR defi OR web3 OR crypto pushed:>={since_7d} archived:false fork:false',
     ]
 
-    q_per_run = 14
+    # Her turda rotasyonlu sorgu + per_page=100 ve 2. sayfa taramasi (30/dk Search kotasi icinde guvenli)
+    q_per_run = min(QUERIES_PER_RUN, len(all_queries))
     q_cur = state.get("query_cursor", 0) % len(all_queries)
     selected_queries = (all_queries[q_cur:] + all_queries[:q_cur])[:q_per_run]
     state["query_cursor"] = (q_cur + q_per_run) % len(all_queries)
@@ -917,33 +938,43 @@ def discover_candidates(state):
     for q in selected_queries:
         if SEARCH_REMAINING < 3 or time_left() < 90:
             break
-        url = (
-            "https://api.github.com/search/repositories?q="
-            + urllib.parse.quote(q)
-            + "&sort=updated&order=desc&per_page=30"
-        )
-        code, res, _ = gh_json(url)
-        if code != 200 or not res:
-            continue
-        for repo in res.get("items", []):
-            if not is_allowed_repo(repo):
-                continue
-            fn = repo["full_name"]
-            candidates[fn] = {
-                "branch": repo.get("default_branch", "main"),
-                "size": repo.get("size", 0),
-                "homepage": repo.get("homepage") or "",
-                "lang": (repo.get("language") or "").lower(),
-                "stars": repo.get("stargazers_count", 0),
-            }
+        for page in range(1, SEARCH_MAX_PAGES + 1):
+            if SEARCH_REMAINING < 3 or time_left() < 90:
+                break
+            url = (
+                "https://api.github.com/search/repositories?q="
+                + urllib.parse.quote(q)
+                + f"&sort=updated&order=desc&per_page={SEARCH_PER_PAGE}&page={page}"
+            )
+            code, res, _ = gh_json(url)
+            if code != 200 or not res:
+                break
+            items = res.get("items", [])
+            for repo in items:
+                if not is_allowed_repo(repo):
+                    continue
+                fn = repo["full_name"]
+                candidates[fn] = {
+                    "branch": repo.get("default_branch", "main"),
+                    "size": repo.get("size", 0),
+                    "homepage": repo.get("homepage") or "",
+                    "lang": (repo.get("language") or "").lower(),
+                    "stars": repo.get("stargazers_count", 0),
+                }
+            # 1. sayfa tam dolmadiysa bosuna 2. sayfa kotasi harcama
+            if len(items) < SEARCH_PER_PAGE:
+                break
 
+    # Genis DeFiLlama rotasyon partisi: mevcut projeler de kademeli olarak verified_watched havuzuna eklenir
     for org in get_defillama_org_batch(state):
-        if CORE_REMAINING < MIN_CORE_REMAINING + 40 or time_left() < 80:
+        if CORE_REMAINING < MIN_CORE_REMAINING + 40 or time_left() < 75:
             break
         checked_at = parse_iso(state["org_checked"].get(org))
         if checked_at and (now - checked_at) < timedelta(hours=36):
             continue
-        code, repos, _ = gh_json(f"https://api.github.com/orgs/{org}/repos?sort=pushed&per_page=8")
+        code, repos, _ = gh_json(
+            f"https://api.github.com/orgs/{org}/repos?sort=pushed&per_page={DEFILLAMA_REPOS_PER_ORG}"
+        )
         state["org_checked"][org] = now.isoformat()
         if code != 200 or not isinstance(repos, list):
             continue
@@ -1029,6 +1060,7 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
         inc_stat("seen_or_old")
         return None
 
+    # Mevcut izlenen bir repoda 24 saatten eski commit'i atla; yeni kesfedilen repoda tarih siniri yok
     if not is_new_repo and (not commit_dt or (now - commit_dt) > timedelta(hours=24)):
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
@@ -1046,6 +1078,7 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
                 inc_stat("reverified_evicted")
         return None
 
+    # Yeni repo (veya monorepo) ise gercek akilli kontrat / cekirdek protokol kodu barindirdigini dogrula
     if is_new_repo and not repo_has_core_code(fn, branch):
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
@@ -1070,6 +1103,7 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
     files_kept, diff_text, kw_hits, commit_range = get_fresh_diff_summary(fn, sha, prev_sha=prev_sha)
     event_type = "newrepo" if is_new_repo else "commit"
 
+    # Yeni release kontrolu (ETag ile kota dostu)
     rel_etag_key = f"rel:{fn}"
     with LOCK:
         rel_etag = state["etags"].get(rel_etag_key)
@@ -1155,7 +1189,7 @@ def main():
         cur = state.get("watch_cursor", 0) % len(watched_items)
         ordered_watched = watched_items[cur:] + watched_items[:cur]
         processed_w = 0
-        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
             futs = {}
             for fn, meta in ordered_watched:
                 if time_left() < 110 or CORE_REMAINING < MIN_CORE_REMAINING:
@@ -1188,7 +1222,7 @@ def main():
             discovery_targets.setdefault(fn, meta)
 
     if discovery_targets and time_left() >= 25 and CORE_REMAINING >= MIN_CORE_REMAINING:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
             futs = []
             for fn, meta in discovery_targets.items():
                 if time_left() < 25 or CORE_REMAINING < MIN_CORE_REMAINING:
@@ -1233,9 +1267,11 @@ def main():
     prune_state(state)
     state["initialized"] = True
     save_state(state)
+    token_mode = "PAT-5000" if USING_PAT else "GITHUB_TOKEN-1000"
     print(
-        f"v7 Tarama tamamlandi | Izlenen: {len(state['verified_watched'])} | Yeni Aday: {len(discovery_targets)} | "
-        f"Gonderilen: {sent}/{len(alerts)} | Core kota: {CORE_REMAINING} | Search kota: {SEARCH_REMAINING} | "
+        f"v7.1 Tarama tamamlandi ({token_mode}) | Izlenen: {len(state['verified_watched'])} | "
+        f"Yeni Aday: {len(discovery_targets)} | Gonderilen: {sent}/{len(alerts)} | "
+        f"Core kota: {CORE_REMAINING} | Search kota: {SEARCH_REMAINING} | "
         f"Sure: {int(time.monotonic() - START_MONO)}s | "
         f"Elenenler(karaliste:{STATS['blacklist']}, platform:{STATS['platform']}, kopya:{STATS['copied_upstream']}, "
         f"odul_yok:{STATS['no_bounty']}+{STATS['no_reward_signal']}, kanal_yok:{STATS['no_channel']}, "
