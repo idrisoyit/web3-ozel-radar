@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Web3 Ozel Radar v7.1 (Limitsiz Watchlist + Genis Kesif + PAT 5000/saat + Sifir Gurultu)
+Web3 Ozel Radar v8.0 (Sifir Eski Kod + Sifir Kopya Kalkani + PAT 5000/saat)
 - Limitsiz dogrulanmis izleme havuzu (verified_watched) ETag/304 ile 0 kota harcar.
 - Yeni proje kesfi: per_page=100 + 2. sayfa taramasi (sorgu basina 200 adaya kadar).
 - Genisletilmis DeFiLlama rotasyon partisi (varsayilan 80 org/tur, org basina 15 repo).
@@ -8,6 +8,8 @@ Web3 Ozel Radar v7.1 (Limitsiz Watchlist + Genis Kesif + PAT 5000/saat + Sifir G
 - TypeScript/JS monorepo destegi (Foundry/Hardhat/Anchor/Move/Cairo/Circom/Noir).
 - Coklu commit push'larinda compare/{old}...{new} ile ara commit kacirmaz.
 - Baglamli odul/bounty + gelismis negatif filtre + web sitesi/docs kesfi + policy_hash onbellegi.
+- Sifir Eski Kod Kalkani: NEWREPO yalnizca son 3 gunde olusturulan gercek yeni repolar icindir.
+- Eski repolar ilk kesifte sessizce izlemeye alinir; yalnizca son 6 saatte cekirdek kontrat kodu degisen taze commit/release icin alarm uretilir.
 Sifir harici bagimlilik (Python 3.10+ stdlib).
 """
 
@@ -46,9 +48,12 @@ SEARCH_PER_PAGE = max(1, min(100, int(os.environ.get("SEARCH_PER_PAGE", "100")))
 SEARCH_MAX_PAGES = max(1, min(3, int(os.environ.get("SEARCH_MAX_PAGES", "2"))))
 QUERIES_PER_RUN = max(1, int(os.environ.get("QUERIES_PER_RUN", "12")))
 MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "16" if USING_PAT else "12"))
+MAX_NEW_REPO_AGE_DAYS = int(os.environ.get("MAX_NEW_REPO_AGE_DAYS", "3"))
+MAX_COMMIT_AGE_HOURS = int(os.environ.get("MAX_COMMIT_AGE_HOURS", "6"))
+MAX_RELEASE_AGE_HOURS = int(os.environ.get("MAX_RELEASE_AGE_HOURS", "6"))
 DRY_RUN = "--dry-run" in sys.argv or os.environ.get("DRY_RUN", "").lower() == "true"
 
-SCHEMA_VERSION = 7
+SCHEMA_VERSION = 8
 START_MONO = time.monotonic()
 
 # Kesin kara liste (repo tam adi, kucuk harf)
@@ -272,6 +277,8 @@ STATS = {
     "low_ev": 0,
     "seen_or_old": 0,
     "reverified_evicted": 0,
+    "silent_enrolled": 0,
+    "no_contract_diff": 0,
 }
 
 
@@ -357,22 +364,35 @@ def load_state():
         try:
             with open(STATE_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
-            # v5/v6 -> v7 temiz gecis: eski watched ve policy_cache sifirlanip yeniden dogrulanir
-            if data.get("schema_version", 0) < SCHEMA_VERSION:
-                old_watched = data.get("watched") or {}
-                pending = {}
-                for fn, meta in old_watched.items():
-                    if fn.lower() in BLACKLIST_REPOS:
-                        continue
-                    if isinstance(meta, str):
-                        meta = {"branch": meta, "size": 0, "homepage": "", "lang": "", "stars": 0}
-                    pending[fn] = meta
+            # v7 -> v8 temiz gecis: mevcut verified_watched korunur, eski repolar ASLA NEWREPO diye patlamaz
+            old_ver = data.get("schema_version", 0)
+            if old_ver < SCHEMA_VERSION:
                 migrated = dict(default)
                 migrated["initialized"] = bool(data.get("initialized", False))
                 migrated["seen_events"] = data.get("seen_events", {})
-                migrated["pending_reverify"] = pending
                 migrated["etags"] = data.get("etags", {})
                 migrated["cycle"] = data.get("cycle", 0)
+                if old_ver >= 7:
+                    migrated["verified_watched"] = data.get("verified_watched", {})
+                    migrated["pending_reverify"] = data.get("pending_reverify", {})
+                    migrated["pvr_cache"] = data.get("pvr_cache", {})
+                    migrated["policy_cache"] = data.get("policy_cache", {})
+                    migrated["org_checked"] = data.get("org_checked", {})
+                    migrated["defillama_orgs"] = data.get("defillama_orgs", [])
+                    migrated["defillama_offset"] = data.get("defillama_offset", 0)
+                    migrated["last_defillama_sync"] = data.get("last_defillama_sync", "")
+                    migrated["watch_cursor"] = data.get("watch_cursor", 0)
+                    migrated["query_cursor"] = data.get("query_cursor", 0)
+                else:
+                    old_watched = data.get("watched") or {}
+                    pending = {}
+                    for fn, meta in old_watched.items():
+                        if fn.lower() in BLACKLIST_REPOS:
+                            continue
+                        if isinstance(meta, str):
+                            meta = {"branch": meta, "size": 0, "homepage": "", "lang": "", "stars": 0, "created_at": ""}
+                        pending[fn] = meta
+                    migrated["pending_reverify"] = pending
                 return migrated
             for k, v in default.items():
                 data.setdefault(k, v)
@@ -960,6 +980,7 @@ def discover_candidates(state):
                     "homepage": repo.get("homepage") or "",
                     "lang": (repo.get("language") or "").lower(),
                     "stars": repo.get("stargazers_count", 0),
+                    "created_at": repo.get("created_at") or "",
                 }
             # 1. sayfa tam dolmadiysa bosuna 2. sayfa kotasi harcama
             if len(items) < SEARCH_PER_PAGE:
@@ -988,6 +1009,7 @@ def discover_candidates(state):
                 "homepage": repo.get("homepage") or "",
                 "lang": (repo.get("language") or "").lower(),
                 "stars": repo.get("stargazers_count", 0),
+                "created_at": repo.get("created_at") or "",
             }
 
     return candidates
@@ -1012,7 +1034,18 @@ def send_mail(subject, body):
     print("Mail gonderildi:", subject)
 
 
-def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
+def get_repo_created_at(fn, meta, prev_watched):
+    created_at = (meta or {}).get("created_at") or ""
+    if not created_at and isinstance(prev_watched, dict):
+        created_at = prev_watched.get("created_at") or ""
+    if not created_at:
+        code, rdata, _ = gh_json(f"https://api.github.com/repos/{fn}")
+        if code == 200 and isinstance(rdata, dict):
+            created_at = rdata.get("created_at") or ""
+    return created_at
+
+
+def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_reverify=False):
     if time_left() < 20 or CORE_REMAINING < MIN_CORE_REMAINING:
         return None
     if fn.lower() in BLACKLIST_REPOS:
@@ -1053,19 +1086,35 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
     event_key = f"{fn}@{sha}"
     with LOCK:
         prev_watched = state["verified_watched"].get(fn)
-        is_new_repo = prev_watched is None
+        is_unwatched = prev_watched is None
         prev_sha = (prev_watched or {}).get("last_sha", "") if isinstance(prev_watched, dict) else ""
         already_seen = event_key in state["seen_events"]
     if already_seen:
         inc_stat("seen_or_old")
         return None
 
-    # Mevcut izlenen bir repoda 24 saatten eski commit'i atla; yeni kesfedilen repoda tarih siniri yok
-    if not is_new_repo and (not commit_dt or (now - commit_dt) > timedelta(hours=24)):
+    # Gercek repo yasini kontrol et: created_at yoksa API'den cek (asla yeni varsayma!)
+    created_at_str = get_repo_created_at(fn, meta, prev_watched)
+    created_dt = parse_iso(created_at_str)
+    repo_age_days = (now - created_dt).total_seconds() / 86400.0 if created_dt else 9999.0
+    is_truly_new_repo = (
+        is_unwatched
+        and not is_reverify
+        and created_dt is not None
+        and repo_age_days <= MAX_NEW_REPO_AGE_DAYS
+    )
+
+    commit_age_hours = (now - commit_dt).total_seconds() / 3600.0 if commit_dt else 9999.0
+    is_fresh_commit = commit_dt is not None and commit_age_hours <= MAX_COMMIT_AGE_HOURS
+
+    # Zaten izlenen bir repoda son MAX_COMMIT_AGE_HOURS (6 saat) icinde olmayan eski commit'i HEMEN ele
+    if not is_unwatched and not is_fresh_commit:
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
             if isinstance(state["verified_watched"].get(fn), dict):
                 state["verified_watched"][fn]["last_sha"] = sha
+                if created_at_str:
+                    state["verified_watched"][fn]["created_at"] = created_at_str
         inc_stat("seen_or_old")
         return None
 
@@ -1078,8 +1127,8 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
                 inc_stat("reverified_evicted")
         return None
 
-    # Yeni repo (veya monorepo) ise gercek akilli kontrat / cekirdek protokol kodu barindirdigini dogrula
-    if is_new_repo and not repo_has_core_code(fn, branch):
+    # Ilk kez gorulen repo ise gercek akilli kontrat / cekirdek protokol kodu barindirdigini dogrula
+    if is_unwatched and not repo_has_core_code(fn, branch):
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
         inc_stat("no_core_code")
@@ -1092,18 +1141,30 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
             "homepage": meta.get("homepage", ""),
             "lang": lang,
             "stars": meta.get("stars", 0),
+            "created_at": created_at_str,
             "last_sha": sha,
         }
 
-    if first_run:
+    # Ilk calistirma veya eski commit'li yeni kesif -> SESSIZCE izleme havuzuna ekle, MAIL ATMA!
+    if first_run or not is_fresh_commit:
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
+        inc_stat("silent_enrolled" if is_unwatched else "seen_or_old")
+        return None
+
+    # pending_reverify'dan gelen eski repolar sadece yeni kontrat commit'inde (prev_sha degistiginde) alarm verir
+    if is_reverify and not is_fresh_commit:
+        with LOCK:
+            state["seen_events"][event_key] = now.isoformat()
+        inc_stat("silent_enrolled")
         return None
 
     files_kept, diff_text, kw_hits, commit_range = get_fresh_diff_summary(fn, sha, prev_sha=prev_sha)
-    event_type = "newrepo" if is_new_repo else "commit"
 
-    # Yeni release kontrolu (ETag ile kota dostu)
+    # Sadece GERCEKTEN <= 3 gunluk yepyeni repolar "newrepo" olabilir; diger hepsi "commit"tir!
+    event_type = "newrepo" if is_truly_new_repo else "commit"
+
+    # Yeni release kontrolu (yalnizca son MAX_RELEASE_AGE_HOURS = 6 saat icinde yayinlananlar)
     rel_etag_key = f"rel:{fn}"
     with LOCK:
         rel_etag = state["etags"].get(rel_etag_key)
@@ -1121,16 +1182,20 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
         rel_key = f"{fn}@rel:{tag}"
         with LOCK:
             rel_seen = rel_key in state["seen_events"]
-        if tag and rel_dt and (now - rel_dt) <= timedelta(hours=24) and not rel_seen:
-            event_type = "release"
-            rel_tag = tag
+        if tag and rel_dt and (now - rel_dt) <= timedelta(hours=MAX_RELEASE_AGE_HOURS) and not rel_seen:
+            # Eski repolarda release bile olsa mutlaka taze kontrat diff'i (files_kept) olmalidir!
+            if is_truly_new_repo or files_kept:
+                event_type = "release"
+                rel_tag = tag
             with LOCK:
                 state["seen_events"][rel_key] = now.isoformat()
 
-    if event_type == "commit" and not files_kept:
+    # ALTIN KURAL: Gercekten <= 3 gunluk yepyeni repo DEGILSE, cekirdek kontrat diff'i (files_kept) ZORUNLUDUR!
+    # Docs/README/frontend/config degisiklikleri ASLA mail atmaz; repo sessizce izlemede kalir.
+    if not is_truly_new_repo and not files_kept:
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
-        inc_stat("no_core_code")
+        inc_stat("no_contract_diff")
         return None
 
     ev_score, tier = compute_ev(event_type, info, kw_hits, meta.get("size", 0))
@@ -1150,12 +1215,15 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False):
         "commit_range": commit_range,
         "rel_tag": rel_tag,
         "commit_date": commit_date_str,
+        "commit_age_min": max(0, int(commit_age_hours * 60)),
+        "created_at": created_at_str or "bilinmiyor",
+        "repo_age_days": round(repo_age_days, 1) if created_dt else -1,
+        "audit_mode": "Mod B (Gercek Yeni Repo)" if is_truly_new_repo else "Mod A (Yalniz Taze Diff)",
         "info": info,
         "files_kept": files_kept,
         "diff_text": diff_text,
         "kw_hits": kw_hits,
     }
-
 
 def prune_state(state):
     now = datetime.now(timezone.utc)
@@ -1207,13 +1275,15 @@ def main():
                     continue
         state["watch_cursor"] = (cur + processed_w) % max(1, len(watched_items))
 
-    # 2) HAVUZ B: YENI PROJE KESFI + ESKI v5/v6 YENIDEN DOGRULAMA (250 SINIRI YOK)
+    # 2) HAVUZ B: YENI PROJE KESFI + ESKI REPO YENIDEN DOGRULAMA (250 SINIRI YOK)
     discovery_targets = {}
+    reverify_set = set()
     pending_reverify = state.get("pending_reverify") or {}
     if pending_reverify:
         batch_keys = list(pending_reverify.keys())[:80]
         for fn in batch_keys:
             discovery_targets[fn] = pending_reverify.pop(fn)
+            reverify_set.add(fn)
         state["pending_reverify"] = pending_reverify
 
     discovered = discover_candidates(state)
@@ -1227,7 +1297,7 @@ def main():
             for fn, meta in discovery_targets.items():
                 if time_left() < 25 or CORE_REMAINING < MIN_CORE_REMAINING:
                     break
-                futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run, False))
+                futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run, False, fn in reverify_set))
             for fut in concurrent.futures.as_completed(futs):
                 try:
                     res = fut.result()
@@ -1253,7 +1323,9 @@ def main():
             f"Commit: {a['sha']}\n"
             f"{range_line}"
             f"{rel_line}"
-            f"Commit Tarihi: {a['commit_date']}\n"
+            f"Repo Olusturma Tarihi: {a['created_at']} ({a['repo_age_days']} gun)\n"
+            f"Commit Tarihi: {a['commit_date']} ({a['commit_age_min']} dk once)\n"
+            f"Zorunlu Inceleme Modu: {a['audit_mode']}\n"
             f"Bildirim Kanali: {' | '.join(a['info']['channels'])}\n"
             f"Odul Ozeti: {a['info']['reward_snippet']}\n"
             f"Saldiri Yuzeyi Sinyalleri: {', '.join(a['kw_hits']) or 'genel'}\n"
@@ -1269,13 +1341,13 @@ def main():
     save_state(state)
     token_mode = "PAT-5000" if USING_PAT else "GITHUB_TOKEN-1000"
     print(
-        f"v7.1 Tarama tamamlandi ({token_mode}) | Izlenen: {len(state['verified_watched'])} | "
+        f"v8.0 Tarama tamamlandi ({token_mode}) | Izlenen: {len(state['verified_watched'])} | "
         f"Yeni Aday: {len(discovery_targets)} | Gonderilen: {sent}/{len(alerts)} | "
         f"Core kota: {CORE_REMAINING} | Search kota: {SEARCH_REMAINING} | "
         f"Sure: {int(time.monotonic() - START_MONO)}s | "
         f"Elenenler(karaliste:{STATS['blacklist']}, platform:{STATS['platform']}, kopya:{STATS['copied_upstream']}, "
         f"odul_yok:{STATS['no_bounty']}+{STATS['no_reward_signal']}, kanal_yok:{STATS['no_channel']}, "
-        f"kod_yok:{STATS['no_core_code']}, eski:{STATS['seen_or_old']})"
+        f"kod_yok:{STATS['no_core_code']}, kontrat_diff_yok:{STATS['no_contract_diff']}, sessiz_kayit:{STATS['silent_enrolled']}, eski:{STATS['seen_or_old']})"
     )
 
 
