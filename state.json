@@ -23151,7 +23151,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"d53ccc1e94ab3e7fd9c51443232cdb26bdf6204d0c725d807362d74c829278d7\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"5a775499c48da693b42effb67440c915d0cbf53c08ab69e3f2f4ad948bddf3d0\"",
+    "commit:SaabFi/token:main": "\"2b16299a5e026930d0a049904d07ad3dc1e04bb6e348b69090dabe7f43bb91db\"",
     "commit:solana-dad/terminal:main": "\"3d15194a0269305ee0c12a6c20e46acdad4eef09fbb87ca3176f774be3c0e2a0\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -24752,7 +24752,7 @@
     "commit:vinzagent/security-research:main": "\"f55b7318951992ad495aa5da941a4af832acf17fd7f574b54294e4e11dbcc65f\"",
     "commit:holistis/bug-bounty-intelligence-mcp:main": "\"a1144fd0e95a815a3ae8eef7f240d7d4e716b1f92c258edaaf26772a3f38c62f\"",
     "commit:bountyoperator/bounty-operator:main": "\"35b955fd9fba4ab3ec942dcc3dc526a31ad3ed2d88d052b5cac00115b82baa8d\"",
-    "commit:blazephoenixxyz-crypto/Blaze-Phoenix-Dex:main": "\"38c7a07da0e8f1c3e355603d626969e451b3bea18d2baf5ac1155132156e6fe5\"",
+    "commit:blazephoenixxyz-crypto/Blaze-Phoenix-Dex:main": "\"c6211b1ca98d3c3f2f4d0d25f2dc2d798c8d6a1ffc0cea7b2710b3790b76d9aa\"",
     "commit:KhomDev/suspect:main": "\"4ec856b113e0bb8903bfce01eb5e38ea8cf53a848708025ac6ecf9e07a8fcba7\"",
     "commit:KhomDev/realism-gate:main": "\"d87267a219a4d0bf6cf93a2d40a669ea2a60697dace67b98b52ba7df50eb3c13\"",
     "rel:blazephoenixxyz-crypto/Blaze-Phoenix-Dex": "\"062185a7a5565cd9004a34a8d15771c93efac61ef4bf626a9c59b3e98ecce694\"",
@@ -24842,7 +24842,7 @@
     "commit:Latch-Protocol-Team/dex-tokenl-list:main": "\"bcc5ef5deafd47cdc4628de8bf02d56d86aad731b8106fc0e3ea2c96b159f12b\"",
     "commit:btb-finance/BTBFrontend:main": "\"3a98aa700d940ced7a85787e3626efb9f20b3425f8d5f57e6e2cebfdb7c73da4\"",
     "commit:btb-finance/stockflow:main": "\"85cc3dc2437a9eeba4f360937d389bf7125a409d4ef548ad17e044e5ea58daaf\"",
-    "commit:code-payments/ocp-server:main": "\"da65ca43e0ac3b01827d86686d2a1add8bdb4ca6936b6dabc0c8a5247548594b\"",
+    "commit:code-payments/ocp-server:main": "\"06fad133824e147e26a3a1555725de410903efeae2c67bb061a3f3b2da2f65ce\"",
     "commit:code-payments/ocp-protobuf-api:main": "\"fdc4216b5e4e420e6586c722bc2903c98b6ddf8ef8a81099b445b32c7e709eaa\"",
     "commit:peddles-markets/peddles-solana-launch:main": "\"a7305a70ef53d5d478ffb6b64caae2680610c161e4ce84acbe5ff92f792dbd32\"",
     "commit:Quantillon-Labs/smart-contracts:main": "\"b9908f372396c52517e8b53de3d639fdab4d39716bd87fa8057461d569da9ac8\"",
@@ -30016,9 +30016,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 206,
+  "defillama_offset": 286,
   "last_defillama_sync": "2026-12-20T18:22:44.999393+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 666
+  "query_cursor": 6,
+  "cycle": 667
 }
