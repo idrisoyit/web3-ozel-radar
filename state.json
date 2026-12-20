@@ -27428,10 +27428,10 @@
     "commit:OpenFi-Lending/openfi_contract:main": "\"dec97362e88c3698ae1a4220c9fb3caecebbd3312474d55747949915e25fa573\"",
     "commit:zsociety-io/aleo-nft-bridge:main": "\"0d1d53e5e3b308d9eba23cf525d02188fdbe350d07a827f2ba41196ed6f02e91\"",
     "commit:kerne-protocol/solhonesty:main": "\"5597d74099e752fb2386023f0d6e786cb316d97ed33ab089a5a1fc10226aa308\"",
-    "commit:kerne-protocol/b20-test-kit:main": "\"b00450fabd61ed0dd511c48cc8db86c80cb0a78c7cf419c4a09583f32c49e053\"",
+    "commit:kerne-protocol/b20-test-kit:main": "\"eead54487e62b6409def3cd35a6a8ac371c747d8a6bb546d9209634338409237\"",
     "commit:kerne-protocol/.github:main": "\"dd2932f8b05f2544f2efdafe0fe980d9995f46b846bcf1ecc8c34b32ba49a544\"",
     "commit:kerne-protocol/honesty-index-mcp:main": "\"be99bb3b88a3f45b733ae3ed7d4e5fb87a63d76d3d9b6743bfba6abbb8e4fc2c\"",
-    "commit:kerne-protocol/contracts-public:main": "\"24af50df5084a06d302869c5f5420ca8aac64ce1958b7f5cf9f00be32c3b4e77\"",
+    "commit:kerne-protocol/contracts-public:main": "\"2b170ff6a2cac9356c82bcca21e962eef94c3e904a719e6df8f8bece9cf4f352\"",
     "commit:kerne-protocol/reserve-circuit-breaker:main": "\"5c1fec1007bb1da3359a702da3032cc0275b14db0c90b56c3385d848341f4d66\"",
     "commit:kerne-protocol/realized-apy:main": "\"58707c69700146316ea78dd2017a6b9122cc30395e931bc954304c97a1176d83\"",
     "commit:kerne-protocol/signed-por:main": "\"cccca19eda2884db5f37856b2b5e2dce9e1e9fef9100e9373517b7db3e10baa8\"",
@@ -32595,9 +32595,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1326,
+  "defillama_offset": 1406,
   "last_defillama_sync": "2026-12-20T18:22:44.999393+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 680
+  "query_cursor": 14,
+  "cycle": 681
 }
