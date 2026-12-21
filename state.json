@@ -41764,9 +41764,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1070,
+  "defillama_offset": 1150,
   "last_defillama_sync": "2026-12-21T06:26:12.430090+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 845
+  "query_cursor": 10,
+  "cycle": 846
 }
