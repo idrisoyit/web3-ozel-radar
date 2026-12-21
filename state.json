@@ -2,7 +2,6 @@
   "schema_version": 8,
   "initialized": true,
   "seen_events": {
-    "ethanbdrd/sol-trader@91518d406f3dfa3bad29f434ffb73f85106851ec": "2026-12-20T22:41:22.599038+00:00",
     "CheynaX/poolscout-agent@48956ad69e13260f6b6f93d7641ac598de42a8ae": "2026-12-20T22:41:22.757241+00:00",
     "nurettebayosa/launchpad-survival@5ba6c2ce18ad6c990a8954967653fc4716931460": "2026-12-20T22:41:22.815172+00:00",
     "ava-works/poolscout@5d56b7bd101c4e7e041f5d5501fe09314e8175a3": "2026-12-20T22:41:22.959290+00:00",
@@ -5001,7 +5000,8 @@
     "meimght-cmyk/mei-vault@d50a8e1efa977ad7a309aa0ae62add97f0fc048f": "2026-12-21T06:31:37.650403+00:00",
     "0x-SquidSol/Solana-Ecosystem-Auto-Updating-Report-Interactive-Dashboard@067937b99b25e8aa7ceda70da68d30c9bb42516a": "2026-12-21T06:31:37.703366+00:00",
     "Nkai2024/memebot-cloud@7411c597e5a8c71c0d1cf6b67fafdc3f676ca909": "2026-12-21T06:31:37.796203+00:00",
-    "xochi-fi/ERC-8262@d7186ab5be6f49c691dc675b1f94184d92d9181f": "2026-12-21T06:31:45.574433+00:00"
+    "xochi-fi/ERC-8262@d7186ab5be6f49c691dc675b1f94184d92d9181f": "2026-12-21T06:31:45.574433+00:00",
+    "armanalabsai/arlcoin.io@6c5e9c69f82addeb6ac2d27055ed22e010766adc": "2026-12-21T06:55:32.330924+00:00"
   },
   "verified_watched": {
     "VaultKeepR/vaultkeepr-public": {
@@ -5038,7 +5038,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "0393bab42365cd412de0bb954d289f117bb23a97"
+      "last_sha": "6c5e9c69f82addeb6ac2d27055ed22e010766adc"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -29567,7 +29567,7 @@
     "commit:corbet-cal/calg:main": "\"7ff40308643fe8e5af2a5e629ca8801a365c36644e6ae4faa2900e3c421b1a30\"",
     "commit:o3ku/agent-browse-bridge:main": "\"86d437c02a875c22aff7be9de7ba2761996b7f640fd3902084c3a1d35b1d8dc0\"",
     "commit:bsv-blockchain/teranode:main": "\"31970bc622830b7d4451d9d6b4de8c59d588fff285bacc0b3e15899f11d9bb5f\"",
-    "commit:LFDT-Lineth/lineth-monorepo:main": "\"b416d8262d6fb914e36123082360562527b1daddd1b16a7474229441873a2ff1\"",
+    "commit:LFDT-Lineth/lineth-monorepo:main": "\"b8938554b8905aa5df395efbc5aec14e515dec6479c36f1652ae7476740b917b\"",
     "commit:whoyoujoshin/aether:main": "\"a2c3bcb9fed91be0ede19d80cc35f744010fa6064188228b97cea375556560ef\"",
     "commit:sorotrail/SoroBeacon:main": "\"07e7ac5b1e994e7792672d310107bf13471a93d9964c7515a40abb5a00888deb\"",
     "commit:adamdecaf/hardest-blocks:master": "\"56de39055426ed47b88039c9ba3a5336725b84fd9d73d99c5d4ec97819c3a00d\"",
@@ -29809,7 +29809,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"d2b32522b14a577fe18a9476aafe7f6680c64e049d9105103d26e88b1a4ff14a\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"3b22b120327ccbe44724a409b0ef7252389e10cf70b789dccf0eadf08b4d4b05\"",
+    "commit:SaabFi/token:main": "\"c71d16e40fd4cac45d2850e11673033ff6811285b2fc89a1c416b61a74e01258\"",
     "commit:solana-dad/terminal:main": "\"9fa32121bb1299c6ca0bfe2f23b3715ce8e9d0973c731052b4b9fdba689090f5\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -30051,7 +30051,7 @@
     "commit:mini4141/go-evm-consensus-lab:main": "\"02eb9a9e1da2043efac438dd8bfe3bcc94ca97083dd088a696faff2cc30ffe56\"",
     "commit:zer0blockchain1/zer0-chain:main": "\"1ba965455a3f34c1253d5777cfd68dd7a65e5011d485cdc9e4cb27f02a9d06b3\"",
     "commit:autopus-ai/autopus-adk:main": "\"40263fcc9a3d9ddd3c20d5f235a0ced0272c12ceb4619a3c26614e0379de6e9e\"",
-    "commit:Veinium/veinium:main": "\"3b14f89f1769c9bd0ec919715c825d9ce1312f893f5db7ae6f5fe038859aa307\"",
+    "commit:Veinium/veinium:main": "\"ec41a4bb821d7e029dba94dc9d585e5c4c480a8a19782573f6a8f1e8e09a6132\"",
     "commit:botreevo/event-log:main": "\"a5d3f9efe3d9b4c8c724aac7a4868cf49d65fbbd31aeb3523d07e6f6d2717426\"",
     "commit:Hermes8905/evm-go:master": "\"e7580b4eab2d7b57dc8067e9437458eb3e360e68753b5cd3f098fa81c78df97b\"",
     "commit:naonao7k7k-cloud/multichain-memo-address-validator-go:main": "\"fad30f0958b59c2b3d967ca4040f121c0af0a2e6ff4b90bea414854ed568c66d\"",
@@ -31343,7 +31343,7 @@
     "commit:makautzn/foundry-model-pricing-viewer:master": "\"e1e13839afd909f7d86508b9bac5f437811b7a966a3cb6ed7893e75fa7833554\"",
     "commit:gear5labs/chenpilot:master": "\"8c1d1494584aabc265f784e2a79aa536aebc61afbe10d0f10f4471148147139e\"",
     "commit:viper402dev/viper402:main": "\"39f5c79c9e3796f06c3fab9a71d474a25a6b15862869ce7488d44b53aefb5b4b\"",
-    "commit:VaultKeepR/vaultkeepr-public:main": "\"3bcd21837d6355d7744996af8f8fdc6b207b1282ec7aac758bf55dbcdedcc83a\"",
+    "commit:VaultKeepR/vaultkeepr-public:main": "\"c78d8c339ffa141002187a7a5d3eae432606d2774b5b22abd7d8685a2b1265ff\"",
     "commit:mergepay/mergepay-api:main": "\"df8140cce21f5f1f973d0d4416ebbc741cea637eb2b8ac2e65ea7613c5f23dee\"",
     "commit:MrPrinceAli/bagipanen:main": "\"7259de6ea2c514daa893e3340b1d435108350cf5916d31e0fd4539941d50ad3d\"",
     "commit:Rasslonely/tripbar:master": "\"0c520568b90e395668121d774b660282218c2191ab6d682951bd945e72b1d59c\"",
@@ -31463,7 +31463,7 @@
     "commit:imdusd/imdusd-box:main": "\"b0b3bccbad406567d517a4ef88a18f58088a830f3e6f6054eb59311f9854d2c1\"",
     "commit:imdusd/imdusd-story:main": "\"3665eed28dd89683460923ed2dc458a73fcdcfddbe22e0594ced85e7c34eadea\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"f317a75570914df720eddbcd914528ad98006aa4ea79acbee8d1c9c76c80f672\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"15b2442869429a27961e26b7cf50bf56aa45ccbbd27e8c2090cebf79769a9fa8\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"a3233b897cb1b3fc07a6e06e40ec6a251874d9f45223dca2cd36cf071ac060ef\"",
     "commit:cryptuon/switchboard:main": "\"3be389aa87ad27e7dc24af70d7f75f693ff916b7287bd58299c8105a11c30a0c\"",
@@ -31500,7 +31500,7 @@
     "commit:Latch-Protocol-Team/dex-tokenl-list:main": "\"bcc5ef5deafd47cdc4628de8bf02d56d86aad731b8106fc0e3ea2c96b159f12b\"",
     "commit:btb-finance/BTBFrontend:main": "\"ea9b73bf8b582b9ae0488aa56e3c9ecdc241526a523740144817a64df680d94a\"",
     "commit:btb-finance/stockflow:main": "\"85cc3dc2437a9eeba4f360937d389bf7125a409d4ef548ad17e044e5ea58daaf\"",
-    "commit:code-payments/ocp-server:main": "\"3152c9f2c070fc1629094e1bb7c99bd5a60821455fbdddd2dc85ab3dcd1f1012\"",
+    "commit:code-payments/ocp-server:main": "\"caf0af28db4fbf30861d9803f288946068deff56b0d90f2b32a22c9a76dfefeb\"",
     "commit:code-payments/ocp-protobuf-api:main": "\"fdc4216b5e4e420e6586c722bc2903c98b6ddf8ef8a81099b445b32c7e709eaa\"",
     "commit:peddles-markets/peddles-solana-launch:main": "\"a7305a70ef53d5d478ffb6b64caae2680610c161e4ce84acbe5ff92f792dbd32\"",
     "commit:Quantillon-Labs/smart-contracts:main": "\"b9908f372396c52517e8b53de3d639fdab4d39716bd87fa8057461d569da9ac8\"",
@@ -31966,7 +31966,7 @@
     "commit:OpenFi-Lending/openfi_contract:main": "\"dec97362e88c3698ae1a4220c9fb3caecebbd3312474d55747949915e25fa573\"",
     "commit:zsociety-io/aleo-nft-bridge:main": "\"0d1d53e5e3b308d9eba23cf525d02188fdbe350d07a827f2ba41196ed6f02e91\"",
     "commit:kerne-protocol/solhonesty:main": "\"5597d74099e752fb2386023f0d6e786cb316d97ed33ab089a5a1fc10226aa308\"",
-    "commit:kerne-protocol/b20-test-kit:main": "\"66baf59d30649728ff45150c0898452ca584479cefea94318f26402e277ba9b9\"",
+    "commit:kerne-protocol/b20-test-kit:main": "\"bab2c22d1e2ccf8fa109bbd97bd6c9b9698fd427fb0ef9152dc868b1ae2d200c\"",
     "commit:kerne-protocol/.github:main": "\"dd2932f8b05f2544f2efdafe0fe980d9995f46b846bcf1ecc8c34b32ba49a544\"",
     "commit:kerne-protocol/honesty-index-mcp:main": "\"be99bb3b88a3f45b733ae3ed7d4e5fb87a63d76d3d9b6743bfba6abbb8e4fc2c\"",
     "commit:kerne-protocol/contracts-public:main": "\"db61de604918f1a1202d8418dca30916a39fc1d7b9d1e6cb7c0e6d716bd3abae\"",
@@ -32192,7 +32192,7 @@
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"01e78f097e56b944273693f0492b24d686f807c00085dbeeed266700678af7c5\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"d95ab62df7078390391b5fa7adfcde41fc30256639ddf5c09c186c5dd5ac990b\"",
     "commit:ChiliSwap/ChiliToken:main": "\"46bb764cdb7ad57587657a8f2f26f944440f704f3fb386d3e5f197dddce0ef9c\"",
-    "commit:nolus-protocol/nolus-core:main": "\"c86b83e3ad588e2ec6bcad6b88d78718e977b78d6a0615a019c2f7dec95337eb\"",
+    "commit:nolus-protocol/nolus-core:main": "\"b8717e799889a4d09b9d407c04b06dfa003ea5d809ebe971246844398b4bb58e\"",
     "commit:nolus-protocol/.github:main": "\"4f3d1e4fa081d8a69eded7c7837273f478f225628c3c1706ef190bc2ff7f991a\"",
     "commit:Contrax-co/contrax-web:main": "\"3670b7095f78f89a5432e30bf426d5ec852a3654f7f2f2cb9cd3796bd029103a\"",
     "commit:Contrax-co/contrax-dapp:main": "\"abdec18a80766667bee19861c0a1e1b90b9ae415fa623e53a6341159d276f3e8\"",
@@ -37933,9 +37933,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1638,
+  "defillama_offset": 36,
   "last_defillama_sync": "2026-12-21T06:26:12.430090+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 768
+  "query_cursor": 14,
+  "cycle": 769
 }
