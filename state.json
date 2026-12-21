@@ -30516,7 +30516,7 @@
     "commit:makautzn/foundry-model-pricing-viewer:master": "\"e1e13839afd909f7d86508b9bac5f437811b7a966a3cb6ed7893e75fa7833554\"",
     "commit:gear5labs/chenpilot:master": "\"1d79ae026b07c72ea3df21db05127f7a8da5e5d24ecc879549c5493ec4b5b450\"",
     "commit:viper402dev/viper402:main": "\"5cb476aa0cc41125149d3e4350b2dffc5adb8b9aa9d8b236ccfe3f3683af9f03\"",
-    "commit:VaultKeepR/vaultkeepr-public:main": "\"682f3ee88de1a9621103cd17087678489780304d27cb86ba45a89215c53033f8\"",
+    "commit:VaultKeepR/vaultkeepr-public:main": "\"ad9060dc3ee3314d508280225213b84d1b47e0043946d9b390c5bb276157cb9e\"",
     "commit:mergepay/mergepay-api:main": "\"0288dfb29131ad31046b12fb743216b8e4f064b8499fc5f94f198b2a4e37ad0b\"",
     "commit:MrPrinceAli/bagipanen:main": "\"dbb91e9095221b87f35f16a9f7b0f5384454121486e812ba3808d4f191b138e5\"",
     "commit:Rasslonely/tripbar:master": "\"831f1557bac75707444afcde8978d8d40d37466cedac5f3c3bb316dbfc575496\"",
@@ -36976,9 +36976,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1160,
+  "defillama_offset": 1240,
   "last_defillama_sync": "2026-12-20T18:22:44.999393+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 741
+  "query_cursor": 10,
+  "cycle": 742
 }
