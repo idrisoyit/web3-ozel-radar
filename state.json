@@ -30548,7 +30548,7 @@
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"01e78f097e56b944273693f0492b24d686f807c00085dbeeed266700678af7c5\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"d95ab62df7078390391b5fa7adfcde41fc30256639ddf5c09c186c5dd5ac990b\"",
     "commit:ChiliSwap/ChiliToken:main": "\"46bb764cdb7ad57587657a8f2f26f944440f704f3fb386d3e5f197dddce0ef9c\"",
-    "commit:nolus-protocol/nolus-core:main": "\"83c905cb9d31b8d1eaa44eaf3502cbe42b1e9dced77f6f6402173cfc00b923f9\"",
+    "commit:nolus-protocol/nolus-core:main": "\"2ac5d1cba00e405fd0e5f5703c671b8d6a759430eadfb8cb3538dfb728bcd4d4\"",
     "commit:nolus-protocol/.github:main": "\"4f3d1e4fa081d8a69eded7c7837273f478f225628c3c1706ef190bc2ff7f991a\"",
     "commit:Contrax-co/contrax-web:main": "\"3670b7095f78f89a5432e30bf426d5ec852a3654f7f2f2cb9cd3796bd029103a\"",
     "commit:Contrax-co/contrax-dapp:main": "\"abdec18a80766667bee19861c0a1e1b90b9ae415fa623e53a6341159d276f3e8\"",
@@ -36026,9 +36026,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1002,
+  "defillama_offset": 1082,
   "last_defillama_sync": "2026-12-20T18:22:44.999393+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 718
+  "query_cursor": 6,
+  "cycle": 719
 }
