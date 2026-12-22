@@ -21457,6 +21457,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T19:16:45.835996+00:00"
+    },
+    "swcstudiospace/PumpDesk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "276fe8b6bf7e703d650ab059",
+      "exp": "2026-12-25T19:21:42.938154+00:00"
+    },
+    "kartsan03/exact": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:21:42.935558+00:00"
+    },
+    "jerry-jh/hanaro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:21:42.942808+00:00"
+    },
+    "Avcrow/DriveSync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3f9b6228b1cb0f26234c4768",
+      "exp": "2026-12-25T19:21:42.929148+00:00"
+    },
+    "kartsan03/covered": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:21:42.933621+00:00"
+    },
+    "Unicatsolana/clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T19:21:42.931318+00:00"
+    },
+    "kartsan03/copycat-census": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f1ee9e04923f3e5b7f2aebc1",
+      "exp": "2026-12-25T19:21:42.933527+00:00"
     }
   },
   "etags": {
@@ -50857,9 +50899,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1101
+  "query_cursor": 4,
+  "cycle": 1102
 }
