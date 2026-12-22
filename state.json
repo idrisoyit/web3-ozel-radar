@@ -19312,6 +19312,72 @@
       "reason": "no_reward_signal",
       "hash": "c6ba652658ca31331001ff33",
       "exp": "2026-12-25T15:06:50.173593+00:00"
+    },
+    "Mayaskara25/linux-computer-use-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d4313b287ade360ae6e1ad69",
+      "exp": "2026-12-25T15:11:55.303679+00:00"
+    },
+    "Unicatsolana/solana-1h-bar-rider90-20261222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T15:11:55.309829+00:00"
+    },
+    "Mesub-io/mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4469e07bd857beedcd36a4f8",
+      "exp": "2026-12-25T15:11:55.304925+00:00"
+    },
+    "Unicatsolana/solana25-rider90-20261222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T15:11:55.309052+00:00"
+    },
+    "descartc/AegisGateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ead202567ebe1108cac2d07d",
+      "exp": "2026-12-25T15:11:55.305097+00:00"
+    },
+    "qsc985/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T15:11:55.309956+00:00"
+    },
+    "cowdao-grants/weiroll": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:11:55.328284+00:00"
+    },
+    "samjerish/EKATRA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b5c5a16d8eaf0778a20531c5",
+      "exp": "2026-12-25T15:11:55.342047+00:00"
+    },
+    "the-stranded-alien/promptuary-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:11:55.343414+00:00"
+    },
+    "argotorg/pq-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:11:55.324060+00:00"
+    },
+    "coldvow/coldvow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf390e51a983bd1a85832c8d",
+      "exp": "2026-12-25T15:11:55.325098+00:00"
     }
   },
   "etags": {
@@ -48707,9 +48773,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 160,
+  "defillama_offset": 240,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1050
+  "query_cursor": 10,
+  "cycle": 1051
 }
