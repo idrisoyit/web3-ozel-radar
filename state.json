@@ -13991,7 +13991,7 @@
     "commit:hemant2ai/blindfold:main": "\"1c2f3fb252c7ce68ea3bf03a5d19384ee480d0578067ee6a57703c36b081189b\"",
     "commit:gochain/gochain:master": "\"e577d9f2d917d50392ac6109ab59208282444cbbf8a967e518143b8cebe3f202\"",
     "commit:blinklabs-io/plutigo:main": "\"fa6b761ed3d25e77cfe67f9e4b767f98ec28680b3e8ad3496eae30a1079cbc84\"",
-    "commit:qwid-org/qwid-node:main": "\"37414d6be2dea71ba9e7f5acf0bca73bb676c9d1e4e5222fef82c59b4fe74a28\"",
+    "commit:qwid-org/qwid-node:main": "\"a9a67c9001890813c792a90369dd67449a62ca96d648f38245a6d8d02c071c10\"",
     "commit:JelinJohns/FinClarity:main": "\"ba4663e98fd2df009eacfc195d2b475c02861539ccf6e3cf9ef1afa7c6e50e3d\"",
     "commit:Rupesh0002/AndX:main": "\"74dd0be0dc989a52b35a505b8e872e204701dfc5003c30dc57902b439ba812df\"",
     "commit:Oto199/BinaKey:main": "\"cabb07b08dd885bed1be46344744c42e0b1a98a2764cd0e40dd554c898322f25\"",
@@ -14030,7 +14030,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"7b3bdb5a7c48a5c1ebf3812aeb3e48e3fc72a78d730d8f9b235ec587fb15383a\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"9dc81d6f85fc459f9ea32da39681e133e58133519182d0cc4fb6e76f92d20ca8\"",
+    "commit:SaabFi/token:main": "\"5ac7c7db427afa20ce401f27ad3acf4b9debb00e3a8990bbb5f494c6b072a9c3\"",
     "commit:solana-dad/terminal:main": "\"ff7e381566f33673d2067cdde3e1df9f2d52b28dd17195e09037bd8aec4364e6\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -14089,7 +14089,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"18c3a0007ccd7120c607bc383a8b85da5fe3cdbcf1f89f3cf479752e24129b53\"",
+    "commit:osmosis-labs/osmosis:main": "\"37f00b2108f8a9762fbcf77d2f22721ef3790a09b2a206f6d0792a0a23d99918\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"3e452c4f10777a5b83cab719245584cf004fe0dbb28cefa8f85aea09a29e19d0\"",
     "commit:djshellshoxxx/poppercert:main": "\"7550996251956a6e0385d91e22bcb6e61054cc3b8932b7d6c3f62275a8bf66d7\"",
@@ -42920,9 +42920,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 352,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1014
+  "query_cursor": 2,
+  "cycle": 1015
 }
