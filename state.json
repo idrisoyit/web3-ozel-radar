@@ -23193,6 +23193,48 @@
       "reason": "no_reward_signal",
       "hash": "3ad5c33dd232463c504c8b5b",
       "exp": "2026-12-25T23:26:26.237705+00:00"
+    },
+    "manifest-finance/dalmatian-engine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c883fcbc097ab33e53782a17",
+      "exp": "2026-12-25T23:36:37.727100+00:00"
+    },
+    "afterlifepad/solana-launchpad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:36:37.694962+00:00"
+    },
+    "systemslibrarian/crypto-lab-zk-proof-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fe645a2409dab1c708cd8c45",
+      "exp": "2026-12-25T23:36:37.697739+00:00"
+    },
+    "openpumptrade/pumpkit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "98c9e227564d001668071514",
+      "exp": "2026-12-25T23:36:37.695336+00:00"
+    },
+    "huskly/morpho-fixed-borrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:36:37.695121+00:00"
+    },
+    "erihhh6/communityfund": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:36:37.699835+00:00"
+    },
+    "medialane-io/medialane-io": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d0ffb7a344c7487b74f2feb7",
+      "exp": "2026-12-25T23:36:37.707891+00:00"
     }
   },
   "etags": {
@@ -52613,9 +52655,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 252,
+  "defillama_offset": 332,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1152
+  "query_cursor": 14,
+  "cycle": 1153
 }
