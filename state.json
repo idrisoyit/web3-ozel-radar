@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "serhatucar0/schnorr-zkp-rs@c837da227a8a350a7bb93879041a658d504433f4": "2026-12-22T03:16:40.577009+00:00",
     "Paymos-labs/substreams-paymos@98eab0f7b81af633b65957c3ee423a27a4ded6da": "2026-12-22T03:16:40.635976+00:00",
     "Patrick-Ehimen/foresight@204344be998d27499c405f75a3db3aee9569937a": "2026-12-22T03:16:40.637939+00:00",
     "getkenning/labels@bdff1752f20aa9ebfd2d5b03c697ba887f981ca0": "2026-12-22T03:16:40.640232+00:00",
@@ -6001,7 +6000,8 @@
     "LFDT-Lineth/lineth-monorepo@751e70a9c60843b4fa5f8e5838a2a1cbf83e3259": "2026-12-22T16:15:40.819047+00:00",
     "corsur/swarm-tips@7aa065ad0e8f334d3dccb3f62b20e6e3d8bb7acb": "2026-12-22T16:15:40.826546+00:00",
     "corsur/swarm-tips@5b85742189f0b9bf988f8f0e0256dc3e5daf5267": "2026-12-22T17:05:51.006604+00:00",
-    "LFDT-Lineth/lineth-monorepo@63e1c52b5c3425387e01de4407ee1684791befdf": "2026-12-22T17:10:45.901378+00:00"
+    "LFDT-Lineth/lineth-monorepo@63e1c52b5c3425387e01de4407ee1684791befdf": "2026-12-22T17:10:45.901378+00:00",
+    "zcash/lightwalletd@6ac356dd0bce40e7eef4892149bac5ec5a39236f": "2026-12-22T17:16:40.061859+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -20464,6 +20464,72 @@
       "reason": "no_reward_signal",
       "hash": "95ccac0274283dfed0b25c22",
       "exp": "2026-12-25T17:11:52.260654+00:00"
+    },
+    "pina-rs/lootbox": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a52d6809d98625d7b36ce159",
+      "exp": "2026-12-25T17:16:40.040435+00:00"
+    },
+    "bsv-blockchain/broadcaster": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ed87e69522d341363f20c6a5",
+      "exp": "2026-12-25T17:16:40.058192+00:00"
+    },
+    "bsv-blockchain/go-chaintracks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2a80e063ce54a701b2205ddd",
+      "exp": "2026-12-25T17:16:40.060490+00:00"
+    },
+    "bsv-blockchain/go-wire": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "20f1b8feb383c63e7716ccb0",
+      "exp": "2026-12-25T17:16:40.060643+00:00"
+    },
+    "ThawatJaru/dapp-student-election": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ada624dcb4eabf09e6eb2d95",
+      "exp": "2026-12-25T17:16:40.023039+00:00"
+    },
+    "QuestGLT-Lab/Solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:16:40.039429+00:00"
+    },
+    "cafor01/hourly-solana-dec22-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T17:16:40.022463+00:00"
+    },
+    "0xAlpErTunga/allotr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d1adb6371675badf81b847b9",
+      "exp": "2026-12-25T17:16:40.024429+00:00"
+    },
+    "minitoshi/chain_verse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "83dbf8ff573b00b775280a9c",
+      "exp": "2026-12-25T17:16:40.043628+00:00"
+    },
+    "provatidis/gaugecraft": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e174cb7c849d969784b7168e",
+      "exp": "2026-12-25T17:16:40.022126+00:00"
+    },
+    "subsquid/pipes-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b235a765a54f8aa2a0579f2",
+      "exp": "2026-12-25T17:16:40.036266+00:00"
     }
   },
   "etags": {
@@ -20837,7 +20903,7 @@
     "commit:Oto199/BinaKey:main": "\"cabb07b08dd885bed1be46344744c42e0b1a98a2764cd0e40dd554c898322f25\"",
     "commit:ASTROIDX556/astroid-contract:main": "\"7c3842f10728fcca53bb5c105fef1b9a7e5b9acddcfff78c9af1c0c468fcdffe\"",
     "commit:piotrnar/gocoin:master": "\"e6329ed80ba4af5921c04d97537c8d6b2c0fc76cc05ad7fb09a1d7cb5580d173\"",
-    "commit:zcash/lightwalletd:master": "\"08ed4b23084a19fcf7a44c7d48288b4d2924fe7520dfae30add2dcf48d87def2\"",
+    "commit:zcash/lightwalletd:master": "\"07e5bcbcaa05c04eb59b5bf2e18d4b2fe26aacf781c95a7630205f473dd46f06\"",
     "commit:artem67rus2000-eng/TorusTap:main": "\"6c564703f50b965604afe6db47077b8e74b1289acb83c2de1fde28fe8e85160f\"",
     "commit:AndreCarvalho2024290/ca2-urbanmove-taxi-blockchain:main": "\"c0f99fd8bb970a7f2d8958f61c5bbf05a5f13533e52e50cbacb3b31f8d67771f\"",
     "commit:jeffreyfortnight/SIX-MOD-MASTER:main": "\"8b3d577c6b845da0dde3615f73a40b7af43122196df41b320f09b7eac8a2dd89\"",
@@ -49861,9 +49927,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1075
+  "query_cursor": 8,
+  "cycle": 1076
 }
