@@ -18988,6 +18988,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T14:22:01.451054+00:00"
+    },
+    "Ifem1/convene": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c3c599562bf3af3988c1b8bf",
+      "exp": "2026-12-25T14:26:53.354150+00:00"
+    },
+    "Jhoni1098/makefun-u-anhtan7d123-hourly-solana-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "40043fd48616881b8d20bfc3",
+      "exp": "2026-12-25T14:26:53.342731+00:00"
+    },
+    "HoangThaiTan/Sponsor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:26:53.353885+00:00"
+    },
+    "ToorBeezy/simple-vote-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:26:53.342477+00:00"
+    },
+    "Orientir/Password-Snippet-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:26:53.368925+00:00"
     }
   },
   "etags": {
@@ -48383,9 +48413,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 208,
+  "defillama_offset": 288,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1041
+  "query_cursor": 12,
+  "cycle": 1042
 }
