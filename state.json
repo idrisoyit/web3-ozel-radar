@@ -19282,6 +19282,36 @@
       "reason": "no_reward_signal",
       "hash": "52daacefa587d9b02bc8e33f",
       "exp": "2026-12-25T15:02:27.298140+00:00"
+    },
+    "jeffrey-graham/sol-regime-flush-bot-c109baf8": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f5ca49e8103dc72719311fa",
+      "exp": "2026-12-25T15:06:50.137340+00:00"
+    },
+    "jeffrey-graham/sol-regime-flush-bot-c9960d31": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1cf844d16e9b7ee1c2c658ba",
+      "exp": "2026-12-25T15:06:50.140373+00:00"
+    },
+    "Unicatsolana/hourly-sol-rider90-20261222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a6862ea81a86e801ffa7aaf8",
+      "exp": "2026-12-25T15:06:50.137763+00:00"
+    },
+    "hioraeriska/sol1h21-v5fresh-washout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T15:06:50.137470+00:00"
+    },
+    "mgoblimar/gabay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c6ba652658ca31331001ff33",
+      "exp": "2026-12-25T15:06:50.173593+00:00"
     }
   },
   "etags": {
@@ -48677,9 +48707,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1049
+  "query_cursor": 12,
+  "cycle": 1050
 }
