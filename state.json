@@ -23235,6 +23235,12 @@
       "reason": "no_reward_signal",
       "hash": "d0ffb7a344c7487b74f2feb7",
       "exp": "2026-12-25T23:36:37.707891+00:00"
+    },
+    "Eastredsky/liquid-sonics-lustrous-plates": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3b9a1dea1475bf555a6904c0",
+      "exp": "2026-12-25T23:41:49.152917+00:00"
     }
   },
   "etags": {
@@ -52655,9 +52661,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 332,
+  "defillama_offset": 24,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1153
+  "query_cursor": 12,
+  "cycle": 1154
 }
