@@ -7245,7 +7245,7 @@
         "homepage": "",
         "reward_snippet": "needs to be fixed; it's not a metric to be gamed for payouts from any bounty program.  ### Critical  * Violations of the monetary base * Violations of consensus rules that re"
       },
-      "exp": "2026-12-22T18:36:09.264207+00:00"
+      "exp": "2026-12-24T06:41:41.732255+00:00"
     },
     "ProYield-fi/pro-yield-audit": {
       "ok": true,
@@ -21241,6 +21241,30 @@
       "reason": "no_reward_signal",
       "hash": "dd797ef3457e1be24287b66b",
       "exp": "2026-12-25T18:36:31.071382+00:00"
+    },
+    "MarcoCerux/magma": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8383afb942d88878a05e57b",
+      "exp": "2026-12-25T18:41:41.759195+00:00"
+    },
+    "nencysolidity/foundry-election-system": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:41:41.751954+00:00"
+    },
+    "nortailab/nort-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "00d88e8eb559738f8e74f23f",
+      "exp": "2026-12-25T18:41:41.751485+00:00"
+    },
+    "defloptensor/deflopcompute": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61e69d5da36bb2941fb8cd64",
+      "exp": "2026-12-25T18:41:41.752499+00:00"
     }
   },
   "etags": {
@@ -50641,9 +50665,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1093
+  "query_cursor": 4,
+  "cycle": 1094
 }
