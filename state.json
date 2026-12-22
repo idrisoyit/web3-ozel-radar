@@ -18618,6 +18618,42 @@
       "reason": "no_reward_signal",
       "hash": "25cafd693eb3a8e2fcf7d0e2",
       "exp": "2026-12-25T13:42:09.786013+00:00"
+    },
+    "Sentinel-Bluebuilder/sentinel-solana-node-manager": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d5f75444b6aa6627e76bce2e",
+      "exp": "2026-12-25T13:46:48.378810+00:00"
+    },
+    "yihow1337/mf-sol-1h-bar-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T13:46:48.378940+00:00"
+    },
+    "Sentinel-Bluebuilder/devnet-dvpn-download": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:46:48.378562+00:00"
+    },
+    "lidofinance/hardhat-node": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "6f70bf4f6c6a2e6ec7829ab2",
+      "exp": "2026-12-29T13:46:48.403069+00:00"
+    },
+    "Csababoss-ai/x402-agent-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bce20625c26714f2e0ecf449",
+      "exp": "2026-12-25T13:46:48.412399+00:00"
+    },
+    "Roshan-Lodhi/Validiary": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f1e695fe11808953d99b15fa",
+      "exp": "2026-12-25T13:46:48.409258+00:00"
     }
   },
   "etags": {
@@ -48013,9 +48049,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 32,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1033
+  "query_cursor": 12,
+  "cycle": 1034
 }
