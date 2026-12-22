@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "reef-ster876935/aave-flash-loan-bot-tutorial@76018e8755abf693fa0bb23188893819cd40f929": "2026-12-22T03:16:33.143780+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@3aa080277cd051ac8d4f9d60c56fca26b32696ea": "2026-12-22T03:16:33.183701+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@3ad79d6095260386292f5e966c3f668343aa8390": "2026-12-22T03:16:33.280025+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@7e701131c1e1c8cd2db9e4a3747d20c88a31a00f": "2026-12-22T03:16:33.338850+00:00",
@@ -6001,7 +6000,8 @@
     "Veda-Labs/boring-vault-plasma@1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278": "2026-12-22T12:46:51.520831+00:00",
     "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00",
     "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00",
-    "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00"
+    "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00",
+    "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6362,7 +6362,7 @@
       "lang": "rust",
       "stars": 0,
       "created_at": "2026-12-11T06:55:22Z",
-      "last_sha": "a6cf52de55d3c72a11d34146042f528d5052b734"
+      "last_sha": "dc97616710e6e7d9ea561a5827001390684d3ab6"
     },
     "solana-program/pq-key-registry": {
       "branch": "main",
@@ -6565,7 +6565,8 @@
   },
   "pending_reverify": {},
   "repo_last_alert": {
-    "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00"
+    "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
+    "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -18323,6 +18324,78 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T13:16:41.206251+00:00"
+    },
+    "Vermont-Secure-Computing/solb.in": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf2980476f4f14d0a4fc709c",
+      "exp": "2026-12-25T13:21:40.221182+00:00"
+    },
+    "OakAgentKit/oak": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a2dda2408921d67de5bc8fff",
+      "exp": "2026-12-25T13:21:40.226685+00:00"
+    },
+    "Musyimi97/quantum-exposure-auditor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.218245+00:00"
+    },
+    "afman42/hourly-sol-paper-pi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a6862ea81a86e801ffa7aaf8",
+      "exp": "2026-12-25T13:21:40.223878+00:00"
+    },
+    "rezearcher/x402-data-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dcbffde7c0cab69d158beaa7",
+      "exp": "2026-12-25T13:21:40.229173+00:00"
+    },
+    "NU8protocol/nu8-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "96bb729cef2d7b8e62509079",
+      "exp": "2026-12-25T13:21:40.226555+00:00"
+    },
+    "femanuel1/practice-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.203163+00:00"
+    },
+    "asofyan/rimba-nft-store": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.218718+00:00"
+    },
+    "heymike777/waddle-farm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6e8c47deaaea1ccdc8abdc04",
+      "exp": "2026-12-25T13:21:40.226989+00:00"
+    },
+    "VaultSpec/vaultspec-account": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.203908+00:00"
+    },
+    "kkskcs/obsidian-vault-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.203443+00:00"
+    },
+    "ASSERT-KTH/sb-heists": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:21:40.234544+00:00"
     }
   },
   "etags": {
@@ -24236,7 +24309,7 @@
     "commit:nirholas/solana-wallet-toolkit:main": "\"ab7112a10f271d3ffbbb719c64a590d91d75fa894a2161f70a97dfa0fbb9ec50\"",
     "commit:nirholas/pumpvault:main": "\"cabe75ff2bb54a06663e2eeea3ebbe1fff1e0ba6b974ede111107dc4edbe8049\"",
     "commit:3xKuan/sui-arbitrage-engine:main": "\"195c0aefef49548854a71dcc2f57a46d3c2818d1425ea6b7ee19e03db2679418\"",
-    "commit:Luxor-Foundation/luxor-protocol:main": "\"41e036e0eafa7824733bb95595b57ae598419db0cefb7701b795655a9c1c103b\"",
+    "commit:Luxor-Foundation/luxor-protocol:main": "\"6187e113fb80a0123227981c581eaf6e47b38aefdbdb3b7d182225892fcb1149\"",
     "commit:malbeclabs/edge-multicast-ref:main": "\"3a1b4e141f3b959c62cfc2e8646fdce555ac64d33864f4961af6c634dac399c3\"",
     "commit:maxwildcat/minter-go-node:main": "\"d2114ea80f4ccb1b5602996487d043f0d81fe844fd1039abb89d3a1f7357af25\"",
     "commit:a6n-ai/foundry:main": "\"960503ace6ca1f3962ed73ad9eaa32fa4a342745dab0c0fed29e3428907a4593\"",
@@ -47718,9 +47791,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1028
+  "query_cursor": 6,
+  "cycle": 1029
 }
