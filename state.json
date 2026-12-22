@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Reeve-Agents/reeve-api@8091d995426a31354bcd5838590ce6b11a6c604b": "2026-12-22T03:16:41.895251+00:00",
     "lightningnetwork/lnd@96ed519ee574ad20e8d5f5510b28210d21a164f2": "2026-12-22T03:16:46.471176+00:00",
     "iosai2035/left-on-read-20261222@1f709fc604e6f9b9725c9f73edca401d7d326123": "2026-12-22T03:16:48.479099+00:00",
     "vaipakam/vaipakam@173f30edfbd69610d431380a686f828d859bf8ff": "2026-12-22T03:16:48.542199+00:00",
@@ -6001,7 +6000,8 @@
     "osmosis-labs/osmosis@197ac4f92ab8513cced40d6c688081db935fb577": "2026-12-22T18:20:41.795030+00:00",
     "provenance-io/provenance@35a2d49e45669f2c1244f158604bfdc083de8d74": "2026-12-22T18:32:04.690492+00:00",
     "hifriendbot/agentwallet-mcp@84ffd896ef547cb312ef75e68133387089dab4ea": "2026-12-22T18:46:49.242342+00:00",
-    "osmosis-labs/osmosis@b306582e2121a4af6782889bbbc3a3c259335128": "2026-12-22T20:01:05.599696+00:00"
+    "osmosis-labs/osmosis@b306582e2121a4af6782889bbbc3a3c259335128": "2026-12-22T20:01:05.599696+00:00",
+    "onishimura/awesome-ethereum-development@7d765d97cfffd8e0dd00e5070b58455d75f931c7": "2026-12-22T21:56:25.885304+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7157,6 +7157,10 @@
     "kapalapi66100-cmyk/bounty-stack": {
       "open": false,
       "exp": "2026-12-24T19:37:01.221207+00:00"
+    },
+    "onishimura/awesome-ethereum-development": {
+      "open": false,
+      "exp": "2026-12-24T21:56:27.354271+00:00"
     }
   },
   "policy_cache": {
@@ -22631,6 +22635,48 @@
       "reason": "no_reward_signal",
       "hash": "bc5d6ae1020f5fe2b532a785",
       "exp": "2026-12-25T21:51:50.238058+00:00"
+    },
+    "ChainIntegrate/vehicle-gas-tank-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8cac27ee2828b150510216b7",
+      "exp": "2026-12-25T21:56:25.885746+00:00"
+    },
+    "wave3k/hush": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f0f73badcdc423920e22c2d6",
+      "exp": "2026-12-25T21:56:25.876888+00:00"
+    },
+    "mnemopay/mnemopay-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eb2b5b9627b9738f8ecb052f",
+      "exp": "2026-12-25T21:56:25.873223+00:00"
+    },
+    "Sravan2804/Milestone-Escrow-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "991164046c5f4feec7f726e3",
+      "exp": "2026-12-25T21:56:25.878037+00:00"
+    },
+    "onishimura/awesome-ethereum-development": {
+      "ok": true,
+      "hash": "cdc3f302ba94a6f75532d380",
+      "info": {
+        "channels": [
+          "Site/Form: https://docs.soliditylang.org/en/latest/security-considerations.html, https://www.chainsecurity.com/security-audit/eip-8037-eip-8038-impact-assessment/"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": false,
+        "policy_url": "https://docs.soliditylang.org/en/latest/security-considerations.html",
+        "homepage": "",
+        "reward_snippet": "of known bugs , which is also machine-readable. Note that there is a Bug Bounty Program that covers the code generator of the Solidity compiler. As always, with open-source docu"
+      },
+      "exp": "2026-12-24T09:56:25.885307+00:00"
     }
   },
   "etags": {
@@ -30317,7 +30363,8 @@
     "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
     "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
-    "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\""
+    "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
+    "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T11:35:34.943940+00:00",
@@ -52031,9 +52078,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1132
+  "query_cursor": 6,
+  "cycle": 1133
 }
