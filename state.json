@@ -21499,6 +21499,36 @@
       "reason": "no_reward_signal",
       "hash": "f1ee9e04923f3e5b7f2aebc1",
       "exp": "2026-12-25T19:21:42.933527+00:00"
+    },
+    "accensa/accensa-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ff8df79c2242bb926ba99d80",
+      "exp": "2026-12-25T19:26:34.349245+00:00"
+    },
+    "NikhilJogesh/Blockchain-Voting-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "39daf8d36c33cd429b76a611",
+      "exp": "2026-12-25T19:26:34.369499+00:00"
+    },
+    "somsom786/cloud-browser": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "606c6297fb061112e332e714",
+      "exp": "2026-12-25T19:26:34.372274+00:00"
+    },
+    "markwittap/Turbo-Brezel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:26:34.366549+00:00"
+    },
+    "bsv-blockchain/teranode": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "47e5b155388242f7c2effcc2",
+      "exp": "2026-12-25T19:26:34.350431+00:00"
     }
   },
   "etags": {
@@ -50899,9 +50929,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1102
+  "query_cursor": 2,
+  "cycle": 1103
 }
