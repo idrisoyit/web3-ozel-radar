@@ -21767,6 +21767,36 @@
       "reason": "no_reward_signal",
       "hash": "b8da36d8490e4d40f5b81d7c",
       "exp": "2026-12-25T19:51:54.938752+00:00"
+    },
+    "adwiteeymauriya/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "640df02167254d43ef108f9d",
+      "exp": "2026-12-25T19:56:26.692168+00:00"
+    },
+    "DangTuanVK/solana-chuyen-sau-code": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:56:26.702324+00:00"
+    },
+    "Fragar1910/BancoTabula": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b8e080a8402caa41036796b",
+      "exp": "2026-12-25T19:56:26.700605+00:00"
+    },
+    "mihailShumilov/rugactuary": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6267bacd2f85f631e529f48a",
+      "exp": "2026-12-25T19:56:26.701408+00:00"
+    },
+    "ivanovslavy/EduChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61a9a1f59a3f9f0a532c7141",
+      "exp": "2026-12-25T19:56:26.700828+00:00"
     }
   },
   "etags": {
@@ -51167,9 +51197,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1108
+  "query_cursor": 6,
+  "cycle": 1109
 }
