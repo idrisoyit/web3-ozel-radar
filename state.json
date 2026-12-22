@@ -18245,6 +18245,84 @@
       "reason": "no_reward_signal",
       "hash": "54878ed6b63958bc86e376ea",
       "exp": "2026-12-25T13:12:17.640879+00:00"
+    },
+    "WaterRainCat/clean-solana-mean-reversion": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T13:16:41.170500+00:00"
+    },
+    "ravendummy002/clean-solana-bot-1222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T13:16:41.193861+00:00"
+    },
+    "WaterRainCat/solana-hourly-breakout-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T13:16:41.174118+00:00"
+    },
+    "WaterRainCat/solana-1h-momentum-rotation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T13:16:41.170031+00:00"
+    },
+    "Joppy26/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T13:16:41.188306+00:00"
+    },
+    "OlsOls4/thaw-ticket": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:16:41.173363+00:00"
+    },
+    "Joppy26/u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T13:16:41.192764+00:00"
+    },
+    "manzibahizi/gas-challenge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:16:41.201603+00:00"
+    },
+    "Balha17/solana-memecoin-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:16:41.169833+00:00"
+    },
+    "ParthDesai/zk-erc20": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:16:41.181274+00:00"
+    },
+    "lpesseygirod/arbbot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "96d963332d111605199b5cf0",
+      "exp": "2026-12-25T13:16:41.170607+00:00"
+    },
+    "mdjahid09/inktus": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "301f9c2747aeb7c0dac13b4f",
+      "exp": "2026-12-25T13:16:41.204913+00:00"
+    },
+    "ASSERT-KTH/PoCo-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:16:41.206251+00:00"
     }
   },
   "etags": {
@@ -47640,9 +47718,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1027
+  "query_cursor": 8,
+  "cycle": 1028
 }
