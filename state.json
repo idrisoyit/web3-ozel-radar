@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@aff5bee2fbd32aec93776c303a8e7d36c1e52aea": "2026-12-22T03:16:32.976197+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@76018e8755abf693fa0bb23188893819cd40f929": "2026-12-22T03:16:33.143780+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@3aa080277cd051ac8d4f9d60c56fca26b32696ea": "2026-12-22T03:16:33.183701+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@3ad79d6095260386292f5e966c3f668343aa8390": "2026-12-22T03:16:33.280025+00:00",
@@ -6001,7 +6000,8 @@
     "Veda-Labs/flux@a5ed617e8919dd0fcf8a6bc9b64bc166c308c070": "2026-12-22T12:46:51.520582+00:00",
     "Veda-Labs/boring-vault-plasma@1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278": "2026-12-22T12:46:51.520831+00:00",
     "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00",
-    "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00"
+    "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00",
+    "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6317,7 +6317,7 @@
       "lang": "typescript",
       "stars": 218,
       "created_at": "2022-03-04T09:45:28Z",
-      "last_sha": "36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54"
+      "last_sha": "63b36ffa2bc2c249bd976dfbeab86a1066cb31c2"
     },
     "95xp4qk8y5-code/veilbounty": {
       "branch": "main",
@@ -6564,7 +6564,9 @@
     }
   },
   "pending_reverify": {},
-  "repo_last_alert": {},
+  "repo_last_alert": {
+    "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00"
+  },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
       "open": false,
@@ -18159,6 +18161,24 @@
       "reason": "no_reward_signal",
       "hash": "73942a211c4a214cfb24647c",
       "exp": "2026-12-25T13:02:16.315882+00:00"
+    },
+    "jokelord45/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T13:06:57.483385+00:00"
+    },
+    "Magouo/Advent-of-Solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:06:57.483662+00:00"
+    },
+    "khushnumaq/Solana_Wallet_Adapter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:06:57.483841+00:00"
     }
   },
   "etags": {
@@ -23555,7 +23575,7 @@
     "commit:operatoruplift/send-matt-to-breakpoint:main": "\"7994135294a0937aaf655f84967428475b088e89ba1e8c90e2494fd5836b9ded\"",
     "commit:russiankolya/trip-fund:main": "\"3332cfdf4018581afb5ec0b9663489e9699bfca39dda6135ab931f9d3f72574a\"",
     "commit:oursmemeg-dev/ours-contracts:main": "\"818863c6ad9524aab5b6a395efbc686a6a88cf50a7370e0708ac73c1c83224d0\"",
-    "commit:lifinance/contracts:main": "\"728c17d9ff402a0672605f541062382a7de13c52226e3d073d93179748682827\"",
+    "commit:lifinance/contracts:main": "\"18dae763d11f416ed34e3b81b718d5a01be8784b82483e1f312b1e267b1b5544\"",
     "commit:haimingx/open-portfolio:main": "\"30bb90051e1ebb8e78df110cfe3d71cb60cd2ccf8194bbb07792d469613983c8\"",
     "commit:KrestMoney/contracts:main": "\"71b189e89ff91d2836ad9d416a9997c959c378a08fd11f70ec5254d57e8119c6\"",
     "commit:newtmex/aurove-on-base-contracts:main": "\"298c2dd113b1fcebe668e5ea8781ea72448166af10fac62338269e11ed593237\"",
@@ -47554,9 +47574,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1025
+  "query_cursor": 12,
+  "cycle": 1026
 }
