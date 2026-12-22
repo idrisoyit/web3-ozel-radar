@@ -23127,6 +23127,60 @@
       "reason": "no_reward_signal",
       "hash": "b52329ce4c678e9c339b5ee1",
       "exp": "2026-12-25T23:16:39.099471+00:00"
+    },
+    "jweezy119/Pabandi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "67b4dc60380f685961b97bfa",
+      "exp": "2026-12-25T23:21:29.204566+00:00"
+    },
+    "SeniorOvercome/zbieak": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d81d1960b8295dd9c82f5dfe",
+      "exp": "2026-12-25T23:21:29.197889+00:00"
+    },
+    "vergeseniorshack/lfglcz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T23:21:29.203795+00:00"
+    },
+    "ankkax/inhibit-bridge-works-swayidle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:21:29.195917+00:00"
+    },
+    "salmabb22/Cipher-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:21:29.193935+00:00"
+    },
+    "speedalchemistremain/mcbfwz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e5972d8eb30332c8b059c872",
+      "exp": "2026-12-25T23:21:29.202949+00:00"
+    },
+    "groundmasterwhisper/jlylhe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f4e800ec2424f97645ebc34",
+      "exp": "2026-12-25T23:21:29.203359+00:00"
+    },
+    "nadirblazesoar/pgsiyv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b576ef7ecffe555e3072cf0c",
+      "exp": "2026-12-25T23:21:29.191771+00:00"
+    },
+    "UltraNecromancer/krpxur": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "30e61ef601f015d3b2c0e997",
+      "exp": "2026-12-25T23:21:29.199768+00:00"
     }
   },
   "etags": {
@@ -52547,9 +52601,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 12,
+  "defillama_offset": 92,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1149
+  "query_cursor": 4,
+  "cycle": 1150
 }
