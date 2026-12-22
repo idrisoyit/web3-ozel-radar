@@ -7673,7 +7673,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"7b3bdb5a7c48a5c1ebf3812aeb3e48e3fc72a78d730d8f9b235ec587fb15383a\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"f4f6cba67d03eb53334c00ae64eaa9ef051c4a2af1a4a0e7ca61e39cabfd2af2\"",
+    "commit:SaabFi/token:main": "\"be877cbeded5f66e8c427e5fbcc47fce8132ee9d0554cd5ff2310ecbb7594a34\"",
     "commit:solana-dad/terminal:main": "\"ff7e381566f33673d2067cdde3e1df9f2d52b28dd17195e09037bd8aec4364e6\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -7862,7 +7862,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"1745d29152013b365a7b27c4300a2546807bf71edf71f724b23318abc4058404\"",
+    "commit:corsur/swarm-tips:main": "\"fcb5a39b1ca30233cb8604f709fe1a26203ee8c597b1eeb823dcb1fbda40bb1c\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"5d547e7c466d0217f80c1fdd25a966ca95ca96a8d26bd572f5b4b3dfe14cbf48\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -8302,7 +8302,7 @@
     "commit:etclabscore/core-geth:master": "\"4e66b34befdb74daa0eb2440951f90277ce49ae40a9e68120d81c058fdf25ae2\"",
     "commit:ycyin/dingtalk-muse-bridge:main": "\"50539b1c746dd2c43654a213a83de7e5baec11ccf31ffb68d62e14f0bae49e99\"",
     "commit:arionkrstic/OffScore:main": "\"e79656ce70b7dc8ab35762f47bc9c9ef8a59406af712f2dc5c9d045c394e126a\"",
-    "commit:SaabFi/small-loans-v2:main": "\"92cbdc22a054072f671a880fcf4f60c3362606006f4eb7bdb57ddaa3bfff28c4\"",
+    "commit:SaabFi/small-loans-v2:main": "\"4b9aae3b4bb67705efe58d26f6283f9f398453680faab767ddac3dda20cc0bf4\"",
     "commit:lgcy-official/sphere-vault-plugin:main": "\"4375f7a8cef02db6b4005edef69069b234979023118cb628673098d26ed00c74\"",
     "commit:wx321awa/XiYingBoss:main": "\"68ca6555c1c7f2b7dc1896946466aa9099786a0cb4eb4ad6c730b5675ea69a29\"",
     "commit:Self-Defi/Self-Defi:main": "\"fc2ae553f86f72e29dab075b9430afa5e10d7b177cd183ba87f5778250370e8d\"",
@@ -10056,7 +10056,7 @@
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
     "commit:ChiliSwap/ChiliToken:main": "\"eecb68ff6d404abace013edc3030a6aa8577fe814dd9a9a9ff58d0680fe35721\"",
-    "commit:nolus-protocol/nolus-core:main": "\"a446bfa021f58d653daaf15331c69d29d34dc419de6ede6b40ce03d7e4c74bc9\"",
+    "commit:nolus-protocol/nolus-core:main": "\"0d43107675fa470170576d37ff369172db6d37dad1bd04d900f6fe908feffb94\"",
     "commit:nolus-protocol/.github:main": "\"d74a523e760b9f508409ce2e914600a1f1409dfec52bd1716c18289dce221261\"",
     "commit:Contrax-co/contrax-web:main": "\"493001025b4e802d2ee0c4441ce5bd4a982398828ad6dd5c831f9479e394f3fd\"",
     "commit:Contrax-co/contrax-dapp:main": "\"0398d8040a5ce47bc541e588521bc957e6109ad68362afb561aacd1143217bce\"",
@@ -11167,7 +11167,7 @@
     "commit:noble-assets/noble-std:main": "\"3c030dcadb96e02a0d0dd9047890a6027538f9484cfdaf3fada24620fd0ecad1\"",
     "commit:noble-assets/ism-evm:main": "\"529897285a6294fdc81605d866f6134c4a4283bd8a452ec571b48991dfa882a8\"",
     "commit:noble-assets/token:main": "\"da0534ef57a22cc56bf5e9c9274cefc7f35f81fce7e44e4562332b24683cbc37\"",
-    "commit:SetProtocol/set-protocol-v2:master": "\"71113cee6cac7c7433f0b71fdacb0b55d210fac56eccf4579db4e1e605b6b34f\"",
+    "commit:SetProtocol/set-protocol-v2:master": "\"0da4b0ece4d6203b10536f99b36845b9f98af7d0ddfda0c466683482b9367397\"",
     "commit:SetProtocol/uniswap-tokenlist:main": "\"da98c0322382fa9e8cbb5e47754b3b45ee1246f0a6557a64d8fa1d59336a0d95\"",
     "commit:SetProtocol/set-protocol-viewers:master": "\"e39c5f8ebb722e819637290ce00e276362eff531001bd8e1fe09dd805ef609b6\"",
     "commit:SetProtocol/set.js:master": "\"cbdd47b62c2d6285a61649b78eac73493786cbf67bd57533a74e48bbe0f51a9c\"",
@@ -36049,9 +36049,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1001
+  "query_cursor": 12,
+  "cycle": 1002
 }
