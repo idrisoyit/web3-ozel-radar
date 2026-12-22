@@ -18760,6 +18760,48 @@
       "reason": "no_reward_signal",
       "hash": "4150249f6f1a2babddeb2115",
       "exp": "2026-12-25T13:56:27.490868+00:00"
+    },
+    "ginzbitcoin/clean-hourly-solana-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T14:02:10.293620+00:00"
+    },
+    "ming35753-g/u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T14:02:10.298353+00:00"
+    },
+    "kestreldeveloper/kestrel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f2c6d90d5ceb221ef5b7e18",
+      "exp": "2026-12-25T14:02:10.293186+00:00"
+    },
+    "Yun9409/rona-mod-media": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:02:10.278912+00:00"
+    },
+    "ansabfaheem/trade-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:02:10.278687+00:00"
+    },
+    "yashkhou/capped-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9bcb82a79c45b32d62ab7727",
+      "exp": "2026-12-25T14:02:10.295485+00:00"
+    },
+    "trxdeformills-rgb/overnight-paper-trader": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:02:10.302954+00:00"
     }
   },
   "etags": {
@@ -48155,9 +48197,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1036
+  "query_cursor": 6,
+  "cycle": 1037
 }
