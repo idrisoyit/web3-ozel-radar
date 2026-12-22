@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """
-Web3 Ozel Radar v9.0 (Cift Kulvarli TVL/Pre-Launch + Sifir Kayip + Sifir Eski Kod + Token Kilidi)
+Web3 Ozel Radar v9.1 (0-Kota Oncelikli Kesif + Cift Kulvarli TVL/Pre-Launch + Sifir Kayip + Token Kilidi)
+- 0-Kota Oncelikli Yeni Aday Taramasi: Yeni adaylarda once raw.githubusercontent.com (0 Core API kotasi) ile
+  SECURITY.md / BOUNTY.md / docs/bug-bounty.md kontrol edilir; Core API (/commits, /git/trees) yalnizca
+  odul programi + bildirim kanali dogrulanan adaylar icin harcanir (Core kota tuketimi ~%95 duser).
+- Izlenen Havuz (verified_watched): ETag/304 ile 0 Core API kotasi harcar.
 - Cift Kulvarli Kalite Kapisi:
-    * Kulvar 1 (Canli / DeFiLlama): TVL >= $200K veya son 30 gunde yeni listelenen protokoller (olu $0 TVL elenir).
-    * Kulvar 2 (Pre-Launch / DeFiLlama disi): TVL sarti aranmaz; somut odul politikasi + gercek kontrat + olgun repo sinyali ile taze lansmanlar kacirilmaz.
+  * Kulvar 1 (Canli / DeFiLlama): TVL >= $200K veya son 30 gunde yeni listelenen protokoller.
+  * Kulvar 2 (Pre-Launch / DeFiLlama disi): TVL sarti aranmaz; taze lansmanlar kacirilmaz.
 - Sifir Token Sizintisi: Authorization basligi yalnizca https://api.github.com hostuna gider.
-- Sifir Kayip Bildirim: seen_events yalnizca e-posta basariyla gonderildikten sonra islenir; MAX_EMAILS_PER_RUN asanlar sonraki turda gelir; --dry-run state.json'a yazmaz.
-- Gecici Hata Korumasi: Timeout/429/5xx ag hatalari asla policy_cache'e kalici eleme olarak yazilmaz.
-- Hizli 2 Asamali Filtre + 12 saat Repo Cooldown + Genisletilmis politika taramasi (SECURITY.md, BOUNTY.md, docs/bug-bounty.md).
-- Gercekci Tazelik Penceresi: Yeni repo <= 14 gun, Taze commit/release <= 24 saat (sessizligi bitirir, eski kodu engeller).
+- Sifir Kayip Bildirim: seen_events yalnizca e-posta basariyla gonderildikten sonra islenir; --dry-run state.json'a yazmaz.
 Sifir harici bagimlilik (Python 3.10+ stdlib).
 """
 
@@ -40,7 +41,8 @@ STATE_FILE = os.environ.get("STATE_FILE", "state.json")
 MAX_EMAILS_PER_RUN = int(os.environ.get("MAX_EMAILS_PER_RUN", "15"))
 TIME_BUDGET_SEC = int(os.environ.get("TIME_BUDGET_SEC", "240"))
 MIN_CORE_REMAINING = int(os.environ.get("MIN_CORE_REMAINING", "60"))
-DEFILLAMA_ORGS_PER_RUN = int(os.environ.get("DEFILLAMA_ORGS_PER_RUN", "80"))
+_raw_dl_orgs = int(os.environ.get("DEFILLAMA_ORGS_PER_RUN", "60"))
+DEFILLAMA_ORGS_PER_RUN = _raw_dl_orgs if USING_PAT else min(_raw_dl_orgs, 15)
 DEFILLAMA_REPOS_PER_ORG = int(os.environ.get("DEFILLAMA_REPOS_PER_ORG", "15"))
 DEFILLAMA_ORG_RECHECK_HOURS = int(os.environ.get("DEFILLAMA_ORG_RECHECK_HOURS", "12"))
 MIN_TVL_USD = float(os.environ.get("MIN_TVL_USD", "200000"))
@@ -48,7 +50,7 @@ FRESH_DEFILLAMA_LIST_DAYS = int(os.environ.get("FRESH_DEFILLAMA_LIST_DAYS", "30"
 SEARCH_PER_PAGE = max(1, min(100, int(os.environ.get("SEARCH_PER_PAGE", "100"))))
 SEARCH_MAX_PAGES = max(1, min(3, int(os.environ.get("SEARCH_MAX_PAGES", "2"))))
 QUERIES_PER_RUN = max(1, int(os.environ.get("QUERIES_PER_RUN", "14")))
-MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "16" if USING_PAT else "12"))
+MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "20" if USING_PAT else "14"))
 MAX_NEW_REPO_AGE_DAYS = int(os.environ.get("MAX_NEW_REPO_AGE_DAYS", "14"))
 MAX_COMMIT_AGE_HOURS = int(os.environ.get("MAX_COMMIT_AGE_HOURS", "24"))
 MAX_RELEASE_AGE_HOURS = int(os.environ.get("MAX_RELEASE_AGE_HOURS", "24"))
@@ -58,12 +60,10 @@ DRY_RUN = "--dry-run" in sys.argv or os.environ.get("DRY_RUN", "").lower() == "t
 SCHEMA_VERSION = 9
 START_MONO = time.monotonic()
 
-# Kesin kara liste (repo tam adi, kucuk harf)
 BLACKLIST_REPOS = {
     "jokeez/hackme",
 }
 
-# Ucuncu taraf bug bounty / yarisma platformlari (domain/kelime sinirli)
 EXCLUDED_PLATFORM_RE = re.compile(
     r"(?:https?://(?:www\.)?(?:immunefi\.com|sherlock\.xyz|cantina\.xyz|hackenproof\.com|"
     r"codehawks\.com|bugrap\.io|auditone\.io|r\.xyz|remedy\.xyz|skynet\.certik\.com|certik\.com|"
@@ -78,7 +78,6 @@ EXCLUDED_PLATFORM_RE = re.compile(
     re.I,
 )
 
-# Kopya ust akis politikalari ve jenerik yonlendirmeler
 COPIED_UPSTREAM_RE = re.compile(
     r"(?:https?://(?:www\.)?(?:ethereum\.org(?:/[a-z]{2})?/bug-bounty|core\.telegram\.org/bug-bounty|"
     r"kb\.cert\.org/vuls/report|github\.com/ossf/oss-vulnerability-guide)"
@@ -88,7 +87,6 @@ COPIED_UPSTREAM_RE = re.compile(
     re.I,
 )
 
-# Bulmaca / CTF / egitim / hackathon gurultusu (akilli kontrat odulu degil)
 PUZZLE_OR_CTF_RE = re.compile(
     r"\b(capture\s+the\s+flag|ctf\s+challenge|q-day\s+puzzle|elliptic[- ]curve\s+puzzle|"
     r"crypto(?:graphy)?\s+puzzle|crack\s+the\s+(?:key|puzzle)|homework|bootcamp|"
@@ -97,7 +95,6 @@ PUZZLE_OR_CTF_RE = re.compile(
     re.I,
 )
 
-# Bildirim kanali olarak sayilmayacak yabanci/rozet URL'leri
 BAD_FORM_HOST_RE = re.compile(
     r"(?:shields\.io|github\.com|githubusercontent\.com|ethereum\.org|core\.telegram\.org|"
     r"kb\.cert\.org|cve\.org|nvd\.nist\.gov|owasp\.org|ossf\.org|twitter\.com|x\.com|"
@@ -332,7 +329,7 @@ def http_get(url, accept="application/vnd.github+json", etag=None, timeout=10):
     is_gh_api = parsed.scheme == "https" and host == "api.github.com"
     is_search = is_gh_api and parsed.path.startswith("/search/")
 
-    headers = {"User-Agent": "web3-ozel-radar/9.0", "Accept": accept}
+    headers = {"User-Agent": "web3-ozel-radar/9.1", "Accept": accept}
     if GITHUB_TOKEN and is_gh_api:
         headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
     if etag:
@@ -452,7 +449,6 @@ def parse_iso(ts):
 
 
 def is_burner_junk(fn, meta, dl_meta):
-    """0 yildizli rastgele/burner hesap oyuncak repolarini eler (DeFiLlama listelilere dokunmaz)."""
     if dl_meta:
         return False
     owner = fn.split("/")[0].lower() if "/" in fn else ""
@@ -479,7 +475,7 @@ def check_pvr(full_name, state):
     code, html, _ = http_get(
         f"https://github.com/{full_name}/security/advisories/new",
         accept="text/html",
-        timeout=8,
+        timeout=7,
     )
     if code == 200:
         low = html.lower()
@@ -499,7 +495,6 @@ def check_pvr(full_name, state):
 
 
 def extract_security_section(readme):
-    """README.md icinden yalnizca Security / Bug Bounty bolumunu cikarir."""
     if not readme:
         return ""
     sections = re.split(r"(?m)^(?=#{1,4}\s+)", readme)
@@ -512,7 +507,7 @@ def extract_security_section(readme):
 
 
 def get_security_text(full_name, branch):
-    """SECURITY.md, BOUNTY.md, docs/bug-bounty.md ve README guvenlik bolumunu tarar."""
+    """raw.githubusercontent.com uzerinden 0 Core API kotasiyla SECURITY.md / BOUNTY.md / README okur."""
     owner = full_name.split("/")[0]
     candidates = [
         (full_name, branch, "SECURITY.md"),
@@ -530,7 +525,7 @@ def get_security_text(full_name, branch):
         code, raw, _ = http_get(
             f"https://raw.githubusercontent.com/{repo_slug}/{br}/{path}",
             accept="text/plain",
-            timeout=6,
+            timeout=5,
         )
         if is_transient_http(code):
             had_transient = True
@@ -542,7 +537,7 @@ def get_security_text(full_name, branch):
     code, raw, _ = http_get(
         f"https://raw.githubusercontent.com/{full_name}/{branch}/README.md",
         accept="text/plain",
-        timeout=6,
+        timeout=5,
     )
     if is_transient_http(code):
         had_transient = True
@@ -574,7 +569,6 @@ def peek_website_for_bounty(url):
 
 
 def build_homepage_bounty_probes(homepage):
-    """Projenin homepage URL'sinden en yuksek olasilikli 3 /bounty ve /security yolunu uretir."""
     if not homepage or not homepage.startswith("http"):
         return []
     if EXCLUDED_PLATFORM_RE.search(homepage) or BAD_FORM_HOST_RE.search(homepage):
@@ -676,25 +670,29 @@ def analyze_channel_and_reward(full_name, branch, homepage, meta, dl_meta, state
         inc_stat("blacklist")
         return None, False
 
+    eff_homepage = homepage or (dl_meta or {}).get("url") or ""
+
+    # Hizli negatif cache on kontrolu (henuz raw istek bile atmadan sure kazan!)
+    with LOCK:
+        cached = state["policy_cache"].get(full_name)
+    if cached and not cached.get("ok"):
+        exp = parse_iso(cached.get("exp"))
+        if exp and now < exp:
+            inc_stat(cached.get("reason", "no_reward_signal"))
+            return None, False
+
     text, has_security_md, policy_url, had_transient = get_security_text(full_name, branch)
     if had_transient and not text:
         inc_stat("transient_skip")
         return None, True
 
-    eff_homepage = homepage or (dl_meta or {}).get("url") or ""
     policy_hash = sha256_short(f"{text}|{eff_homepage}")
-
-    with LOCK:
-        cached = state["policy_cache"].get(full_name)
-    if cached and cached.get("hash") == policy_hash:
+    if cached and cached.get("ok") and cached.get("hash") == policy_hash:
         exp = parse_iso(cached.get("exp"))
         if exp and now < exp:
-            if not cached.get("ok"):
-                inc_stat(cached.get("reason", "no_reward_signal"))
-                return None, False
             return cached.get("info"), False
 
-    def cache_fail(reason_key, days=5):
+    def cache_fail(reason_key, days=4):
         with LOCK:
             state["policy_cache"][full_name] = {
                 "ok": False,
@@ -961,7 +959,6 @@ def compute_ev(event_type, info, kw_hits, dl_meta, stars):
 
 
 def get_defillama_org_batch(state):
-    """DeFiLlama protokollerini 12 saatte bir yeniler; TVL >= MIN_TVL_USD veya son 30 gun yeni listelenenleri onceliklendirir."""
     now = datetime.now(timezone.utc)
     now_ts = now.timestamp()
     last = parse_iso(state.get("last_defillama_sync"))
@@ -1082,7 +1079,7 @@ def discover_candidates(state):
     candidates = {}
 
     for org in get_defillama_org_batch(state):
-        if CORE_REMAINING < MIN_CORE_REMAINING + 40 or time_left() < 110:
+        if CORE_REMAINING < MIN_CORE_REMAINING + 120 or time_left() < 120:
             break
         checked_at = parse_iso(state["org_checked"].get(org))
         if checked_at and (now - checked_at) < timedelta(hours=DEFILLAMA_ORG_RECHECK_HOURS):
@@ -1109,10 +1106,10 @@ def discover_candidates(state):
             }
 
     for q in selected_queries:
-        if SEARCH_REMAINING < 3 or time_left() < 75:
+        if SEARCH_REMAINING < 3 or time_left() < 80:
             break
         for page in range(1, SEARCH_MAX_PAGES + 1):
-            if SEARCH_REMAINING < 3 or time_left() < 75:
+            if SEARCH_REMAINING < 3 or time_left() < 80:
                 break
             url = (
                 "https://api.github.com/search/repositories?q="
@@ -1193,6 +1190,9 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
 
     with LOCK:
         dl_meta = (state.get("defillama_meta") or {}).get(owner_low)
+        prev_watched = state["verified_watched"].get(fn)
+    is_unwatched = prev_watched is None
+    prev_sha = (prev_watched or {}).get("last_sha", "") if isinstance(prev_watched, dict) else ""
 
     if dl_meta:
         tvl = float(dl_meta.get("tvl") or 0)
@@ -1204,6 +1204,13 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
     else:
         if is_burner_junk(fn, meta, dl_meta):
             inc_stat("burner_junk")
+            return None
+
+    # 0-KOTA ONCELIKLI KESIF: Yeni adaylarda ONCE raw.githubusercontent.com (0 Core kota) ile odul/kanal kontrolu!
+    info = None
+    if is_unwatched:
+        info, was_transient = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), meta, dl_meta, state)
+        if was_transient or not info:
             return None
 
     etag_key = f"commit:{fn}:{branch}"
@@ -1234,9 +1241,6 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
 
     event_key = f"{fn}@{sha}"
     with LOCK:
-        prev_watched = state["verified_watched"].get(fn)
-        is_unwatched = prev_watched is None
-        prev_sha = (prev_watched or {}).get("last_sha", "") if isinstance(prev_watched, dict) else ""
         already_seen = event_key in state["seen_events"]
     if already_seen:
         inc_stat("seen_or_old")
@@ -1265,16 +1269,17 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
         inc_stat("seen_or_old")
         return None
 
-    info, was_transient = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), meta, dl_meta, state)
-    if was_transient:
-        return None
-    if not info:
-        with LOCK:
-            state["seen_events"][event_key] = now.isoformat()
-            if is_watched_pool and fn in state["verified_watched"]:
-                del state["verified_watched"][fn]
-                inc_stat("reverified_evicted")
-        return None
+    if info is None:
+        info, was_transient = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), meta, dl_meta, state)
+        if was_transient:
+            return None
+        if not info:
+            with LOCK:
+                state["seen_events"][event_key] = now.isoformat()
+                if is_watched_pool and fn in state["verified_watched"]:
+                    del state["verified_watched"][fn]
+                    inc_stat("reverified_evicted")
+            return None
 
     if is_unwatched:
         has_core = repo_has_core_code(fn, branch)
@@ -1524,7 +1529,7 @@ def main():
     token_mode = "PAT-5000" if USING_PAT else "GITHUB_TOKEN-1000"
     overflow = max(0, len(alerts) - MAX_EMAILS_PER_RUN)
     print(
-        f"v9.0 Tarama tamamlandi ({token_mode}{', DRY-RUN' if DRY_RUN else ''}) | "
+        f"v9.1 Tarama tamamlandi ({token_mode}{', DRY-RUN' if DRY_RUN else ''}) | "
         f"Izlenen: {len(state['verified_watched'])} | Yeni Aday: {len(discovery_targets)} | "
         f"Gonderilen: {sent}/{len(alerts)} (Kuyrukta kalan: {overflow}) | "
         f"Core kota: {CORE_REMAINING} | Search kota: {SEARCH_REMAINING} | "
