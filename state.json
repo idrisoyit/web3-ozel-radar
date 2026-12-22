@@ -21887,6 +21887,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T20:11:46.218321+00:00"
+    },
+    "jerobernardi/conflict-minerals-traceability": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4dd5de87be40518b4b4e49f",
+      "exp": "2026-12-25T20:16:48.210238+00:00"
+    },
+    "bshemphang/lodestar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:16:48.212906+00:00"
+    },
+    "abdulsob/aegis-stellar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "36e8595c05c05b90def4b70b",
+      "exp": "2026-12-25T20:16:48.210610+00:00"
+    },
+    "muzamilQazi786/solidity-student-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:16:48.209898+00:00"
+    },
+    "ajmalshaikh7/AI-DEFI-BOT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:16:48.210914+00:00"
+    },
+    "qsc985/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T20:16:48.211062+00:00"
     }
   },
   "etags": {
@@ -51287,9 +51323,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1112
+  "query_cursor": 14,
+  "cycle": 1113
 }
