@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "hzpwe/falcon512-avx512@6dcdd2ebc7fb49b53510ddd2acc68d11edde573b": "2026-12-22T03:16:40.854458+00:00",
     "hzpwe/mldsa-avx512@c204ed7e0756b4d0aea205711af95230b77a44ac": "2026-12-22T03:16:40.984097+00:00",
     "Jeremiah-D/anchor-escrow-vault@518602db5e8bf0f223f70dc1ba2da341b7264bda": "2026-12-22T03:16:41.415302+00:00",
     "Reeve-Agents/reeve-api@8091d995426a31354bcd5838590ce6b11a6c604b": "2026-12-22T03:16:41.895251+00:00",
@@ -6001,7 +6000,8 @@
     "osmosis-labs/osmosis@9ad207e24f1ce60c393cf77c14e48b7ee619ba26": "2026-12-22T17:45:38.162004+00:00",
     "osmosis-labs/osmosis@bedd3dadfb571f3a9325800634c37b559a4f97a6": "2026-12-22T17:55:32.427452+00:00",
     "osmosis-labs/osmosis@18af5d61a4a748840720381679c20ca7bcbc1ba0": "2026-12-22T18:01:02.814498+00:00",
-    "osmosis-labs/osmosis@197ac4f92ab8513cced40d6c688081db935fb577": "2026-12-22T18:20:41.795030+00:00"
+    "osmosis-labs/osmosis@197ac4f92ab8513cced40d6c688081db935fb577": "2026-12-22T18:20:41.795030+00:00",
+    "provenance-io/provenance@35a2d49e45669f2c1244f158604bfdc083de8d74": "2026-12-22T18:32:04.690492+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6561,6 +6561,15 @@
       "stars": 0,
       "created_at": "2025-06-05T02:55:59Z",
       "last_sha": "1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278"
+    },
+    "provenance-io/provenance": {
+      "branch": "main",
+      "size": 468268,
+      "homepage": "https://provenance.io",
+      "lang": "go",
+      "stars": 123,
+      "created_at": "2021-01-11T15:31:56Z",
+      "last_sha": "35a2d49e45669f2c1244f158604bfdc083de8d74"
     }
   },
   "pending_reverify": {},
@@ -7140,6 +7149,10 @@
     "lifinance/sdk": {
       "open": false,
       "exp": "2026-12-24T15:26:31.640352+00:00"
+    },
+    "provenance-io/provenance": {
+      "open": false,
+      "exp": "2026-12-24T18:32:04.830580+00:00"
     }
   },
   "policy_cache": {
@@ -21101,6 +21114,85 @@
       "reason": "no_reward_signal",
       "hash": "6c04adbac8600b73bf8c15ca",
       "exp": "2026-12-25T18:26:39.378040+00:00"
+    },
+    "Aneesh495/valence": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "18545f04d86f78833026c9b8",
+      "exp": "2026-12-25T18:32:04.679702+00:00"
+    },
+    "provenance-io/provenance": {
+      "ok": true,
+      "hash": "2c55e7bd9d0a94c1aee49a9d",
+      "info": {
+        "channels": [
+          "E-posta: security@provenance.io",
+          "Site/Form: https://bugbounty.hastra.io, https://bugbounty.hastra.io/terms"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/provenance-io/provenance/blob/main/SECURITY.md",
+        "homepage": "https://provenance.io",
+        "reward_snippet": "participates in Provenance Foundation & Hastra's central security and bug bounty program.  Review the [central security policy](https://bugbounty.hastra.io/terms) for current sco"
+      },
+      "exp": "2026-12-24T06:32:04.690494+00:00"
+    },
+    "ValoremFoundation/advalorem-starknet-civic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:32:04.651629+00:00"
+    },
+    "vergeseniorshack/bxgnkg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T18:32:04.653903+00:00"
+    },
+    "nadirblazesoar/jstqyc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T18:32:04.660060+00:00"
+    },
+    "gully-core/gully-core-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f5f75ae55461a15fb7b57fa6",
+      "exp": "2026-12-25T18:32:04.661273+00:00"
+    },
+    "ChieftainDisconnect/nrwgrf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8e90a4cfba058ecb50416a9e",
+      "exp": "2026-12-25T18:32:04.654122+00:00"
+    },
+    "MythicCaretakerTally/cckmmi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f39d904042e39f0e1f5ab7b0",
+      "exp": "2026-12-25T18:32:04.656146+00:00"
+    },
+    "cosmicstudentload/rjcajo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ba695e25b2acc297ee82bf67",
+      "exp": "2026-12-25T18:32:04.657047+00:00"
+    },
+    "BackerVacuum/pfvzgp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e68c64672e1bd879f5f6ddee",
+      "exp": "2026-12-25T18:32:04.654476+00:00"
+    },
+    "feralcloudshaft/icntaw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b4373c2dca3c52356cf12700",
+      "exp": "2026-12-25T18:32:04.654604+00:00"
     }
   },
   "etags": {
@@ -28785,7 +28877,9 @@
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
     "commit:Senpi-ai/senpi-skills:main": "\"267a933b86cc9efa54a23faf134e8aca47434f5f8a6cb6571ccb17bfd532ca47\"",
     "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
-    "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\""
+    "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
+    "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
+    "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T11:35:34.943940+00:00",
@@ -50499,9 +50593,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1091
+  "query_cursor": 8,
+  "cycle": 1092
 }
