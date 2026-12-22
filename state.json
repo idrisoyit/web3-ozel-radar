@@ -2,10 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@5eaafeb1d40514e523dd5b803a42cbecddd96b92": "2026-12-22T03:16:32.458084+00:00",
-    "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans@908a5ef9323b25071b51ad5621041c9e4964fa4f": "2026-12-22T03:16:32.497049+00:00",
-    "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@1a7150bf4aac250d07bda344960bebe605f7c584": "2026-12-22T03:16:32.567919+00:00",
-    "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@9ab43975e485cbf6bdbf9ad4921c3e7f8f3bf516": "2026-12-22T03:16:32.618643+00:00",
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@60d84570a6ec18573aed5b15e04851041b24cdc0": "2026-12-22T03:16:32.811089+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@aff5bee2fbd32aec93776c303a8e7d36c1e52aea": "2026-12-22T03:16:32.976197+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@76018e8755abf693fa0bb23188893819cd40f929": "2026-12-22T03:16:33.143780+00:00",
@@ -6001,7 +5997,11 @@
     "viganogabriele/brain-app@cf65dcc9d1c730db0fe22f17fa89cf97c1efa553": "2026-12-22T12:35:28.232847+00:00",
     "audren-xyz/audren@b5b6a0f99199d80d6c47cbfc7217e2ddbd42d7c7": "2026-12-22T12:35:28.364545+00:00",
     "aimyyeon/umrah-companion@20c7ae82724dfca2f4381259b0a54cc1c0d2d1b9": "2026-12-22T12:35:28.509629+00:00",
-    "byteserix/snipstack@17c414a3e4b1abbde2ba88fcb6eaf879a93fdfd2": "2026-12-22T12:35:29.940701+00:00"
+    "byteserix/snipstack@17c414a3e4b1abbde2ba88fcb6eaf879a93fdfd2": "2026-12-22T12:35:29.940701+00:00",
+    "Veda-Labs/boring-vault-svm@465cd76f7ebb4ee80c2002e674d26ff6a3e6f2df": "2026-12-22T12:46:51.520327+00:00",
+    "Veda-Labs/flux@a5ed617e8919dd0fcf8a6bc9b64bc166c308c070": "2026-12-22T12:46:51.520582+00:00",
+    "Veda-Labs/boring-vault-plasma@1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278": "2026-12-22T12:46:51.520831+00:00",
+    "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6525,6 +6525,42 @@
       "stars": 167,
       "created_at": "2023-04-28T17:17:31Z",
       "last_sha": "997223717337e14bd7fcb5c3d4981a466236b6e3"
+    },
+    "Veda-Labs/boring-vault-svm": {
+      "branch": "main",
+      "size": 4151,
+      "homepage": "https://veda.tech",
+      "lang": "typescript",
+      "stars": 8,
+      "created_at": "2024-11-06T22:01:16Z",
+      "last_sha": "465cd76f7ebb4ee80c2002e674d26ff6a3e6f2df"
+    },
+    "Veda-Labs/flux": {
+      "branch": "main",
+      "size": 330,
+      "homepage": "https://veda.tech",
+      "lang": "solidity",
+      "stars": 2,
+      "created_at": "2025-02-24T15:37:24Z",
+      "last_sha": "a5ed617e8919dd0fcf8a6bc9b64bc166c308c070"
+    },
+    "Veda-Labs/boring-bridge-holder": {
+      "branch": "main",
+      "size": 308,
+      "homepage": "https://veda.tech",
+      "lang": "typescript",
+      "stars": 0,
+      "created_at": "2024-10-31T20:42:02Z",
+      "last_sha": "ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc"
+    },
+    "Veda-Labs/boring-vault-plasma": {
+      "branch": "main",
+      "size": 31087,
+      "homepage": "https://veda.tech",
+      "lang": "solidity",
+      "stars": 0,
+      "created_at": "2025-06-05T02:55:59Z",
+      "last_sha": "1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278"
     }
   },
   "pending_reverify": {},
@@ -7069,6 +7105,22 @@
     "FuelLabs/sway-standards": {
       "open": false,
       "exp": "2026-12-24T12:35:11.412663+00:00"
+    },
+    "Veda-Labs/flux": {
+      "open": false,
+      "exp": "2026-12-24T12:46:53.200713+00:00"
+    },
+    "Veda-Labs/boring-vault-svm": {
+      "open": false,
+      "exp": "2026-12-24T12:46:53.181794+00:00"
+    },
+    "Veda-Labs/boring-bridge-holder": {
+      "open": false,
+      "exp": "2026-12-24T12:46:53.214704+00:00"
+    },
+    "Veda-Labs/boring-vault-plasma": {
+      "open": false,
+      "exp": "2026-12-24T12:46:53.207529+00:00"
     }
   },
   "policy_cache": {
@@ -16589,6 +16641,1392 @@
       "reason": "no_reward_signal",
       "hash": "1c843a07d88512229f082309",
       "exp": "2026-12-25T12:40:45.357509+00:00"
+    },
+    "wormhole-foundation/wormhole": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "81b2a1dc6a5c02cdc573e44b",
+      "exp": "2026-12-27T12:46:51.521570+00:00"
+    },
+    "wormhole-foundation/demo-ntt-solana-multisig-tools": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "c3c3e92ee4fc396f89eb3c40",
+      "exp": "2026-12-29T12:46:51.529070+00:00"
+    },
+    "symbioticfi/cosmos-sdk": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "c96ce4ba264d72cb433ad5cb",
+      "exp": "2026-12-29T12:46:51.564207+00:00"
+    },
+    "fbtc-xyz/fbtc-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "397d9deb4f45349004e08638",
+      "exp": "2026-12-25T12:46:51.538814+00:00"
+    },
+    "rocket-pool/rocketpool": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "602c423a23a5840a1a1bbe73",
+      "exp": "2026-12-25T12:46:51.537072+00:00"
+    },
+    "rocket-pool/saturn-fuzz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "34f9a93ef0c48a704682e732",
+      "exp": "2026-12-25T12:46:51.538314+00:00"
+    },
+    "rocket-pool/rewards-trees": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "34f9a93ef0c48a704682e732",
+      "exp": "2026-12-25T12:46:51.533188+00:00"
+    },
+    "symbioticfi/relay-bn254-example-circuit-keys": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1842ab7385a8afacea04d3d7",
+      "exp": "2026-12-25T12:46:51.680782+00:00"
+    },
+    "symbioticfi/adapters": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "767e2c87172cbde4752890ea",
+      "exp": "2026-12-25T12:46:51.546190+00:00"
+    },
+    "symbioticfi/rfq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1842ab7385a8afacea04d3d7",
+      "exp": "2026-12-25T12:46:51.550555+00:00"
+    },
+    "symbioticfi/relay-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f723394ebce33f7df1b69610",
+      "exp": "2026-12-25T12:46:51.630814+00:00"
+    },
+    "symbioticfi/symbiotic-super-sum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "89e8a27e273780e56b760af3",
+      "exp": "2026-12-25T12:46:51.554078+00:00"
+    },
+    "symbioticfi/core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dbfee2cc19ad899fd3aa0b21",
+      "exp": "2026-12-25T12:46:51.552262+00:00"
+    },
+    "karpatkey/kpk-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3a412da40e351ad2ecdabb15",
+      "exp": "2026-12-25T12:46:51.544641+00:00"
+    },
+    "karpatkey/onchain-accounting": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3a412da40e351ad2ecdabb15",
+      "exp": "2026-12-25T12:46:51.539379+00:00"
+    },
+    "karpatkey/onchain-investment-vehicles": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6cea6d3ad97d74688d2cb089",
+      "exp": "2026-12-25T12:46:51.541095+00:00"
+    },
+    "stacks-network/stacks-core": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "a3658207137eff45cdf1da74",
+      "exp": "2026-12-29T12:46:52.887043+00:00"
+    },
+    "hopperlabsxyz/lagoon-v0": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "43a4dcd961b85f82b4648ab3",
+      "exp": "2026-12-25T12:46:51.761555+00:00"
+    },
+    "zama-ai/fhevm-mocks": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "fb8839eef82a41a016c8216d",
+      "exp": "2026-12-29T12:46:53.009055+00:00"
+    },
+    "zama-ai/sdk": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ab24da6efe360e3ddf5f6f83",
+      "exp": "2026-12-29T12:46:52.925065+00:00"
+    },
+    "zama-ai/protocol-apps": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "0b8ec38697778dc7f7d62948",
+      "exp": "2026-12-29T12:46:53.218396+00:00"
+    },
+    "Veda-Labs/flux": {
+      "ok": true,
+      "hash": "f954e246f031382b90c686e2",
+      "info": {
+        "channels": [
+          "Site/Form: https://veda.tech/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://veda.tech/security",
+        "homepage": "https://veda.tech",
+        "reward_snippet": "contracts featuring enterprise-grade admin, compliance and risk controls. Contact sales See audit reports 12+ third-party audits $32B+ volume handled $1M bug bounty Audited by On this page 01 Security controls 02 Roles and permissions 03 Resources Diligence qu"
+      },
+      "exp": "2026-12-24T00:46:51.520594+00:00"
+    },
+    "Veda-Labs/boring-vault-svm": {
+      "ok": true,
+      "hash": "f954e246f031382b90c686e2",
+      "info": {
+        "channels": [
+          "Site/Form: https://veda.tech/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://veda.tech/security",
+        "homepage": "https://veda.tech",
+        "reward_snippet": "contracts featuring enterprise-grade admin, compliance and risk controls. Contact sales See audit reports 12+ third-party audits $32B+ volume handled $1M bug bounty Audited by On this page 01 Security controls 02 Roles and permissions 03 Resources Diligence qu"
+      },
+      "exp": "2026-12-24T00:46:51.520350+00:00"
+    },
+    "zama-ai/zama-protocol": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "e0a4e2d0b5636dab7df350e0",
+      "exp": "2026-12-29T12:46:53.468922+00:00"
+    },
+    "Veda-Labs/boring-bridge-holder": {
+      "ok": true,
+      "hash": "73e4b8b79fef06d7b3059f94",
+      "info": {
+        "channels": [
+          "Site/Form: https://veda.tech/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://veda.tech/security",
+        "homepage": "https://veda.tech",
+        "reward_snippet": "contracts featuring enterprise-grade admin, compliance and risk controls. Contact sales See audit reports 12+ third-party audits $32B+ volume handled $1M bug bounty Audited by On this page 01 Security controls 02 Roles and permissions 03 Resources Diligence qu"
+      },
+      "exp": "2026-12-24T00:46:51.521234+00:00"
+    },
+    "Veda-Labs/boring-vault-plasma": {
+      "ok": true,
+      "hash": "f954e246f031382b90c686e2",
+      "info": {
+        "channels": [
+          "Site/Form: https://veda.tech/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://veda.tech/security",
+        "homepage": "https://veda.tech",
+        "reward_snippet": "contracts featuring enterprise-grade admin, compliance and risk controls. Contact sales See audit reports 12+ third-party audits $32B+ volume handled $1M bug bounty Audited by On this page 01 Security controls 02 Roles and permissions 03 Resources Diligence qu"
+      },
+      "exp": "2026-12-24T00:46:51.520842+00:00"
+    },
+    "stacks-network/hacknet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4854a272f402a3e18f6e240d",
+      "exp": "2026-12-25T12:46:52.888163+00:00"
+    },
+    "wormhole-foundation/demo-ntt-evm-multisig-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6b8be16be702e098e9053df9",
+      "exp": "2026-12-25T12:46:51.531248+00:00"
+    },
+    "b14glabs/b14g-babylon-btc-staking-tool": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b4e4c91acb2954b10a5798a",
+      "exp": "2026-12-25T12:46:52.906552+00:00"
+    },
+    "cap-labs-dev/cap-yearn-strategies": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a802c7f6031bb96e103e8de6",
+      "exp": "2026-12-25T12:46:52.885908+00:00"
+    },
+    "cap-labs-dev/cap-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a802c7f6031bb96e103e8de6",
+      "exp": "2026-12-25T12:46:52.884650+00:00"
+    },
+    "karpatkey/defi-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d4db85fd8aa5694b7635d05f",
+      "exp": "2026-12-25T12:46:51.542917+00:00"
+    },
+    "hopperlabsxyz/protocol-scripting": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81120bc757074a54eb6d12bc",
+      "exp": "2026-12-25T12:46:52.863771+00:00"
+    },
+    "hopperlabsxyz/permissions-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81120bc757074a54eb6d12bc",
+      "exp": "2026-12-25T12:46:52.790726+00:00"
+    },
+    "hopperlabsxyz/noon-permissions": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81120bc757074a54eb6d12bc",
+      "exp": "2026-12-25T12:46:52.843395+00:00"
+    },
+    "hopperlabsxyz/vault-computation-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81120bc757074a54eb6d12bc",
+      "exp": "2026-12-25T12:46:52.773289+00:00"
+    },
+    "zama-ai/protocol-registry": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "2dff16aeffc58744d4e7c656",
+      "exp": "2026-12-29T12:46:52.931510+00:00"
+    },
+    "stacks-network/clarunit": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "0d5e8605e993f3b950f88e5f",
+      "exp": "2026-12-29T12:46:52.889177+00:00"
+    },
+    "curvance/Atlas-Integration": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4c59c5a82b2d1c9343cdca43",
+      "exp": "2026-12-25T12:46:52.883000+00:00"
+    },
+    "stader-labs/ethx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c202174f7ac1b7614ce3573",
+      "exp": "2026-12-25T12:46:53.481787+00:00"
+    },
+    "stader-labs/ETHx_Haven1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "62ae187f6713a6ded63b21f1",
+      "exp": "2026-12-25T12:46:53.793783+00:00"
+    },
+    "beefyfinance/beefy-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa782654083233b44358ef34",
+      "exp": "2026-12-25T12:46:54.121451+00:00"
+    },
+    "beefyfinance/beefy-omnipool": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80c689f4b01b9bb612186ab9",
+      "exp": "2026-12-25T12:46:54.174465+00:00"
+    },
+    "stader-labs/merkle-rewards": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c202174f7ac1b7614ce3573",
+      "exp": "2026-12-25T12:46:53.963398+00:00"
+    },
+    "stader-labs/ethx_oft": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4cf407550c739684394c9a63",
+      "exp": "2026-12-25T12:46:54.008893+00:00"
+    },
+    "beefyfinance/beefy-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0004af8f8186660c5758a55a",
+      "exp": "2026-12-25T12:46:54.204407+00:00"
+    },
+    "3FLabs/facilitators": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c0370adfeceac9741a92fe25",
+      "exp": "2026-12-25T12:46:54.229236+00:00"
+    },
+    "3FLabs/3f-request-whitelist": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c0370adfeceac9741a92fe25",
+      "exp": "2026-12-25T12:46:54.277454+00:00"
+    },
+    "Frankencoin-ZCHF/ponder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7652323f52c11451d4c9c603",
+      "exp": "2026-12-25T12:46:54.318805+00:00"
+    },
+    "current-finance/contract-interface": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1c04cba4bda40764e3721419",
+      "exp": "2026-12-25T12:46:54.568281+00:00"
+    },
+    "wise-foundation/wise-telecom-nodes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "34f6887463c979cbe9adb88d",
+      "exp": "2026-12-25T12:46:54.737747+00:00"
+    },
+    "StackingDAO/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "862aa3d105ec3fa02d48b860",
+      "exp": "2026-12-25T12:46:54.350092+00:00"
+    },
+    "wise-foundation/wise-telecom-nodes-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3382837a4b0c3c486f863d04",
+      "exp": "2026-12-25T12:46:54.636894+00:00"
+    },
+    "Frankencoin-ZCHF/frankencoin-mcp": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "1f601bfd2a9d691c9ac8e1e6",
+      "exp": "2026-12-29T12:46:54.344893+00:00"
+    },
+    "enzymefinance/protocol-onyx": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "389c468f76dd0d62358635e0",
+      "exp": "2026-12-29T12:46:55.125492+00:00"
+    },
+    "wise-foundation/wise-sovren-nodes-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3382837a4b0c3c486f863d04",
+      "exp": "2026-12-25T12:46:54.668929+00:00"
+    },
+    "wise-foundation/lending-audit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3382837a4b0c3c486f863d04",
+      "exp": "2026-12-25T12:46:54.833310+00:00"
+    },
+    "reserve-protocol/register": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4b4e44409b1d5cf76b92048",
+      "exp": "2026-12-25T12:46:55.339298+00:00"
+    },
+    "EdgeVault/solgov": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "dffdc56995e93d6966fe3013",
+      "exp": "2026-12-29T12:46:55.896979+00:00"
+    },
+    "3FLabs/grunt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ccb26c298b01d3815d6b456e",
+      "exp": "2026-12-25T12:46:54.272038+00:00"
+    },
+    "beefyfinance/beefy-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "64228b6498a2c4853d42dfa8",
+      "exp": "2026-12-25T12:46:54.151291+00:00"
+    },
+    "genkit-ai/azure-foundry-js-plugin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "28b876307525a4a7c14331e7",
+      "exp": "2026-12-25T12:46:55.970089+00:00"
+    },
+    "Renzo-Protocol/contracts-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "719ffddbd05f5f417a689b37",
+      "exp": "2026-12-25T12:46:54.116156+00:00"
+    },
+    "mergepay/mergepay-web": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "5efce8e12e0807be471ab4ac",
+      "exp": "2026-12-29T12:46:55.894911+00:00"
+    },
+    "LabsCrypt/remitlend": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "2430cc4a2af0d239704ccdab",
+      "exp": "2026-12-29T12:46:56.031706+00:00"
+    },
+    "AndyProsser/vtt-chat-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "252f4f906209bc8f4e1ee4c7",
+      "exp": "2026-12-25T12:46:56.120726+00:00"
+    },
+    "galleonlabs/.github": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "8e5034eb588fe2db7913b494",
+      "exp": "2026-12-29T12:46:56.149416+00:00"
+    },
+    "coinpaprika/liquidity-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4947b97f42c89225ff59ff20",
+      "exp": "2026-12-25T12:46:56.180237+00:00"
+    },
+    "reserve-protocol/protocol": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "26465e6c3b3051a6d2a09045",
+      "exp": "2026-12-29T12:46:55.627178+00:00"
+    },
+    "wise-foundation/wise-token-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7172c4ecb82cd72f39e585d9",
+      "exp": "2026-12-25T12:46:54.816796+00:00"
+    },
+    "reserve-protocol/reserve-index-dtf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd23d06b66d3beb7b11e9d1d",
+      "exp": "2026-12-25T12:46:55.349120+00:00"
+    },
+    "reserve-protocol/reserve-governor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd23d06b66d3beb7b11e9d1d",
+      "exp": "2026-12-25T12:46:55.774065+00:00"
+    },
+    "reserve-protocol/revenue-router": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd23d06b66d3beb7b11e9d1d",
+      "exp": "2026-12-25T12:46:55.854216+00:00"
+    },
+    "firelight-protocol/firelight-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7fd7d9455365a73861c05e02",
+      "exp": "2026-12-25T12:46:55.333651+00:00"
+    },
+    "reserve-protocol/reserve-subgraph": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd23d06b66d3beb7b11e9d1d",
+      "exp": "2026-12-25T12:46:55.855948+00:00"
+    },
+    "Twigpine/openlaunch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "97a99fb5e7d927401ac7092d",
+      "exp": "2026-12-25T12:46:56.509931+00:00"
+    },
+    "withanchor/anchor": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "05d0a3215019e6a695cc5131",
+      "exp": "2026-12-29T12:46:57.054229+00:00"
+    },
+    "Cylo-Traders/Agrocylo-Global": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "017c1ff3d3434dfa7e06e472",
+      "exp": "2026-12-25T12:46:56.534765+00:00"
+    },
+    "orrery-node/orrery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2a923151df6f890645fa2f88",
+      "exp": "2026-12-25T12:46:56.432294+00:00"
+    },
+    "enzymefinance/gsn-trusted-forwarder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b8a0b8d4467eb86fbabac54f",
+      "exp": "2026-12-25T12:46:55.287608+00:00"
+    },
+    "enzymefinance/subgraphs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2a585d2327a8629daa748ace",
+      "exp": "2026-12-25T12:46:55.251378+00:00"
+    },
+    "Mohammed0572/Multimodel-Voting-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "13ddea3366cc7b5e90965578",
+      "exp": "2026-12-25T12:46:57.213218+00:00"
+    },
+    "consetto/calmcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "438701e7c049faf7445bd2f0",
+      "exp": "2026-12-25T12:46:56.088072+00:00"
+    },
+    "MakinaHQ/makina-periphery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "185e012ead3538d7996e6899",
+      "exp": "2026-12-25T12:46:55.883038+00:00"
+    },
+    "safe-fndn/safe-smart-account": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5105bbe21988c504e10a9d08",
+      "exp": "2026-12-25T12:46:56.238268+00:00"
+    },
+    "caseyjie-create/anchor-ip-clash-verge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "df06f92afb7db9de440f4f9d",
+      "exp": "2026-12-25T12:46:56.350975+00:00"
+    },
+    "HeroicLands/Song-of-Heroic-Lands-FoundryVTT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "14463af42e9285ad3d5ab4d1",
+      "exp": "2026-12-25T12:46:56.945279+00:00"
+    },
+    "MakinaHQ/makina-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3a1a55f72cebe5ad56dce321",
+      "exp": "2026-12-25T12:46:55.890362+00:00"
+    },
+    "AlexCaen/Alexs-Protector": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80a6611f5046c2b84e3d3ad4",
+      "exp": "2026-12-25T12:46:57.667430+00:00"
+    },
+    "MakinaHQ/strategy-deployment-zap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eb8ffb268d76660a0ac91f0f",
+      "exp": "2026-12-25T12:46:55.881295+00:00"
+    },
+    "moat8/data-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b037af25ae63fc4f6713dd8",
+      "exp": "2026-12-25T12:46:57.742168+00:00"
+    },
+    "MakinaHQ/makina-x": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eb8ffb268d76660a0ac91f0f",
+      "exp": "2026-12-25T12:46:55.862576+00:00"
+    },
+    "thisisouvik/autopilot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2a3c61c889f40a0cff573148",
+      "exp": "2026-12-25T12:46:57.323441+00:00"
+    },
+    "StefanLeng/GURPSRulesLookup": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:56.964952+00:00"
+    },
+    "vinibarbosabr/thecoding-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7276e595838194339e49b660",
+      "exp": "2026-12-25T12:46:56.283512+00:00"
+    },
+    "scooper4711/demiplane-pf2e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:56.866038+00:00"
+    },
+    "brownieexiaoo/sealmark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "be1b90633dae4dceaccb47f2",
+      "exp": "2026-12-25T12:46:57.857117+00:00"
+    },
+    "AlgoVaultLabs/crypto-quant-signal-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a585712f9eb42f90ba202d87",
+      "exp": "2026-12-25T12:46:56.081124+00:00"
+    },
+    "DeFiHackLabs/DeFi-Hack-Chronicle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "291694081f4d0e2fba99805a",
+      "exp": "2026-12-25T12:46:57.206491+00:00"
+    },
+    "rhsweep/app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b95bc849a4cd82c171a401de",
+      "exp": "2026-12-25T12:46:57.477203+00:00"
+    },
+    "Blink-Markets/blinkmarket": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "da541dcc3e24f414789b09e5",
+      "exp": "2026-12-25T12:46:56.962118+00:00"
+    },
+    "yigityildiz0/obsidian-agent-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c598d9e33c1d585ffe531cde",
+      "exp": "2026-12-25T12:46:57.475693+00:00"
+    },
+    "779235394/anchor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f91f535c4ca562ee089c6c40",
+      "exp": "2026-12-25T12:46:57.330821+00:00"
+    },
+    "jihoon416/obsidian-bitjang": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef6793986d5e9e9faae5b4b2",
+      "exp": "2026-12-25T12:46:58.367897+00:00"
+    },
+    "nuluviumhq/nuluvium": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ddffd2d95940fd5710887cc2",
+      "exp": "2026-12-25T12:46:55.998434+00:00"
+    },
+    "Temy-topsy/kova-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8c5511e2fa289eab0931b76",
+      "exp": "2026-12-25T12:46:57.855331+00:00"
+    },
+    "DimiMili/stonkpile": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ea6873104ff5f73aae24912",
+      "exp": "2026-12-25T12:46:57.363740+00:00"
+    },
+    "christiankanu2702/Bridal-Vault-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:57.773236+00:00"
+    },
+    "wls723-spec/orbitguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa5ad78b2211a1b731095619",
+      "exp": "2026-12-25T12:46:57.789810+00:00"
+    },
+    "harbourlark/hyperliquid-vault-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95285dc0be91e8442b7898bb",
+      "exp": "2026-12-25T12:46:58.514127+00:00"
+    },
+    "banou26/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:57.848769+00:00"
+    },
+    "GeometerLabs/geometer-privacy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:57.835634+00:00"
+    },
+    "CryptoZephyr/firebreak": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fcbb38487d33f8ec37db4958",
+      "exp": "2026-12-25T12:46:57.873598+00:00"
+    },
+    "Asraful87/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f660c5f7410803e400ebb29e",
+      "exp": "2026-12-25T12:46:57.902477+00:00"
+    },
+    "suketech-dev/pocket-router": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0e5970e1f0f6db9601625eea",
+      "exp": "2026-12-25T12:46:58.001025+00:00"
+    },
+    "qquesoyy/perry-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ee7894a79daf5866d4d68a07",
+      "exp": "2026-12-25T12:46:58.669254+00:00"
+    },
+    "ConvergeStorekeeper/ktgwok": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T12:46:58.048683+00:00"
+    },
+    "iamSuBC/injective-sparkpass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:57.974059+00:00"
+    },
+    "sablier-labs/indexers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4b7e2428e4eba91c968be5c7",
+      "exp": "2026-12-25T12:46:57.216516+00:00"
+    },
+    "AppajiDheeraj/Sentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.193491+00:00"
+    },
+    "yigityildiz0/obsidian-mindscape": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "854be398c867ebb1ceb1e6ec",
+      "exp": "2026-12-25T12:46:58.097113+00:00"
+    },
+    "rachitgoyal1991/memspine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "54e8a6e99bde3b2616e9a53d",
+      "exp": "2026-12-25T12:46:58.086667+00:00"
+    },
+    "minhphong306/orca-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a69470c2728ce5bcf0c209de",
+      "exp": "2026-12-25T12:46:58.937525+00:00"
+    },
+    "haimingx/open-portfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "baf7b1c33fa53459e1c55d08",
+      "exp": "2026-12-25T12:46:55.933392+00:00"
+    },
+    "harbourlark/crypto-cloudflare-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b5c67f0308abd12e74e2173",
+      "exp": "2026-12-25T12:46:58.745124+00:00"
+    },
+    "harbourlark/crypto-copilotkit-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c16812e60ee5016f5ee579f4",
+      "exp": "2026-12-25T12:46:58.735069+00:00"
+    },
+    "harbourlark/hyperliquid-positions-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "08489056bd906ee243f836e3",
+      "exp": "2026-12-25T12:46:58.586564+00:00"
+    },
+    "longtokit/longtokit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3f5aa9b296ef1239b858bafc",
+      "exp": "2026-12-25T12:46:58.268800+00:00"
+    },
+    "harbourlark/hyperliquid-viem-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "13613c83a5b00b483c4c0eab",
+      "exp": "2026-12-25T12:46:58.733814+00:00"
+    },
+    "Jacob-beep/precon-upgrade-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.428676+00:00"
+    },
+    "vincentofweb3/parallax": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef239be62104ac1f5c18b0ba",
+      "exp": "2026-12-25T12:46:58.990836+00:00"
+    },
+    "nooops-dev/nooops": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "62105659801a1f9f5884ef16",
+      "exp": "2026-12-25T12:46:59.149894+00:00"
+    },
+    "Rutuja-1089/Secure-Vault-Logic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bda80b16370b687ccacb28b2",
+      "exp": "2026-12-25T12:46:58.673083+00:00"
+    },
+    "Tom6814/prism-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.708824+00:00"
+    },
+    "hibrahimates/x402-trading-intel-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9367ffe8e4eefc17059ef4a6",
+      "exp": "2026-12-25T12:46:58.779845+00:00"
+    },
+    "CrisLottz/second-brain-galaxy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.794470+00:00"
+    },
+    "Tyler-LFG/session-key-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.884344+00:00"
+    },
+    "formchime/sheetwise": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.939051+00:00"
+    },
+    "pehesarajayawardane13-cell/chempath-study-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.863850+00:00"
+    },
+    "RieTamura/Oekaki": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.842573+00:00"
+    },
+    "GowthamO1/Cyber-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:58.856194+00:00"
+    },
+    "Nandhuconqueror/My-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.010836+00:00"
+    },
+    "zamnzim/FolioDock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "99da0f99590c84efa3c367b3",
+      "exp": "2026-12-25T12:46:58.872302+00:00"
+    },
+    "ALDI19999/solperp-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "18642b0ef8156cfa8bca512a",
+      "exp": "2026-12-25T12:46:59.073055+00:00"
+    },
+    "zamarwint/WardPass-Public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d3da0e09ec4d2368c2ee48b",
+      "exp": "2026-12-25T12:46:59.124516+00:00"
+    },
+    "lumionlean/lumi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c900b30962910e5d1896efc3",
+      "exp": "2026-12-25T12:46:59.148326+00:00"
+    },
+    "jasonjckn/pks-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.146774+00:00"
+    },
+    "leandrowcs/games-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f99669ffd7f9853601c2175a",
+      "exp": "2026-12-25T12:46:59.191393+00:00"
+    },
+    "Nahomhacks/mcp-prompt-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.230250+00:00"
+    },
+    "rhosiqs/obsidian-vault-trail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.211493+00:00"
+    },
+    "Tomiyato/ribbon-stellar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.342593+00:00"
+    },
+    "thesithunyein/darkbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "703aa3db9cc6a3e0f18ef469",
+      "exp": "2026-12-25T12:46:59.880726+00:00"
+    },
+    "casco55/vault-gimnastic-website": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.703060+00:00"
+    },
+    "teddysochillx24/game-account-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.747501+00:00"
+    },
+    "dlebee/credential-vault-docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.662268+00:00"
+    },
+    "yashdjadhav08-del/NotaryVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02a808c1b97ddea5cab0d305",
+      "exp": "2026-12-25T12:46:59.782849+00:00"
+    },
+    "ergoscan/mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "83615cea79c48ca97abc99f5",
+      "exp": "2026-12-25T12:46:59.660235+00:00"
+    },
+    "viper402dev/viper402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a8fce4c7935ef9110b78761a",
+      "exp": "2026-12-25T12:46:59.860724+00:00"
+    },
+    "Muhammad-Yunus/GitSyncHub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.829235+00:00"
+    },
+    "somvanshiyadav486-a11y/omniscient-xau-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.887390+00:00"
+    },
+    "Decicliraise/skoywr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T12:46:59.852218+00:00"
+    },
+    "yoava/gummy-vault-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c813845ddd67adf8594b515f",
+      "exp": "2026-12-25T12:47:00.732501+00:00"
+    },
+    "Onchain-Matrix/matrix-platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "59ce0df245654bb8981fe32f",
+      "exp": "2026-12-25T12:46:59.891158+00:00"
+    },
+    "lejoycoder/orca-focus-todo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.074099+00:00"
+    },
+    "kanpianer/.ovpn-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:46:59.930667+00:00"
+    },
+    "imwanfeng-hub/tab-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.053213+00:00"
+    },
+    "ta980264-hash/delta-vault-trading-journal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3292c6daa5f2e8ab1ad331f4",
+      "exp": "2026-12-25T12:47:00.212153+00:00"
+    },
+    "molinknight/ai-creators-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.119532+00:00"
+    },
+    "RobOHt/metorial-gate-xray": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.251348+00:00"
+    },
+    "rukaig/the-flower-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.233879+00:00"
+    },
+    "NunaLabsDev/clearrail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "06dbb38bf182611741001c5e",
+      "exp": "2026-12-25T12:47:01.000278+00:00"
+    },
+    "usainbluntmx/the-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c432bbb49016cf27b2a3193a",
+      "exp": "2026-12-25T12:47:00.597907+00:00"
+    },
+    "pedieth/darkstop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d9818909dd00a7eb25e54168",
+      "exp": "2026-12-25T12:47:00.665094+00:00"
+    },
+    "tashvianeja/Crack-the-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6aefa67276d787d3eba34181",
+      "exp": "2026-12-25T12:47:00.769954+00:00"
+    },
+    "aymanesarrar/promptbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dfdc2f64e2c30088dc6e6b61",
+      "exp": "2026-12-25T12:47:00.867554+00:00"
+    },
+    "LabelLevelTongs41/gafyao": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T12:47:00.787232+00:00"
+    },
+    "bolajiev/blackout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.107525+00:00"
+    },
+    "ItsMaxxx/Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:00.983761+00:00"
+    },
+    "ownpass/web-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.151037+00:00"
+    },
+    "NecroBestia/BetterHome": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.200453+00:00"
+    },
+    "saad-shaikh01/design-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5acaa153092ef1070f72f9e",
+      "exp": "2026-12-25T12:47:01.183447+00:00"
+    },
+    "NetronaDev/verify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4d7cd1f0331d235631834691",
+      "exp": "2026-12-25T12:46:59.874950+00:00"
+    },
+    "montilop/json-auth-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.381623+00:00"
+    },
+    "rhysjwales/iam-pam-hygiene-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3a449e2c145347bf99637c48",
+      "exp": "2026-12-25T12:47:02.283145+00:00"
+    },
+    "rahaman786mys/envel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8fc4864ec3e35bba402c5850",
+      "exp": "2026-12-25T12:47:01.577667+00:00"
+    },
+    "ArcherStride/uzqaqp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fa94e3af2dc1de379c79b491",
+      "exp": "2026-12-25T12:47:00.316978+00:00"
+    },
+    "RobOHt/genius-preflight": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.699687+00:00"
+    },
+    "Grifum/grifum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "52b75c38aae475ff49be0343",
+      "exp": "2026-12-25T12:47:02.134846+00:00"
+    },
+    "hakeee/platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "17e202ddfab8d4b45c4519ce",
+      "exp": "2026-12-25T12:47:02.503584+00:00"
+    },
+    "coffeewhistle/bastion-otp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "43c86e56b7e1ef9f1d14314f",
+      "exp": "2026-12-25T12:47:02.629591+00:00"
+    },
+    "christophergummadimangaru-cloud/Campus-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:01.902226+00:00"
+    },
+    "scottof/leash": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:02.168501+00:00"
+    },
+    "edgerdev/edgerdev": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6521b73c44f2409e73221b43",
+      "exp": "2026-12-25T12:47:02.571879+00:00"
+    },
+    "sujeetkulkarni668/deadmanwallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d6b112d588aa173e9f878be2",
+      "exp": "2026-12-25T12:47:02.286053+00:00"
+    },
+    "luxdao/lux-finance": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:02.238876+00:00"
+    },
+    "ButterflyDive/ixtkss": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "094f0f073fdc8b741982ba87",
+      "exp": "2026-12-25T12:47:00.721173+00:00"
+    },
+    "HeyAnurAI/obsidian-anur": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cfac5d784e84f405dfb6eb61",
+      "exp": "2026-12-25T12:47:02.409671+00:00"
+    },
+    "LabelLevelTongs41/iakvcg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8c4b1ec5efb8ad3ffefb1436",
+      "exp": "2026-12-25T12:47:00.792628+00:00"
+    },
+    "Yilkash/nogah": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fb479aaa320812c4223a3641",
+      "exp": "2026-12-25T12:47:02.533900+00:00"
+    },
+    "hkhiro/food_alf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:02.566383+00:00"
+    },
+    "DefiAudit0x/smart-contract-auditor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7585d422c8ec41746a91623a",
+      "exp": "2026-12-25T12:47:03.404610+00:00"
+    },
+    "cosmicstudentload/mybdjm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "493d3d753f1ad3c525a132e6",
+      "exp": "2026-12-25T12:47:00.731096+00:00"
+    },
+    "auroraxo/idl-drift": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "27767efb18f4b2435b16bc09",
+      "exp": "2026-12-25T12:47:03.038199+00:00"
+    },
+    "nadirblazesoar/ojbftt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f7248f47f785237e83cc588",
+      "exp": "2026-12-25T12:47:00.860961+00:00"
+    },
+    "mergekhanconcentrate/fyjocj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "00715c52fea299ecf9a105cd",
+      "exp": "2026-12-25T12:47:00.656234+00:00"
+    },
+    "Fiendglerejuvenate/bybeeg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7479166a5a433bade2f90e89",
+      "exp": "2026-12-25T12:47:00.680745+00:00"
+    },
+    "megladyshev/solana.gladyshev": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:03.199745+00:00"
+    },
+    "obuzakiz99-oss/promoradar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:03.039508+00:00"
+    },
+    "Arafat128/primus-human-pass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "19497eb7d7e2474cbbed0fa4",
+      "exp": "2026-12-25T12:47:03.423926+00:00"
+    },
+    "yearn/monitoring": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f3baa41c12107d5a042d4208",
+      "exp": "2026-12-25T12:47:03.293555+00:00"
+    },
+    "kerf-vault/kerf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T12:47:03.459715+00:00"
+    },
+    "Fiendglerejuvenate/etrwyt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "33cfc0f67a647499b478806b",
+      "exp": "2026-12-25T12:47:01.547060+00:00"
+    },
+    "emotionoximagine/egzemj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "218b82fcf67829e3a708da60",
+      "exp": "2026-12-25T12:47:01.750169+00:00"
+    },
+    "Trackergroknit/guyqej": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7e9b12ede76de8dce2baf4a8",
+      "exp": "2026-12-25T12:47:01.265059+00:00"
+    },
+    "Rapidshaterminal46/peqfus": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6fff50c398f16f5632ce1f54",
+      "exp": "2026-12-25T12:47:02.042566+00:00"
+    },
+    "flagsheikhemporium/xuygjy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "93503a0f183d0cdedd096992",
+      "exp": "2026-12-25T12:47:02.196445+00:00"
+    },
+    "LabelLevelTongs41/svxtvn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c4b52fa2197858fd9e137fea",
+      "exp": "2026-12-25T12:47:02.790952+00:00"
+    },
+    "NetronaDev/netrona": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4d7cd1f0331d235631834691",
+      "exp": "2026-12-25T12:47:03.493109+00:00"
+    },
+    "WORLD-OF-METARANG/token-psc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3040a40d5126932b980e1a99",
+      "exp": "2026-12-25T12:47:03.890901+00:00"
+    },
+    "WORLD-OF-METARANG/contracts-sovereign-assets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3040a40d5126932b980e1a99",
+      "exp": "2026-12-25T12:47:03.826285+00:00"
+    },
+    "WORLD-OF-METARANG/token-psd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f367f48d324a413a6878ab7f",
+      "exp": "2026-12-25T12:47:03.605365+00:00"
+    },
+    "Mizd1r/rattlecolator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ffbd4655a4fe3aaeefef5b25",
+      "exp": "2026-12-25T12:47:03.895429+00:00"
+    },
+    "WORLD-OF-METARANG/contracts-citizen-levels": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f367f48d324a413a6878ab7f",
+      "exp": "2026-12-25T12:47:03.888230+00:00"
     }
   },
   "etags": {
@@ -20021,10 +21459,10 @@
     "commit:hemilabs/viem-erc4626:master": "\"1fa0be05bc4d4da6f59835193956ba32c535da155866f23dc390fc0b46c89911\"",
     "commit:SIR-trading/sale:main": "\"5a025e54ce2fa5fa9210e0cfe0062de01259095bf81973d490a71298e556ba36\"",
     "commit:SIR-trading/Core:master": "\"9d355989b2e767c20be90df2e52c1d205fce77f0a72bc00d26f537fbe48d9185\"",
-    "commit:Veda-Labs/boring-vault-svm:main": "\"ec7a1bc0b049626c8f1b983e546be4d2a4a8b527054001e8bd3c57fd99254db2\"",
-    "commit:Veda-Labs/boring-bridge-holder:main": "\"9b09e83a8f845d13a479a3939284cd7a93bbd526ea76d95ffefc28b3c26c2711\"",
-    "commit:Veda-Labs/flux:main": "\"bad415165e80c1a385d3f76df4487d7f7dd68adc0fb00bfe4df5052f60b9b237\"",
-    "commit:Veda-Labs/boring-vault-plasma:main": "\"20813f23f21967845124e658afb7e6901acd9c812b40ecf77679ea14f18cdd53\"",
+    "commit:Veda-Labs/boring-vault-svm:main": "\"6e006c599291f8387b1525aed58a2d053b6b3b7ffecd3d70feef43cddc8e6153\"",
+    "commit:Veda-Labs/boring-bridge-holder:main": "\"bace485357cc8ad8861a5ddec384f2da99c229b0dad1c49d36f2251ea03d5ea6\"",
+    "commit:Veda-Labs/flux:main": "\"7ba4fc7b6e1d749f7138292e61d103777b58783947f5e889036f01240a285885\"",
+    "commit:Veda-Labs/boring-vault-plasma:main": "\"d80796be5719eab97e4aef9c7077968bfa8469305e8fd50950c682410f58ad34\"",
     "commit:ElectraFinance/sdk:main": "\"c03eca85c28411194d4ec2400c908ea4716411e631440134d8c0d7325e81fa98\"",
     "commit:cadabra-finance/cadabra-contracts:main": "\"653bfd4e4bd384c36ff5ea082f5c95a26b227f7ae6064abcd1ace3b753457a5a\"",
     "commit:A-DEX/a-dex-sdk:main": "\"69e9c76634316b6c30bfc8bd6cd6a1ab6594f6f12caedbc93fb3c403bc9e8971\"",
@@ -24624,7 +26062,39 @@
     "nounyagent": "2026-12-22T12:39:15.738577+00:00",
     "OwlSwapDEX": "2026-12-22T12:39:15.738577+00:00",
     "WrappedBTC": "2026-12-22T12:39:15.738577+00:00",
-    "Layr-Labs": "2026-12-22T12:39:15.738577+00:00"
+    "Layr-Labs": "2026-12-22T12:39:15.738577+00:00",
+    "Veda-Labs": "2026-12-22T12:45:41.993229+00:00",
+    "wormhole-foundation": "2026-12-22T12:45:41.993229+00:00",
+    "rocket-pool": "2026-12-22T12:45:41.993229+00:00",
+    "00labs": "2026-12-22T12:45:41.993229+00:00",
+    "tornadocash": "2026-12-22T12:45:41.993229+00:00",
+    "convex-eth": "2026-12-22T12:45:41.993229+00:00",
+    "fbtc-xyz": "2026-12-22T12:45:41.993229+00:00",
+    "karpatkey": "2026-12-22T12:45:41.993229+00:00",
+    "symbioticfi": "2026-12-22T12:45:41.993229+00:00",
+    "hopperlabsxyz": "2026-12-22T12:45:41.993229+00:00",
+    "curvance": "2026-12-22T12:45:41.993229+00:00",
+    "cap-labs-dev": "2026-12-22T12:45:41.993229+00:00",
+    "stacks-network": "2026-12-22T12:45:41.993229+00:00",
+    "Railgun-Privacy": "2026-12-22T12:45:41.993229+00:00",
+    "Railgun-Community": "2026-12-22T12:45:41.993229+00:00",
+    "b14glabs": "2026-12-22T12:45:41.993229+00:00",
+    "zama-ai": "2026-12-22T12:45:41.993229+00:00",
+    "stader-labs": "2026-12-22T12:45:41.993229+00:00",
+    "Renzo-Protocol": "2026-12-22T12:45:41.993229+00:00",
+    "beefyfinance": "2026-12-22T12:45:41.993229+00:00",
+    "3FLabs": "2026-12-22T12:45:41.993229+00:00",
+    "InfiniFi-Labs": "2026-12-22T12:45:41.993229+00:00",
+    "Frankencoin-ZCHF": "2026-12-22T12:45:41.993229+00:00",
+    "AINNLayer2": "2026-12-22T12:45:41.993229+00:00",
+    "StackingDAO": "2026-12-22T12:45:41.993229+00:00",
+    "current-finance": "2026-12-22T12:45:41.993229+00:00",
+    "wise-foundation": "2026-12-22T12:45:41.993229+00:00",
+    "enzymefinance": "2026-12-22T12:45:41.993229+00:00",
+    "firelight-protocol": "2026-12-22T12:45:41.993229+00:00",
+    "team-finance": "2026-12-22T12:45:41.993229+00:00",
+    "reserve-protocol": "2026-12-22T12:45:41.993229+00:00",
+    "MakinaHQ": "2026-12-22T12:45:41.993229+00:00"
   },
   "defillama_orgs": [
     "KadenaNexus",
@@ -45952,9 +47422,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 64,
+  "defillama_offset": 144,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1020
+  "query_cursor": 6,
+  "cycle": 1021
 }
