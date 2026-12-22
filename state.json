@@ -21641,6 +21641,36 @@
       "reason": "no_reward_signal",
       "hash": "212453ddab96918264702042",
       "exp": "2026-12-25T19:37:00.123813+00:00"
+    },
+    "NexwardApp/program": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ad2b8afb1afd21e3aac19eb9",
+      "exp": "2026-12-25T19:42:02.655652+00:00"
+    },
+    "NexwardApp/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ad2b8afb1afd21e3aac19eb9",
+      "exp": "2026-12-25T19:42:02.670270+00:00"
+    },
+    "lukasuvinha/GitFerry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "82fcbb972ae0ae5fb1add64f",
+      "exp": "2026-12-25T19:42:02.683563+00:00"
+    },
+    "J4XD/secmcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "96e8609b38a2a0b7ef85a766",
+      "exp": "2026-12-25T19:42:02.654347+00:00"
+    },
+    "ArcherStride/ftuzff": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T19:42:02.655869+00:00"
     }
   },
   "etags": {
@@ -51041,9 +51071,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 32,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1105
+  "query_cursor": 12,
+  "cycle": 1106
 }
