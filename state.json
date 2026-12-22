@@ -7124,6 +7124,10 @@
     "Veda-Labs/boring-vault-plasma": {
       "open": false,
       "exp": "2026-12-24T12:46:53.207529+00:00"
+    },
+    "RecurringNoob/GlassBox": {
+      "open": false,
+      "exp": "2026-12-24T13:56:27.799347+00:00"
     }
   },
   "policy_cache": {
@@ -18720,6 +18724,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T13:51:48.771914+00:00"
+    },
+    "use-agent-os/agent-os": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "2cddcdf89bfa812d7cf249d3",
+      "exp": "2026-12-29T13:56:27.490273+00:00"
+    },
+    "RecurringNoob/GlassBox": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "49eb3650cb32ded80c676a4b",
+      "exp": "2026-12-27T13:56:27.507291+00:00"
+    },
+    "madlads357/madlads-website": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e10023a06198e86e09e1f678",
+      "exp": "2026-12-25T13:56:27.490721+00:00"
+    },
+    "Niftie27/ralph-experiment-loop-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:56:27.496665+00:00"
+    },
+    "MopMeep/defillama-protocols": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:56:27.490091+00:00"
+    },
+    "arbuthnot-eth/passki": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4150249f6f1a2babddeb2115",
+      "exp": "2026-12-25T13:56:27.490868+00:00"
     }
   },
   "etags": {
@@ -48115,9 +48155,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 112,
+  "defillama_offset": 192,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1035
+  "query_cursor": 8,
+  "cycle": 1036
 }
