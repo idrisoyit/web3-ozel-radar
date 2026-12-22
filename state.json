@@ -20939,6 +20939,48 @@
       "reason": "no_reward_signal",
       "hash": "3b0e010050318822c1a8c530",
       "exp": "2026-12-25T18:02:05.234581+00:00"
+    },
+    "xian-technology/xian-dex-automation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88959ef7c2b1edb33371cc09",
+      "exp": "2026-12-25T18:06:54.586710+00:00"
+    },
+    "raidingrain6/Meddii-backend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:06:54.589240+00:00"
+    },
+    "aave-dao/aave-proposals-v3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:06:54.566317+00:00"
+    },
+    "attestantio/vouch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:06:54.575265+00:00"
+    },
+    "kaleidofinance/Kaleido-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e641824f9ecca96d2cbf134a",
+      "exp": "2026-12-25T18:06:54.594824+00:00"
+    },
+    "gatherdotfan/solana-defi-primitives": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:06:54.583841+00:00"
+    },
+    "raidingrain6/Meddii": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:06:54.592096+00:00"
     }
   },
   "etags": {
@@ -50337,9 +50379,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 352,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1086
+  "query_cursor": 2,
+  "cycle": 1087
 }
