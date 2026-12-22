@@ -7153,6 +7153,10 @@
     "provenance-io/provenance": {
       "open": false,
       "exp": "2026-12-24T18:32:04.830580+00:00"
+    },
+    "kapalapi66100-cmyk/bounty-stack": {
+      "open": false,
+      "exp": "2026-12-24T19:37:01.221207+00:00"
     }
   },
   "policy_cache": {
@@ -21547,6 +21551,96 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T19:31:58.371190+00:00"
+    },
+    "satohubai/onchain-agents": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "b808af19c5f621c8325760a1",
+      "exp": "2026-12-29T19:37:00.122786+00:00"
+    },
+    "awsanadelabdulbariahmedsultan-art/AST_NETWORK_V3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6a9052af56b9bd7c4e51b7a2",
+      "exp": "2026-12-25T19:37:00.137562+00:00"
+    },
+    "nirium-protocol/nirium-solana": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "261eab3bf7b12cbed096e6b4",
+      "exp": "2026-12-29T19:37:00.124030+00:00"
+    },
+    "Shahrokh20000/x1-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3de7152344ebe17fd367b8cd",
+      "exp": "2026-12-25T19:37:00.129946+00:00"
+    },
+    "Shahrokh20000/escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b07311617ec075d336d39b82",
+      "exp": "2026-12-25T19:37:00.127820+00:00"
+    },
+    "Shahrokh20000/rift-clmm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b29459fa3a69da43fca3c3d3",
+      "exp": "2026-12-25T19:37:00.128593+00:00"
+    },
+    "nencysolidity/1-foundry-election-system": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:37:00.123080+00:00"
+    },
+    "kartsan03/StableInvoice": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:37:00.117561+00:00"
+    },
+    "Saferico/saferico-audit-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f99a8109355e83e0e9668011",
+      "exp": "2026-12-25T19:37:00.117209+00:00"
+    },
+    "krishankantpandey359-droid/Smart--Contract--Remix": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aeeadacedcfc37de4cf96e71",
+      "exp": "2026-12-25T19:37:00.117277+00:00"
+    },
+    "qingwaUU/sol-washout-dec21": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T19:37:00.119673+00:00"
+    },
+    "seidar-hq/seidar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:37:00.140793+00:00"
+    },
+    "kapalapi66100-cmyk/bounty-stack": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "0b8b93f694ac1121079e4f9f",
+      "exp": "2026-12-27T19:37:00.116046+00:00"
+    },
+    "razedotbot/trade-ui": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3343937c7f668230f68a79d2",
+      "exp": "2026-12-25T19:37:00.119836+00:00"
+    },
+    "MartinPetrov10291/radar-alpha-loop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "212453ddab96918264702042",
+      "exp": "2026-12-25T19:37:00.123813+00:00"
     }
   },
   "etags": {
@@ -50947,9 +51041,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1104
+  "query_cursor": 14,
+  "cycle": 1105
 }
