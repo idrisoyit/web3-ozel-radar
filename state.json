@@ -18868,6 +18868,126 @@
       "reason": "no_reward_signal",
       "hash": "cbb1cf1a04351818fa7d5d3a",
       "exp": "2026-12-25T14:16:42.574201+00:00"
+    },
+    "audren-xyz/gateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "614d9c1e59d45bc531d8bac3",
+      "exp": "2026-12-25T14:22:00.798783+00:00"
+    },
+    "audren-xyz/.github": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b4c323500a9903211ae7a45",
+      "exp": "2026-12-25T14:22:00.797852+00:00"
+    },
+    "luichengshuo-bit/luna-clean-hourly-solana-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T14:22:00.796630+00:00"
+    },
+    "jdz-green/agent-bounty-radar": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "7eb269b6c061dd447040e55a",
+      "exp": "2026-12-29T14:22:00.779961+00:00"
+    },
+    "audren-xyz/examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8a6917820354720111cabfc0",
+      "exp": "2026-12-25T14:22:00.798543+00:00"
+    },
+    "atomiquest/shed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f392180a69d532a035cb61e",
+      "exp": "2026-12-25T14:22:00.811482+00:00"
+    },
+    "luichengshuo-bit/anhtan-hourly-solana-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T14:22:00.801004+00:00"
+    },
+    "nyaa-desu/makefun-solana-hourly-20261222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T14:22:00.784771+00:00"
+    },
+    "Flash-ware/ink20-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "098e7094a51d775c2f7e5205",
+      "exp": "2026-12-25T14:22:00.776685+00:00"
+    },
+    "ginzbitcoin/solana-1h-washout-rider-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T14:22:00.776448+00:00"
+    },
+    "jdcarvalho/urutau-ledger-defi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84b86870d40f9e6d38b6c478",
+      "exp": "2026-12-25T14:22:00.814263+00:00"
+    },
+    "nuxus-org/nuxus-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:22:00.776220+00:00"
+    },
+    "VBryanKwandou/solgig": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4e6adcf027387b8cc1ea1f17",
+      "exp": "2026-12-25T14:22:00.777264+00:00"
+    },
+    "dangermouse77/wGRC-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "826093768b64dc8d9eb123c0",
+      "exp": "2026-12-25T14:22:00.810875+00:00"
+    },
+    "AshiqAhamed17/quietodds": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "9bd414c949d72a9bba0b65ff",
+      "exp": "2026-12-29T14:22:02.276610+00:00"
+    },
+    "luichengshuo-bit/bryanphan-solana-1h-bar-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T14:22:00.783031+00:00"
+    },
+    "shelbygrayman/solana-replay-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "98846662bbb3632683594459",
+      "exp": "2026-12-25T14:22:00.782121+00:00"
+    },
+    "qsc985/u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T14:22:00.776088+00:00"
+    },
+    "yaoyuhome/z2o-st-multihopper-build-and-ro-23b9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:22:00.808964+00:00"
+    },
+    "Musyimi97/post-quantum-account-abstraction": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:22:01.451054+00:00"
     }
   },
   "etags": {
@@ -48263,9 +48383,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1040
+  "query_cursor": 14,
+  "cycle": 1041
 }
