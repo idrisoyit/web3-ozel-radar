@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "iosai2035/left-on-read-20261222@1f709fc604e6f9b9725c9f73edca401d7d326123": "2026-12-22T03:16:48.479099+00:00",
     "vaipakam/vaipakam@173f30edfbd69610d431380a686f828d859bf8ff": "2026-12-22T03:16:48.542199+00:00",
     "truenorth-lj/sofinance-public@24ddb4b53fb70e64e17493705ab26204f2ca3f6f": "2026-12-22T03:16:48.785748+00:00",
     "jnew00/long-tail-times@2ea51b790c9e1fde5c88288979e012c1ecba9916": "2026-12-22T03:16:49.029515+00:00",
@@ -6001,7 +6000,8 @@
     "hifriendbot/agentwallet-mcp@84ffd896ef547cb312ef75e68133387089dab4ea": "2026-12-22T18:46:49.242342+00:00",
     "osmosis-labs/osmosis@b306582e2121a4af6782889bbbc3a3c259335128": "2026-12-22T20:01:05.599696+00:00",
     "onishimura/awesome-ethereum-development@7d765d97cfffd8e0dd00e5070b58455d75f931c7": "2026-12-22T21:56:25.885304+00:00",
-    "HipoFinance/contract@cda77a2c9f4746af013c4d5c773e25798d2ded10": "2026-12-22T22:45:53.711477+00:00"
+    "HipoFinance/contract@cda77a2c9f4746af013c4d5c773e25798d2ded10": "2026-12-22T22:45:53.711477+00:00",
+    "Senpi-ai/senpi-skills@7f0ab1eb17e8db413b6c1fcd425301976f22cc3e": "2026-12-22T23:16:39.114536+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -23037,6 +23037,96 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T23:11:32.234214+00:00"
+    },
+    "husky-696/solana-ai-paper-agent-Natsu-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:16:39.115753+00:00"
+    },
+    "JashKumar00/Solana-Token-Health-Dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "877fbf62d4575fdfa70c6820",
+      "exp": "2026-12-25T23:16:39.112350+00:00"
+    },
+    "NodeDAO/HashKing-FIL": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:16:39.090758+00:00"
+    },
+    "NodeDAO/NodeDAO-Protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a6e5d93390d25e51081e6759",
+      "exp": "2026-12-25T23:16:39.090320+00:00"
+    },
+    "NodeDAO/operator-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:16:39.090532+00:00"
+    },
+    "DatumLabMHQ/rwa-terminal-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b96db03cde347976d6faee56",
+      "exp": "2026-12-25T23:16:39.116036+00:00"
+    },
+    "NodeDAO/HashKing-Swap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:16:39.093543+00:00"
+    },
+    "JanghyukChoi/morpho-risk-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4c814ffcf6202457b9b54e93",
+      "exp": "2026-12-25T23:16:39.120521+00:00"
+    },
+    "dextermos-dev/genesis-bounty-hunter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2da7270127834a8d06cc77c7",
+      "exp": "2026-12-25T23:16:39.115167+00:00"
+    },
+    "NodeDAO/obelisk-network": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:16:39.090166+00:00"
+    },
+    "Rig-Labs/smart-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "628e1465772af5979dffb9bd",
+      "exp": "2026-12-25T23:16:39.089957+00:00"
+    },
+    "Snowball-Finance/snowball-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b52329ce4c678e9c339b5ee1",
+      "exp": "2026-12-25T23:16:39.097602+00:00"
+    },
+    "Snowball-Finance/axial-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b52329ce4c678e9c339b5ee1",
+      "exp": "2026-12-25T23:16:39.095472+00:00"
+    },
+    "Snowball-Finance/axial-staking": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b52329ce4c678e9c339b5ee1",
+      "exp": "2026-12-25T23:16:39.095650+00:00"
+    },
+    "Snowball-Finance/NFTs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b52329ce4c678e9c339b5ee1",
+      "exp": "2026-12-25T23:16:39.099471+00:00"
     }
   },
   "etags": {
@@ -30719,7 +30809,7 @@
     "commit:adixoo/dotlock:master": "\"cf3493e43a5e42284201422fdc71f484e00ec766b993bc30d285a853c775310a\"",
     "commit:roprgm/vault-pass-mcp:main": "\"3246ae54adeefc4f93825273c5871114635f8333e1524baaee02cd4db810754a\"",
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
-    "commit:Senpi-ai/senpi-skills:main": "\"267a933b86cc9efa54a23faf134e8aca47434f5f8a6cb6571ccb17bfd532ca47\"",
+    "commit:Senpi-ai/senpi-skills:main": "\"6c07f14f0cf52f38402106fc844e0ab1fad9d275e49e69e95ddeb73ba0930320\"",
     "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
     "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
@@ -31110,7 +31200,12 @@
     "firelight-protocol": "2026-12-22T12:45:41.993229+00:00",
     "team-finance": "2026-12-22T12:45:41.993229+00:00",
     "reserve-protocol": "2026-12-22T12:45:41.993229+00:00",
-    "MakinaHQ": "2026-12-22T12:45:41.993229+00:00"
+    "MakinaHQ": "2026-12-22T12:45:41.993229+00:00",
+    "Rig-Labs": "2026-12-22T23:15:42.924118+00:00",
+    "NodeDAO": "2026-12-22T23:15:42.924118+00:00",
+    "iclighthouse": "2026-12-22T23:15:42.924118+00:00",
+    "Snowball-Finance": "2026-12-22T23:15:42.924118+00:00",
+    "CardBoxIO": "2026-12-22T23:15:42.924118+00:00"
   },
   "defillama_orgs": [
     "CardBoxIO",
@@ -52452,9 +52547,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 12,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1148
+  "query_cursor": 6,
+  "cycle": 1149
 }
