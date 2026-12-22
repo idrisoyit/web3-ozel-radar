@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@3aa080277cd051ac8d4f9d60c56fca26b32696ea": "2026-12-22T03:16:33.183701+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@3ad79d6095260386292f5e966c3f668343aa8390": "2026-12-22T03:16:33.280025+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@7e701131c1e1c8cd2db9e4a3747d20c88a31a00f": "2026-12-22T03:16:33.338850+00:00",
     "belldex/bell@c39d6df3e34366bd4c0def2b1cbf63b449829328": "2026-12-22T03:16:33.882481+00:00",
@@ -6001,7 +6000,8 @@
     "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00",
     "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00",
     "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00",
-    "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00"
+    "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00",
+    "VerisphereVSP/core@c8cc206b5a3238b5a0ebd97096babc2f73172201": "2026-12-22T13:35:34.101928+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6488,7 +6488,7 @@
       "lang": "solidity",
       "stars": 3,
       "created_at": "2025-10-16T20:59:42Z",
-      "last_sha": "0b39aa5ad0abbc7bfeb7aa7435bd60eb00cede1b"
+      "last_sha": "c8cc206b5a3238b5a0ebd97096babc2f73172201"
     },
     "mitosis-org/protocol": {
       "branch": "main",
@@ -18546,6 +18546,12 @@
       "reason": "no_reward_signal",
       "hash": "0143a366051c1b5650c1b0f3",
       "exp": "2026-12-25T13:32:07.132747+00:00"
+    },
+    "MathieuBurnat/LaMutinerie.sol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:36:28.883556+00:00"
     }
   },
   "etags": {
@@ -26027,7 +26033,7 @@
     "commit:AlphaX-Protocol/AlphaX-Protocol-Contract-Tron:main": "\"7d6cc03d2ac62ac6e76228f98073c85e11ffbd3d2722a1b5eeb83e3fad653653\"",
     "commit:StabilityNexus/Karma-EVM-Contracts:main": "\"3d5aad68c50ce35b6a5f95c940b2d1cd7dde21bbd6d2d6e8563984d36a867037\"",
     "commit:Maia-DAO/hermes-v2:main": "\"5e5402fecb2324508b425d995019daa903a322cd60dd66e8a86816b872f73adc\"",
-    "commit:VerisphereVSP/core:main": "\"079f093832a37ade29dc6733dff5a5782320a0a5caac37cdcaa9b24785633cf2\"",
+    "commit:VerisphereVSP/core:main": "\"dff98c0d994ddbb539d60db2694e4ebffc7c11398cb770ff1da90b156e18b910\"",
     "commit:3jane-protocol/moneymarket-contracts:main": "\"3022b04c609904753f3284733cad4a75732cd287f022daf4197771f9416d4cb8\"",
     "commit:InfiniFi-Labs/infinifi-protocol:master": "\"a6d0f88f68f2ff8eff2404fb04dd147f6a1c2b9d98965fad5ef726c1404b1bc2\"",
     "commit:StabilityNexus/OrbOracle-Solidity:main": "\"2f1f566b5e76e812917ba9ba839954dda6dcc6554f0605bc8ee024cc82d819fd\"",
@@ -47941,9 +47947,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1031
+  "query_cursor": 0,
+  "cycle": 1032
 }
