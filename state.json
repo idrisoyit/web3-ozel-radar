@@ -22815,6 +22815,30 @@
       "reason": "no_reward_signal",
       "hash": "b2d702cda4f2c0ca4105b2c6",
       "exp": "2026-12-25T22:26:43.461083+00:00"
+    },
+    "2moulin/solana-token-list": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:31:59.127232+00:00"
+    },
+    "mortiseagentvault/mortise": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3a749b738ce9db8263869dc8",
+      "exp": "2026-12-25T22:31:59.126007+00:00"
+    },
+    "Joshua9949/base-closest-second": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b18f5dbce9bf189ba3cf5ae",
+      "exp": "2026-12-25T22:31:59.127575+00:00"
+    },
+    "pmuens/defi-llama-watcher": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:31:59.136784+00:00"
     }
   },
   "etags": {
@@ -52216,9 +52240,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1139
+  "query_cursor": 8,
+  "cycle": 1140
 }
