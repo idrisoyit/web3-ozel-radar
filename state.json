@@ -21953,6 +21953,24 @@
       "reason": "no_reward_signal",
       "hash": "1bf26600abd11d61248028a1",
       "exp": "2026-12-25T20:21:40.859515+00:00"
+    },
+    "Kevin737866/stellar-defi-toolkit": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "67f8b8a2b431d2cb0f76c448",
+      "exp": "2026-12-29T20:26:41.971031+00:00"
+    },
+    "Unicatsolana/solana-washout-rider-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:26:41.955876+00:00"
+    },
+    "CrossProductionSense/pqyqye": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "51329a8a9a8dc944fc5c5241",
+      "exp": "2026-12-25T20:26:41.955698+00:00"
     }
   },
   "etags": {
@@ -51353,9 +51371,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1114
+  "query_cursor": 10,
+  "cycle": 1115
 }
