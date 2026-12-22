@@ -19789,6 +19789,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T15:51:46.312781+00:00"
+    },
+    "Prashant-thakur77/almanak-keeperhub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea1f3fb6592b56fa810a3174",
+      "exp": "2026-12-25T15:56:45.813845+00:00"
+    },
+    "bondprobe/bondprobe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7ebdd382135253b1d6e84cc5",
+      "exp": "2026-12-25T15:56:45.829384+00:00"
+    },
+    "hoglet-DAO/hoglet_fa_aggregator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:56:45.809828+00:00"
+    },
+    "AhindraD/prism-papers-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f70afd4a04ecf87300651a06",
+      "exp": "2026-12-25T15:56:45.814136+00:00"
+    },
+    "Genesis-of-the-Grid/gcore-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fd25c2a576a11a913e3131c8",
+      "exp": "2026-12-25T15:56:45.832885+00:00"
+    },
+    "postcryptum-research/agent-keys": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a9046f6427ad3129b1fed103",
+      "exp": "2026-12-29T15:56:45.815365+00:00"
+    },
+    "evronm/marketDAO": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c0229a2cec429701492d94b9",
+      "exp": "2026-12-25T15:56:45.833579+00:00"
     }
   },
   "etags": {
@@ -49186,9 +49228,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 112,
+  "defillama_offset": 192,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1059
+  "query_cursor": 8,
+  "cycle": 1060
 }
