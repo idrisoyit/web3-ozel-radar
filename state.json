@@ -22415,6 +22415,30 @@
       "reason": "no_reward_signal",
       "hash": "65d2ee6e6ae03295869168a4",
       "exp": "2026-12-25T21:11:38.188081+00:00"
+    },
+    "hzpwe/mantis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aae3b7f5406eeb705bb7e970",
+      "exp": "2026-12-25T21:16:38.271135+00:00"
+    },
+    "Bjibjihamza/defi-fraud-detection": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f5794c6dfc92ddcf4bfb7c17",
+      "exp": "2026-12-25T21:16:38.267649+00:00"
+    },
+    "DemiG33k/zk-income-matcher": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5823e749caad75533d00da37",
+      "exp": "2026-12-25T21:16:38.269383+00:00"
+    },
+    "tyofthestars11-lab/phi-ledger-cookie-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:16:38.267264+00:00"
     }
   },
   "etags": {
@@ -51815,9 +51839,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1124
+  "query_cursor": 6,
+  "cycle": 1125
 }
