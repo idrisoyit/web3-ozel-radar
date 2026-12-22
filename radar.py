@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 """
 Web3 Ozel Radar v8.0 (Sifir Eski Kod + Sifir Kopya Kalkani + PAT 5000/saat)
@@ -1372,4 +1371,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
