@@ -18396,6 +18396,78 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T13:21:40.234544+00:00"
+    },
+    "Rami-Boubakri/Solvent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a9850a8ad52dc647b62a0f4e",
+      "exp": "2026-12-25T13:26:34.327728+00:00"
+    },
+    "bribeirobr25/diboas-platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "71e3f06dbbfa598cce36253e",
+      "exp": "2026-12-25T13:26:34.330554+00:00"
+    },
+    "DanielleAnnity/hourly-solana-bot-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T13:26:34.327324+00:00"
+    },
+    "DanielleAnnity/clean-hourly-solana-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T13:26:34.323401+00:00"
+    },
+    "m3m3cryptos/M3M3-TRENCHER": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:26:34.319190+00:00"
+    },
+    "solanaleanapp/sollc-mainnet-observer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:26:34.319265+00:00"
+    },
+    "DanielleAnnity/solana-1h-bar-sprint-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T13:26:34.327663+00:00"
+    },
+    "smadavv-airdrop/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a6862ea81a86e801ffa7aaf8",
+      "exp": "2026-12-25T13:26:34.322344+00:00"
+    },
+    "1veso/copyfomo-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:26:34.329279+00:00"
+    },
+    "coldvow-dev/coldvow-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:26:34.335317+00:00"
+    },
+    "sealedin/gateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5113c5490b32babdafafd80",
+      "exp": "2026-12-25T13:26:34.319407+00:00"
+    },
+    "mayanksharma-eth/agent-wallet-bsc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:26:34.319495+00:00"
     }
   },
   "etags": {
@@ -47791,9 +47863,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1029
+  "query_cursor": 4,
+  "cycle": 1030
 }
