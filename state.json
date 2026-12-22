@@ -23241,6 +23241,120 @@
       "reason": "no_reward_signal",
       "hash": "3b9a1dea1475bf555a6904c0",
       "exp": "2026-12-25T23:41:49.152917+00:00"
+    },
+    "dear44558/makefun-solana-1h-paper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T23:47:18.377260+00:00"
+    },
+    "anyswap/AnyCall-Examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:47:18.352920+00:00"
+    },
+    "anyswap/multichain-smart-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:47:18.352531+00:00"
+    },
+    "AladdinDAO/fx-sdk-skill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e395c9ac1028514400a7b79e",
+      "exp": "2026-12-25T23:47:18.357409+00:00"
+    },
+    "anyswap/CrossChain-Bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:47:18.352746+00:00"
+    },
+    "AladdinDAO/fx-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5429854e5ff0f362af07a4ee",
+      "exp": "2026-12-25T23:47:18.356744+00:00"
+    },
+    "linear-protocol/linear-subgraph": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "166f3d779dc8309807a5b9ae",
+      "exp": "2026-12-25T23:47:18.365652+00:00"
+    },
+    "linear-protocol/LiNEAR": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "166f3d779dc8309807a5b9ae",
+      "exp": "2026-12-25T23:47:18.360706+00:00"
+    },
+    "SOL-Strategies/solana-validator-failover": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2efefc9588c645b05f06c2e",
+      "exp": "2026-12-25T23:47:18.347017+00:00"
+    },
+    "SOL-Strategies/solana-validator-version-sync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2efefc9588c645b05f06c2e",
+      "exp": "2026-12-25T23:47:18.347266+00:00"
+    },
+    "SOL-Strategies/solana-validator-snapshot-keeper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2efefc9588c645b05f06c2e",
+      "exp": "2026-12-25T23:47:18.347495+00:00"
+    },
+    "AladdinDAO/morpho-oracle-adapters": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "069a6e9f0953659a55c66dc4",
+      "exp": "2026-12-25T23:47:18.359099+00:00"
+    },
+    "AladdinDAO/fx-protocol-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "069a6e9f0953659a55c66dc4",
+      "exp": "2026-12-25T23:47:18.355101+00:00"
+    },
+    "linear-protocol/linear-bos-components": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0751e4560fd62a2bea70478a",
+      "exp": "2026-12-25T23:47:18.363538+00:00"
+    },
+    "SOL-Strategies/solana-validator-ha": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2efefc9588c645b05f06c2e",
+      "exp": "2026-12-25T23:47:18.346812+00:00"
+    },
+    "linear-protocol/phoenix-bonds": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b7ea3aa1f7fd41711c37795",
+      "exp": "2026-12-25T23:47:18.365910+00:00"
+    },
+    "SOL-Strategies/solana-validator-exporter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2efefc9588c645b05f06c2e",
+      "exp": "2026-12-25T23:47:18.350623+00:00"
+    },
+    "0xfreak0/sui-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2839d01f9216f4ab48fcb4b8",
+      "exp": "2026-12-25T23:47:19.923569+00:00"
+    },
+    "rayhelsabo954-glitch/solana-second-bell-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T23:47:19.561078+00:00"
     }
   },
   "etags": {
@@ -30931,14 +31045,14 @@
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\""
   },
   "org_checked": {
-    "AquaToken": "2026-12-22T11:35:34.943940+00:00",
-    "communityV3": "2026-12-22T11:35:34.943940+00:00",
-    "SOL-Strategies": "2026-12-22T11:35:34.943940+00:00",
-    "anyswap": "2026-12-22T11:35:34.943940+00:00",
-    "resupplyfi": "2026-12-22T11:35:34.943940+00:00",
-    "AladdinDAO": "2026-12-22T11:35:34.943940+00:00",
-    "linear-protocol": "2026-12-22T11:35:34.943940+00:00",
-    "yoprotocol": "2026-12-22T11:35:34.943940+00:00",
+    "AquaToken": "2026-12-22T23:46:03.578991+00:00",
+    "communityV3": "2026-12-22T23:46:03.578991+00:00",
+    "SOL-Strategies": "2026-12-22T23:46:03.578991+00:00",
+    "anyswap": "2026-12-22T23:46:03.578991+00:00",
+    "resupplyfi": "2026-12-22T23:46:03.578991+00:00",
+    "AladdinDAO": "2026-12-22T23:46:03.578991+00:00",
+    "linear-protocol": "2026-12-22T23:46:03.578991+00:00",
+    "yoprotocol": "2026-12-22T23:46:03.578991+00:00",
     "bitwaylabs": "2026-12-22T11:35:34.943940+00:00",
     "Tokemak": "2026-12-22T11:35:34.943940+00:00",
     "GoldFingerRWA": "2026-12-22T11:35:34.943940+00:00",
@@ -52661,9 +52775,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 24,
+  "defillama_offset": 104,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1154
+  "query_cursor": 10,
+  "cycle": 1155
 }
