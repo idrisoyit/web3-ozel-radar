@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "maxstev72/Network-Packet-Sniffer@4764239335cb72888920a8c525570dc2e08e4181": "2026-12-22T03:16:37.436337+00:00",
     "Mizd1r/rattlecolator@8ef5dda474f9ce419831802628b7f93d1aeafe2c": "2026-12-22T03:16:38.181599+00:00",
     "AdelosLabs/frccrprotocol@ec7d0ce20a660989301a9c1b8e643460c1731bbd": "2026-12-22T03:16:38.552830+00:00",
     "0xNyk/solana-pq-tpu-bench@036947da70de4bc3286cbcc992a11d8abadf738f": "2026-12-22T03:16:39.637106+00:00",
@@ -6001,7 +6000,8 @@
     "nolus-protocol/nolus-core@13ac95f8cbcd69e8c92710f81de30e4ddef775bd": "2026-12-22T15:15:42.862922+00:00",
     "lifinance/sdk@74e751f90482879f875ba74f8cf6aabb3ee6dab2": "2026-12-22T15:26:30.557317+00:00",
     "Senpi-ai/senpi-skills@85c032d5facf104e3fac0c78930cfc6abd5b2310": "2026-12-22T15:26:30.578470+00:00",
-    "HipoFinance/contract@d99b494a8bcf48b717ec327e225116dc00680ad9": "2026-12-22T16:01:08.103576+00:00"
+    "HipoFinance/contract@d99b494a8bcf48b717ec327e225116dc00680ad9": "2026-12-22T16:01:08.103576+00:00",
+    "corsur/swarm-tips@382c5818b781c5fbebdff6ee1ea0b16dfc2be9c5": "2026-12-22T16:05:36.703881+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6137,7 +6137,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "f4935d384dbe6832a8300b42e10830812a98c74b"
+      "last_sha": "382c5818b781c5fbebdff6ee1ea0b16dfc2be9c5"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6567,7 +6567,8 @@
   "repo_last_alert": {
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
-    "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00"
+    "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
+    "corsur/swarm-tips": "2026-12-22T16:05:36.703881+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -7637,7 +7638,7 @@
     },
     "corsur/swarm-tips": {
       "ok": true,
-      "hash": "d80dd1a61256bfadb72693c5",
+      "hash": "bdfdd4cecb4f0c6089597d10",
       "info": {
         "channels": [
           "Site/Form: https://swarm.tips/.well-known/bounty-scope.json, https://swarm.tips/.well-known/bounty-scope.json`"
@@ -7651,7 +7652,7 @@
         "homepage": "https://swarm.tips/docs",
         "reward_snippet": "oards, never forwarded to auto-responder LLMs, never auto-acked).  ## Bug Bounty Scope (Default-Deny Allowlist)  Canonical machine-readable allowlist: [`policies/bounty-s"
       },
-      "exp": "2026-12-24T03:15:41.461876+00:00"
+      "exp": "2026-12-24T04:05:37.159370+00:00"
     },
     "qwid-org/qwid-node": {
       "ok": true,
@@ -19874,6 +19875,42 @@
       "reason": "no_reward_signal",
       "hash": "0b16368aaabc9fe91dd4be45",
       "exp": "2026-12-25T16:02:24.459880+00:00"
+    },
+    "thebuilderbob339/solana-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:06:41.411713+00:00"
+    },
+    "femanuel1/three-small-smart-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:06:41.412946+00:00"
+    },
+    "Pantani/sunscreen": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "745cce27e1b9c44fa8484f51",
+      "exp": "2026-12-25T16:06:41.417937+00:00"
+    },
+    "Abdududu/aegisq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c4146a396fe9a5f6193fb165",
+      "exp": "2026-12-25T16:06:41.423459+00:00"
+    },
+    "cnpierrepapi/twofaced": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0620d2167f388a5877540a56",
+      "exp": "2026-12-25T16:06:41.419482+00:00"
+    },
+    "eitjuh/bnb-workshop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:06:41.415161+00:00"
     }
   },
   "etags": {
@@ -20469,7 +20506,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"f3759dbab57106ab14ae3ce45891765d8429155acb31060c5aaa36b4810b0c02\"",
+    "commit:corsur/swarm-tips:main": "\"c6117555c83c7624ada3fbf3319832c9a9621641b5b364df2930c1052c22dd4b\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -49271,9 +49308,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1061
+  "query_cursor": 4,
+  "cycle": 1062
 }
