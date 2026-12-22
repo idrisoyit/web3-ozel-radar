@@ -38805,7 +38805,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"7b3bdb5a7c48a5c1ebf3812aeb3e48e3fc72a78d730d8f9b235ec587fb15383a\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"9ea14ee42d956c0bb50b57251a5946d76ce4962a4192831e45bfd1ab0b4f4c96\"",
+    "commit:SaabFi/token:main": "\"1331d5ac4428c28dff697134512085f5ea25dd10ecf402c9b7398b8e219697d2\"",
     "commit:solana-dad/terminal:main": "\"ff7e381566f33673d2067cdde3e1df9f2d52b28dd17195e09037bd8aec4364e6\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -48324,9 +48324,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 584,
+  "defillama_offset": 664,
   "last_defillama_sync": "2026-12-22T01:32:54.237698+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 902
+  "query_cursor": 6,
+  "cycle": 903
 }
