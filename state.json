@@ -19018,6 +19018,60 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T14:26:53.368925+00:00"
+    },
+    "ming35753-g/u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T14:32:12.681889+00:00"
+    },
+    "ming35753-g/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T14:32:12.686171+00:00"
+    },
+    "ming35753-g/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T14:32:12.681758+00:00"
+    },
+    "jlam000/defi-perp-dex-market-making": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:32:12.681249+00:00"
+    },
+    "ahvcxa/esikkasa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "89b7cda85722a7848aad50f7",
+      "exp": "2026-12-25T14:32:12.723203+00:00"
+    },
+    "Fahridin12/Solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:32:12.687179+00:00"
+    },
+    "crossecute/protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:32:12.704393+00:00"
+    },
+    "jolizeh/vault-wrapped": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:32:12.723552+00:00"
+    },
+    "YhonaPeguero/RepuLink": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d3f8b3e176553befe970fca5",
+      "exp": "2026-12-25T14:32:12.684434+00:00"
     }
   },
   "etags": {
@@ -48413,9 +48467,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1042
+  "query_cursor": 10,
+  "cycle": 1043
 }
