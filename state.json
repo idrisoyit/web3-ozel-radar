@@ -43816,12 +43816,12 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"558895e0f401be0152fd5e33c0a9274f59bd01b8b4b77cd657681c2665132b93\"",
     "commit:HipoFinance/borrower:main": "\"cdcc2b975380042670c94feafe8a5e5a226c8f83b8b6cee705661b3fcee2bc98\"",
-    "commit:HipoFinance/contract:main": "\"bb9a16a8b38719a4501bf231466abe347d8220bf886e1cf1ec77df341bb95a97\"",
+    "commit:HipoFinance/contract:main": "\"e64424f80088dd09c24091d95fa077e58316b204ec2b6169f194bc4506b541cb\"",
     "commit:HipoFinance/jackpot:main": "\"d6c6220914d4467e8243831105ec76fbcafe4a4fe6615979c46e903fefd25028\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"01e78f097e56b944273693f0492b24d686f807c00085dbeeed266700678af7c5\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"d95ab62df7078390391b5fa7adfcde41fc30256639ddf5c09c186c5dd5ac990b\"",
     "commit:ChiliSwap/ChiliToken:main": "\"46bb764cdb7ad57587657a8f2f26f944440f704f3fb386d3e5f197dddce0ef9c\"",
-    "commit:nolus-protocol/nolus-core:main": "\"e4027812c066483d860eced1db91d6a52754b539abc19713c535e828a5d20c4f\"",
+    "commit:nolus-protocol/nolus-core:main": "\"350853548909e87d679fd33034469da5625229ce7ebaa17a0bbeb7402f2e6a6e\"",
     "commit:nolus-protocol/.github:main": "\"4f3d1e4fa081d8a69eded7c7837273f478f225628c3c1706ef190bc2ff7f991a\"",
     "commit:Contrax-co/contrax-web:main": "\"3670b7095f78f89a5432e30bf426d5ec852a3654f7f2f2cb9cd3796bd029103a\"",
     "commit:Contrax-co/contrax-dapp:main": "\"abdec18a80766667bee19861c0a1e1b90b9ae415fa623e53a6341159d276f3e8\"",
@@ -51381,9 +51381,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 1220,
+  "defillama_offset": 1300,
   "last_defillama_sync": "2026-12-22T01:32:54.237698+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 952
+  "query_cursor": 14,
+  "cycle": 953
 }
