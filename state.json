@@ -7178,7 +7178,7 @@
         "homepage": "https://xnotok-ops.github.io/bounty-radar/",
         "reward_snippet": "ightgreen)](https://xnotok-ops.github.io/bounty-radar)  **Interactive bug bounty research dashboard** — CVE hunting, DeFi exploits, audit findings, and vulnerability patt"
       },
-      "exp": "2026-12-22T18:25:52.455591+00:00"
+      "exp": "2026-12-24T06:26:39.377108+00:00"
     },
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
       "ok": true,
@@ -21071,6 +21071,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T18:21:40.679108+00:00"
+    },
+    "ronadoai/mcp-config-doctor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:26:39.378301+00:00"
+    },
+    "ronadoai/wallet-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:26:39.377654+00:00"
+    },
+    "Artem-Kornilov-pro/decentralized-messenger": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9a96774417e24528605c2818",
+      "exp": "2026-12-25T18:26:39.413139+00:00"
+    },
+    "Kia2002/rnaep-blockchain-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:26:39.399734+00:00"
+    },
+    "arthurhrc/lastro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6c04adbac8600b73bf8c15ca",
+      "exp": "2026-12-25T18:26:39.378040+00:00"
     }
   },
   "etags": {
@@ -50469,9 +50499,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1090
+  "query_cursor": 10,
+  "cycle": 1091
 }
