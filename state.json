@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "getkenning/labels@bdff1752f20aa9ebfd2d5b03c697ba887f981ca0": "2026-12-22T03:16:40.640232+00:00",
     "SecretArrow/dVPN-Desktop@f580b6f9aa3c3ccd71dedc26abe27b53d48bac26": "2026-12-22T03:16:40.843433+00:00",
     "Project-Solutions-2026/Vault@2869896855d5383467d20ea240cf97f1f1360b24": "2026-12-22T03:16:40.851735+00:00",
     "hzpwe/falcon512-avx512@6dcdd2ebc7fb49b53510ddd2acc68d11edde573b": "2026-12-22T03:16:40.854458+00:00",
@@ -6001,7 +6000,8 @@
     "LFDT-Lineth/lineth-monorepo@63e1c52b5c3425387e01de4407ee1684791befdf": "2026-12-22T17:10:45.901378+00:00",
     "zcash/lightwalletd@6ac356dd0bce40e7eef4892149bac5ec5a39236f": "2026-12-22T17:16:40.061859+00:00",
     "osmosis-labs/osmosis@93a9091c811b9a408fee3665988a3fcdcd93d45c": "2026-12-22T17:30:52.448972+00:00",
-    "osmosis-labs/osmosis@9ad207e24f1ce60c393cf77c14e48b7ee619ba26": "2026-12-22T17:45:38.162004+00:00"
+    "osmosis-labs/osmosis@9ad207e24f1ce60c393cf77c14e48b7ee619ba26": "2026-12-22T17:45:38.162004+00:00",
+    "osmosis-labs/osmosis@bedd3dadfb571f3a9325800634c37b559a4f97a6": "2026-12-22T17:55:32.427452+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6173,7 +6173,7 @@
       "lang": "go",
       "stars": 959,
       "created_at": "2020-10-17T09:24:41Z",
-      "last_sha": "9ad207e24f1ce60c393cf77c14e48b7ee619ba26"
+      "last_sha": "bedd3dadfb571f3a9325800634c37b559a4f97a6"
     },
     "arkadiko-dao/arkadiko": {
       "branch": "master",
@@ -20819,6 +20819,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T17:51:56.888829+00:00"
+    },
+    "Gbangbolaoluwagbemiga/no-fake-alert": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "90e6b122b7460de81b763828",
+      "exp": "2026-12-25T17:56:36.943132+00:00"
+    },
+    "devshaydez/scrub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e84fdec5c9d9e8b9d590ba84",
+      "exp": "2026-12-25T17:56:36.940305+00:00"
+    },
+    "bitcoderishi/KoraMediaVault---A-Media-Player": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:56:36.927935+00:00"
+    },
+    "Mestarkris/wip-market": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:56:36.937281+00:00"
+    },
+    "QubicSwap/QubicSwap-DEX": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7b461d2d91e6e86fbcd96145",
+      "exp": "2026-12-25T17:56:36.938043+00:00"
+    },
+    "NetronaDev/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4d7cd1f0331d235631834691",
+      "exp": "2026-12-25T17:56:36.937882+00:00"
     }
   },
   "etags": {
@@ -21284,7 +21320,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"96e7a11b0e68b13858ac91f7364ee7d7b843022e467849383ef54a237511e2dd\"",
+    "commit:osmosis-labs/osmosis:main": "\"5618e68aaed059351df665cb4fd9be783c0ee6bb0eafa045e45b0f458916d3de\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"490395b55e51f92a36f144da7b915eaba80df031c37d798ba9ab5953795c14a2\"",
     "commit:djshellshoxxx/poppercert:main": "\"724d27099bd949d45c76b4bc92d0f42f79d4d70dce18435669bcdd12ac072abc\"",
@@ -28503,7 +28539,7 @@
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
     "commit:Senpi-ai/senpi-skills:main": "\"267a933b86cc9efa54a23faf134e8aca47434f5f8a6cb6571ccb17bfd532ca47\"",
     "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
-    "rel:osmosis-labs/osmosis": "\"9c96544c0266d698616f76f6cabf6bbcdf60212e5e6631977287ad623aac47e1\""
+    "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T11:35:34.943940+00:00",
@@ -50217,9 +50253,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1084
+  "query_cursor": 6,
+  "cycle": 1085
 }
