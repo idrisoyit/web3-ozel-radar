@@ -19978,6 +19978,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T16:16:38.809685+00:00"
+    },
+    "Heliobond/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d04aa1238550e42f66bd32d9",
+      "exp": "2026-12-25T16:21:58.041554+00:00"
+    },
+    "SprLatch/sprlatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4d1bd52b6fd479ae475eeb5a",
+      "exp": "2026-12-25T16:21:58.031065+00:00"
+    },
+    "riyashikanedunchezhian-lgtm/cp-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:21:58.100814+00:00"
+    },
+    "gradaom/solana-nft-minting": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bc5b07fc8cda1fb75b7a4695",
+      "exp": "2026-12-25T16:21:58.056317+00:00"
+    },
+    "SendaLabs/SendaBussines": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ae24084ef56d0fd34e25e1d",
+      "exp": "2026-12-25T16:21:58.044805+00:00"
+    },
+    "jinx-trade/jinx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:21:58.031569+00:00"
+    },
+    "fatassmachine-cell/monolith-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f30e91cb69e3c14ac4ca809",
+      "exp": "2026-12-25T16:21:58.034423+00:00"
+    },
+    "cosante/memetrader-live-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:21:58.030867+00:00"
+    },
+    "laskovmitro-art/solana-balance-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:21:58.031417+00:00"
+    },
+    "anapests-2panted/Solscan-PC-Explorer-Tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:21:58.039371+00:00"
     }
   },
   "etags": {
@@ -49375,9 +49435,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1064
+  "query_cursor": 14,
+  "cycle": 1065
 }
