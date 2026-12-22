@@ -268,7 +268,7 @@ SECURITY_KEYWORDS = (
     "share", "convertto", "preview", "redeem", "claim", "escrow",
 )
 
-LOCK = threading.Lock()
+LOCK = threading.RLock()
 CORE_REMAINING = 5000 if USING_PAT else 1000
 SEARCH_REMAINING = 30
 STATS = {
