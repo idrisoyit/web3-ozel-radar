@@ -22175,6 +22175,120 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T20:56:48.333248+00:00"
+    },
+    "Stayfinmatch/skarbitra-trader-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "094e86d1838e1b9a21e24259",
+      "exp": "2026-12-25T21:02:01.702620+00:00"
+    },
+    "ethbob/ethbob": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:02:01.708343+00:00"
+    },
+    "ConvergeStorekeeper/hoiprp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T21:02:01.702951+00:00"
+    },
+    "nerjok/smart-contract-frameworks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:02:01.723683+00:00"
+    },
+    "BackerVacuum/jnruls": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T21:02:01.703970+00:00"
+    },
+    "candidate-mall/solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:02:01.703564+00:00"
+    },
+    "storbaz/chainsight-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:02:01.715182+00:00"
+    },
+    "Hacenaidi/medsecure": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "07288aa40fc811f03d347ee3",
+      "exp": "2026-12-25T21:02:01.729457+00:00"
+    },
+    "solanachetis/seeker-preflight": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:02:01.703047+00:00"
+    },
+    "moe402com/moe-id-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3d7cf68b5de374cef3f64967",
+      "exp": "2026-12-25T21:02:02.477645+00:00"
+    },
+    "bitnormie01/clawback-aware-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0988feeda05958257f1f4c72",
+      "exp": "2026-12-25T21:02:02.483600+00:00"
+    },
+    "BuidlGuidl/learning-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8ddd8b39414a348e231864c2",
+      "exp": "2026-12-25T21:02:02.445545+00:00"
+    },
+    "feralcloudshaft/lgnfyt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "207b272fb570184ca29ad22a",
+      "exp": "2026-12-25T21:02:01.726227+00:00"
+    },
+    "rhythmanbusnips/xtpqrg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "07d244a27820266b9cab6d6d",
+      "exp": "2026-12-25T21:02:01.728937+00:00"
+    },
+    "forcescreenconceal83/jdtsrl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "af74a804f8eab6af7826b203",
+      "exp": "2026-12-25T21:02:01.723324+00:00"
+    },
+    "flagsheikhemporium/onrjpn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d57472c311520bfe9d54760a",
+      "exp": "2026-12-25T21:02:01.702844+00:00"
+    },
+    "emotionoximagine/gvfrzs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7fe76471d1c0fc02b4e384b7",
+      "exp": "2026-12-25T21:02:01.729056+00:00"
+    },
+    "nadirblazesoar/dolfji": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bfc913d05f0003b4495c3790",
+      "exp": "2026-12-25T21:02:01.723518+00:00"
+    },
+    "MythicCaretakerTally/vzfyyt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1a3b05e376d7eadba53a6b7b",
+      "exp": "2026-12-25T21:02:01.728143+00:00"
     }
   },
   "etags": {
@@ -51575,9 +51689,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1121
+  "query_cursor": 12,
+  "cycle": 1122
 }
