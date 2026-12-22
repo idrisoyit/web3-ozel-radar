@@ -22719,6 +22719,48 @@
       "reason": "no_reward_signal",
       "hash": "a13aa94c94bf8131fd2d2ec2",
       "exp": "2026-12-25T22:06:35.319150+00:00"
+    },
+    "wrfcoin/defi-protocols": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "64170e5981fc6398ca48588d",
+      "exp": "2026-12-29T22:16:45.501425+00:00"
+    },
+    "Sperax/chatgpt-plugin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "973c7c35c41fe1640a1e6198",
+      "exp": "2026-12-25T22:16:45.504737+00:00"
+    },
+    "bigrceo/qseal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d510f95eecbbae1e10e74c1a",
+      "exp": "2026-12-25T22:16:45.500909+00:00"
+    },
+    "BEE-Eco/Solana-USTD-Metadata": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:16:45.501112+00:00"
+    },
+    "sm33f3r/muneo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:16:45.513309+00:00"
+    },
+    "emunkh302/horizon-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f8798f5b01e6faefe9d9cb5",
+      "exp": "2026-12-25T22:16:45.581194+00:00"
+    },
+    "Shanumameyra/solana-1h-paper-sprint-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T22:16:45.506631+00:00"
     }
   },
   "etags": {
@@ -52120,9 +52162,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1136
+  "query_cursor": 14,
+  "cycle": 1137
 }
