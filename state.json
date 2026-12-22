@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Patrick-Ehimen/foresight@204344be998d27499c405f75a3db3aee9569937a": "2026-12-22T03:16:40.637939+00:00",
     "getkenning/labels@bdff1752f20aa9ebfd2d5b03c697ba887f981ca0": "2026-12-22T03:16:40.640232+00:00",
     "SecretArrow/dVPN-Desktop@f580b6f9aa3c3ccd71dedc26abe27b53d48bac26": "2026-12-22T03:16:40.843433+00:00",
     "Project-Solutions-2026/Vault@2869896855d5383467d20ea240cf97f1f1360b24": "2026-12-22T03:16:40.851735+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@5b85742189f0b9bf988f8f0e0256dc3e5daf5267": "2026-12-22T17:05:51.006604+00:00",
     "LFDT-Lineth/lineth-monorepo@63e1c52b5c3425387e01de4407ee1684791befdf": "2026-12-22T17:10:45.901378+00:00",
     "zcash/lightwalletd@6ac356dd0bce40e7eef4892149bac5ec5a39236f": "2026-12-22T17:16:40.061859+00:00",
-    "osmosis-labs/osmosis@93a9091c811b9a408fee3665988a3fcdcd93d45c": "2026-12-22T17:30:52.448972+00:00"
+    "osmosis-labs/osmosis@93a9091c811b9a408fee3665988a3fcdcd93d45c": "2026-12-22T17:30:52.448972+00:00",
+    "osmosis-labs/osmosis@9ad207e24f1ce60c393cf77c14e48b7ee619ba26": "2026-12-22T17:45:38.162004+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6173,7 +6173,7 @@
       "lang": "go",
       "stars": 959,
       "created_at": "2020-10-17T09:24:41Z",
-      "last_sha": "93a9091c811b9a408fee3665988a3fcdcd93d45c"
+      "last_sha": "9ad207e24f1ce60c393cf77c14e48b7ee619ba26"
     },
     "arkadiko-dao/arkadiko": {
       "branch": "master",
@@ -6570,7 +6570,7 @@
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
     "corsur/swarm-tips": "2026-12-22T17:05:51.006604+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
-    "osmosis-labs/osmosis": "2026-12-22T17:30:52.448972+00:00"
+    "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -20657,6 +20657,108 @@
       "reason": "no_reward_signal",
       "hash": "f9e2f389a3001967977c4d14",
       "exp": "2026-12-25T17:41:56.792352+00:00"
+    },
+    "lfdt-ibc/ibc": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "0916a9b78968a4ae215f022e",
+      "exp": "2026-12-29T17:46:46.184998+00:00"
+    },
+    "Basselalshayeb2/zkteco-protocol-ts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c4f4c74c57173a370059ad5b",
+      "exp": "2026-12-25T17:46:46.154622+00:00"
+    },
+    "shippedagents/shipped-agents": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "28fff20e8b44abbaf52a10b7",
+      "exp": "2026-12-29T17:46:46.176303+00:00"
+    },
+    "ronadoai/bot-bootstrap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.161329+00:00"
+    },
+    "ronadoai/wallet-utils": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.167389+00:00"
+    },
+    "ApeWorX/ape-solana": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a3f7425e6269c3393d18eaa1",
+      "exp": "2026-12-29T17:46:46.154884+00:00"
+    },
+    "ronadoai/jup-route-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.154757+00:00"
+    },
+    "feralcloudshaft/mrstxl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T17:46:46.160258+00:00"
+    },
+    "Sagar133/private-policy-keystore": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.160378+00:00"
+    },
+    "HiddenDestroyer/gszmfs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T17:46:46.158682+00:00"
+    },
+    "ronadoai/claim-helper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.165430+00:00"
+    },
+    "wali-hu/solana-events-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:46:46.154501+00:00"
+    },
+    "jeffrey-graham/solana-kalman-xsec-residual-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T17:46:46.163461+00:00"
+    },
+    "NonFungibleH/vestream-mcp-server": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "900a5f4a6cb8c11d3fe369ca",
+      "exp": "2026-12-25T17:46:46.164283+00:00"
+    },
+    "galleonlabs/crypto-defi-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e55c39d8aa32d2e5b5899d36",
+      "exp": "2026-12-25T17:46:46.347708+00:00"
+    },
+    "ronadoai/workspace-audit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "36a3284ededa26557b808ec3",
+      "exp": "2026-12-25T17:46:46.162986+00:00"
+    },
+    "johanbhalsod/Secure-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c1dad4f19cfe5d3d0cc28bee",
+      "exp": "2026-12-25T17:46:47.209611+00:00"
     }
   },
   "etags": {
@@ -21122,7 +21224,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"32619cf7610830ba14544a197e9ed6d1bbda6a24e176e4068f2c9175c74d600a\"",
+    "commit:osmosis-labs/osmosis:main": "\"96e7a11b0e68b13858ac91f7364ee7d7b843022e467849383ef54a237511e2dd\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"490395b55e51f92a36f144da7b915eaba80df031c37d798ba9ab5953795c14a2\"",
     "commit:djshellshoxxx/poppercert:main": "\"724d27099bd949d45c76b4bc92d0f42f79d4d70dce18435669bcdd12ac072abc\"",
@@ -50055,9 +50157,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 32,
+  "defillama_offset": 112,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1082
+  "query_cursor": 10,
+  "cycle": 1083
 }
