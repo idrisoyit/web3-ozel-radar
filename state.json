@@ -20603,6 +20603,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T17:36:28.047382+00:00"
+    },
+    "masterputra169/MasterMint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "79464d195f81e76b517fe73f",
+      "exp": "2026-12-25T17:40:13.127775+00:00"
+    },
+    "PMota173/vault-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:40:13.154353+00:00"
+    },
+    "octillerage/wiki-export": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:40:13.153975+00:00"
+    },
+    "paranoiadelirante/poolguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b31f973a650ca3638f83108",
+      "exp": "2026-12-25T17:40:13.121942+00:00"
+    },
+    "akoshanov/defi-lending-capital-budgeting": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T17:40:13.121494+00:00"
+    },
+    "otter-sec/solana-verified-programs-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f160d590420d0daf7efb7e3a",
+      "exp": "2026-12-25T17:40:13.142996+00:00"
     }
   },
   "etags": {
@@ -50001,9 +50037,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1080
+  "query_cursor": 14,
+  "cycle": 1081
 }
