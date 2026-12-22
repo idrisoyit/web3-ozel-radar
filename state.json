@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Jeremiah-D/anchor-escrow-vault@518602db5e8bf0f223f70dc1ba2da341b7264bda": "2026-12-22T03:16:41.415302+00:00",
     "Reeve-Agents/reeve-api@8091d995426a31354bcd5838590ce6b11a6c604b": "2026-12-22T03:16:41.895251+00:00",
     "lightningnetwork/lnd@96ed519ee574ad20e8d5f5510b28210d21a164f2": "2026-12-22T03:16:46.471176+00:00",
     "iosai2035/left-on-read-20261222@1f709fc604e6f9b9725c9f73edca401d7d326123": "2026-12-22T03:16:48.479099+00:00",
@@ -6001,7 +6000,8 @@
     "osmosis-labs/osmosis@18af5d61a4a748840720381679c20ca7bcbc1ba0": "2026-12-22T18:01:02.814498+00:00",
     "osmosis-labs/osmosis@197ac4f92ab8513cced40d6c688081db935fb577": "2026-12-22T18:20:41.795030+00:00",
     "provenance-io/provenance@35a2d49e45669f2c1244f158604bfdc083de8d74": "2026-12-22T18:32:04.690492+00:00",
-    "hifriendbot/agentwallet-mcp@84ffd896ef547cb312ef75e68133387089dab4ea": "2026-12-22T18:46:49.242342+00:00"
+    "hifriendbot/agentwallet-mcp@84ffd896ef547cb312ef75e68133387089dab4ea": "2026-12-22T18:46:49.242342+00:00",
+    "osmosis-labs/osmosis@b306582e2121a4af6782889bbbc3a3c259335128": "2026-12-22T20:01:05.599696+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6173,7 +6173,7 @@
       "lang": "go",
       "stars": 959,
       "created_at": "2020-10-17T09:24:41Z",
-      "last_sha": "197ac4f92ab8513cced40d6c688081db935fb577"
+      "last_sha": "b306582e2121a4af6782889bbbc3a3c259335128"
     },
     "arkadiko-dao/arkadiko": {
       "branch": "master",
@@ -21797,6 +21797,78 @@
       "reason": "no_reward_signal",
       "hash": "61a9a1f59a3f9f0a532c7141",
       "exp": "2026-12-25T19:56:26.700828+00:00"
+    },
+    "jeffchew/family-chores": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fbd7bee31b1d73102c37f816",
+      "exp": "2026-12-25T20:02:02.089999+00:00"
+    },
+    "Pactwright/Pactwright-studio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9ca007f1002233be0128d278",
+      "exp": "2026-12-25T20:02:02.081863+00:00"
+    },
+    "jerobernardi/erc20-escrow-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2bd72d02dd593cae0c93950b",
+      "exp": "2026-12-25T20:02:02.089083+00:00"
+    },
+    "jerobernardi/dao-voting-meta-tx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.107918+00:00"
+    },
+    "nico-xia/x402-solidity-sentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.118783+00:00"
+    },
+    "IngenieurKonate/Votons": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.098468+00:00"
+    },
+    "Nara-bot/solana-nft-indexer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.110843+00:00"
+    },
+    "mrglitchbz2/mrglitchbz2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.102021+00:00"
+    },
+    "Nyx1226/plyra-contracts-40d6940_PoC": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:02:02.188258+00:00"
+    },
+    "Qyron-Post-Quantum/qyron-contracts": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "af78049cc5de717045faae78",
+      "exp": "2026-12-29T20:02:02.105259+00:00"
+    },
+    "feralcloudshaft/wqxsqw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8188c84ab9d8c4e0075f5ab",
+      "exp": "2026-12-25T20:02:02.100604+00:00"
+    },
+    "shinzonetwork/shinzo-generator-client": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6a0aa581a1af90d75b903159",
+      "exp": "2026-12-25T20:02:02.067813+00:00"
     }
   },
   "etags": {
@@ -22262,7 +22334,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"f86ec2e73839c323bc6f8daa455dcf9c0742d87ad38af4229af0d89ee51d4a32\"",
+    "commit:osmosis-labs/osmosis:main": "\"db092480b854e215d28ee568e56303642d588a54a650960325a54768d1fe24ee\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"490395b55e51f92a36f144da7b915eaba80df031c37d798ba9ab5953795c14a2\"",
     "commit:djshellshoxxx/poppercert:main": "\"724d27099bd949d45c76b4bc92d0f42f79d4d70dce18435669bcdd12ac072abc\"",
@@ -51197,9 +51269,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1109
+  "query_cursor": 4,
+  "cycle": 1110
 }
