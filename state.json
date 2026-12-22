@@ -19561,6 +19561,60 @@
         "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
       },
       "exp": "2026-12-24T03:26:30.557319+00:00"
+    },
+    "Drakkar-Software/OctoBot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8565bf43858ec1c76f2b4a3",
+      "exp": "2026-12-25T15:32:17.269911+00:00"
+    },
+    "vtpy23/Blockchain-Lab3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:32:17.273424+00:00"
+    },
+    "Mustywalletdev/lede": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1cab32573e4a4c68ffd58f21",
+      "exp": "2026-12-25T15:32:17.278609+00:00"
+    },
+    "Misagh95/droperog": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:32:17.275717+00:00"
+    },
+    "ddt1533/multichain-wallet-inventory": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:32:17.266661+00:00"
+    },
+    "Stenda-Group/Solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d0cd5027ad730cbe9765f89f",
+      "exp": "2026-12-25T15:32:17.274067+00:00"
+    },
+    "Jay666chou/mf-solana-zscore-reversion": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:32:17.267212+00:00"
+    },
+    "cloudcover95/JuniorHome": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:32:17.277897+00:00"
+    },
+    "ShinjukuStaition/shinjuku-shield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6bdd5b4a76fb6a0a440db440",
+      "exp": "2026-12-25T15:32:17.269412+00:00"
     }
   },
   "etags": {
@@ -48958,9 +49012,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1054
+  "query_cursor": 2,
+  "cycle": 1055
 }
