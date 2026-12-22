@@ -22343,6 +22343,78 @@
       "reason": "no_reward_signal",
       "hash": "db1f2241573ffd799c2556d9",
       "exp": "2026-12-25T21:06:40.986592+00:00"
+    },
+    "vishwadish/Nightshift": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d54741b850a970ff9ee8f37",
+      "exp": "2026-12-25T21:11:38.163263+00:00"
+    },
+    "ethsystems/pocs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:11:38.202782+00:00"
+    },
+    "packsaviorcleanse/lqbhnt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T21:11:38.163044+00:00"
+    },
+    "Amir-11/mysol-watch-Digdeepit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:11:38.169245+00:00"
+    },
+    "shumhn/Clutch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2fe207f3001cd45c76caa17f",
+      "exp": "2026-12-25T21:11:38.175322+00:00"
+    },
+    "stitchenvoysack/hfnwqq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "476c4c49a0c72d84fb92502c",
+      "exp": "2026-12-25T21:11:38.187939+00:00"
+    },
+    "forcescreenconceal83/pznupz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "511142e60cff59728a2072c3",
+      "exp": "2026-12-25T21:11:38.188376+00:00"
+    },
+    "nadirblazesoar/vnkyeh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b47de4b99fe03731659f7d20",
+      "exp": "2026-12-25T21:11:38.166126+00:00"
+    },
+    "SeniorOvercome/ybpllk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "24dd4fe23c3e27d7b2dc0f5c",
+      "exp": "2026-12-25T21:11:38.162840+00:00"
+    },
+    "vergeseniorshack/bhjenp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "155ff0aac6bf066ab9012db8",
+      "exp": "2026-12-25T21:11:38.185460+00:00"
+    },
+    "circletanagervision/bhsphm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "66e0a1f6777a8af8abfb82d3",
+      "exp": "2026-12-25T21:11:38.187761+00:00"
+    },
+    "LabelLevelTongs41/ehztqz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "65d2ee6e6ae03295869168a4",
+      "exp": "2026-12-25T21:11:38.188081+00:00"
     }
   },
   "etags": {
@@ -51743,9 +51815,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1123
+  "query_cursor": 8,
+  "cycle": 1124
 }
