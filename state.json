@@ -19186,6 +19186,102 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T14:56:30.936135+00:00"
+    },
+    "pina-rs/amm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f3658b2ba1524eeec2d0878f",
+      "exp": "2026-12-25T15:02:27.299273+00:00"
+    },
+    "credfeto/recommendations-defi-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bfd628571623a9a4e965bc80",
+      "exp": "2026-12-25T15:02:27.305592+00:00"
+    },
+    "CrowdStrike/foundry-sample-threat-intel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "267f047d329d6b8f8e518682",
+      "exp": "2026-12-25T15:02:27.333285+00:00"
+    },
+    "Forcechelocate/rkkkyu": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "86582d71059a74b74fc7aa2a",
+      "exp": "2026-12-29T15:02:27.460832+00:00"
+    },
+    "zazza123/cyhole": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0ba804e6a34e38bf8c8f333e",
+      "exp": "2026-12-25T15:02:27.301251+00:00"
+    },
+    "wigar30/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61451d1927ec7c287e885e6a",
+      "exp": "2026-12-25T15:02:27.480862+00:00"
+    },
+    "viper402dev/viper402-safe-bot-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a8fce4c7935ef9110b78761a",
+      "exp": "2026-12-25T15:02:27.296745+00:00"
+    },
+    "eredoeth/eredo-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.296530+00:00"
+    },
+    "haiderlikesrust/solana-sock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.295911+00:00"
+    },
+    "safwaankira/trash2stock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.312336+00:00"
+    },
+    "LMH-Solutions/strikebook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.308487+00:00"
+    },
+    "jimbo530/mft-bnkr-sync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.313441+00:00"
+    },
+    "Freebielife/ton-defi-believers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:02:27.295636+00:00"
+    },
+    "notchx-protocol/notchx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f285c2f5315052d6597f2466",
+      "exp": "2026-12-25T15:02:27.515422+00:00"
+    },
+    "LabelLevelTongs41/hnerou": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e8e85b4ae3aedbe589088c0d",
+      "exp": "2026-12-25T15:02:27.296341+00:00"
+    },
+    "pzzaworks/titan-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "52daacefa587d9b02bc8e33f",
+      "exp": "2026-12-25T15:02:27.298140+00:00"
     }
   },
   "etags": {
@@ -48581,9 +48677,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1048
+  "query_cursor": 14,
+  "cycle": 1049
 }
