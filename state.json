@@ -19072,6 +19072,42 @@
       "reason": "no_reward_signal",
       "hash": "d3f8b3e176553befe970fca5",
       "exp": "2026-12-25T14:32:12.684434+00:00"
+    },
+    "oplosy/launchtap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9642a2be9c1fcdc1cd408130",
+      "exp": "2026-12-25T14:36:25.235782+00:00"
+    },
+    "portage667/portage-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "821aa092c9e6b98825864623",
+      "exp": "2026-12-25T14:36:25.239165+00:00"
+    },
+    "stawuah/protoc-rpc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:36:25.238937+00:00"
+    },
+    "21pounder/rust-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:36:25.235477+00:00"
+    },
+    "stawuah/maxcth": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:36:25.235689+00:00"
+    },
+    "hioraeriska/sol1h21-v5-segment": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0cd4dc14d12f3b08b6a514d5",
+      "exp": "2026-12-25T14:36:25.235222+00:00"
     }
   },
   "etags": {
@@ -48467,9 +48503,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1043
+  "query_cursor": 8,
+  "cycle": 1044
 }
