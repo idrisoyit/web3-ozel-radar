@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "hzpwe/mldsa-avx512@c204ed7e0756b4d0aea205711af95230b77a44ac": "2026-12-22T03:16:40.984097+00:00",
     "Jeremiah-D/anchor-escrow-vault@518602db5e8bf0f223f70dc1ba2da341b7264bda": "2026-12-22T03:16:41.415302+00:00",
     "Reeve-Agents/reeve-api@8091d995426a31354bcd5838590ce6b11a6c604b": "2026-12-22T03:16:41.895251+00:00",
     "lightningnetwork/lnd@96ed519ee574ad20e8d5f5510b28210d21a164f2": "2026-12-22T03:16:46.471176+00:00",
@@ -6001,7 +6000,8 @@
     "osmosis-labs/osmosis@bedd3dadfb571f3a9325800634c37b559a4f97a6": "2026-12-22T17:55:32.427452+00:00",
     "osmosis-labs/osmosis@18af5d61a4a748840720381679c20ca7bcbc1ba0": "2026-12-22T18:01:02.814498+00:00",
     "osmosis-labs/osmosis@197ac4f92ab8513cced40d6c688081db935fb577": "2026-12-22T18:20:41.795030+00:00",
-    "provenance-io/provenance@35a2d49e45669f2c1244f158604bfdc083de8d74": "2026-12-22T18:32:04.690492+00:00"
+    "provenance-io/provenance@35a2d49e45669f2c1244f158604bfdc083de8d74": "2026-12-22T18:32:04.690492+00:00",
+    "hifriendbot/agentwallet-mcp@84ffd896ef547cb312ef75e68133387089dab4ea": "2026-12-22T18:46:49.242342+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -21265,6 +21265,54 @@
       "reason": "no_reward_signal",
       "hash": "61e69d5da36bb2941fb8cd64",
       "exp": "2026-12-25T18:41:41.752499+00:00"
+    },
+    "qavvi/qavvi-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "51b75f859f3554a75d8567c1",
+      "exp": "2026-12-25T18:46:49.237041+00:00"
+    },
+    "GOD-SP3LL/heavenly-seal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:46:49.223851+00:00"
+    },
+    "qavvi/qavvi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:46:49.237182+00:00"
+    },
+    "vignesh-nagarajan-vn/World-Models": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:46:49.228658+00:00"
+    },
+    "DHOTNetworks/zork-starter-dao": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "58e9a8513adfd5f2a2098b79",
+      "exp": "2026-12-25T18:46:49.231917+00:00"
+    },
+    "kalasik52/x402hub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "db0d51acc8a868d9219f30af",
+      "exp": "2026-12-25T18:46:49.234430+00:00"
+    },
+    "jonathan-moore58/bridge-zero": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b18fcdba30352f5e5e489cb",
+      "exp": "2026-12-25T18:46:49.243912+00:00"
+    },
+    "DHOTNetworks/zork-starter-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0827636b5a91819d0b3e1b89",
+      "exp": "2026-12-25T18:46:49.234293+00:00"
     }
   },
   "etags": {
@@ -24605,7 +24653,7 @@
     "commit:anapests-2panted/Solscan-PC-Explorer-Tools:main": "\"da778267ea844adc8e3fa993ead3a9b546a0c8b13972e91bd134747cf2ec0529\"",
     "commit:lunged-34912-parade/1inch-Desktop-Aggregator-Enhanced:main": "\"774efaa28aa22f24c64d91e7e11c1563c4c941f2ba7d86dae67936635b2d03b0\"",
     "commit:ZK-VOTE/ZK-VOTE:main": "\"b8691dfa72ef98e696a1b1977010a5ec18a063debacc2f7c292650530229919e\"",
-    "commit:hifriendbot/agentwallet-mcp:main": "\"1994e3a21a3e416793f552938640a0d7b740165500ab714d512b2ae0fcd63ddd\"",
+    "commit:hifriendbot/agentwallet-mcp:main": "\"8abdf35e2090e987b70747278fcc62d5c2236a512e68ddfffefc88a2c473ab26\"",
     "commit:Ajibobo-3/rune-rush-duel:main": "\"5fb65ad5e61cdaa53e0fef4dd7f04499573bba06490b687de719ac952bc9bc89\"",
     "commit:Yasir-Rehan/fixreview:main": "\"5fe4cc32275e1b448bf6b5654f9c1fef63771e15bae760069ad1acf12ba3d8f3\"",
     "commit:JpFernandes77/lastro-mvp:main": "\"5c169170d990dde8fd39c28d8009f96235305c0c77fe4f751a1fd68865f37ac6\"",
@@ -50665,9 +50713,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1094
+  "query_cursor": 2,
+  "cycle": 1095
 }
