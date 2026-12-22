@@ -23181,6 +23181,18 @@
       "reason": "no_reward_signal",
       "hash": "30e61ef601f015d3b2c0e997",
       "exp": "2026-12-25T23:21:29.199768+00:00"
+    },
+    "ajay-labs-7/liquid-sonics-seventh-heaven": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "045e63c4a57fa0fa9b02cd8f",
+      "exp": "2026-12-25T23:26:26.221545+00:00"
+    },
+    "XFuel-Lab/chit402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ad5c33dd232463c504c8b5b",
+      "exp": "2026-12-25T23:26:26.237705+00:00"
     }
   },
   "etags": {
@@ -52601,9 +52613,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 92,
+  "defillama_offset": 172,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1150
+  "query_cursor": 2,
+  "cycle": 1151
 }
