@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@7e701131c1e1c8cd2db9e4a3747d20c88a31a00f": "2026-12-22T03:16:33.338850+00:00",
     "belldex/bell@c39d6df3e34366bd4c0def2b1cbf63b449829328": "2026-12-22T03:16:33.882481+00:00",
     "gamehaller/game@b2156c22e044d88661d5dd1b89b48c4995549d40": "2026-12-22T03:16:33.929413+00:00",
     "Iniwura/cargocommit@c9bf4fe0be582e8876f2936c7572d2ac4782ec7f": "2026-12-22T03:16:37.273418+00:00",
@@ -6001,7 +6000,8 @@
     "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00",
     "VerisphereVSP/core@c8cc206b5a3238b5a0ebd97096babc2f73172201": "2026-12-22T13:35:34.101928+00:00",
-    "corsur/swarm-tips@f4935d384dbe6832a8300b42e10830812a98c74b": "2026-12-22T14:50:40.956571+00:00"
+    "corsur/swarm-tips@f4935d384dbe6832a8300b42e10830812a98c74b": "2026-12-22T14:50:40.956571+00:00",
+    "nolus-protocol/nolus-core@13ac95f8cbcd69e8c92710f81de30e4ddef775bd": "2026-12-22T15:15:42.862922+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6097,11 +6097,11 @@
     "nolus-protocol/nolus-core": {
       "branch": "main",
       "size": 10187,
-      "homepage": "",
+      "homepage": "https://nolus.io/",
       "lang": "go",
       "stars": 62,
       "created_at": "2022-04-12T13:02:39Z",
-      "last_sha": "4a38bf7b3373fb0a2ac7fb2d126731117f0ddc10"
+      "last_sha": "13ac95f8cbcd69e8c92710f81de30e4ddef775bd"
     },
     "HipoFinance/contract": {
       "branch": "main",
@@ -7459,7 +7459,7 @@
     },
     "nolus-protocol/nolus-core": {
       "ok": true,
-      "hash": "fb79df30db6d5231592e958b",
+      "hash": "5176e71b1d7d8729c46cc1fa",
       "info": {
         "channels": [
           "E-posta: security@nolus.io",
@@ -7471,10 +7471,10 @@
         "has_security_md": true,
         "has_money": false,
         "policy_url": "https://docs.nolus.io/protocol/security",
-        "homepage": "",
+        "homepage": "https://nolus.io/",
         "reward_snippet": "policy Security policy How to report a Nolus vulnerability, what the bug bounty covers, the public audit reports, and how researchers request access to private source co"
       },
-      "exp": "2026-12-22T19:32:33.430009+00:00"
+      "exp": "2026-12-24T03:15:43.150820+00:00"
     },
     "HipoFinance/website": {
       "ok": true,
@@ -19378,6 +19378,42 @@
       "reason": "no_reward_signal",
       "hash": "bf390e51a983bd1a85832c8d",
       "exp": "2026-12-25T15:11:55.325098+00:00"
+    },
+    "aeron-playground/Opentrail": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "21e71259e01f2ccb1ceae8e7",
+      "exp": "2026-12-29T15:16:39.028677+00:00"
+    },
+    "nullpoolscom/nullpools-evm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8454c562afddb7fc69142a6e",
+      "exp": "2026-12-25T15:16:39.026341+00:00"
+    },
+    "1veridraftbriefs/Veridraftbriefs-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:16:39.025642+00:00"
+    },
+    "Tajudeeen/AGON": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0bd5f2453c5175f7d7f62a48",
+      "exp": "2026-12-25T15:16:39.030763+00:00"
+    },
+    "jaigledeves/trustai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2345a46bfc123ea76f615d58",
+      "exp": "2026-12-25T15:16:39.039256+00:00"
+    },
+    "noidium/parano1d-api-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e807b9e55a52caf99a84a904",
+      "exp": "2026-12-25T15:16:39.027821+00:00"
     }
   },
   "etags": {
@@ -22167,7 +22203,7 @@
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
     "commit:ChiliSwap/ChiliToken:main": "\"eecb68ff6d404abace013edc3030a6aa8577fe814dd9a9a9ff58d0680fe35721\"",
-    "commit:nolus-protocol/nolus-core:main": "\"fb9d5d6be353245297f54e4acb41ee20b009ea8d4680906523182498464257cb\"",
+    "commit:nolus-protocol/nolus-core:main": "\"6f55a5d740c75ec303253aad8ce9fac3af9b3359538f48afae6b425868e762bd\"",
     "commit:nolus-protocol/.github:main": "\"3d0bbc6cabab9da980cc5fa4511a661a8d7714e744db3909d43dfe12d8367059\"",
     "commit:Contrax-co/contrax-web:main": "\"493001025b4e802d2ee0c4441ce5bd4a982398828ad6dd5c831f9479e394f3fd\"",
     "commit:Contrax-co/contrax-dapp:main": "\"0398d8040a5ce47bc541e588521bc957e6109ad68362afb561aacd1143217bce\"",
@@ -22183,7 +22219,7 @@
     "commit:blex-dex/AccessManager:master": "\"ffcaf8b9d727aaa2401cfb4793a1fa2f2f90e07e6e34e7422a8c9d90306b333b\"",
     "commit:mountainprotocol/tokens:main": "\"4f055519cbbf517edbebbabf2e8e70f291ad276c4c5963e93956771c1a6aa1bb\"",
     "commit:mountainprotocol/audits:main": "\"7ce1ee7adfd556c46ae603f0e5dd7871c0716b2b9ef9ad56c2ad6c61349ec4a0\"",
-    "rel:nolus-protocol/nolus-core": "\"5d73e528880e90c60555f9d2c9d9969c6364a35688aa4ba22468df85cbd92c24\"",
+    "rel:nolus-protocol/nolus-core": "\"dbdefb8d5fa639214c8c6b6e99e5456d13177919cb7af4ed116af8eea161048b\"",
     "commit:ZeroLiquid-xyz/zeroliquid-protocol:main": "\"32d4545d7c90070d8bcdce1d1c5e99d22da3294960b9e9e3351adf40072558b3\"",
     "commit:ZeroLiquid-xyz/zero-token:main": "\"6db58e69c428bf702c1500a0e619364dbea05318452b5690115ea589bd7142ae\"",
     "commit:ZeroLiquid-xyz/vesting-contracts:main": "\"49ac31f8deaacca28639e3d0acd36a03c868938bac2aa7d1fa7b6110b13a286a\"",
@@ -48773,9 +48809,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1051
+  "query_cursor": 8,
+  "cycle": 1052
 }
