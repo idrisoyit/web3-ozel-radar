@@ -24156,6 +24156,384 @@
       "reason": "no_reward_signal",
       "hash": "c2fa18b569b1f8c58e172811",
       "exp": "2026-12-25T23:52:08.818806+00:00"
+    },
+    "multiversx/mx-chain-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b1928b6eb026864ae79d71f",
+      "exp": "2026-12-25T23:56:50.621775+00:00"
+    },
+    "multiversx/mx-chain-proxy-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b06b8a60478acbd82a448c38",
+      "exp": "2026-12-25T23:56:50.626373+00:00"
+    },
+    "multiversx/mx-sdk-js-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef8ba67e6caf95a978fb60c8",
+      "exp": "2026-12-25T23:56:50.625261+00:00"
+    },
+    "multiversx/mx-explorer-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3dc3586b7107f3130e3bc5fe",
+      "exp": "2026-12-25T23:56:50.621634+00:00"
+    },
+    "oroswap/oroswap-deployments": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b3385a629eb59e998ad26e8f",
+      "exp": "2026-12-25T23:56:50.649119+00:00"
+    },
+    "LlamaPay/llamapay-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dfa0dc5c7471108b79fe926a",
+      "exp": "2026-12-25T23:56:50.634531+00:00"
+    },
+    "LlamaPay/oracle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dfa0dc5c7471108b79fe926a",
+      "exp": "2026-12-25T23:56:50.637176+00:00"
+    },
+    "LlamaPay/llamapay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dfa0dc5c7471108b79fe926a",
+      "exp": "2026-12-25T23:56:50.634748+00:00"
+    },
+    "IndigoProtocol/indigo-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e34b53edebd95bdedeb6a30e",
+      "exp": "2026-12-25T23:56:50.637435+00:00"
+    },
+    "multiversx/mx-sdk-rs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dcdf6c4e37848837dfcaa2da",
+      "exp": "2026-12-25T23:56:50.621973+00:00"
+    },
+    "multiversx/mx-assets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dcdf6c4e37848837dfcaa2da",
+      "exp": "2026-12-25T23:56:50.622100+00:00"
+    },
+    "sunnyside-io/privacy-boost-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "506bcef5a70ef3c8f7234114",
+      "exp": "2026-12-25T23:56:50.644492+00:00"
+    },
+    "umiafinance/protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5dca1f370a8ffb0c030a7bc0",
+      "exp": "2026-12-25T23:56:51.382741+00:00"
+    },
+    "LedgityLabs/LDY-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "197ab7b04d258b057e00a93d",
+      "exp": "2026-12-25T23:56:50.648313+00:00"
+    },
+    "astroport-fi/astroport-core": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "f07ef72396f8349298901961",
+      "exp": "2026-12-29T23:56:51.351336+00:00"
+    },
+    "astroport-fi/asteroid-sdk-cca-example": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b99cc3676bdbc253e5e25560",
+      "exp": "2026-12-25T23:56:51.353095+00:00"
+    },
+    "AngleProtocol/angle-governance": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "6ad048cd7bb87d15dd0fb4f3",
+      "exp": "2026-12-29T23:56:51.771346+00:00"
+    },
+    "AngleProtocol/angle-exit-guide": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "117155a12c1f9e9a6ea04aaf",
+      "exp": "2026-12-25T23:56:51.558753+00:00"
+    },
+    "AngleProtocol/angle-token-list": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "117155a12c1f9e9a6ea04aaf",
+      "exp": "2026-12-25T23:56:51.612779+00:00"
+    },
+    "AngleProtocol/utils": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "117155a12c1f9e9a6ea04aaf",
+      "exp": "2026-12-25T23:56:51.682848+00:00"
+    },
+    "AngleProtocol/angle-docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "117155a12c1f9e9a6ea04aaf",
+      "exp": "2026-12-25T23:56:51.759004+00:00"
+    },
+    "AngleProtocol/angle-multisig": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "117155a12c1f9e9a6ea04aaf",
+      "exp": "2026-12-25T23:56:51.621562+00:00"
+    },
+    "GammaStrategies/subgraph-uniswap-bsc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dd9c053d87577a6cbf47c219",
+      "exp": "2026-12-25T23:56:50.658972+00:00"
+    },
+    "mountainprotocol/tokens": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "fd41aad9815299a1c57a569f",
+      "exp": "2026-12-29T23:56:52.918467+00:00"
+    },
+    "goldfinch-eng/mono": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ce0ba6a56809d0f96a0629cc",
+      "exp": "2026-12-29T23:56:53.031976+00:00"
+    },
+    "Kinza-Finance/omnichain-kBTC": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6ecf47663c047a2dd0b631",
+      "exp": "2026-12-25T23:56:52.103825+00:00"
+    },
+    "openbook-dex/openbook-v2": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "990511a7d9ee8092c49c3f7d",
+      "exp": "2026-12-27T23:56:53.188554+00:00"
+    },
+    "Kinza-Finance/kbBTC": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6ecf47663c047a2dd0b631",
+      "exp": "2026-12-25T23:56:52.353626+00:00"
+    },
+    "Kinza-Finance/KZA-lending": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6ecf47663c047a2dd0b631",
+      "exp": "2026-12-25T23:56:52.286987+00:00"
+    },
+    "openbook-dex/program": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c3554047d0dbddccc12a1a63",
+      "exp": "2026-12-25T23:56:53.438455+00:00"
+    },
+    "Kinza-Finance/lending-subgraph": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6ecf47663c047a2dd0b631",
+      "exp": "2026-12-25T23:56:52.445277+00:00"
+    },
+    "SorellaLabs/l2-angstrom": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b898ec59b6c7e0baaf4b8a7a",
+      "exp": "2026-12-29T23:56:53.520011+00:00"
+    },
+    "goldfinch-eng/goldfinch-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "510fd3274db3df28599c0728",
+      "exp": "2026-12-25T23:56:53.036859+00:00"
+    },
+    "goldfinch-eng/community-docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "510fd3274db3df28599c0728",
+      "exp": "2026-12-25T23:56:53.033444+00:00"
+    },
+    "Kinza-Finance/KZA-1.0": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fb8a71508366934f8480326f",
+      "exp": "2026-12-25T23:56:52.906677+00:00"
+    },
+    "MagmaFinanceIO/magma_math": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:51.953679+00:00"
+    },
+    "goldfinch-eng/solhint-plugin-modifiers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "510fd3274db3df28599c0728",
+      "exp": "2026-12-25T23:56:53.140496+00:00"
+    },
+    "MagmaFinanceIO/integer-mate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:51.957455+00:00"
+    },
+    "openbook-dex/scripts-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:56:53.430581+00:00"
+    },
+    "MagmaFinanceIO/magma_core_caps_interface": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:51.807769+00:00"
+    },
+    "MagmaFinanceIO/move-stl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:52.041592+00:00"
+    },
+    "MagmaFinanceIO/magma-core-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:51.877124+00:00"
+    },
+    "MagmaFinanceIO/magma_core_clmm_interface": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ecda64cb8da1b04c4909e7f",
+      "exp": "2026-12-25T23:56:51.875661+00:00"
+    },
+    "mountainprotocol/audits": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2979a82b2b3951bc765a8a60",
+      "exp": "2026-12-25T23:56:52.960841+00:00"
+    },
+    "SorellaLabs/brontes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aee6aa3cc4ce5a2a8f6ace2e",
+      "exp": "2026-12-25T23:56:53.567246+00:00"
+    },
+    "isle-labs/isle-enterprise-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0972d9a0b7e0d5ee44061967",
+      "exp": "2026-12-25T23:56:53.863744+00:00"
+    },
+    "CrocSwap/bendSVM": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8334c02f488df6adde81b9b9",
+      "exp": "2026-12-25T23:56:53.997573+00:00"
+    },
+    "CrocSwap/CrocSwap-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8334c02f488df6adde81b9b9",
+      "exp": "2026-12-25T23:56:54.067591+00:00"
+    },
+    "CrocSwap/dcg-doom": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8334c02f488df6adde81b9b9",
+      "exp": "2026-12-25T23:56:54.006593+00:00"
+    },
+    "CrocSwap/dex-market-analytics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8334c02f488df6adde81b9b9",
+      "exp": "2026-12-25T23:56:54.059814+00:00"
+    },
+    "namifi/Nami-Protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b58a177f010fe6d84fc7b4cf",
+      "exp": "2026-12-25T23:56:54.255036+00:00"
+    },
+    "chateau-capital/ca": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "85199b960dcc382d9d013fbe",
+      "exp": "2026-12-25T23:56:53.447605+00:00"
+    },
+    "palindrome-eng/agent-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a9562672c132b3ad75d29ed2",
+      "exp": "2026-12-25T23:56:53.955000+00:00"
+    },
+    "DeFiGeek-Community/yamato-commodities": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c12c1b707bcf010fc8fba88",
+      "exp": "2026-12-25T23:56:54.228162+00:00"
+    },
+    "DeFiGeek-Community/yamato": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c12c1b707bcf010fc8fba88",
+      "exp": "2026-12-25T23:56:54.183722+00:00"
+    },
+    "Drivera0/obsidian-multi-window": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T23:56:55.214998+00:00"
+    },
+    "DeFadeLtd/defade-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a14aff3a6261259fa4802775",
+      "exp": "2026-12-25T23:56:55.492915+00:00"
+    },
+    "mendi-finance/staking-widget-demo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87992c9e8c7f63dcf9e1911e",
+      "exp": "2026-12-25T23:56:54.941822+00:00"
+    },
+    "mendi-finance/staking-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c51922ed72e442865a0b246",
+      "exp": "2026-12-25T23:56:54.457941+00:00"
+    },
+    "SAVER-Solana/solsaver-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c3126eb9942d8fe6e829e6e",
+      "exp": "2026-12-25T23:56:55.523009+00:00"
+    },
+    "mendi-finance/lending-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c51922ed72e442865a0b246",
+      "exp": "2026-12-25T23:56:54.364443+00:00"
+    },
+    "ForgeYields/starknet_vault_kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c674ab287c89ac751275fead",
+      "exp": "2026-12-25T23:56:54.294519+00:00"
+    },
+    "wombat-exchange/v1-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8a3a9b40208ee6b6c42e2490",
+      "exp": "2026-12-25T23:56:54.077751+00:00"
     }
   },
   "etags": {
@@ -31739,7 +32117,7 @@
     "commit:yalaorg/yala-protocol-contracts:main": "\"51c418781b8127e2110f3f3a5dfe521ce97474f31f6273e8450ec1a2f479a5b5\"",
     "commit:hubbleprotocol/solana-setup-action:master": "\"29b509831c73786876a1bf6c47952d381b83415d5a5bf339082369ccd732accc\"",
     "commit:yalaorg/BitcoinRisk:main": "\"dd9b9ef576656618d072bc6f136c3ae6116ce16616e2463616fffdc76c068a23\"",
-    "commit:hubbleprotocol/audits:master": "\"8f1b1ceed17c348493cc0b0c90c3b140d491757004a86a750a8db353b814a3dc\"",
+    "commit:hubbleprotocol/audits:master": "\"c40cf294c221f8c72bb4dfe60258a256558fa144e6a71db683a21e8a9e68e8ba\"",
     "commit:hubbleprotocol/anchor-bpf-template:master": "\"c461f096e0fc598a6e44620739ea40961207332e46437892917cdb4a7a0f35f9\"",
     "commit:debridge-finance/debridge-solana-sdk:master": "\"dc46843e5b74859efb567d1874995b5dfc4580becda75e467d894f9f63d80f1f\"",
     "commit:debridge-finance/multisig-evm-transactions:main": "\"dae31a520bf020002d2c8eab20bf1fc25e6b2d31a34a312be70a48244049d85c\"",
@@ -31903,7 +32281,7 @@
     "symbiosis-finance": "2026-12-22T23:50:39.590885+00:00",
     "anthias-labs": "2026-12-22T23:50:39.590885+00:00",
     "infrared-dao": "2026-12-22T23:50:39.590885+00:00",
-    "Badger-Finance": "2026-12-22T11:35:34.943940+00:00",
+    "Badger-Finance": "2026-12-22T23:55:34.035016+00:00",
     "Fluxion-Exchange": "2026-12-22T23:50:39.590885+00:00",
     "wildcat-finance": "2026-12-22T23:50:39.590885+00:00",
     "MorpheusAIs": "2026-12-22T23:50:39.590885+00:00",
@@ -31935,86 +32313,86 @@
     "api3dao": "2026-12-22T23:50:39.590885+00:00",
     "hakkafinance": "2026-12-22T23:50:39.590885+00:00",
     "Stakingverse": "2026-12-22T23:50:39.590885+00:00",
-    "trovesfi": "2026-12-22T11:40:43.487503+00:00",
-    "multiversx": "2026-12-22T11:40:43.487503+00:00",
-    "stafiprotocol": "2026-12-22T11:40:43.487503+00:00",
-    "youves-com": "2026-12-22T11:40:43.487503+00:00",
-    "PancakeBunny-finance": "2026-12-22T11:40:43.487503+00:00",
-    "hop-protocol": "2026-12-22T11:40:43.487503+00:00",
-    "SplashingStaking": "2026-12-22T11:40:43.487503+00:00",
-    "layerbank": "2026-12-22T11:40:43.487503+00:00",
-    "IndigoProtocol": "2026-12-22T11:40:43.487503+00:00",
-    "blueshift-fi": "2026-12-22T11:40:43.487503+00:00",
-    "Neverland-Money": "2026-12-22T11:40:43.487503+00:00",
-    "LlamaPay": "2026-12-22T11:40:43.487503+00:00",
-    "FluidTokens": "2026-12-22T11:40:43.487503+00:00",
-    "flow-lending": "2026-12-22T11:40:43.487503+00:00",
-    "surgecredit": "2026-12-22T11:40:43.487503+00:00",
-    "iaeroProtocol": "2026-12-22T11:40:43.487503+00:00",
-    "sunnyside-io": "2026-12-22T11:40:43.487503+00:00",
-    "BTCDLabs": "2026-12-22T11:40:43.487503+00:00",
-    "LedgityLabs": "2026-12-22T11:40:43.487503+00:00",
-    "0xCabal": "2026-12-22T11:40:43.487503+00:00",
-    "lydialabs": "2026-12-22T11:40:43.487503+00:00",
-    "BitflowFinance": "2026-12-22T11:40:43.487503+00:00",
-    "oroswap": "2026-12-22T11:40:43.487503+00:00",
-    "RedVeil": "2026-12-22T11:40:43.487503+00:00",
-    "GammaStrategies": "2026-12-22T11:40:43.487503+00:00",
-    "LandXit": "2026-12-22T11:40:43.487503+00:00",
-    "bio-xyz": "2026-12-22T11:40:43.487503+00:00",
-    "astroport-fi": "2026-12-22T11:40:43.487503+00:00",
-    "umiafinance": "2026-12-22T11:40:43.487503+00:00",
-    "OmniBTC": "2026-12-22T11:40:43.487503+00:00",
-    "0xOstium": "2026-12-22T11:40:43.487503+00:00",
-    "reflexer-labs": "2026-12-22T11:40:43.487503+00:00",
-    "0xlaozi": "2026-12-22T11:40:43.487503+00:00",
-    "trueo-protocol": "2026-12-22T11:40:43.487503+00:00",
-    "ICPSwap-Labs": "2026-12-22T11:40:43.487503+00:00",
-    "init-capital": "2026-12-22T11:40:43.487503+00:00",
-    "MagmaFinanceIO": "2026-12-22T11:40:43.487503+00:00",
-    "AngleProtocol": "2026-12-22T11:40:43.487503+00:00",
-    "mountainprotocol": "2026-12-22T11:40:43.487503+00:00",
-    "Kinza-Finance": "2026-12-22T11:40:43.487503+00:00",
-    "Merit-Circle": "2026-12-22T11:40:43.487503+00:00",
-    "yalaorg": "2026-12-22T11:40:43.487503+00:00",
-    "hubbleprotocol": "2026-12-22T11:40:43.487503+00:00",
-    "trisolaris-labs": "2026-12-22T11:40:43.487503+00:00",
-    "NFTX-project": "2026-12-22T11:40:43.487503+00:00",
-    "goldfinch-eng": "2026-12-22T11:40:43.487503+00:00",
-    "swappidex": "2026-12-22T11:40:43.487503+00:00",
-    "mdexSwap": "2026-12-22T11:40:43.487503+00:00",
-    "debridge-finance": "2026-12-22T11:40:43.487503+00:00",
-    "d-EURO": "2026-12-22T11:40:43.487503+00:00",
-    "openbook-dex": "2026-12-22T11:40:43.487503+00:00",
-    "kaoya1125": "2026-12-22T11:40:43.487503+00:00",
-    "chateau-capital": "2026-12-22T11:40:43.487503+00:00",
-    "HomuraAcc": "2026-12-22T11:40:43.487503+00:00",
-    "SorellaLabs": "2026-12-22T11:40:43.487503+00:00",
-    "isle-labs": "2026-12-22T11:40:43.487503+00:00",
-    "pactfi": "2026-12-22T11:40:43.487503+00:00",
-    "palindrome-eng": "2026-12-22T11:40:43.487503+00:00",
-    "wombat-exchange": "2026-12-22T11:40:43.487503+00:00",
-    "0xBaseline": "2026-12-22T11:40:43.487503+00:00",
-    "CrocSwap": "2026-12-22T11:40:43.487503+00:00",
-    "Kromatika-Finance": "2026-12-22T11:40:43.487503+00:00",
-    "LiskHQ": "2026-12-22T11:40:43.487503+00:00",
-    "DeFiGeek-Community": "2026-12-22T11:40:43.487503+00:00",
-    "AugurProject": "2026-12-22T11:40:43.487503+00:00",
-    "tradecraft-fi": "2026-12-22T11:40:43.487503+00:00",
-    "mitosis-org": "2026-12-22T11:40:43.487503+00:00",
-    "ForgeYields": "2026-12-22T11:40:43.487503+00:00",
-    "namifi": "2026-12-22T11:40:43.487503+00:00",
-    "Shui-LST": "2026-12-22T11:40:43.487503+00:00",
-    "ellipsis-finance": "2026-12-22T11:40:43.487503+00:00",
-    "thales-markets": "2026-12-22T11:45:43.798795+00:00",
-    "Rari-Capital": "2026-12-22T11:45:43.798795+00:00",
-    "kunalabs-io": "2026-12-22T11:45:43.798795+00:00",
-    "flexahq": "2026-12-22T11:45:43.798795+00:00",
-    "citycoins": "2026-12-22T11:45:43.798795+00:00",
-    "blazeswap": "2026-12-22T11:45:43.798795+00:00",
+    "trovesfi": "2026-12-22T23:55:34.035016+00:00",
+    "multiversx": "2026-12-22T23:55:34.035016+00:00",
+    "stafiprotocol": "2026-12-22T23:55:34.035016+00:00",
+    "youves-com": "2026-12-22T23:55:34.035016+00:00",
+    "PancakeBunny-finance": "2026-12-22T23:55:34.035016+00:00",
+    "hop-protocol": "2026-12-22T23:55:34.035016+00:00",
+    "SplashingStaking": "2026-12-22T23:55:34.035016+00:00",
+    "layerbank": "2026-12-22T23:55:34.035016+00:00",
+    "IndigoProtocol": "2026-12-22T23:55:34.035016+00:00",
+    "blueshift-fi": "2026-12-22T23:55:34.035016+00:00",
+    "Neverland-Money": "2026-12-22T23:55:34.035016+00:00",
+    "LlamaPay": "2026-12-22T23:55:34.035016+00:00",
+    "FluidTokens": "2026-12-22T23:55:34.035016+00:00",
+    "flow-lending": "2026-12-22T23:55:34.035016+00:00",
+    "surgecredit": "2026-12-22T23:55:34.035016+00:00",
+    "iaeroProtocol": "2026-12-22T23:55:34.035016+00:00",
+    "sunnyside-io": "2026-12-22T23:55:34.035016+00:00",
+    "BTCDLabs": "2026-12-22T23:55:34.035016+00:00",
+    "LedgityLabs": "2026-12-22T23:55:34.035016+00:00",
+    "0xCabal": "2026-12-22T23:55:34.035016+00:00",
+    "lydialabs": "2026-12-22T23:55:34.035016+00:00",
+    "BitflowFinance": "2026-12-22T23:55:34.035016+00:00",
+    "oroswap": "2026-12-22T23:55:34.035016+00:00",
+    "RedVeil": "2026-12-22T23:55:34.035016+00:00",
+    "GammaStrategies": "2026-12-22T23:55:34.035016+00:00",
+    "LandXit": "2026-12-22T23:55:34.035016+00:00",
+    "bio-xyz": "2026-12-22T23:55:34.035016+00:00",
+    "astroport-fi": "2026-12-22T23:55:34.035016+00:00",
+    "umiafinance": "2026-12-22T23:55:34.035016+00:00",
+    "OmniBTC": "2026-12-22T23:55:34.035016+00:00",
+    "0xOstium": "2026-12-22T23:55:34.035016+00:00",
+    "reflexer-labs": "2026-12-22T23:55:34.035016+00:00",
+    "0xlaozi": "2026-12-22T23:55:34.035016+00:00",
+    "trueo-protocol": "2026-12-22T23:55:34.035016+00:00",
+    "ICPSwap-Labs": "2026-12-22T23:55:34.035016+00:00",
+    "init-capital": "2026-12-22T23:55:34.035016+00:00",
+    "MagmaFinanceIO": "2026-12-22T23:55:34.035016+00:00",
+    "AngleProtocol": "2026-12-22T23:55:34.035016+00:00",
+    "mountainprotocol": "2026-12-22T23:55:34.035016+00:00",
+    "Kinza-Finance": "2026-12-22T23:55:34.035016+00:00",
+    "Merit-Circle": "2026-12-22T23:55:34.035016+00:00",
+    "yalaorg": "2026-12-22T23:55:34.035016+00:00",
+    "hubbleprotocol": "2026-12-22T23:55:34.035016+00:00",
+    "trisolaris-labs": "2026-12-22T23:55:34.035016+00:00",
+    "NFTX-project": "2026-12-22T23:55:34.035016+00:00",
+    "goldfinch-eng": "2026-12-22T23:55:34.035016+00:00",
+    "swappidex": "2026-12-22T23:55:34.035016+00:00",
+    "mdexSwap": "2026-12-22T23:55:34.035016+00:00",
+    "debridge-finance": "2026-12-22T23:55:34.035016+00:00",
+    "d-EURO": "2026-12-22T23:55:34.035016+00:00",
+    "openbook-dex": "2026-12-22T23:55:34.035016+00:00",
+    "kaoya1125": "2026-12-22T23:55:34.035016+00:00",
+    "chateau-capital": "2026-12-22T23:55:34.035016+00:00",
+    "HomuraAcc": "2026-12-22T23:55:34.035016+00:00",
+    "SorellaLabs": "2026-12-22T23:55:34.035016+00:00",
+    "isle-labs": "2026-12-22T23:55:34.035016+00:00",
+    "pactfi": "2026-12-22T23:55:34.035016+00:00",
+    "palindrome-eng": "2026-12-22T23:55:34.035016+00:00",
+    "wombat-exchange": "2026-12-22T23:55:34.035016+00:00",
+    "0xBaseline": "2026-12-22T23:55:34.035016+00:00",
+    "CrocSwap": "2026-12-22T23:55:34.035016+00:00",
+    "Kromatika-Finance": "2026-12-22T23:55:34.035016+00:00",
+    "LiskHQ": "2026-12-22T23:55:34.035016+00:00",
+    "DeFiGeek-Community": "2026-12-22T23:55:34.035016+00:00",
+    "AugurProject": "2026-12-22T23:55:34.035016+00:00",
+    "tradecraft-fi": "2026-12-22T23:55:34.035016+00:00",
+    "mitosis-org": "2026-12-22T23:55:34.035016+00:00",
+    "ForgeYields": "2026-12-22T23:55:34.035016+00:00",
+    "namifi": "2026-12-22T23:55:34.035016+00:00",
+    "Shui-LST": "2026-12-22T23:55:34.035016+00:00",
+    "ellipsis-finance": "2026-12-22T23:55:34.035016+00:00",
+    "thales-markets": "2026-12-22T23:55:34.035016+00:00",
+    "Rari-Capital": "2026-12-22T23:55:34.035016+00:00",
+    "kunalabs-io": "2026-12-22T23:55:34.035016+00:00",
+    "flexahq": "2026-12-22T23:55:34.035016+00:00",
+    "citycoins": "2026-12-22T23:55:34.035016+00:00",
+    "blazeswap": "2026-12-22T23:55:34.035016+00:00",
     "SquareRoot-Labs": "2026-12-22T11:45:43.798795+00:00",
     "bastionprotocol": "2026-12-22T11:45:43.798795+00:00",
-    "mendi-finance": "2026-12-22T11:45:43.798795+00:00",
+    "mendi-finance": "2026-12-22T23:55:34.035016+00:00",
     "suzaku-network": "2026-12-22T11:45:43.798795+00:00",
     "moolamarket": "2026-12-22T11:45:43.798795+00:00",
     "Figu3": "2026-12-22T11:45:43.798795+00:00",
@@ -32026,7 +32404,7 @@
     "saddle-finance": "2026-12-22T11:45:43.798795+00:00",
     "ls-jordan": "2026-12-22T11:45:43.798795+00:00",
     "hai-on-op": "2026-12-22T11:45:43.798795+00:00",
-    "deriverse": "2026-12-22T11:45:43.798795+00:00",
+    "deriverse": "2026-12-22T23:55:34.035016+00:00",
     "WingRiders": "2026-12-22T11:45:43.798795+00:00",
     "InkySwap": "2026-12-22T11:45:43.798795+00:00",
     "src-company": "2026-12-22T11:45:43.798795+00:00",
@@ -53576,9 +53954,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 184,
+  "defillama_offset": 264,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1156
+  "query_cursor": 6,
+  "cycle": 1157
 }
