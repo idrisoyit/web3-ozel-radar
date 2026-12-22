@@ -20194,6 +20194,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T16:41:38.700952+00:00"
+    },
+    "xrplevm/node": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0562080da5c86ce7d269b23d",
+      "exp": "2026-12-25T16:46:44.682228+00:00"
+    },
+    "MuhammadMoaz295/zk-pac-sim": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:46:44.711661+00:00"
+    },
+    "Aethel369/yieldlean.farm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:46:44.709409+00:00"
+    },
+    "Gakmots/Meridia-Wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:46:44.711962+00:00"
+    },
+    "mromarbilal-svg/foundry-tip-jar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:46:44.722765+00:00"
+    },
+    "megafunhousetv-max/bagvyr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:46:44.720361+00:00"
+    },
+    "bancorprotocol/chainhilt-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5de386558e94c217f701b5a8",
+      "exp": "2026-12-25T16:46:44.715301+00:00"
+    },
+    "flagsheikhemporium/rhgewj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6b6d32ec66a75501ec90563a",
+      "exp": "2026-12-25T16:46:44.702325+00:00"
     }
   },
   "etags": {
@@ -49591,9 +49639,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1069
+  "query_cursor": 4,
+  "cycle": 1070
 }
