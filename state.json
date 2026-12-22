@@ -21313,6 +21313,24 @@
       "reason": "no_reward_signal",
       "hash": "0827636b5a91819d0b3e1b89",
       "exp": "2026-12-25T18:46:49.234293+00:00"
+    },
+    "BedirhanUYGUN/keywise-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2a7e3d2c82db50dcecf392c",
+      "exp": "2026-12-25T18:51:46.386729+00:00"
+    },
+    "giorgi568/EthTestingNetwork": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:51:46.358990+00:00"
+    },
+    "CrossProductionSense/dqjmtf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "429fcbd46e7646335d0b4c89",
+      "exp": "2026-12-25T18:51:46.357163+00:00"
     }
   },
   "etags": {
@@ -50713,9 +50731,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 304,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1095
+  "query_cursor": 0,
+  "cycle": 1096
 }
