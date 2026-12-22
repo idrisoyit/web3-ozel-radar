@@ -21529,6 +21529,24 @@
       "reason": "no_reward_signal",
       "hash": "47e5b155388242f7c2effcc2",
       "exp": "2026-12-25T19:26:34.350431+00:00"
+    },
+    "timka88/docvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:31:58.370241+00:00"
+    },
+    "loadfuel/private-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:31:58.373665+00:00"
+    },
+    "NoteNerdOfficial/design-canvas": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:31:58.371190+00:00"
     }
   },
   "etags": {
@@ -50929,9 +50947,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1103
+  "query_cursor": 0,
+  "cycle": 1104
 }
