@@ -20242,6 +20242,24 @@
       "reason": "no_reward_signal",
       "hash": "6b6d32ec66a75501ec90563a",
       "exp": "2026-12-25T16:46:44.702325+00:00"
+    },
+    "EternalZaeron/overdose": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9da303b853402c0f76d48e1b",
+      "exp": "2026-12-25T16:51:46.770738+00:00"
+    },
+    "Aethel369/solana-yield-farm-lean": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:51:46.768981+00:00"
+    },
+    "mrj101-dotcom/Xgo-Smart-Contracts-Library": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:51:46.769324+00:00"
     }
   },
   "etags": {
@@ -49639,9 +49657,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1070
+  "query_cursor": 2,
+  "cycle": 1071
 }
