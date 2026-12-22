@@ -22983,6 +22983,18 @@
       "reason": "no_reward_signal",
       "hash": "3810bd6201a2df5173aa5dff",
       "exp": "2026-12-25T22:56:42.631825+00:00"
+    },
+    "Felipeellis/gforce-m-tron-pro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6374f8b355903ed97064bee1",
+      "exp": "2026-12-25T23:02:09.829846+00:00"
+    },
+    "bcp-markets/tgbp-devkit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "15163b0db16d52632732aefc",
+      "exp": "2026-12-25T23:02:09.829443+00:00"
     }
   },
   "etags": {
@@ -52384,9 +52396,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1145
+  "query_cursor": 12,
+  "cycle": 1146
 }
