@@ -22935,6 +22935,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T22:51:29.488251+00:00"
+    },
+    "wrfcoin/smart-contracts": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "64170e5981fc6398ca48588d",
+      "exp": "2026-12-29T22:56:42.634849+00:00"
+    },
+    "iobeatss/treasury": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fa41195ce50d4f06d24a1adc",
+      "exp": "2026-12-25T22:56:42.629071+00:00"
+    },
+    "Mehdi01-hub/-NAPMATIC_PROJECT-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:56:42.628706+00:00"
+    },
+    "Rapidshaterminal46/rhwkkb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5bee71e67dd65dd1f227d3d4",
+      "exp": "2026-12-25T22:56:42.629263+00:00"
+    },
+    "constitutionalmoney/verus_agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:56:42.628842+00:00"
+    },
+    "ponsrdotfun/ponsr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "21ecfb357aa5008ba0b7d3ee",
+      "exp": "2026-12-25T22:56:42.645329+00:00"
+    },
+    "dillonpinardo/solana-meme-scout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:56:42.644868+00:00"
+    },
+    "RahilBhavan/Ondo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3810bd6201a2df5173aa5dff",
+      "exp": "2026-12-25T22:56:42.631825+00:00"
     }
   },
   "etags": {
@@ -52336,9 +52384,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1144
+  "query_cursor": 14,
+  "cycle": 1145
 }
