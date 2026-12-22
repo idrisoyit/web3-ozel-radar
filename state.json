@@ -18802,6 +18802,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T14:02:10.302954+00:00"
+    },
+    "nguyenhuong74/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T14:06:53.567308+00:00"
+    },
+    "kanalabs/obliq-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:06:53.567176+00:00"
+    },
+    "xssnick/tonutils-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:06:53.547051+00:00"
+    },
+    "sajmardanovvalerij429-cyber/SGrT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T14:06:53.567679+00:00"
+    },
+    "HarishMelwani/OnWallz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5d9865040861864054e6e8ca",
+      "exp": "2026-12-25T14:06:53.565633+00:00"
     }
   },
   "etags": {
@@ -48197,9 +48227,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1037
+  "query_cursor": 4,
+  "cycle": 1038
 }
