@@ -21331,6 +21331,60 @@
       "reason": "no_reward_signal",
       "hash": "429fcbd46e7646335d0b4c89",
       "exp": "2026-12-25T18:51:46.357163+00:00"
+    },
+    "debotgenesis/Red-Genesis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1259ffeef55f834d83927627",
+      "exp": "2026-12-25T18:56:36.627700+00:00"
+    },
+    "pumagin/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "40043fd48616881b8d20bfc3",
+      "exp": "2026-12-25T18:56:36.624495+00:00"
+    },
+    "pumagin/u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:56:36.621243+00:00"
+    },
+    "muhammadaldy198/meme-reclaim-harbor-4823": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T18:56:36.625634+00:00"
+    },
+    "lih186452-droid/makefun-solana-1h-paper": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "dedc79e8bb72a96bd28ce572",
+      "exp": "2026-12-29T18:56:36.626315+00:00"
+    },
+    "CNWAOHIRI/ores-liquiscope": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:56:36.621354+00:00"
+    },
+    "nortailab/nort-verify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dc83cfece3b1ba93dbb3f4cd",
+      "exp": "2026-12-25T18:56:36.627626+00:00"
+    },
+    "Rapidshaterminal46/kjcpcm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ac5bfb89b33eddad5b264bc1",
+      "exp": "2026-12-25T18:56:36.623587+00:00"
+    },
+    "Fiendglerejuvenate/bgidux": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e8bf3970bef374b35c248e3",
+      "exp": "2026-12-25T18:56:36.621483+00:00"
     }
   },
   "etags": {
@@ -50731,9 +50785,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1096
+  "query_cursor": 14,
+  "cycle": 1097
 }
