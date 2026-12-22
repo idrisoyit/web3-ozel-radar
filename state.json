@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@60d84570a6ec18573aed5b15e04851041b24cdc0": "2026-12-22T03:16:32.811089+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@aff5bee2fbd32aec93776c303a8e7d36c1e52aea": "2026-12-22T03:16:32.976197+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@76018e8755abf693fa0bb23188893819cd40f929": "2026-12-22T03:16:33.143780+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@3aa080277cd051ac8d4f9d60c56fca26b32696ea": "2026-12-22T03:16:33.183701+00:00",
@@ -6001,7 +6000,8 @@
     "Veda-Labs/boring-vault-svm@465cd76f7ebb4ee80c2002e674d26ff6a3e6f2df": "2026-12-22T12:46:51.520327+00:00",
     "Veda-Labs/flux@a5ed617e8919dd0fcf8a6bc9b64bc166c308c070": "2026-12-22T12:46:51.520582+00:00",
     "Veda-Labs/boring-vault-plasma@1b3501be1f7a63968fdd1dbf0a1b7d89ad95b278": "2026-12-22T12:46:51.520831+00:00",
-    "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00"
+    "Veda-Labs/boring-bridge-holder@ec92ddbc7ef1352f3f051ee309edb2d82fed9ebc": "2026-12-22T12:46:51.521222+00:00",
+    "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6317,7 +6317,7 @@
       "lang": "typescript",
       "stars": 218,
       "created_at": "2022-03-04T09:45:28Z",
-      "last_sha": "a13930e342b82aff9d5315493711c6381bfc3bfc"
+      "last_sha": "36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54"
     },
     "95xp4qk8y5-code/veilbounty": {
       "branch": "main",
@@ -18099,6 +18099,66 @@
       "reason": "no_reward_signal",
       "hash": "aee17d8bac22d9267ad4248d",
       "exp": "2026-12-25T12:56:48.392042+00:00"
+    },
+    "glaux-eth/pq-stark-prover": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5913958e8ef3cbacc895b32b",
+      "exp": "2026-12-25T13:02:16.309899+00:00"
+    },
+    "jokelord45/u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T13:02:16.309141+00:00"
+    },
+    "9ytshade/rayls-private-interbank-dvp-2026": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:02:16.335912+00:00"
+    },
+    "sukrutkrdg/x402-bazaar-plugins": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:02:16.309270+00:00"
+    },
+    "jokelord45/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T13:02:16.316639+00:00"
+    },
+    "agentexec448c/agent-exec": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "da68ad614cc348b93fa58a95",
+      "exp": "2026-12-25T13:02:16.310364+00:00"
+    },
+    "sukrutkrdg/x402-bazaar-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6ce5817c0e47e7cf9e7297a8",
+      "exp": "2026-12-25T13:02:16.309402+00:00"
+    },
+    "Dami2ky/ProgressDeck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:02:16.353143+00:00"
+    },
+    "arrnaya/AgentRIA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9eb197c1dcebbf771326982b",
+      "exp": "2026-12-25T13:02:16.308844+00:00"
+    },
+    "Smurfetc/solana-memecoin-calls-dataset": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "73942a211c4a214cfb24647c",
+      "exp": "2026-12-25T13:02:16.315882+00:00"
     }
   },
   "etags": {
@@ -23495,7 +23555,7 @@
     "commit:operatoruplift/send-matt-to-breakpoint:main": "\"7994135294a0937aaf655f84967428475b088e89ba1e8c90e2494fd5836b9ded\"",
     "commit:russiankolya/trip-fund:main": "\"3332cfdf4018581afb5ec0b9663489e9699bfca39dda6135ab931f9d3f72574a\"",
     "commit:oursmemeg-dev/ours-contracts:main": "\"818863c6ad9524aab5b6a395efbc686a6a88cf50a7370e0708ac73c1c83224d0\"",
-    "commit:lifinance/contracts:main": "\"1cb00b7fec3682ff0ae2a87c1ca3960a3478edc734fbf46d719bb9af3bf723ff\"",
+    "commit:lifinance/contracts:main": "\"728c17d9ff402a0672605f541062382a7de13c52226e3d073d93179748682827\"",
     "commit:haimingx/open-portfolio:main": "\"30bb90051e1ebb8e78df110cfe3d71cb60cd2ccf8194bbb07792d469613983c8\"",
     "commit:KrestMoney/contracts:main": "\"71b189e89ff91d2836ad9d416a9997c959c378a08fd11f70ec5254d57e8119c6\"",
     "commit:newtmex/aurove-on-base-contracts:main": "\"298c2dd113b1fcebe668e5ea8781ea72448166af10fac62338269e11ed593237\"",
@@ -47494,9 +47554,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1024
+  "query_cursor": 14,
+  "cycle": 1025
 }
