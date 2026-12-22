@@ -21923,6 +21923,36 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-25T20:16:48.211062+00:00"
+    },
+    "ether-btc/clawvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:21:40.848976+00:00"
+    },
+    "A-C-aim/CertChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:21:40.848342+00:00"
+    },
+    "AnkushinDaniil/pre-rotated-account": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:21:40.866647+00:00"
+    },
+    "JollyOrc/rpg-publisher": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:21:40.919733+00:00"
+    },
+    "scaffold-eth/scaffold-eth-2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1bf26600abd11d61248028a1",
+      "exp": "2026-12-25T20:21:40.859515+00:00"
     }
   },
   "etags": {
@@ -51323,9 +51353,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 208,
+  "defillama_offset": 288,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1113
+  "query_cursor": 12,
+  "cycle": 1114
 }
