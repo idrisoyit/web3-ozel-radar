@@ -41849,7 +41849,7 @@
     "commit:corbet-cal/calg:main": "\"7ff40308643fe8e5af2a5e629ca8801a365c36644e6ae4faa2900e3c421b1a30\"",
     "commit:o3ku/agent-browse-bridge:main": "\"86d437c02a875c22aff7be9de7ba2761996b7f640fd3902084c3a1d35b1d8dc0\"",
     "commit:bsv-blockchain/teranode:main": "\"70a14572b007e592665fadd7795cc50ecc50e591415a2af4ac6dadb2d2059188\"",
-    "commit:LFDT-Lineth/lineth-monorepo:main": "\"47d651d18d755444324a9b18a167502286b9ac868246c67e3e681cca751d7a1c\"",
+    "commit:LFDT-Lineth/lineth-monorepo:main": "\"5f1693d5865f884c3fe141f61e8d3d89444f82aeab81afbc66d75efad1b7443f\"",
     "commit:whoyoujoshin/aether:main": "\"a36b65b04ffaa431d98837975130d3935764046b8a24e193bffa45f4ec1aa535\"",
     "commit:sorotrail/SoroBeacon:main": "\"07e7ac5b1e994e7792672d310107bf13471a93d9964c7515a40abb5a00888deb\"",
     "commit:adamdecaf/hardest-blocks:master": "\"429526b23a85e2b4b6aa4934cae091a94781a72058364a4f7c970478af959ed6\"",
@@ -44311,7 +44311,7 @@
     "commit:Prayer07/class-vault:main": "\"313ca2de373a0dae6608741d382ec11111d8f363cf2b511757d1205ee5aba278\"",
     "commit:EZManagerCL/EZManagerContracts:master": "\"b063305504b1103167371ee296f6c09b5d6edcf892210d173592e01833cd51ca\"",
     "commit:BitChillRSK/dca-out-contracts:main": "\"1b841dee3c4ae3987cc14dfd724bb0f0f4ae4f8e7e3cd9170d38c9476af8392b\"",
-    "commit:BitChillRSK/dca-contracts:main": "\"72d9d4cae0a1bad6b052224da4e30bfd3db4d3269ca2b65d66732038d4fcfa28\"",
+    "commit:BitChillRSK/dca-contracts:main": "\"37dfb168af6f09cf386f431a2ee5c8dc58cf4e1d09b88c541e157a75f1243884\"",
     "commit:acre-btc/acre:main": "\"432549fd88c7c9e1e53237b0cf19457eb22027f295af060d18f9797bbeca089d\"",
     "commit:caddyfinance/OpenHouse:main": "\"db1597b62a383fb3f1469bd1e70e3953a3ab240caebb0ce286ced95846df5186\"",
     "commit:caddyfinance/Options-vault-contracts:main": "\"1c67fd692346c5240bc48252dc9cfa1cde26f276b76c87a0f4107fdc97f1cc7f\"",
@@ -52125,9 +52125,9 @@
     "Robinlabz",
     "polytope-labs"
   ],
-  "defillama_offset": 578,
+  "defillama_offset": 658,
   "last_defillama_sync": "2026-12-22T01:32:54.237698+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 965
+  "query_cursor": 10,
+  "cycle": 966
 }
