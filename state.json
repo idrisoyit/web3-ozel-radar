@@ -19735,6 +19735,60 @@
       "reason": "no_reward_signal",
       "hash": "dfbcba1f0ce095217bcf4f91",
       "exp": "2026-12-25T15:46:51.326088+00:00"
+    },
+    "figaro-protocol/Figaro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4c22e27102759e79c1bb40d1",
+      "exp": "2026-12-25T15:51:46.298753+00:00"
+    },
+    "yaoyuhome/z2o-st-build-station-winter-cha-9372": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c8e5cc6ca8bc9833d908401",
+      "exp": "2026-12-25T15:51:46.289263+00:00"
+    },
+    "sarza-ai/gmrip-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:51:46.288837+00:00"
+    },
+    "eierina/meridian-treasury": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d4a7d21cbd124add257bace4",
+      "exp": "2026-12-25T15:51:46.324375+00:00"
+    },
+    "vergeseniorshack/vtiogp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-25T15:51:46.309659+00:00"
+    },
+    "dmeteo/coursework-topics-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:51:46.288932+00:00"
+    },
+    "cowdao-grants/cow-shed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:51:46.312689+00:00"
+    },
+    "403name/crypto-dev-helper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:51:46.288731+00:00"
+    },
+    "ZKNoxHQ/ETHDILITHIUM": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:51:46.312781+00:00"
     }
   },
   "etags": {
@@ -49132,9 +49186,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 32,
+  "defillama_offset": 112,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1058
+  "query_cursor": 10,
+  "cycle": 1059
 }
