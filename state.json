@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@3ad79d6095260386292f5e966c3f668343aa8390": "2026-12-22T03:16:33.280025+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@7e701131c1e1c8cd2db9e4a3747d20c88a31a00f": "2026-12-22T03:16:33.338850+00:00",
     "belldex/bell@c39d6df3e34366bd4c0def2b1cbf63b449829328": "2026-12-22T03:16:33.882481+00:00",
     "gamehaller/game@b2156c22e044d88661d5dd1b89b48c4995549d40": "2026-12-22T03:16:33.929413+00:00",
@@ -6001,7 +6000,8 @@
     "lifinance/contracts@36f4b2eae0a71550e852e2bfbb7f7f75cddd9b54": "2026-12-22T13:01:04.765977+00:00",
     "lifinance/contracts@63b36ffa2bc2c249bd976dfbeab86a1066cb31c2": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00",
-    "VerisphereVSP/core@c8cc206b5a3238b5a0ebd97096babc2f73172201": "2026-12-22T13:35:34.101928+00:00"
+    "VerisphereVSP/core@c8cc206b5a3238b5a0ebd97096babc2f73172201": "2026-12-22T13:35:34.101928+00:00",
+    "corsur/swarm-tips@f4935d384dbe6832a8300b42e10830812a98c74b": "2026-12-22T14:50:40.956571+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6137,7 +6137,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "606d7accb54a1365ec634e4a92851b70efb6889f"
+      "last_sha": "f4935d384dbe6832a8300b42e10830812a98c74b"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -19156,6 +19156,18 @@
       "reason": "no_reward_signal",
       "hash": "0260621f4b127b59efcb6330",
       "exp": "2026-12-25T14:46:37.004371+00:00"
+    },
+    "axelarnetwork/axelar-core": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "9a64b05a0c4891f52bd3ba34",
+      "exp": "2026-12-29T14:51:45.592082+00:00"
+    },
+    "Yuzu-Heavy-Industries/yuzu98-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2c0ed311bf80b94c86bfaed0",
+      "exp": "2026-12-25T14:51:45.608149+00:00"
     }
   },
   "etags": {
@@ -19751,7 +19763,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"bda7e0cd9c6b8f647ccd8f87ff74f5530ca270f9b2d0b01dbf0a80e5341f2502\"",
+    "commit:corsur/swarm-tips:main": "\"f3759dbab57106ab14ae3ce45891765d8429155acb31060c5aaa36b4810b0c02\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -22189,7 +22201,7 @@
     "commit:alexvxonchain/called-it:main": "\"df24194c277182e228f1f0fc37e8fee366d187e98176188bcda06aaee775be12\"",
     "rel:SaabFi/small-loans-v2": "\"ba3a3d930105fd5ea1fe31258f70d0f696a1839821a8595f1f895c393a731d73\"",
     "commit:Elmirataghinasab/BestDexSwap:main": "\"3a1ac5070815fd2f39bff995250c1abffc0b33dfd87334922b05f4a563fd7f73\"",
-    "rel:corsur/swarm-tips": "\"44a8e296bdcc0da95d1b3d2b21694332560c4761993470c8bf164e3844fc626e\"",
+    "rel:corsur/swarm-tips": "\"96110b9c3d1da98b6646c56ba79649008662c1f33d3ceb848a6e1bd79d846f52\"",
     "rel:qwid-org/qwid-node": "\"1fd81e9fc5dc62fdc23db794bdecb0ea54bbb9223eb53d0ba8adef815ad32e9e\"",
     "commit:arcadexyz/arcade-lending-bot:main": "\"5f71fec95a8f69a9946ca64a39a37a6337fda5edb0fb7437aa5a805d5fa59d42\"",
     "commit:arcadexyz/dao-contracts:main": "\"287be049a7e4ef23d3ad9d88b79b76a463bcf2919f02acab5488a71fb8af4c12\"",
@@ -48551,9 +48563,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1046
+  "query_cursor": 2,
+  "cycle": 1047
 }
