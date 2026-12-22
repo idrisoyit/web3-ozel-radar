@@ -21671,6 +21671,36 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-25T19:42:02.655869+00:00"
+    },
+    "Solizardking/pqai": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "68d0de6ca81913208bdf9772",
+      "exp": "2026-12-29T19:46:52.556103+00:00"
+    },
+    "swapveil/swapveil-monero-privacy-router": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "54d1e987aa73fffa1bd82c77",
+      "exp": "2026-12-25T19:46:52.555992+00:00"
+    },
+    "ohohoreilly/gmgn-live-panel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:46:52.564476+00:00"
+    },
+    "pinax-network/substreams-solana-idls": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T19:46:52.576028+00:00"
+    },
+    "no-hive/noirname": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "efbffd273e705b48e2f14ba8",
+      "exp": "2026-12-25T19:46:52.554731+00:00"
     }
   },
   "etags": {
@@ -51071,9 +51101,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 32,
+  "defillama_offset": 112,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1106
+  "query_cursor": 10,
+  "cycle": 1107
 }
