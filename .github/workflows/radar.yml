@@ -42,7 +42,7 @@ jobs:
           SEARCH_MAX_PAGES: "2"
           QUERIES_PER_RUN: "12"
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: python radar.py
+        run: python -u radar.py
 
       - name: Save state
         run: |
