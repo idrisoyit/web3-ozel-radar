@@ -19699,6 +19699,42 @@
       "reason": "no_reward_signal",
       "hash": "19a7fb4811276f7976261113",
       "exp": "2026-12-25T15:41:49.215319+00:00"
+    },
+    "ferdiannsy33-pixel/crypto-market-news": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:46:51.326208+00:00"
+    },
+    "MintwareDevelopers/Mintware-Beta": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ca8f26ea8ab6ccdf5a574c65",
+      "exp": "2026-12-25T15:46:51.327407+00:00"
+    },
+    "Makabeez/hushbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:46:51.341128+00:00"
+    },
+    "StabilityNexus/Windmill-EVM-Contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2a8cc07662a60d2cca99f8e9",
+      "exp": "2026-12-25T15:46:51.343141+00:00"
+    },
+    "jinshenganyuci/private-memory-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:46:51.360085+00:00"
+    },
+    "onchainproof-dev/trust": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dfbcba1f0ce095217bcf4f91",
+      "exp": "2026-12-25T15:46:51.326088+00:00"
     }
   },
   "etags": {
@@ -49096,9 +49132,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 32,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1057
+  "query_cursor": 12,
+  "cycle": 1058
 }
