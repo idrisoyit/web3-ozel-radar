@@ -22031,6 +22031,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T20:41:39.122997+00:00"
+    },
+    "vschernoff/solhint-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "41bbbaa00308546de4fa5c51",
+      "exp": "2026-12-25T20:46:53.030845+00:00"
+    },
+    "nadir-belarbi/aegishop-solana-capital-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a51f40b4df6282eecd24aa39",
+      "exp": "2026-12-25T20:46:53.032077+00:00"
+    },
+    "nadir-belarbi/soltail-sizer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:46:53.035391+00:00"
+    },
+    "bbaltodanodev-lang/radar-web": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3768da24580a9aa8d2d96e39",
+      "exp": "2026-12-25T20:46:53.037786+00:00"
+    },
+    "Sijibomi01/token-vesting": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b7386146c719dabf3625d0a9",
+      "exp": "2026-12-25T20:46:53.035919+00:00"
+    },
+    "apexhive-hq/apexhive-hq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bc4f1f64a1bc219eda13fa2b",
+      "exp": "2026-12-25T20:46:53.036920+00:00"
     }
   },
   "etags": {
@@ -51431,9 +51467,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1118
+  "query_cursor": 2,
+  "cycle": 1119
 }
