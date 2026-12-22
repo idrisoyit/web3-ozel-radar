@@ -22439,6 +22439,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T21:16:38.267264+00:00"
+    },
+    "Hexawatch/hexawatch-attestations": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "360cd5aebdab469292c3cc32",
+      "exp": "2026-12-25T21:21:39.096540+00:00"
+    },
+    "rhythmanbusnips/cmcsqr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ca71395b241793151ff40b80",
+      "exp": "2026-12-25T21:21:39.099760+00:00"
     }
   },
   "etags": {
@@ -51839,9 +51851,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1125
+  "query_cursor": 4,
+  "cycle": 1126
 }
