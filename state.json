@@ -18468,6 +18468,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T13:26:34.319495+00:00"
+    },
+    "misterick1/amrita": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87828b37370f842f360043d2",
+      "exp": "2026-12-25T13:32:07.124737+00:00"
+    },
+    "aunatron/8thguard-open": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8ad6a93d3b364ed608c61598",
+      "exp": "2026-12-25T13:32:07.132492+00:00"
+    },
+    "buzzlightyear163/vintage": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "55250cdbebc69bc0cee5b4f1",
+      "exp": "2026-12-25T13:32:07.120258+00:00"
+    },
+    "pal-0146/etheros-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:32:07.124878+00:00"
+    },
+    "fatmanur38/monarush": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8cb262662ccfd30b58bcdd2d",
+      "exp": "2026-12-25T13:32:07.134165+00:00"
+    },
+    "ryanshanks07-ux/Solana-Launch-Sniper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:32:07.119880+00:00"
+    },
+    "Sberex/DeFiMon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6e18a41c51df0b96ba65bdc2",
+      "exp": "2026-12-25T13:32:07.129764+00:00"
+    },
+    "nitpatty/solana-mixer-guide": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:32:07.120504+00:00"
+    },
+    "provatidis/teren": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf36341747f50cbb913e4c57",
+      "exp": "2026-12-25T13:32:07.128137+00:00"
+    },
+    "hirokazusawano3/tide-vault": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "7e592503231f95f7740697bb",
+      "exp": "2026-12-29T13:32:07.116952+00:00"
+    },
+    "solanaleanapp/sollc-lean-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:32:07.126730+00:00"
+    },
+    "0th-tech/0th-monorepo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T13:32:07.118777+00:00"
+    },
+    "Crossmint/crossmint-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0143a366051c1b5650c1b0f3",
+      "exp": "2026-12-25T13:32:07.132747+00:00"
     }
   },
   "etags": {
@@ -47863,9 +47941,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1030
+  "query_cursor": 2,
+  "cycle": 1031
 }
