@@ -21971,6 +21971,18 @@
       "reason": "no_reward_signal",
       "hash": "51329a8a9a8dc944fc5c5241",
       "exp": "2026-12-25T20:26:41.955698+00:00"
+    },
+    "provatidis/vvvwatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b85aea27f75cbc8b935300d",
+      "exp": "2026-12-25T20:31:51.372336+00:00"
+    },
+    "pavilionmarket/pavilion-exchange-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T20:31:51.369787+00:00"
     }
   },
   "etags": {
@@ -51371,9 +51383,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1115
+  "query_cursor": 8,
+  "cycle": 1116
 }
