@@ -22677,6 +22677,36 @@
         "reward_snippet": "of known bugs , which is also machine-readable. Note that there is a Bug Bounty Program that covers the code generator of the Solidity compiler. As always, with open-source docu"
       },
       "exp": "2026-12-24T09:56:25.885307+00:00"
+    },
+    "allsmog/sekiwake": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "759dfbd9b43324e12a8bef97",
+      "exp": "2026-12-25T22:02:03.881155+00:00"
+    },
+    "tow3web3/talon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4a2b2971ae9b61d9449a358",
+      "exp": "2026-12-25T22:02:03.880721+00:00"
+    },
+    "ownpass/edge-extension": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:02:03.876140+00:00"
+    },
+    "mergekhanconcentrate/nzmidx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6124339ed4c38589f1fb2ce2",
+      "exp": "2026-12-25T22:02:03.887583+00:00"
+    },
+    "cryptowhaleinsights-ux/whale-insights": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ce40231ceee9c10ddbe1fb9",
+      "exp": "2026-12-25T22:02:03.879531+00:00"
     }
   },
   "etags": {
@@ -52078,9 +52108,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1133
+  "query_cursor": 4,
+  "cycle": 1134
 }
