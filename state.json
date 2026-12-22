@@ -20530,6 +20530,30 @@
       "reason": "no_reward_signal",
       "hash": "9b235a765a54f8aa2a0579f2",
       "exp": "2026-12-25T17:16:40.036266+00:00"
+    },
+    "Tanner253/wicked": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a781c5cb4f2e4369305a847c",
+      "exp": "2026-12-29T17:21:35.981351+00:00"
+    },
+    "fabiola-serralunga/MellonKey-fs--Web3-docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "47d39394bee740eb472163b3",
+      "exp": "2026-12-25T17:21:35.984506+00:00"
+    },
+    "AbraHamAHamster/FirstMark---Post-Quantum-Numbered-token-launches-Solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "299f15a99d4cf3543231aef5",
+      "exp": "2026-12-25T17:21:35.984858+00:00"
+    },
+    "vergeseniorshack/pvdimc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "50e6f1688e565ef4b8d98560",
+      "exp": "2026-12-25T17:21:35.980908+00:00"
     }
   },
   "etags": {
@@ -49927,9 +49951,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1076
+  "query_cursor": 6,
+  "cycle": 1077
 }
