@@ -22857,6 +22857,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T22:36:41.716866+00:00"
+    },
+    "Afar88/lattice-will": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "125231fd793970522fdac029",
+      "exp": "2026-12-25T22:41:33.205347+00:00"
+    },
+    "carlosRebolled/Solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:41:33.220405+00:00"
+    },
+    "finnxwz/tidylinks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:41:33.204579+00:00"
+    },
+    "impolitecompany/verified-work": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:41:33.223382+00:00"
     }
   },
   "etags": {
@@ -52258,9 +52282,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1141
+  "query_cursor": 4,
+  "cycle": 1142
 }
