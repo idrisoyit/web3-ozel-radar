@@ -1,4 +1,4 @@
-name: Web3 Ozel Radar v7.1
+name: Web3 Ozel Radar v9
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Test modu (e-posta gondermeden calistir)"
+        description: "Test modu (e-posta gondermeden ve state.json degistirmeden calistir)"
         required: false
         default: "false"
 
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
 
@@ -28,30 +28,34 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run radar v7.1
+      - name: Run radar v9
         env:
           GH_RADAR_TOKEN: ${{ secrets.GH_RADAR_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAX_EMAILS_PER_RUN: "15"
-          TIME_BUDGET_SEC: "230"
+          TIME_BUDGET_SEC: "240"
           DEFILLAMA_ORGS_PER_RUN: "80"
-          DEFILLAMA_REPOS_PER_ORG: "15"
-          SEARCH_PER_PAGE: "100"
-          SEARCH_MAX_PAGES: "2"
-          QUERIES_PER_RUN: "12"
+          DEFILLAMA_ORG_RECHECK_HOURS: "12"
+          MIN_TVL_USD: "200000"
+          FRESH_DEFILLAMA_LIST_DAYS: "30"
+          MAX_NEW_REPO_AGE_DAYS: "14"
+          MAX_COMMIT_AGE_HOURS: "24"
+          MAX_RELEASE_AGE_HOURS: "24"
+          REPO_COOLDOWN_HOURS: "12"
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: python -u radar.py
+        run: python radar.py
 
       - name: Save state
+        if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
           if [ -f state.json ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add state.json
             if ! git diff --cached --quiet; then
-              git commit -m "chore: update radar v7.1 state"
+              git commit -m "chore: update radar v9 state"
               git pull --rebase origin main || true
               git push
             fi
