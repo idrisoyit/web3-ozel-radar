@@ -22451,6 +22451,72 @@
       "reason": "no_reward_signal",
       "hash": "ca71395b241793151ff40b80",
       "exp": "2026-12-25T21:21:39.099760+00:00"
+    },
+    "0xSplits/splits-contracts-monorepo": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "85713aa0bc5b0ce93d4dbc16",
+      "exp": "2026-12-29T21:26:52.289085+00:00"
+    },
+    "assetclaw-labs/agent-budget-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "55d6f319f62186834732e05e",
+      "exp": "2026-12-25T21:26:52.304875+00:00"
+    },
+    "Unicatsolana/solana-1h-bar-paper-8d67937f-rider90": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-25T21:26:52.313657+00:00"
+    },
+    "Unicatsolana/hourly-solana-washout-rider2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-25T21:26:52.317093+00:00"
+    },
+    "Unicatsolana/solana-1h-bar-1071b92d-rider90": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-25T21:26:52.314292+00:00"
+    },
+    "opengrant-tech/quantum-readiness": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1263a1c4e5707f946d1241e3",
+      "exp": "2026-12-25T21:26:52.310955+00:00"
+    },
+    "mbssiap1-hub/defi-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T21:26:52.322412+00:00"
+    },
+    "JosherenPro/ENVIRONNEMENT-DEFI-2-DATA-CHALLENGE": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "877c29af8086da222d1282c8",
+      "exp": "2026-12-25T21:26:52.314474+00:00"
+    },
+    "systemslibrarian/crypto-lab-stark-tower": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "52a7e7481bf1f28740eca757",
+      "exp": "2026-12-25T21:26:52.309004+00:00"
+    },
+    "nadirblazesoar/izlbqk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "19dd7ee588ca8f90166792a0",
+      "exp": "2026-12-25T21:26:52.317643+00:00"
+    },
+    "MythicCaretakerTally/diwrxd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4473bb04e7416963ccc3f968",
+      "exp": "2026-12-25T21:26:52.319991+00:00"
     }
   },
   "etags": {
@@ -51851,9 +51917,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1126
+  "query_cursor": 2,
+  "cycle": 1127
 }
