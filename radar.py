@@ -1,3 +1,4 @@
+```python
 #!/usr/bin/env python3
 """
 Web3 Ozel Radar v8.0 (Sifir Eski Kod + Sifir Kopya Kalkani + PAT 5000/saat)
@@ -263,7 +264,7 @@ SECURITY_KEYWORDS = (
     "share", "convertto", "preview", "redeem", "claim", "escrow",
 )
 
-LOCK = threading.Lock()
+LOCK = threading.RLock()
 CORE_REMAINING = 5000 if USING_PAT else 1000
 SEARCH_REMAINING = 30
 STATS = {
@@ -1120,11 +1121,14 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
 
     info = analyze_channel_and_reward(fn, branch, meta.get("homepage", ""), state)
     if not info:
+        evicted = False
         with LOCK:
             state["seen_events"][event_key] = now.isoformat()
             if is_watched_pool and fn in state["verified_watched"]:
                 del state["verified_watched"][fn]
-                inc_stat("reverified_evicted")
+                evicted = True
+        if evicted:
+            inc_stat("reverified_evicted")
         return None
 
     # Ilk kez gorulen repo ise gercek akilli kontrat / cekirdek protokol kodu barindirdigini dogrula
@@ -1225,6 +1229,7 @@ def check_repo_activity(fn, meta, state, first_run, is_watched_pool=False, is_re
         "kw_hits": kw_hits,
     }
 
+
 def prune_state(state):
     now = datetime.now(timezone.utc)
     if len(state["seen_events"]) > 5000:
@@ -1257,7 +1262,8 @@ def main():
         cur = state.get("watch_cursor", 0) % len(watched_items)
         ordered_watched = watched_items[cur:] + watched_items[:cur]
         processed_w = 0
-        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS)
+        try:
             futs = {}
             for fn, meta in ordered_watched:
                 if time_left() < 110 or CORE_REMAINING < MIN_CORE_REMAINING:
@@ -1266,13 +1272,18 @@ def main():
                     meta = {"branch": meta, "size": 0, "homepage": "", "lang": "", "stars": 0}
                 futs[ex.submit(check_repo_activity, fn, meta, state, first_run, True)] = fn
                 processed_w += 1
-            for fut in concurrent.futures.as_completed(futs):
-                try:
-                    res = fut.result()
-                    if res:
-                        alerts.append(res)
-                except Exception:
-                    continue
+            try:
+                for fut in concurrent.futures.as_completed(futs, timeout=max(1, time_left() - 10)):
+                    try:
+                        res = fut.result()
+                        if res:
+                            alerts.append(res)
+                    except Exception:
+                        continue
+            except concurrent.futures.TimeoutError:
+                pass
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
         state["watch_cursor"] = (cur + processed_w) % max(1, len(watched_items))
 
     # 2) HAVUZ B: YENI PROJE KESFI + ESKI REPO YENIDEN DOGRULAMA (250 SINIRI YOK)
@@ -1292,23 +1303,31 @@ def main():
             discovery_targets.setdefault(fn, meta)
 
     if discovery_targets and time_left() >= 25 and CORE_REMAINING >= MIN_CORE_REMAINING:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS)
+        try:
             futs = []
             for fn, meta in discovery_targets.items():
                 if time_left() < 25 or CORE_REMAINING < MIN_CORE_REMAINING:
                     break
                 futs.append(ex.submit(check_repo_activity, fn, meta, state, first_run, False, fn in reverify_set))
-            for fut in concurrent.futures.as_completed(futs):
-                try:
-                    res = fut.result()
-                    if res:
-                        alerts.append(res)
-                except Exception:
-                    continue
+            try:
+                for fut in concurrent.futures.as_completed(futs, timeout=max(1, time_left() - 10)):
+                    try:
+                        res = fut.result()
+                        if res:
+                            alerts.append(res)
+                    except Exception:
+                        continue
+            except concurrent.futures.TimeoutError:
+                pass
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
 
     alerts.sort(key=lambda x: x["ev"], reverse=True)
     sent = 0
     for a in alerts[:MAX_EMAILS_PER_RUN]:
+        if time_left() < 15:
+            break
         rel_line = f"Release Tag: {a['rel_tag']}\n" if a["rel_tag"] else ""
         range_line = f"Commit Araligi: {a['commit_range']}\n" if a["commit_range"] else ""
         site_line = f"Web Sitesi: {a['info']['homepage']}\n" if a["info"].get("homepage") else ""
@@ -1353,3 +1372,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```
