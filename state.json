@@ -22791,6 +22791,30 @@
       "reason": "no_reward_signal",
       "hash": "8d0aaaf064935e6d1a13ec82",
       "exp": "2026-12-25T22:21:40.014797+00:00"
+    },
+    "rebasedag/rebase-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:26:43.446223+00:00"
+    },
+    "AtomicRune/atomicrune": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dabca5803d0e14c9582efdae",
+      "exp": "2026-12-25T22:26:43.449764+00:00"
+    },
+    "zzmillann/ERC721-NftCollection": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:26:43.465217+00:00"
+    },
+    "scribe-sol/morph-lp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2d702cda4f2c0ca4105b2c6",
+      "exp": "2026-12-25T22:26:43.461083+00:00"
     }
   },
   "etags": {
@@ -52192,9 +52216,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1138
+  "query_cursor": 10,
+  "cycle": 1139
 }
