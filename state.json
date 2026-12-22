@@ -22929,6 +22929,12 @@
       "reason": "no_reward_signal",
       "hash": "b9eaa0d9a57cfe3045c96451",
       "exp": "2026-12-25T22:46:49.389990+00:00"
+    },
+    "dannygoodacre/obsidian-syncd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T22:51:29.488251+00:00"
     }
   },
   "etags": {
@@ -52330,9 +52336,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 304,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1143
+  "query_cursor": 0,
+  "cycle": 1144
 }
