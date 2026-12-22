@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "AdelosLabs/frccrprotocol@ec7d0ce20a660989301a9c1b8e643460c1731bbd": "2026-12-22T03:16:38.552830+00:00",
-    "0xNyk/solana-pq-tpu-bench@036947da70de4bc3286cbcc992a11d8abadf738f": "2026-12-22T03:16:39.637106+00:00",
     "RpalZ/agentgrid@bd33e42e72f2dc5641f13cf51b05428e5a0288b8": "2026-12-22T03:16:39.849085+00:00",
     "hzpwe/solana-pq-wire@a41566a66c493a891e48b71d8f4ae2573cb10aac": "2026-12-22T03:16:40.555306+00:00",
     "serhatucar0/schnorr-zkp-rs@c837da227a8a350a7bb93879041a658d504433f4": "2026-12-22T03:16:40.577009+00:00",
@@ -6001,7 +5999,9 @@
     "Senpi-ai/senpi-skills@85c032d5facf104e3fac0c78930cfc6abd5b2310": "2026-12-22T15:26:30.578470+00:00",
     "HipoFinance/contract@d99b494a8bcf48b717ec327e225116dc00680ad9": "2026-12-22T16:01:08.103576+00:00",
     "corsur/swarm-tips@382c5818b781c5fbebdff6ee1ea0b16dfc2be9c5": "2026-12-22T16:05:36.703881+00:00",
-    "LFDT-Lineth/lineth-monorepo@e9d610f8d4ce1f9fae2c0a4dcd170210368e723a": "2026-12-22T16:10:42.367796+00:00"
+    "LFDT-Lineth/lineth-monorepo@e9d610f8d4ce1f9fae2c0a4dcd170210368e723a": "2026-12-22T16:10:42.367796+00:00",
+    "LFDT-Lineth/lineth-monorepo@751e70a9c60843b4fa5f8e5838a2a1cbf83e3259": "2026-12-22T16:15:40.819047+00:00",
+    "corsur/swarm-tips@7aa065ad0e8f334d3dccb3f62b20e6e3d8bb7acb": "2026-12-22T16:15:40.826546+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6065,7 +6065,7 @@
       "lang": "go",
       "stars": 129,
       "created_at": "2023-08-22T13:30:11Z",
-      "last_sha": "e9d610f8d4ce1f9fae2c0a4dcd170210368e723a"
+      "last_sha": "751e70a9c60843b4fa5f8e5838a2a1cbf83e3259"
     },
     "kerne-protocol/contracts-public": {
       "branch": "main",
@@ -6137,7 +6137,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "382c5818b781c5fbebdff6ee1ea0b16dfc2be9c5"
+      "last_sha": "7aa065ad0e8f334d3dccb3f62b20e6e3d8bb7acb"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -19942,6 +19942,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-25T16:11:54.677418+00:00"
+    },
+    "mickpister/elysiumx2-android": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.814248+00:00"
+    },
+    "777leed/Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.809029+00:00"
+    },
+    "mickpister/elysiumx2-macos": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.815777+00:00"
+    },
+    "mickpister/elysiumx2-windows": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.815623+00:00"
+    },
+    "Hailer367/MD": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.787240+00:00"
+    },
+    "mickpister/elysiumx2-ios": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:16:38.809685+00:00"
     }
   },
   "etags": {
@@ -20106,7 +20142,7 @@
     "commit:corbet-cal/calg:main": "\"7ff40308643fe8e5af2a5e629ca8801a365c36644e6ae4faa2900e3c421b1a30\"",
     "commit:o3ku/agent-browse-bridge:main": "\"86d437c02a875c22aff7be9de7ba2761996b7f640fd3902084c3a1d35b1d8dc0\"",
     "commit:bsv-blockchain/teranode:main": "\"70a14572b007e592665fadd7795cc50ecc50e591415a2af4ac6dadb2d2059188\"",
-    "commit:LFDT-Lineth/lineth-monorepo:main": "\"2b63c8d590d29fdb48af7705ca885eab86822203715bdafa79419cc4be37168c\"",
+    "commit:LFDT-Lineth/lineth-monorepo:main": "\"2274174244687c89657230391cb755afccb0043197012ad1c9c97408c024d24c\"",
     "commit:whoyoujoshin/aether:main": "\"568c680431a21a8c8cfc2a81b02bbc90e347e8ba79fd8dd2888cde2c3532e7d7\"",
     "commit:sorotrail/SoroBeacon:main": "\"657ab414c63968a750997e5a89aeab137d23cc993783088c2956f00043777524\"",
     "commit:adamdecaf/hardest-blocks:master": "\"8b7c1c46bfc81c66b4d0cc7bcb0d889bb2a7be81f216e52fa4a9b820a38bec22\"",
@@ -20537,7 +20573,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"c6117555c83c7624ada3fbf3319832c9a9621641b5b364df2930c1052c22dd4b\"",
+    "commit:corsur/swarm-tips:main": "\"f3b09662c2840c1bf7d382d595bb52dc68e744083ffc8ecab78d815e18417b49\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -49339,9 +49375,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 48,
+  "defillama_offset": 128,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1063
+  "query_cursor": 0,
+  "cycle": 1064
 }
