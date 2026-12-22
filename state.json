@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Iniwura/cargocommit@c9bf4fe0be582e8876f2936c7572d2ac4782ec7f": "2026-12-22T03:16:37.273418+00:00",
     "maxstev72/Network-Packet-Sniffer@4764239335cb72888920a8c525570dc2e08e4181": "2026-12-22T03:16:37.436337+00:00",
     "Mizd1r/rattlecolator@8ef5dda474f9ce419831802628b7f93d1aeafe2c": "2026-12-22T03:16:38.181599+00:00",
     "AdelosLabs/frccrprotocol@ec7d0ce20a660989301a9c1b8e643460c1731bbd": "2026-12-22T03:16:38.552830+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@f4935d384dbe6832a8300b42e10830812a98c74b": "2026-12-22T14:50:40.956571+00:00",
     "nolus-protocol/nolus-core@13ac95f8cbcd69e8c92710f81de30e4ddef775bd": "2026-12-22T15:15:42.862922+00:00",
     "lifinance/sdk@74e751f90482879f875ba74f8cf6aabb3ee6dab2": "2026-12-22T15:26:30.557317+00:00",
-    "Senpi-ai/senpi-skills@85c032d5facf104e3fac0c78930cfc6abd5b2310": "2026-12-22T15:26:30.578470+00:00"
+    "Senpi-ai/senpi-skills@85c032d5facf104e3fac0c78930cfc6abd5b2310": "2026-12-22T15:26:30.578470+00:00",
+    "HipoFinance/contract@d99b494a8bcf48b717ec327e225116dc00680ad9": "2026-12-22T16:01:08.103576+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6109,8 +6109,8 @@
       "homepage": "https://hipo.finance",
       "lang": "typescript",
       "stars": 306,
-      "last_sha": "94d8fa6b864b257587299e81c4f2754b57438510",
-      "created_at": "2023-03-04T04:56:42Z"
+      "created_at": "2023-03-04T04:56:42Z",
+      "last_sha": "d99b494a8bcf48b717ec327e225116dc00680ad9"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -6566,7 +6566,8 @@
   "pending_reverify": {},
   "repo_last_alert": {
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
-    "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00"
+    "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
+    "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -19831,6 +19832,48 @@
       "reason": "no_reward_signal",
       "hash": "c0229a2cec429701492d94b9",
       "exp": "2026-12-25T15:56:45.833579+00:00"
+    },
+    "quillexdev/kireal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8472fcb0ab5ab2f87d673c62",
+      "exp": "2026-12-25T16:02:24.448563+00:00"
+    },
+    "MMM-pay/payflow-frontend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7b61b117ca3f68aa97286bbc",
+      "exp": "2026-12-25T16:02:24.425392+00:00"
+    },
+    "kartheekbalaga/VAULT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dea339a02f42627e206697b0",
+      "exp": "2026-12-25T16:02:24.435243+00:00"
+    },
+    "limohan12322-ops/clockmakers-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:02:24.433036+00:00"
+    },
+    "InspectionDarn/ai-crypto-wallet-finder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:02:24.449666+00:00"
+    },
+    "KBryan/post-quantum-agent-authority": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "57b45b1d4986a3ba882f1ddf",
+      "exp": "2026-12-25T16:02:24.451856+00:00"
+    },
+    "ethanbdrd/sol-trader": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0b16368aaabc9fe91dd4be45",
+      "exp": "2026-12-25T16:02:24.459880+00:00"
     }
   },
   "etags": {
@@ -22615,7 +22658,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"56d740a0b80a3ebc7c7d1936bf7334b92d631e259f49c51698c056cd577d0f9b\"",
     "commit:HipoFinance/borrower:main": "\"47b33a4d14435fa2099d2062439501fe45bd9953bcb772fa05e71b913d31bd44\"",
-    "commit:HipoFinance/contract:main": "\"32108afe60d195b10b6c0c73674731a8326dd304233e83b324c0689b2a0a4f7c\"",
+    "commit:HipoFinance/contract:main": "\"6f77a027730d7757272363076b66d6d24aba585b90563e8d23c40533d05328ca\"",
     "commit:HipoFinance/jackpot:main": "\"f44c19cccfe167461e61b86ef34aa1ab3e640066edfe96a2a1034687d3da3dca\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -49228,9 +49271,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1060
+  "query_cursor": 6,
+  "cycle": 1061
 }
