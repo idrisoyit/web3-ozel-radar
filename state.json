@@ -21193,6 +21193,54 @@
       "reason": "no_reward_signal",
       "hash": "b4373c2dca3c52356cf12700",
       "exp": "2026-12-25T18:32:04.654604+00:00"
+    },
+    "p1xelapp/solana-nft-mcp": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "c6995d1f84d501ff0b54af95",
+      "exp": "2026-12-29T18:36:31.082925+00:00"
+    },
+    "saksham-kumar01/vault-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:36:31.057055+00:00"
+    },
+    "arthurhrc/pacioli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87d9db0ad89f0d0ea747b938",
+      "exp": "2026-12-25T18:36:31.068475+00:00"
+    },
+    "mohamedazooz/SOLANA-HFT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bcbc7fd2be121bbecdbcdfcc",
+      "exp": "2026-12-25T18:36:31.075785+00:00"
+    },
+    "bere007/solana-liquidity-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T18:36:31.067400+00:00"
+    },
+    "myhubstat/myhubstat": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9e32d6315377be6be43b5438",
+      "exp": "2026-12-25T18:36:31.074475+00:00"
+    },
+    "StabilityNexus/Windmill-EVM-WebUI": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3cec5290250f66475017903f",
+      "exp": "2026-12-25T18:36:31.047255+00:00"
+    },
+    "groundmasterwhisper/yaczsc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dd797ef3457e1be24287b66b",
+      "exp": "2026-12-25T18:36:31.071382+00:00"
     }
   },
   "etags": {
@@ -50593,9 +50641,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 64,
+  "defillama_offset": 144,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1092
+  "query_cursor": 6,
+  "cycle": 1093
 }
