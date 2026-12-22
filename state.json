@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "belldex/bell@c39d6df3e34366bd4c0def2b1cbf63b449829328": "2026-12-22T03:16:33.882481+00:00",
-    "gamehaller/game@b2156c22e044d88661d5dd1b89b48c4995549d40": "2026-12-22T03:16:33.929413+00:00",
     "Iniwura/cargocommit@c9bf4fe0be582e8876f2936c7572d2ac4782ec7f": "2026-12-22T03:16:37.273418+00:00",
     "maxstev72/Network-Packet-Sniffer@4764239335cb72888920a8c525570dc2e08e4181": "2026-12-22T03:16:37.436337+00:00",
     "Mizd1r/rattlecolator@8ef5dda474f9ce419831802628b7f93d1aeafe2c": "2026-12-22T03:16:38.181599+00:00",
@@ -6001,7 +5999,9 @@
     "Luxor-Foundation/luxor-protocol@dc97616710e6e7d9ea561a5827001390684d3ab6": "2026-12-22T13:20:40.282920+00:00",
     "VerisphereVSP/core@c8cc206b5a3238b5a0ebd97096babc2f73172201": "2026-12-22T13:35:34.101928+00:00",
     "corsur/swarm-tips@f4935d384dbe6832a8300b42e10830812a98c74b": "2026-12-22T14:50:40.956571+00:00",
-    "nolus-protocol/nolus-core@13ac95f8cbcd69e8c92710f81de30e4ddef775bd": "2026-12-22T15:15:42.862922+00:00"
+    "nolus-protocol/nolus-core@13ac95f8cbcd69e8c92710f81de30e4ddef775bd": "2026-12-22T15:15:42.862922+00:00",
+    "lifinance/sdk@74e751f90482879f875ba74f8cf6aabb3ee6dab2": "2026-12-22T15:26:30.557317+00:00",
+    "Senpi-ai/senpi-skills@85c032d5facf104e3fac0c78930cfc6abd5b2310": "2026-12-22T15:26:30.578470+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7128,6 +7128,14 @@
     "RecurringNoob/GlassBox": {
       "open": false,
       "exp": "2026-12-24T13:56:27.799347+00:00"
+    },
+    "Senpi-ai/senpi-skills": {
+      "open": false,
+      "exp": "2026-12-24T15:26:31.633372+00:00"
+    },
+    "lifinance/sdk": {
+      "open": false,
+      "exp": "2026-12-24T15:26:31.640352+00:00"
     }
   },
   "policy_cache": {
@@ -19444,6 +19452,115 @@
       "reason": "no_reward_signal",
       "hash": "d9c19bfcaa9d26f0f182be8f",
       "exp": "2026-12-25T15:21:51.015544+00:00"
+    },
+    "clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2995609eff204e89e280228c",
+      "exp": "2026-12-25T15:26:30.567005+00:00"
+    },
+    "moudybk1/monday": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f29e2e163d36f3b82a991efe",
+      "exp": "2026-12-25T15:26:30.570236+00:00"
+    },
+    "streamingfast/dummy-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:26:30.543354+00:00"
+    },
+    "danielmullertf7-tech/defi-horse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:26:30.571743+00:00"
+    },
+    "seanshigit/open-agent-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:26:30.560920+00:00"
+    },
+    "harunkocaer10-rgb/defi-gem-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:26:30.585967+00:00"
+    },
+    "superskie/just-sol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c42b4e65ba48903c582fc370",
+      "exp": "2026-12-25T15:26:30.580681+00:00"
+    },
+    "LaunchMyNFT/api-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bcbd284a9831a2c032bc0056",
+      "exp": "2026-12-25T15:26:30.581260+00:00"
+    },
+    "jeffrey-graham/solana-vol-breakout-riskparity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-25T15:26:30.574696+00:00"
+    },
+    "Merzher/trinity-web": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d6d591711cc8a26cce44d258",
+      "exp": "2026-12-25T15:26:30.561484+00:00"
+    },
+    "janzeerOrg/janzeer-sdk-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5303d03dfffb1b4d98d24d4",
+      "exp": "2026-12-25T15:26:30.543203+00:00"
+    },
+    "EponymousBearer/cross-chain-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T15:26:31.216466+00:00"
+    },
+    "Senpi-ai/senpi-skills": {
+      "ok": true,
+      "hash": "420429cb68038fe0cdf81164",
+      "info": {
+        "channels": [
+          "E-posta: security@senpi.ai, support@senpi.ai",
+          "Site/Form: https://senpi.ai/security"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://senpi.ai/security",
+        "homepage": "https://senpi.ai/resources/learn/senpi-skills-open-source-hyperliquid-strategies",
+        "reward_snippet": "d, has been audited by Cure53, Zellic and Doyensec, and runs a public bug bounty on HackerOne. Open source Senpi&#x27;s agent skills and strategy templates are open sourc"
+      },
+      "exp": "2026-12-24T03:26:30.578484+00:00"
+    },
+    "lifinance/sdk": {
+      "ok": true,
+      "hash": "f4bd4bcaea55b1518435a9a6",
+      "info": {
+        "channels": [
+          "Site/Form: https://li.fi/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://li.fi/security",
+        "homepage": "https://li.fi/sdk",
+        "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
+      },
+      "exp": "2026-12-24T03:26:30.557319+00:00"
     }
   },
   "etags": {
@@ -27125,7 +27242,9 @@
     "commit:vttforge/vttforge:main": "\"ad9c04de89d323b0ececb6b040360ced5a194f383bee72243e5067d6c9e4cc38\"",
     "commit:adixoo/dotlock:master": "\"cf3493e43a5e42284201422fdc71f484e00ec766b993bc30d285a853c775310a\"",
     "commit:roprgm/vault-pass-mcp:main": "\"3246ae54adeefc4f93825273c5871114635f8333e1524baaee02cd4db810754a\"",
-    "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\""
+    "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
+    "commit:Senpi-ai/senpi-skills:main": "\"267a933b86cc9efa54a23faf134e8aca47434f5f8a6cb6571ccb17bfd532ca47\"",
+    "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T11:35:34.943940+00:00",
@@ -48839,9 +48958,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1053
+  "query_cursor": 4,
+  "cycle": 1054
 }
