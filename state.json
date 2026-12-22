@@ -20080,6 +20080,54 @@
       "reason": "no_reward_signal",
       "hash": "b2a1665fd0db73a97cff0709",
       "exp": "2026-12-25T16:26:36.008004+00:00"
+    },
+    "Paulos-ui/velora": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f5d178e28ddba7baf43fed7",
+      "exp": "2026-12-25T16:32:19.676425+00:00"
+    },
+    "adlallana/NexaFi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.675942+00:00"
+    },
+    "TuriaArt/bb-plugin-trilium-lens": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.707793+00:00"
+    },
+    "Crisyehetharia/litstreak-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.693913+00:00"
+    },
+    "pina-rs/reapers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.676203+00:00"
+    },
+    "Afhannil/TradeAttest": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.676095+00:00"
+    },
+    "eco-incorp/sauce": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d28e8d040061d55945fbe05b",
+      "exp": "2026-12-25T16:32:19.685673+00:00"
+    },
+    "AmiyoKm/study-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-25T16:32:19.704500+00:00"
     }
   },
   "etags": {
@@ -49477,9 +49525,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-22T11:10:40.095759+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1066
+  "query_cursor": 10,
+  "cycle": 1067
 }
