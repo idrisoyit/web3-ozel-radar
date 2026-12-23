@@ -35700,6 +35700,18 @@
       "reason": "no_reward_signal",
       "hash": "0bd76ff891127a035e0174dd",
       "exp": "2026-12-26T22:51:59.332383+00:00"
+    },
+    "xian-technology/xian-dex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88959ef7c2b1edb33371cc09",
+      "exp": "2026-12-26T22:56:32.157740+00:00"
+    },
+    "ykoviaac/sealed-payroll": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:56:32.165723+00:00"
     }
   },
   "etags": {
@@ -65144,9 +65156,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1435
+  "query_cursor": 8,
+  "cycle": 1436
 }
