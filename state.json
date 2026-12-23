@@ -2,9 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "MrDraxxen/memecoin-scanner@f8328af09f3f954062a10e8b26766425db88c02f": "2026-12-22T03:20:44.399277+00:00",
-    "robot781/defi-yield-dashboard@4e593761491f1a956165eb94d02d5743390d515d": "2026-12-22T03:20:44.505965+00:00",
-    "margarinx2000/drainwatch@338ead8b182124932a9ac86bc2d4d7c4853a5ca8": "2026-12-22T03:20:44.582907+00:00",
     "medellin87/auto-trade-solana@af2a7d0986800d919c125d6e2dd2846b24850e39": "2026-12-22T03:20:44.823484+00:00",
     "OFKTR/defi-radar@bf822a2fbdca735506e4e06d9fe93354a9cb95bf": "2026-12-22T03:20:45.244985+00:00",
     "bseibert2011/meme-research@d876d5d6e455476fd91866f22c242aad67cc27a6": "2026-12-22T03:20:45.313898+00:00",
@@ -6001,7 +5998,10 @@
     "HipoFinance/website@f26377b26688887a0cbd6c50256263d17f0895ba": "2026-12-23T11:51:59.475347+00:00",
     "armanalabsai/arlcoin.io@711a63a37d9ebb2517f48eb1de138769cd2e3a1e": "2026-12-23T12:05:33.797892+00:00",
     "armanalabsai/arlcoin.io@c7ead5089f4207d2f90aa6bcb54728b02b34c926": "2026-12-23T12:20:41.352196+00:00",
-    "armanalabsai/arlcoin.io@c8fe14681ca317181f6d7e1b4df749eae48411b5": "2026-12-23T12:31:08.680429+00:00"
+    "armanalabsai/arlcoin.io@c8fe14681ca317181f6d7e1b4df749eae48411b5": "2026-12-23T12:31:08.680429+00:00",
+    "armanalabsai/arlcoin.io@45394d1dc6453f22ef66ec07a1d598434a085d19": "2026-12-23T12:45:42.657232+00:00",
+    "Senpi-ai/senpi-skills@e9454317cc0dca791f6bcd8db3e745ae9c043075": "2026-12-23T12:46:43.602694+00:00",
+    "oceanprotocol/ocean.js@a4fcee310349e77d35671b2593a35e138090cf15": "2026-12-23T12:46:43.758730+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "c8fe14681ca317181f6d7e1b4df749eae48411b5"
+      "last_sha": "45394d1dc6453f22ef66ec07a1d598434a085d19"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -7284,6 +7284,10 @@
     "JupiterMetaLabs/jmdn": {
       "open": false,
       "exp": "2026-12-25T08:06:24.518130+00:00"
+    },
+    "oceanprotocol/ocean.js": {
+      "open": false,
+      "exp": "2026-12-25T12:46:44.541026+00:00"
     }
   },
   "policy_cache": {
@@ -31636,6 +31640,132 @@
       "reason": "no_bounty",
       "hash": "e24a8b94b881c0405b66a3e6",
       "exp": "2026-12-30T12:41:35.160646+00:00"
+    },
+    "cryptuon/dfpn": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "bc0516110baa042db40df4ef",
+      "exp": "2026-12-28T12:46:43.610771+00:00"
+    },
+    "cryptuon/njord": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "245f5fe9f55bf2ed8a81d4ca",
+      "exp": "2026-12-28T12:46:43.611098+00:00"
+    },
+    "cryptuon/solscript": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a4f67a6aef7cc0d321a64dc7",
+      "exp": "2026-12-30T12:46:43.615139+00:00"
+    },
+    "cryptuon/solanavault": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "d55f9f41102344804fa801a7",
+      "exp": "2026-12-28T12:46:43.608788+00:00"
+    },
+    "sepivip/SeekerClaw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1d961982b528f559d7a0ff99",
+      "exp": "2026-12-26T12:46:43.609210+00:00"
+    },
+    "noventiaproject-ops/noventia-verification-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:46:43.602236+00:00"
+    },
+    "takhao666/luna-dev-clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T12:46:43.603055+00:00"
+    },
+    "boboiday/solana-hourly-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T12:46:43.602942+00:00"
+    },
+    "nisunisu1312/Fb-scraper-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "67b68cb693d7b5947db3c13f",
+      "exp": "2026-12-26T12:46:43.618803+00:00"
+    },
+    "jerobernardi/rwa-security-token-platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ec0914f75508719f81899519",
+      "exp": "2026-12-26T12:46:43.610004+00:00"
+    },
+    "Nebulanime/solana-clean-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T12:46:43.612445+00:00"
+    },
+    "Humaedi95/solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T12:46:43.611410+00:00"
+    },
+    "cryptuon/stxscript": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "2acf368b8f9512888eff7771",
+      "exp": "2026-12-30T12:46:44.270829+00:00"
+    },
+    "Nebulanime/solana-sprint-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T12:46:43.616649+00:00"
+    },
+    "yksanjo/yksanjo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:46:43.602552+00:00"
+    },
+    "faisalridhomp/move-token-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:46:44.075836+00:00"
+    },
+    "oceanprotocol/ocean.js": {
+      "ok": true,
+      "hash": "3dc064cbb95147efefa68008",
+      "info": {
+        "channels": [
+          "E-posta: security@oceanprotocol.com"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/oceanprotocol/.github/blob/main/SECURITY.md",
+        "homepage": "https://docs.oceanprotocol.com/references/ocean.js/",
+        "reward_snippet": "m > are still welcome and handled under this policy. Where a separate bounty program > applies, its terms are published with that program.  ---  ## Our commitments and respon"
+      },
+      "exp": "2026-12-25T00:46:43.758735+00:00"
+    },
+    "faisalridhomp/cairo-contract-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:46:44.257955+00:00"
+    },
+    "hanzoai/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aef3a9faa8d0a5af2d7514e4",
+      "exp": "2026-12-26T12:46:43.644871+00:00"
     }
   },
   "etags": {
@@ -33696,7 +33826,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"baac174b769146b2c54a20fc654b1d83e32a0bdc264ae47129aaf9ffdde5ff46\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"c17ebd3849ef01a582b94bd1fe07af5d60d951ff084eb889b6141b885f5a18ad\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -39318,7 +39448,7 @@
     "commit:adixoo/dotlock:master": "\"cf3493e43a5e42284201422fdc71f484e00ec766b993bc30d285a853c775310a\"",
     "commit:roprgm/vault-pass-mcp:main": "\"3246ae54adeefc4f93825273c5871114635f8333e1524baaee02cd4db810754a\"",
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
-    "commit:Senpi-ai/senpi-skills:main": "\"6c07f14f0cf52f38402106fc844e0ab1fad9d275e49e69e95ddeb73ba0930320\"",
+    "commit:Senpi-ai/senpi-skills:main": "\"7260a4624932a569c89cadea97548a556d00825d233f6ddf735d1ea23fa1f951\"",
     "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
     "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
@@ -39330,7 +39460,8 @@
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
     "commit:JupiterMetaLabs/jmdn:main": "\"0c709e79031ff1796cc9d185bdfbf00ca7dbd2d1d306d0c995d93580763d0d00\"",
-    "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\""
+    "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
+    "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\""
   },
   "org_checked": {
     "AquaToken": "2026-12-23T12:10:43.172037+00:00",
@@ -61076,9 +61207,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 248,
+  "defillama_offset": 328,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1312
+  "query_cursor": 14,
+  "cycle": 1313
 }
