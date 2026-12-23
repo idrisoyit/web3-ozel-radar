@@ -34900,6 +34900,18 @@
       "reason": "no_reward_signal",
       "hash": "470191c133ff284a98f35477",
       "exp": "2026-12-26T20:16:50.916338+00:00"
+    },
+    "fevra-dev/kiln": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9f7e94ce99de32cdcfe21887",
+      "exp": "2026-12-26T20:21:51.402552+00:00"
+    },
+    "Hassan-tariq772/shifting-vaults": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:21:51.412254+00:00"
     }
   },
   "etags": {
@@ -64344,9 +64356,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 156,
+  "defillama_offset": 236,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1403
+  "query_cursor": 8,
+  "cycle": 1404
 }
