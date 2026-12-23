@@ -25609,6 +25609,42 @@
       "reason": "no_reward_signal",
       "hash": "859bb2c63bfc9f0812956c32",
       "exp": "2026-12-26T01:16:29.850383+00:00"
+    },
+    "mzb000/nexuscore-enterprise": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f37818b6af65ac1c2724a9cb",
+      "exp": "2026-12-26T01:21:30.768408+00:00"
+    },
+    "wantorieta15/hourly-anhtan22-akun2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:21:30.764000+00:00"
+    },
+    "wantorieta15/hourly-anhtan22-akun1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:21:30.764175+00:00"
+    },
+    "wantorieta15/clean-luna22-akun1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T01:21:30.762936+00:00"
+    },
+    "wantorieta15/clean-luna22-akun2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T01:21:30.761209+00:00"
+    },
+    "DSukhomlynov/erebor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:21:30.758180+00:00"
     }
   },
   "etags": {
@@ -55031,9 +55067,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1173
+  "query_cursor": 4,
+  "cycle": 1174
 }
