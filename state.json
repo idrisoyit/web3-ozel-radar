@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "maelaozera/solana-hourly-momentum-c7512e04@b078ee276d294ab9239cdb5f5ea3fa8db847e0bc": "2026-12-22T03:20:42.248651+00:00",
     "stfu-onad/cleansol-20261222-1002@822267671fb885d9617c28a585e527ebfaaa3b3e": "2026-12-22T03:20:42.409776+00:00",
     "RoQuKftas/tabsplit@a354a70c372d7bb397ff7aee0af72a23ffc15bb5": "2026-12-22T03:20:42.511103+00:00",
     "gyfps/allot@e75f9101401ca264b7e6ea2da91649083aa10e6f": "2026-12-22T03:20:42.532863+00:00",
@@ -6001,7 +6000,8 @@
     "JanoTheDev/paylix@f8e3508651d0d9e7b86066dd3ef2a1a605025f63": "2026-12-23T06:16:33.189624+00:00",
     "zcash/lightwalletd@f8914be9e49b19616eeec0be2099f569891ec44d": "2026-12-23T06:16:33.208770+00:00",
     "armanalabsai/arlcoin.io@d689f83e1a0d9477db161f03e7160e9104873d6f": "2026-12-23T06:20:43.399691+00:00",
-    "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00"
+    "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00",
+    "armanalabsai/arlcoin.io@bd1c24bf93ac645b4f66df68728e91b09249aba4": "2026-12-23T06:40:42.007967+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "d689f83e1a0d9477db161f03e7160e9104873d6f"
+      "last_sha": "bd1c24bf93ac645b4f66df68728e91b09249aba4"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -27818,6 +27818,12 @@
       "reason": "no_reward_signal",
       "hash": "d9854d75e345111a2d7b50aa",
       "exp": "2026-12-26T06:36:28.718743+00:00"
+    },
+    "giorgibwork/solshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:41:31.223895+00:00"
     }
   },
   "etags": {
@@ -29878,7 +29884,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"5fb990881b002e9a48849599f290a0818703d94346d247ac5f3721873567e1bc\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"79f61b0c28de269ca1f1d64c2fbc9c4ad81702403923c3d35fa90e581d3cb162\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -57243,9 +57249,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 148,
+  "defillama_offset": 228,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1238
+  "query_cursor": 2,
+  "cycle": 1239
 }
