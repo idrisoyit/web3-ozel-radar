@@ -35556,6 +35556,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T22:21:29.774786+00:00"
+    },
+    "HumbleDigital/summonTheWarlord": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9d5d80bd56caa05ae33c3957",
+      "exp": "2026-12-26T22:26:40.819957+00:00"
+    },
+    "opodark/hyperspace-agi-1.05": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:26:40.824703+00:00"
     }
   },
   "etags": {
@@ -65000,9 +65012,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 296,
+  "defillama_offset": 376,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1429
+  "query_cursor": 4,
+  "cycle": 1430
 }
