@@ -30718,6 +30718,54 @@
       "reason": "no_reward_signal",
       "hash": "997b634620d4e083c57ed260",
       "exp": "2026-12-26T10:46:56.969270+00:00"
+    },
+    "Kroco365/clean-hourly-solana-paper-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:51:36.833960+00:00"
+    },
+    "azkamahvin88/solana-washout-rebound-72h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:51:36.838673+00:00"
+    },
+    "swiftbotlabs/qready": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:51:36.836698+00:00"
+    },
+    "imusic-487/clean-hourly-solana-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:51:36.834083+00:00"
+    },
+    "infosnackandscratch-lab/cipherpayroll-bnb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f349f3f5c431ed2e046e9ada",
+      "exp": "2026-12-26T10:51:36.870920+00:00"
+    },
+    "blackbanks1/blockchain-learning-VacationProject": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:51:36.853590+00:00"
+    },
+    "Mursha3/Mursha3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:51:36.834235+00:00"
+    },
+    "arunshankar22/family-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2192d3cdb12bf303a4e91490",
+      "exp": "2026-12-26T10:51:36.873673+00:00"
     }
   },
   "etags": {
@@ -60145,9 +60193,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 348,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1289
+  "query_cursor": 12,
+  "cycle": 1290
 }
