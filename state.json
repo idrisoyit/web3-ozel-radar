@@ -28936,6 +28936,18 @@
       "reason": "no_reward_signal",
       "hash": "e038a45ef81c7f87d6fb7228",
       "exp": "2026-12-26T08:41:36.769659+00:00"
+    },
+    "cURL-faraz/learning-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:46:33.645820+00:00"
+    },
+    "artem67rus2000-eng/TorusTap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:46:33.652752+00:00"
     }
   },
   "etags": {
@@ -58363,9 +58375,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 208,
+  "defillama_offset": 288,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1263
+  "query_cursor": 0,
+  "cycle": 1264
 }
