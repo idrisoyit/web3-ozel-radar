@@ -28684,6 +28684,54 @@
       "reason": "no_reward_signal",
       "hash": "2682b341a2238c1d9d61fa3b",
       "exp": "2026-12-26T08:21:42.878303+00:00"
+    },
+    "xoman222-max/hourly-solana-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:26:18.326143+00:00"
+    },
+    "jakivvv12-ui/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:26:18.326244+00:00"
+    },
+    "Xutep/makefun-u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:26:18.328956+00:00"
+    },
+    "xoman222-max/solana-1h-tilted-basket-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:26:18.328764+00:00"
+    },
+    "vivekanope123/ebb-ledger-sol-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:26:18.334708+00:00"
+    },
+    "tanakatsu33/solana-bars-bryanphan-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "a483634597c101e09d4a50bb",
+      "exp": "2026-12-30T08:26:18.326000+00:00"
+    },
+    "alamin975/solana-1h-bar-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:26:18.326446+00:00"
+    },
+    "0xsoniclabs/sonic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a844dff83351fb8530a6e484",
+      "exp": "2026-12-26T08:26:18.343153+00:00"
     }
   },
   "etags": {
@@ -58111,9 +58159,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 276,
+  "defillama_offset": 356,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1259
+  "query_cursor": 8,
+  "cycle": 1260
 }
