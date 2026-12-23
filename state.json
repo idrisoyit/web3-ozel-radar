@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "alina-dev626/sol-hourly-bryan22@c75dc0ca996beec9448aab31b184c90cb8e7fbec": "2026-12-22T03:20:42.692505+00:00",
     "liuyue449-spec/u-anhtan7d123-hourly-solana-trading-c7512e04@41f0bfccd399564bac2202a35a6505fdc837563f": "2026-12-22T03:20:42.717533+00:00",
     "alina-dev626/sol-hourly-luna21@22e88f76054ec19ab51b2e3ccd97ef09d40085f7": "2026-12-22T03:20:42.728405+00:00",
     "adensvaz/nobacktest@ad20bc74cab7870988844d728f83bb5b10c505ec": "2026-12-22T03:20:42.741102+00:00",
@@ -6001,7 +6000,8 @@
     "JanoTheDev/paylix@fa08acad0222faf2ab0b941d80fd3488492ac79a": "2026-12-23T06:55:37.810028+00:00",
     "xnotok-ops/bounty-radar@3b6192a51f156ad47bc79cf04d93ef7a0dce34e5": "2026-12-23T07:01:59.587433+00:00",
     "ConcatenaLabs/pignus@1fc6412460b04bfad224614c2f0f75fbd77d84be": "2026-12-23T07:06:17.457097+00:00",
-    "HipoFinance/contract@b8bdd1d394b38c1d33bc6e969e680248f672a495": "2026-12-23T07:35:36.599561+00:00"
+    "HipoFinance/contract@b8bdd1d394b38c1d33bc6e969e680248f672a495": "2026-12-23T07:35:36.599561+00:00",
+    "JupiterMetaLabs/jmdn@73a66a202dbee6ef3842db727daffda435570a7e": "2026-12-23T08:05:32.967220+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6606,6 +6606,15 @@
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
       "last_sha": "1cf8a85a2b99b24fb476d709e189cd27fce59143"
+    },
+    "JupiterMetaLabs/jmdn": {
+      "branch": "main",
+      "size": 55255,
+      "homepage": "https://jmdt.io",
+      "lang": "go",
+      "stars": 246,
+      "created_at": "2026-02-24T12:29:33Z",
+      "last_sha": "73a66a202dbee6ef3842db727daffda435570a7e"
     }
   },
   "pending_reverify": {},
@@ -6616,7 +6625,8 @@
     "corsur/swarm-tips": "2026-12-23T02:45:43.943353+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
-    "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00"
+    "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
+    "JupiterMetaLabs/jmdn": "2026-12-23T08:05:32.967220+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -7270,6 +7280,10 @@
     "UnrigProtocol/unrig-contracts": {
       "open": false,
       "exp": "2026-12-25T06:26:35.257032+00:00"
+    },
+    "JupiterMetaLabs/jmdn": {
+      "open": false,
+      "exp": "2026-12-25T08:06:24.518130+00:00"
     }
   },
   "policy_cache": {
@@ -28400,6 +28414,24 @@
       "reason": "no_reward_signal",
       "hash": "8c3e6d496aadeb017bff7387",
       "exp": "2026-12-26T08:02:05.186066+00:00"
+    },
+    "JupiterMetaLabs/jmdn": {
+      "ok": true,
+      "hash": "15f71e6ac17ec4e2786ae64e",
+      "info": {
+        "channels": [
+          "E-posta: security@jupitermeta.io"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/JupiterMetaLabs/jmdn/blob/main/SECURITY.md",
+        "homepage": "https://jmdt.io",
+        "reward_snippet": "production 6. Public disclosure is coordinated with the reporter  ## Bug Bounty  We are launching a formal bug bounty program. Until it is live, we commit to:  - **Credi"
+      },
+      "exp": "2026-12-24T20:06:24.336887+00:00"
     }
   },
   "etags": {
@@ -36092,7 +36124,9 @@
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
-    "commit:JanoTheDev/paylix:master": "\"f176a92437f392d203aaf71c52de261ce10b88ad9bf238a9780276150858987f\""
+    "commit:JanoTheDev/paylix:master": "\"f176a92437f392d203aaf71c52de261ce10b88ad9bf238a9780276150858987f\"",
+    "commit:JupiterMetaLabs/jmdn:main": "\"b862dd565588310cdc4addab8d3de85c855a0176315816248db0809a71b11839\"",
+    "rel:JupiterMetaLabs/jmdn": "\"21d9046174d36802ffbac7b3e599472b4e476088254b1111244b9502199bda1d\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -57825,9 +57859,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 344,
+  "defillama_offset": 36,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1255
+  "query_cursor": 0,
+  "cycle": 1256
 }
