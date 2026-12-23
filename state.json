@@ -35340,6 +35340,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T21:41:33.749130+00:00"
+    },
+    "QuiXilver777/chain-route-compare": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b3b96891574769338f82418c",
+      "exp": "2026-12-26T21:46:39.263682+00:00"
+    },
+    "BasmaHM1/defi-insight-ai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:46:39.263187+00:00"
+    },
+    "lockoutgate/lockout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "83d208ffb25f940a0d83c4a6",
+      "exp": "2026-12-26T21:46:39.265450+00:00"
     }
   },
   "etags": {
@@ -64784,9 +64802,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 44,
+  "defillama_offset": 124,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1421
+  "query_cursor": 4,
+  "cycle": 1422
 }
