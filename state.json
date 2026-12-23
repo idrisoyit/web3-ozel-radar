@@ -26101,6 +26101,48 @@
       "reason": "no_reward_signal",
       "hash": "37c3bcc6d9bdea12922a4dfd",
       "exp": "2026-12-26T02:21:34.690067+00:00"
+    },
+    "devtechedge/oss-contributions": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c5f6f9706b673e0a56af77f8",
+      "exp": "2026-12-26T02:26:40.239497+00:00"
+    },
+    "akbarrrputraa/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T02:26:40.244963+00:00"
+    },
+    "akbarrrputraa/u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:26:40.239805+00:00"
+    },
+    "Rhovian/soltax": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:26:40.245074+00:00"
+    },
+    "Julian-dev28/helius-token-transfer-indexer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:26:40.242685+00:00"
+    },
+    "noobshole/svalin-index": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ae5cfbd61402f0bcf8f579a1",
+      "exp": "2026-12-26T02:26:40.242301+00:00"
+    },
+    "colonytech/zkqx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f14ca0c96b5f92c3a8790faf",
+      "exp": "2026-12-26T02:26:40.239347+00:00"
     }
   },
   "etags": {
@@ -55523,9 +55565,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1186
+  "query_cursor": 10,
+  "cycle": 1187
 }
