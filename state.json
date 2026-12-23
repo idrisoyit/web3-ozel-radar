@@ -33582,6 +33582,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T17:06:27.155535+00:00"
+    },
+    "Anshv784/parachute": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2e811100c2e671409d2a79bb",
+      "exp": "2026-12-26T17:11:36.187717+00:00"
+    },
+    "opengrant-tech/pq-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bc0b1b1194a1128afdd5d309",
+      "exp": "2026-12-26T17:11:36.186987+00:00"
+    },
+    "Ishuin/freight-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "14e39746390b49cf339eb4ef",
+      "exp": "2026-12-26T17:11:36.179386+00:00"
+    },
+    "alfonsom/photo-gallery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:11:36.181137+00:00"
+    },
+    "Kamino-Finance/kutils": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:11:36.188368+00:00"
     }
   },
   "etags": {
@@ -63023,9 +63053,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 220,
+  "defillama_offset": 300,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1365
+  "query_cursor": 4,
+  "cycle": 1366
 }
