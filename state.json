@@ -32132,6 +32132,24 @@
       "reason": "no_reward_signal",
       "hash": "cdc0df0b284d99d7ae715be2",
       "exp": "2026-12-26T13:31:58.616981+00:00"
+    },
+    "victoraranguren/novim": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "986eabef5a8c1739dd35afa6",
+      "exp": "2026-12-26T13:36:39.004935+00:00"
+    },
+    "zclassic-cash/zcash-classic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ffcce4d1667146c2abd45b4c",
+      "exp": "2026-12-26T13:36:38.990915+00:00"
+    },
+    "bunje/ai-approval-logic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T13:36:38.990817+00:00"
     }
   },
   "etags": {
@@ -61573,9 +61591,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1322
+  "query_cursor": 10,
+  "cycle": 1323
 }
