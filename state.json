@@ -35592,6 +35592,72 @@
       "reason": "no_reward_signal",
       "hash": "72960c492e458e115f2abae6",
       "exp": "2026-12-26T22:32:00.851559+00:00"
+    },
+    "bsvbox/clean-hourly-solana-rotation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T22:41:46.661206+00:00"
+    },
+    "Fiendglerejuvenate/jgwsqa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T22:41:46.656881+00:00"
+    },
+    "noventiaproject-ops/noventia-lists": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:41:46.653224+00:00"
+    },
+    "mohamad824/u-luna-dev-clean-hourly-solana-7ff27998-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T22:41:46.657893+00:00"
+    },
+    "baotoq/simple-dex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:41:46.677641+00:00"
+    },
+    "jgiraldohl/fintech-research-and-writing": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:41:46.659233+00:00"
+    },
+    "noventiaproject-ops/noventia-method": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:41:46.653509+00:00"
+    },
+    "mohamad824/u-anhtan7d123-hourly-solana-trading-c7512e04-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T22:41:46.660901+00:00"
+    },
+    "noventiaproject-ops/noventia-pretrade-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:41:46.656014+00:00"
+    },
+    "yjm26/raiku-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b9ef522205daf28a818168dc",
+      "exp": "2026-12-26T22:41:46.656225+00:00"
+    },
+    "zklambda/zk-lokomotive-move": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "056a6a3b071a93611f8c2bbb",
+      "exp": "2026-12-26T22:41:46.653106+00:00"
     }
   },
   "etags": {
@@ -65036,9 +65102,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 148,
+  "defillama_offset": 228,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1432
+  "query_cursor": 14,
+  "cycle": 1433
 }
