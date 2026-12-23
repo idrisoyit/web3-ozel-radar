@@ -34346,6 +34346,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T18:41:42.284360+00:00"
+    },
+    "Solizardking/Anton": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b9fe905a0465857898b82019",
+      "exp": "2026-12-26T18:47:14.359059+00:00"
+    },
+    "ronadoai/db-projection-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:47:14.363518+00:00"
+    },
+    "Shah-Limon/arbitrum-arbshield-policy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:47:14.360319+00:00"
+    },
+    "katsugtgz/web3-data-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e8b01f29839930d66292fecc",
+      "exp": "2026-12-26T18:47:14.359262+00:00"
+    },
+    "exatron404/solana-1h-defensive-sprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T18:47:14.358750+00:00"
+    },
+    "qingwaUU/sol-momentum-ledger-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T18:47:14.359517+00:00"
+    },
+    "DefiAudit0x/DefiAudit0x": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8eb9c5792b355d49bffb80f0",
+      "exp": "2026-12-26T18:47:14.361346+00:00"
     }
   },
   "etags": {
@@ -63789,9 +63831,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 188,
+  "defillama_offset": 268,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1384
+  "query_cursor": 14,
+  "cycle": 1385
 }
