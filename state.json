@@ -33258,6 +33258,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T16:02:13.134106+00:00"
+    },
+    "seifeddineamireche/mcpbunker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b98e30308bb9ffad2e298a87",
+      "exp": "2026-12-26T16:06:53.953169+00:00"
+    },
+    "BackerVacuum/zwunzi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T16:06:53.927365+00:00"
+    },
+    "safelife4200-ship-it/go-sdk-expiry-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:06:53.927625+00:00"
+    },
+    "emmanlately-pixel/Hisa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:06:53.927464+00:00"
     }
   },
   "etags": {
@@ -62699,9 +62723,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 344,
+  "defillama_offset": 36,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1352
+  "query_cursor": 14,
+  "cycle": 1353
 }
