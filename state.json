@@ -30568,6 +30568,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T10:32:13.360978+00:00"
+    },
+    "kleitonbernardino-lab/kleitonbernardino-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "edc31384d14cbb3ab2681b88",
+      "exp": "2026-12-26T10:36:28.039395+00:00"
+    },
+    "Alim-14-code/u-luna-dev-clean-hourly-solana-06360413-r1": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "375bc7ac3496750dd9253c8e",
+      "exp": "2026-12-30T10:36:28.032429+00:00"
+    },
+    "kleitonbernardino-lab/soltail-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7daf7c2104c5801bc344506a",
+      "exp": "2026-12-26T10:36:28.026392+00:00"
+    },
+    "Auuuaa/u-bryanphan-solana-1h-bar-paper-fa2d5333-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:36:28.020471+00:00"
+    },
+    "shincanx/cleansol23-washout-turn-xjudeq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:36:28.029598+00:00"
+    },
+    "xavier015869/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:36:28.023280+00:00"
+    },
+    "jinan86/solana-clean-momentum-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:36:28.029383+00:00"
+    },
+    "nicky-ru/carapace": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "24796567381b0b650dcb4e4d",
+      "exp": "2026-12-26T10:36:28.033393+00:00"
+    },
+    "katsumitasachiko-afk/solbar23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:36:28.034281+00:00"
+    },
+    "ilyakasterinbn-maker/ilyakasterinbn-maker.github.io": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:36:28.036332+00:00"
+    },
+    "SibghatUllah1997/zk-merkle-rs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:36:28.026287+00:00"
+    },
+    "Auuuaa/u-luna-dev-clean-hourly-solana-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:36:28.021166+00:00"
+    },
+    "huntersenseirope/avjmer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6c384eb6d6f43dbda2a84f35",
+      "exp": "2026-12-26T10:36:28.014610+00:00"
     }
   },
   "etags": {
@@ -59995,9 +60073,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 108,
+  "defillama_offset": 188,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1286
+  "query_cursor": 2,
+  "cycle": 1287
 }
