@@ -28262,6 +28262,42 @@
       "reason": "platform",
       "hash": "ad4ed6ef0278bff5d3f278a2",
       "exp": "2026-12-30T07:41:38.690781+00:00"
+    },
+    "glaux-eth/leansphincs-verifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2269f68ccb18af692a2d162",
+      "exp": "2026-12-26T07:46:29.547056+00:00"
+    },
+    "UNRLZD/blindfill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6692cdb1e9b7d5b06f5afba3",
+      "exp": "2026-12-26T07:46:29.559747+00:00"
+    },
+    "geiyaul/solana-token-swap-tutorial": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:46:29.563341+00:00"
+    },
+    "orrohub/mediakit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9bf5758d81cf163bb2dbf00e",
+      "exp": "2026-12-26T07:46:29.546882+00:00"
+    },
+    "Starrrk01/mini-amm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d2fa542d4b524501f77a945",
+      "exp": "2026-12-26T07:46:29.569406+00:00"
+    },
+    "Arnav23apr/sol-sentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:46:29.560343+00:00"
     }
   },
   "etags": {
@@ -57687,9 +57723,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 24,
+  "defillama_offset": 104,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1251
+  "query_cursor": 8,
+  "cycle": 1252
 }
