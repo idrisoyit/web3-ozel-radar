@@ -34605,6 +34605,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T19:21:39.247581+00:00"
+    },
+    "karmilanerila/hourly-solana-washout-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T19:26:56.826521+00:00"
+    },
+    "adminkdsystems-oss/defi-market-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ac93dde2bbff053a5f4e047",
+      "exp": "2026-12-26T19:26:56.826218+00:00"
+    },
+    "murilloalvz/crypto-copy-trader": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:26:56.829234+00:00"
     }
   },
   "etags": {
@@ -64049,9 +64067,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 52,
+  "defillama_offset": 132,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1392
+  "query_cursor": 14,
+  "cycle": 1393
 }
