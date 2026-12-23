@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "silver-wren-74/sol-1h-8d67937f-entry@829e2bc623ef524b18d0d3eb6c673a045db0d21f": "2026-12-22T03:20:43.291556+00:00",
-    "hzpwe/mantis@2857bbc761a6a7f9e3f1d9cfaef5928b565f5d37": "2026-12-22T03:20:43.425274+00:00",
     "Nkai2024/memebot-cloud@d46a10b059291a6690c3ba52d64a987abb414390": "2026-12-22T03:20:43.494209+00:00",
     "cloudcover95/JuniorHome@416b37695a8a91f3f9e6c649e96723cb08640258": "2026-12-22T03:20:43.646092+00:00",
     "PyreCoin/PyreCoin@ea2f1f351284bdfd969f128a5404bfb98cdc8164": "2026-12-22T03:20:43.671493+00:00",
@@ -6001,7 +5999,9 @@
     "ExitEvidenceLayer/exit-protocol-public@12c4023299ffc72031c3ee9d706dc0c148974cef": "2026-12-23T10:06:44.228669+00:00",
     "LFDT-Lineth/lineth-monorepo@79aade0b630abc94d4353d2585f644632ac710d1": "2026-12-23T10:15:41.425953+00:00",
     "armanalabsai/arlcoin.io@6f66d7575c8684f65b7644db2f77aecabb068c1b": "2026-12-23T10:25:34.978771+00:00",
-    "HipoFinance/contract@6f3fbe0dde5534963258b654fcf9f101debe734a": "2026-12-23T10:31:13.830331+00:00"
+    "HipoFinance/contract@6f3fbe0dde5534963258b654fcf9f101debe734a": "2026-12-23T10:31:13.830331+00:00",
+    "armanalabsai/arlcoin.io@5932b90393461a3ea7243e0999aa3594d0b04d72": "2026-12-23T10:40:40.917417+00:00",
+    "JupiterMetaLabs/jmdn@64cc83647eba45985a3a4cd97ef213bba4d16f8f": "2026-12-23T10:40:41.414557+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "6f66d7575c8684f65b7644db2f77aecabb068c1b"
+      "last_sha": "5932b90393461a3ea7243e0999aa3594d0b04d72"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
-      "last_sha": "d1b98ab9a42899e36ff7995d774a13ea34347a7b"
+      "last_sha": "64cc83647eba45985a3a4cd97ef213bba4d16f8f"
     }
   },
   "pending_reverify": {},
@@ -30646,6 +30646,18 @@
       "reason": "no_reward_signal",
       "hash": "6c384eb6d6f43dbda2a84f35",
       "exp": "2026-12-26T10:36:28.014610+00:00"
+    },
+    "rosarioborgesi/yearn-v2-from-scratch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:41:32.261010+00:00"
+    },
+    "feralcloudshaft/hshtuk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T10:41:32.261095+00:00"
     }
   },
   "etags": {
@@ -32706,7 +32718,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"4b996c3655b3d3bf01efcec4af9e05dd447b21f3f3c3942560667c890d92c262\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"fdcd0bff705bc679eb767e8bd6e45cba3aa8226f25662227e5a955318d942b42\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -38339,8 +38351,8 @@
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"1cffedee64f6afdb64013cce58fb992512589a3af556bc44ad79b71c0972b77a\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
-    "commit:JupiterMetaLabs/jmdn:main": "\"69421bdebc7e954f4016a2aa5e0a2b0a5f38299b4b74d59edcb56d1e1d6dcdbb\"",
-    "rel:JupiterMetaLabs/jmdn": "\"21d9046174d36802ffbac7b3e599472b4e476088254b1111244b9502199bda1d\""
+    "commit:JupiterMetaLabs/jmdn:main": "\"e560caf927d50e2e1597bcd19a1523cb7cafb9b5570e5f0a3889712a9d8d01cb\"",
+    "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -60073,9 +60085,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 188,
+  "defillama_offset": 268,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1287
+  "query_cursor": 0,
+  "cycle": 1288
 }
