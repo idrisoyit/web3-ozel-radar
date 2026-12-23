@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "quartzsprint0dbm3nh/how-to-create-uniswap-arbitrage-bot-swap-routes@a94687001eba3f65fc2dad29f0e4244bf8cc8f1f": "2026-12-22T03:20:46.331855+00:00",
     "tiger-summitbl8da/how-to-create-ethereum-arbitrage-bot-cost-awareness@305f57d58acefed5d95e32acdcc7f713b340bc89": "2026-12-22T03:20:46.374236+00:00",
     "Vectorwolframaw72/compile-and-deploy-arbitrage-bot@41d85c96cac9d7ad5702f63de179f7c35923f03f": "2026-12-22T03:20:46.384942+00:00",
     "CruzMolina/saturn-liquidity-proof@70ff8aa4c950bd785787f48bea59a91106e87a9a": "2026-12-22T03:20:50.021311+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@bc33f11914364ad91c0f83aaf4dcbef2b841ff13": "2026-12-23T13:25:32.289777+00:00",
     "armanalabsai/arlcoin.io@8278e602e02729073c75b11ea58b574c11358cdc": "2026-12-23T13:50:57.301840+00:00",
     "LFDT-Lineth/lineth-monorepo@005046d538eb2a8b3a71a313a7a9f9ff336508a0": "2026-12-23T13:50:57.302710+00:00",
-    "armanalabsai/arlcoin.io@2a2ff56d5573435a80a009f59335d6d169c8a408": "2026-12-23T14:05:34.073104+00:00"
+    "armanalabsai/arlcoin.io@2a2ff56d5573435a80a009f59335d6d169c8a408": "2026-12-23T14:05:34.073104+00:00",
+    "lifinance/sdk@5c3823be2ad349f27dc52d501e05dab63f835a2f": "2026-12-23T14:26:44.264308+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -32526,6 +32526,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T14:21:39.277514+00:00"
+    },
+    "Stihotvor/multi-tenant-github-sync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa389dc692c220f431586075",
+      "exp": "2026-12-26T14:26:44.264910+00:00"
+    },
+    "tinywaves/foundry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:26:44.260076+00:00"
+    },
+    "kumailbaltee/Student-Management-Blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:26:44.274995+00:00"
+    },
+    "luichengshuo-bit/luna-clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T14:26:44.274541+00:00"
+    },
+    "Stayfinmatch/polymarket-kalshi-arbitrage-bot-template": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c865c9067440059ce9360e2e",
+      "exp": "2026-12-26T14:26:44.276127+00:00"
+    },
+    "jeffrymalik/inspection-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:26:44.282452+00:00"
+    },
+    "UbaidBinWaris/blockchain-ass-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:26:44.284200+00:00"
+    },
+    "CryptoToolsDirectory/Awesome-Crypto-Tools-Directory": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f0b9e58dc23da6c0d45e2311",
+      "exp": "2026-12-26T14:26:44.275375+00:00"
     }
   },
   "etags": {
@@ -40209,7 +40257,7 @@
     "commit:roprgm/vault-pass-mcp:main": "\"3246ae54adeefc4f93825273c5871114635f8333e1524baaee02cd4db810754a\"",
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
     "commit:Senpi-ai/senpi-skills:main": "\"7260a4624932a569c89cadea97548a556d00825d233f6ddf735d1ea23fa1f951\"",
-    "commit:lifinance/sdk:main": "\"823b06ce4d08f0e4225fcca1a0c728c6637cd1451ee9d965dd660cfa44d6af8e\"",
+    "commit:lifinance/sdk:main": "\"2f24a3efd72afd3d064dcd7bb42a5075948469e222bc711d4bba4c0a80e05401\"",
     "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
@@ -61967,9 +62015,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 296,
+  "defillama_offset": 376,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1332
+  "query_cursor": 6,
+  "cycle": 1333
 }
