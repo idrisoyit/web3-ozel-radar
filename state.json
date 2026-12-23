@@ -34074,6 +34074,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T18:06:39.767596+00:00"
+    },
+    "OmegaNetwork-source/domo-celo-agent-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:11:39.368150+00:00"
+    },
+    "Git2TheChoppa/filingpulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:11:39.357604+00:00"
+    },
+    "shincanx/clean-hourly-solana-dec23-pyr7g5": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T18:11:39.357839+00:00"
+    },
+    "shahrozabbas01-bit/STUDENT-MANAGEMENT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:11:39.367909+00:00"
+    },
+    "huskly/morpho-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:11:39.357678+00:00"
     }
   },
   "etags": {
@@ -63515,9 +63545,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1377
+  "query_cursor": 12,
+  "cycle": 1378
 }
