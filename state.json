@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "adensvaz/nobacktest@ad20bc74cab7870988844d728f83bb5b10c505ec": "2026-12-22T03:20:42.741102+00:00",
     "bmbngn/solana-clean-harvest-1222@f0d15f552556e9f3a8f4a49716860e74369e2de0": "2026-12-22T03:20:42.758728+00:00",
     "nnt94/solana-clean-dec22-makefun@6f4b315780b9ead7b9768e6a0b016ff455517487": "2026-12-22T03:20:42.896937+00:00",
     "adarshapadhan/padhan-paper-desk@a41fe668b9846a6bcda95e48726b56412827b50b": "2026-12-22T03:20:42.911066+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/contract@b8bdd1d394b38c1d33bc6e969e680248f672a495": "2026-12-23T07:35:36.599561+00:00",
     "JupiterMetaLabs/jmdn@73a66a202dbee6ef3842db727daffda435570a7e": "2026-12-23T08:05:32.967220+00:00",
     "JanoTheDev/paylix@60d0131b13d32944013ec4626bf5b82ff9d02430": "2026-12-23T08:35:34.185746+00:00",
-    "JupiterMetaLabs/jmdn@b8b1a601ffab81a70aeafa0125a4bdc4bd52181a": "2026-12-23T08:50:39.989282+00:00"
+    "JupiterMetaLabs/jmdn@b8b1a601ffab81a70aeafa0125a4bdc4bd52181a": "2026-12-23T08:50:39.989282+00:00",
+    "lifinance/contracts@92b5a2fa9d48bd8aad1795b04265db1cedaea01f": "2026-12-23T08:55:44.857340+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6317,7 +6317,7 @@
       "lang": "typescript",
       "stars": 218,
       "created_at": "2022-03-04T09:45:28Z",
-      "last_sha": "63b36ffa2bc2c249bd976dfbeab86a1066cb31c2"
+      "last_sha": "92b5a2fa9d48bd8aad1795b04265db1cedaea01f"
     },
     "95xp4qk8y5-code/veilbounty": {
       "branch": "main",
@@ -29098,6 +29098,108 @@
       "reason": "no_reward_signal",
       "hash": "85d3ade82d522402bec33a2c",
       "exp": "2026-12-26T08:51:46.194715+00:00"
+    },
+    "usdhook/usdhook-workspace": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "664f9002b056c61c3b8e4c28",
+      "exp": "2026-12-26T08:56:40.380980+00:00"
+    },
+    "gevakenzie7/clean-solana-crowd-gate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T08:56:40.381441+00:00"
+    },
+    "aahcoba8-maker/makefun-clean-solana-20261223": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "7f2868bee3af1aa8cc71654b",
+      "exp": "2026-12-30T08:56:40.395233+00:00"
+    },
+    "gevakenzie7/solana-reclaim-ladder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T08:56:40.381558+00:00"
+    },
+    "cholick0/solana-hourly-tideglass-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:56:40.380777+00:00"
+    },
+    "ovokai/hourly-solana-dec23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:56:40.396175+00:00"
+    },
+    "xoman222-max/clean-hourly-solana-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T08:56:40.390366+00:00"
+    },
+    "sensuals/solana-1h-paper-bryanphan-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:56:40.381382+00:00"
+    },
+    "kallok-code/hourly-solana-dip-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:56:40.381239+00:00"
+    },
+    "chnasa/clean-hourly-solana-dip-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T08:56:40.390849+00:00"
+    },
+    "rizalarkana77/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T08:56:40.390570+00:00"
+    },
+    "oyenn86/clean-hourly-solana-momentum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T08:56:40.382818+00:00"
+    },
+    "X3070968507/makefun-solana-paper-1643": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:56:40.388482+00:00"
+    },
+    "botanika-ai/botanika-solana-rewards-distributor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:56:40.401735+00:00"
+    },
+    "mzyttkx/sol1h1223-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:56:40.401347+00:00"
+    },
+    "Alhazard29/solana-1h-bar-dec23-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T08:56:40.385799+00:00"
+    },
+    "duanxin926/obsidian-html-wysiwyg-editor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:56:41.481002+00:00"
     }
   },
   "etags": {
@@ -34494,7 +34596,7 @@
     "commit:operatoruplift/send-matt-to-breakpoint:main": "\"7994135294a0937aaf655f84967428475b088e89ba1e8c90e2494fd5836b9ded\"",
     "commit:russiankolya/trip-fund:main": "\"3332cfdf4018581afb5ec0b9663489e9699bfca39dda6135ab931f9d3f72574a\"",
     "commit:oursmemeg-dev/ours-contracts:main": "\"818863c6ad9524aab5b6a395efbc686a6a88cf50a7370e0708ac73c1c83224d0\"",
-    "commit:lifinance/contracts:main": "\"18dae763d11f416ed34e3b81b718d5a01be8784b82483e1f312b1e267b1b5544\"",
+    "commit:lifinance/contracts:main": "\"783770624f83571fb85a2972a66d230f9de31e80709072e12ed7defe8b0cc0e0\"",
     "commit:haimingx/open-portfolio:main": "\"30bb90051e1ebb8e78df110cfe3d71cb60cd2ccf8194bbb07792d469613983c8\"",
     "commit:KrestMoney/contracts:main": "\"71b189e89ff91d2836ad9d416a9997c959c378a08fd11f70ec5254d57e8119c6\"",
     "commit:newtmex/aurove-on-base-contracts:main": "\"298c2dd113b1fcebe668e5ea8781ea72448166af10fac62338269e11ed593237\"",
@@ -58525,9 +58627,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 60,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1265
+  "query_cursor": 12,
+  "cycle": 1266
 }
