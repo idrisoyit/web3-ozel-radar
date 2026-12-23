@@ -26649,6 +26649,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T03:51:44.819147+00:00"
+    },
+    "mutav-finance/mutav-protocol-solana": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "49a99a79f9f5ce9e6a4e62ec",
+      "exp": "2026-12-30T03:56:16.608178+00:00"
+    },
+    "techbronick/solvitals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84f0140973692b6aa9827df3",
+      "exp": "2026-12-26T03:56:16.613758+00:00"
+    },
+    "Codekeeper45/almau-solana-devnet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:56:16.604011+00:00"
+    },
+    "ashokkasthuri/BATCHAUDIT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:56:16.615375+00:00"
+    },
+    "Trinity-Cosmic-Oracle/trinity-cosmic-oracle-js": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "51c230a55f86cc31db085995",
+      "exp": "2026-12-26T03:56:16.614692+00:00"
+    },
+    "robinhood-to-ethereum-bridge/robinhood-eth-comparison": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf70c1af4bedb165a47082dd",
+      "exp": "2026-12-26T03:56:16.604756+00:00"
     }
   },
   "etags": {
@@ -56071,9 +56107,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1205
+  "query_cursor": 4,
+  "cycle": 1206
 }
