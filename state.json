@@ -26477,6 +26477,42 @@
       "reason": "no_reward_signal",
       "hash": "6aad1837a3a711f716fdb4d6",
       "exp": "2026-12-26T03:16:35.805622+00:00"
+    },
+    "bluealloy/revm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "76b42330be77156e8a68efd2",
+      "exp": "2026-12-26T03:21:26.761682+00:00"
+    },
+    "KamyarTaher/strictscore-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4ab6906f247d549a86f07e6",
+      "exp": "2026-12-26T03:21:26.776417+00:00"
+    },
+    "ledinhduy281/merry-little-secrets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2c1f3e04e7f2c8cdc205d3b9",
+      "exp": "2026-12-26T03:21:26.769649+00:00"
+    },
+    "Trinity-Cosmic-Oracle/trinity-cosmic-oracle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "51c230a55f86cc31db085995",
+      "exp": "2026-12-26T03:21:26.779264+00:00"
+    },
+    "Chapo1245/u-anhtan7d123-hourly-solana-trading-3554cf3e-chapo124574": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T03:21:26.774828+00:00"
+    },
+    "feralcloudshaft/tvclxu": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dafacafe16f767f8d72d465d",
+      "exp": "2026-12-26T03:21:26.775056+00:00"
     }
   },
   "etags": {
@@ -55899,9 +55935,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 52,
+  "defillama_offset": 132,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1198
+  "query_cursor": 2,
+  "cycle": 1199
 }
