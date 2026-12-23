@@ -35832,6 +35832,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T23:21:49.036667+00:00"
+    },
+    "a-thomas-22/blob-indexer-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5ff78c5d01a9e86c41c8fe89",
+      "exp": "2026-12-26T23:26:29.718682+00:00"
+    },
+    "mohamad824/u-bryanphan-solana-1h-bar-paper-fa2d5333-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T23:26:29.705983+00:00"
     }
   },
   "etags": {
@@ -65293,9 +65305,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 93,
+  "defillama_offset": 173,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1441
+  "query_cursor": 12,
+  "cycle": 1442
 }
