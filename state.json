@@ -31630,6 +31630,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T12:36:43.153937+00:00"
+    },
+    "huntersenseirope/jjtcui": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "e24a8b94b881c0405b66a3e6",
+      "exp": "2026-12-30T12:41:35.160646+00:00"
     }
   },
   "etags": {
@@ -61070,9 +61076,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 168,
+  "defillama_offset": 248,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1311
+  "query_cursor": 0,
+  "cycle": 1312
 }
