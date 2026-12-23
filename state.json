@@ -28612,6 +28612,78 @@
       "reason": "no_reward_signal",
       "hash": "0bd66c1207debb2681d948e2",
       "exp": "2026-12-26T08:16:34.284934+00:00"
+    },
+    "Var266/makefun-solana-rotation-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:21:42.882168+00:00"
+    },
+    "Idnafaa/breadth-tide-solana-hourly": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "c724c6b2656c7c4f1ca1b90b",
+      "exp": "2026-12-30T08:21:42.880917+00:00"
+    },
+    "kerry2803/hourly-washout-survivor-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:21:42.886049+00:00"
+    },
+    "dengzy1998/solana-dec23-20261223": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "79007591b3d1cd394bac4e78",
+      "exp": "2026-12-30T08:21:42.878071+00:00"
+    },
+    "Joppy26/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:21:42.877927+00:00"
+    },
+    "madinzgod/hourly-solana-momentum-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:21:42.879893+00:00"
+    },
+    "Jerry-C739/hourly-solana-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T08:21:42.883917+00:00"
+    },
+    "mikeytenji/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:21:42.877650+00:00"
+    },
+    "rendelsu/hourly-solana-dec23-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:21:42.882917+00:00"
+    },
+    "alkeke45-cpu/lens-extract-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8181c25bb62ccdc77b0d7f33",
+      "exp": "2026-12-26T08:21:42.888923+00:00"
+    },
+    "NubleX/NeutronTrader": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7cd165cf14c5e165ccede62c",
+      "exp": "2026-12-26T08:21:42.915077+00:00"
+    },
+    "satsuki-sys/solana-1h-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T08:21:42.878303+00:00"
     }
   },
   "etags": {
@@ -58039,9 +58111,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 196,
+  "defillama_offset": 276,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1258
+  "query_cursor": 10,
+  "cycle": 1259
 }
