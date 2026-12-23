@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "alina-dev626/sol-hourly-bryan21@b7ae2ad98d9e27e4464ed784d4a0af33bee999bc": "2026-12-22T03:20:42.238883+00:00",
     "maelaozera/solana-hourly-momentum-c7512e04@b078ee276d294ab9239cdb5f5ea3fa8db847e0bc": "2026-12-22T03:20:42.248651+00:00",
     "stfu-onad/cleansol-20261222-1002@822267671fb885d9617c28a585e527ebfaaa3b3e": "2026-12-22T03:20:42.409776+00:00",
     "RoQuKftas/tabsplit@a354a70c372d7bb397ff7aee0af72a23ffc15bb5": "2026-12-22T03:20:42.511103+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@96a9e0201cc99513ea9fab0c303dcd6254b5b398": "2026-12-23T06:05:54.904954+00:00",
     "JanoTheDev/paylix@f8e3508651d0d9e7b86066dd3ef2a1a605025f63": "2026-12-23T06:16:33.189624+00:00",
     "zcash/lightwalletd@f8914be9e49b19616eeec0be2099f569891ec44d": "2026-12-23T06:16:33.208770+00:00",
-    "armanalabsai/arlcoin.io@d689f83e1a0d9477db161f03e7160e9104873d6f": "2026-12-23T06:20:43.399691+00:00"
+    "armanalabsai/arlcoin.io@d689f83e1a0d9477db161f03e7160e9104873d6f": "2026-12-23T06:20:43.399691+00:00",
+    "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6597,6 +6597,15 @@
       "stars": 2,
       "created_at": "2026-04-09T22:16:28Z",
       "last_sha": "f8e3508651d0d9e7b86066dd3ef2a1a605025f63"
+    },
+    "UnrigProtocol/unrig-contracts": {
+      "branch": "main",
+      "size": 1053,
+      "homepage": "https://unrig.world",
+      "lang": "solidity",
+      "stars": 0,
+      "created_at": "2026-12-16T15:01:05Z",
+      "last_sha": "1cf8a85a2b99b24fb476d709e189cd27fce59143"
     }
   },
   "pending_reverify": {},
@@ -6606,7 +6615,8 @@
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
     "corsur/swarm-tips": "2026-12-23T02:45:43.943353+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
-    "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00"
+    "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
+    "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -7256,6 +7266,10 @@
     "JanoTheDev/paylix": {
       "open": false,
       "exp": "2026-12-25T06:16:33.278151+00:00"
+    },
+    "UnrigProtocol/unrig-contracts": {
+      "open": false,
+      "exp": "2026-12-25T06:26:35.257032+00:00"
     }
   },
   "policy_cache": {
@@ -27654,6 +27668,78 @@
       "reason": "no_reward_signal",
       "hash": "9a6bee13ac6cf385c8a70803",
       "exp": "2026-12-26T06:21:34.815172+00:00"
+    },
+    "UnrigProtocol/unrig-contracts": {
+      "ok": true,
+      "hash": "5299ef2ab81aa0031e3c014a",
+      "info": {
+        "channels": [
+          "E-posta: security@unrig.io"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/UnrigProtocol/unrig-contracts/blob/main/SECURITY.md",
+        "homepage": "https://unrig.world",
+        "reward_snippet": "`StakingSplit` and the `_BuildCheck` contracts) are out of scope.  ## Bug bounty  Rewards are paid in USDC on Ethereum according to the severity of the issue. The maximum"
+      },
+      "exp": "2026-12-24T18:26:35.122927+00:00"
+    },
+    "kkzee92/automated-crypto-trading-secure-v122": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f62c6667683bfefafc13881c",
+      "exp": "2026-12-26T06:26:35.107752+00:00"
+    },
+    "bonitoescobaro/defi-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.107391+00:00"
+    },
+    "Afhannil/ProofTally": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.108587+00:00"
+    },
+    "achemperety/spot-check-inference": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.122248+00:00"
+    },
+    "akbarrrputraa/u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T06:26:35.110335+00:00"
+    },
+    "devtino2605/sic-escrow-google-adk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.120149+00:00"
+    },
+    "CrowdCoin-Team/CrowdToken-ERC20-Standard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.117747+00:00"
+    },
+    "bigrender/hyperfund": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:26:35.119169+00:00"
+    },
+    "Meharab/Wave-Portal-DApp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7da25c388f1647750dc2034c",
+      "exp": "2026-12-26T06:26:35.119267+00:00"
     }
   },
   "etags": {
@@ -27894,7 +27980,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"4495f1d7e9bfe6519c68093efaa328b70f870510d0c7ff8a1b83dd3c82c2a824\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"76942526c2ab1b43757c11c907736826d14321fa9aefa0831cb5d4f8e6f4ad91\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -57079,9 +57165,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 296,
+  "defillama_offset": 376,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1235
+  "query_cursor": 8,
+  "cycle": 1236
 }
