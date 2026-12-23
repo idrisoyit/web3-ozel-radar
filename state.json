@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "tiger-summitbl8da/how-to-create-ethereum-arbitrage-bot-cost-awareness@305f57d58acefed5d95e32acdcc7f713b340bc89": "2026-12-22T03:20:46.374236+00:00",
     "Vectorwolframaw72/compile-and-deploy-arbitrage-bot@41d85c96cac9d7ad5702f63de179f7c35923f03f": "2026-12-22T03:20:46.384942+00:00",
     "CruzMolina/saturn-liquidity-proof@70ff8aa4c950bd785787f48bea59a91106e87a9a": "2026-12-22T03:20:50.021311+00:00",
     "Karoy4809492/how-to-build-web3-arbitrage-bot-offchain-components@faf67c95a8a56268cb1361dcb61e24562c0f4c52": "2026-12-22T03:20:50.082220+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@8278e602e02729073c75b11ea58b574c11358cdc": "2026-12-23T13:50:57.301840+00:00",
     "LFDT-Lineth/lineth-monorepo@005046d538eb2a8b3a71a313a7a9f9ff336508a0": "2026-12-23T13:50:57.302710+00:00",
     "armanalabsai/arlcoin.io@2a2ff56d5573435a80a009f59335d6d169c8a408": "2026-12-23T14:05:34.073104+00:00",
-    "lifinance/sdk@5c3823be2ad349f27dc52d501e05dab63f835a2f": "2026-12-23T14:26:44.264308+00:00"
+    "lifinance/sdk@5c3823be2ad349f27dc52d501e05dab63f835a2f": "2026-12-23T14:26:44.264308+00:00",
+    "armanalabsai/arlcoin.io@840208ec463eebcc1a512ba5779bc87c84ed186c": "2026-12-23T14:35:35.661357+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "2a2ff56d5573435a80a009f59335d6d169c8a408"
+      "last_sha": "840208ec463eebcc1a512ba5779bc87c84ed186c"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -32598,6 +32598,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T14:31:52.561210+00:00"
+    },
+    "badboy0771/ciremai-tide-sol-1h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T14:36:34.040824+00:00"
+    },
+    "pennyops/biq-x402-solana-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a3ae421845b993c333559043",
+      "exp": "2026-12-26T14:36:34.041726+00:00"
+    },
+    "shincanx/soldec22-annealed-rider-q8w3e6": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T14:36:34.040320+00:00"
     }
   },
   "etags": {
@@ -34658,7 +34676,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"348f8930ede03fd61dcd52e49b955bf0dc0e35e9bc356e1aae69086403223b0e\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"ae60758968715c3190680cf8e1b1a923e1aca240430f21bfa1b085f614e13426\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -62039,9 +62057,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 68,
+  "defillama_offset": 148,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1334
+  "query_cursor": 2,
+  "cycle": 1335
 }
