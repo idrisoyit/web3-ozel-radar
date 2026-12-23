@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "ravendaemonzuy556/how-to-build-aave-arbitrage-bot-loan-execution@059afba7c4dbe00c51e6ba26a13847fea413fcc8": "2026-12-22T03:20:50.113768+00:00",
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@f6509998388fd2d649390ca130c6f9dc91a5741f": "2026-12-22T03:20:50.118345+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@06b691955d010c332a07bfcb5f468b828a3520d0": "2026-12-22T03:20:50.152832+00:00",
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@3c1597e181d516cedcf8571f00a8d43a8120dffc": "2026-12-22T03:20:50.168119+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@b2d10c00235b25f0481f6bec659b8bee4f6527e7": "2026-12-23T14:45:42.683382+00:00",
     "LFDT-Lineth/lineth-monorepo@e305e5943cc60cca5d8aa80379a7e6ee36af9bc4": "2026-12-23T14:45:42.684474+00:00",
     "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00",
-    "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00"
+    "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00",
+    "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7292,6 +7292,10 @@
     "aave/aave-v4": {
       "open": false,
       "exp": "2026-12-25T14:01:58.104672+00:00"
+    },
+    "lifinance/widget": {
+      "open": false,
+      "exp": "2026-12-25T18:26:45.665122+00:00"
     }
   },
   "policy_cache": {
@@ -34188,6 +34192,84 @@
       "reason": "no_reward_signal",
       "hash": "aab8107c8f233f257d2d0340",
       "exp": "2026-12-26T18:21:34.241763+00:00"
+    },
+    "TdDebugger/auth-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3b4b3c26dbfc065ed9a3ff2f",
+      "exp": "2026-12-26T18:26:44.262331+00:00"
+    },
+    "Soyalb3rt/ascension-network": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ef22473ae06865bf262f031",
+      "exp": "2026-12-26T18:26:44.266431+00:00"
+    },
+    "assem52/blockchain-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.271377+00:00"
+    },
+    "Eslik11/stamboom-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.261785+00:00"
+    },
+    "identity-md-launches/launch-3854-workflow-contract-stage-context": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.274379+00:00"
+    },
+    "mickpister/elysiumx2-dnis-container": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.266065+00:00"
+    },
+    "mixoftix/decent_tallybox_python": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6bd9911349d616be2c051403",
+      "exp": "2026-12-26T18:26:44.266998+00:00"
+    },
+    "Oraichain-Tech-Evaluation/solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.268019+00:00"
+    },
+    "madii506/mine-testnet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:26:44.265318+00:00"
+    },
+    "nzmpi/StAdds": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8154baed19c43f118b156e21",
+      "exp": "2026-12-26T18:26:44.246775+00:00"
+    },
+    "lifinance/widget": {
+      "ok": true,
+      "hash": "dae62322f39650b84b39162b",
+      "info": {
+        "channels": [
+          "Site/Form: https://li.fi/security"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": false,
+        "has_money": true,
+        "policy_url": "https://li.fi/security",
+        "homepage": "https://li.fi/widget",
+        "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
+      },
+      "exp": "2026-12-25T06:26:44.248390+00:00"
     }
   },
   "etags": {
@@ -41883,7 +41965,8 @@
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
     "commit:JupiterMetaLabs/jmdn:main": "\"0c709e79031ff1796cc9d185bdfbf00ca7dbd2d1d306d0c995d93580763d0d00\"",
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
-    "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\""
+    "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
+    "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\""
   },
   "org_checked": {
     "AquaToken": "2026-12-23T12:10:43.172037+00:00",
@@ -63629,9 +63712,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1380
+  "query_cursor": 6,
+  "cycle": 1381
 }
