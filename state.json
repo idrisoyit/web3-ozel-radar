@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Onchain-Matrix/matrix-platform@07ce6c01299f892fd84ff7333fd6c9973e417b68": "2026-12-22T03:16:49.850882+00:00",
     "RobOHt/metorial-gate-xray@a96b751c86339ead255f34cb1511ebdc8126a365": "2026-12-22T03:16:53.497749+00:00",
     "meridianxfun/MeridianX@cfefc85765a05aaed9537abd14bbb65d27705ec6": "2026-12-22T03:16:56.936038+00:00",
     "harbourlark/crypto-copilotkit-agent@65395bd561a305a5f382e4037ff8e9afda4f8748": "2026-12-22T03:16:57.005772+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/borrower@b1d59aee5b785ae821429357cbfd347644c2bf8a": "2026-12-22T23:52:02.797459+00:00",
     "HipoFinance/website@7c1365064641da1525890526348e66a52f3e2f8a": "2026-12-22T23:52:03.080452+00:00",
     "1inch/fusion-protocol@b68b27b537079214ade923ed1fd54cd81cca668d": "2026-12-23T00:02:20.664748+00:00",
-    "ConcatenaLabs/compages@2f77dbeab1561f9710cd749855a2b2bb022ad7c9": "2026-12-23T00:26:23.452083+00:00"
+    "ConcatenaLabs/compages@2f77dbeab1561f9710cd749855a2b2bb022ad7c9": "2026-12-23T00:26:23.452083+00:00",
+    "ConcatenaLabs/compages@f385fd9f60c285b7db40d96b0073f783afde2187": "2026-12-23T00:40:41.446108+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6587,7 +6587,7 @@
       "lang": "javascript",
       "stars": 0,
       "created_at": "2026-07-02T18:01:34Z",
-      "last_sha": "2f77dbeab1561f9710cd749855a2b2bb022ad7c9"
+      "last_sha": "f385fd9f60c285b7db40d96b0073f783afde2187"
     }
   },
   "pending_reverify": {},
@@ -25363,6 +25363,42 @@
       "reason": "no_reward_signal",
       "hash": "8b850c6d55c7c26c2f58159b",
       "exp": "2026-12-26T00:36:20.433642+00:00"
+    },
+    "hyperledger/fabric": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eaf032609bf4c6c7a734bc3d",
+      "exp": "2026-12-26T00:41:29.265546+00:00"
+    },
+    "mikeytenji/u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T00:41:29.283002+00:00"
+    },
+    "linjiangyu52-coder/clean-hourly-solana-p782": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T00:41:29.285565+00:00"
+    },
+    "renprayoga/u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:41:29.282153+00:00"
+    },
+    "aminoxlhd/NetYield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "39ca69c50b9f9cc21f4a16c1",
+      "exp": "2026-12-26T00:41:29.287969+00:00"
+    },
+    "mulle-protocol/mulle-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "09efc2ea8525ec90f2db1de1",
+      "exp": "2026-12-26T00:41:29.282575+00:00"
     }
   },
   "etags": {
@@ -33052,7 +33088,7 @@
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
-    "commit:ConcatenaLabs/compages:main": "\"d6e9f8407faed4c3bd4c9f5610d2c160aedb8a4e92488d9a00b836181444a4c7\""
+    "commit:ConcatenaLabs/compages:main": "\"66e152b529b9bdeb2702e6b1b9a4b1d9fb4c481d8c95e20ef9c8ca73967c35d0\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -54785,9 +54821,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1165
+  "query_cursor": 4,
+  "cycle": 1166
 }
