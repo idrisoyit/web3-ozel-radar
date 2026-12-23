@@ -29842,6 +29842,72 @@
       "reason": "no_reward_signal",
       "hash": "bcbd50a07e5bf3ea4fba5fc1",
       "exp": "2026-12-26T09:32:00.688902+00:00"
+    },
+    "tidy-marten-51/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:36:34.551317+00:00"
+    },
+    "afox63375-maker/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "63bd893e00a7b58d405ff225",
+      "exp": "2026-12-30T09:36:34.554334+00:00"
+    },
+    "bede328/solana-washout-reclaim-1h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:36:34.558250+00:00"
+    },
+    "tronolllanj-creator/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:36:34.554660+00:00"
+    },
+    "raisulconnects/learning-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:36:34.579709+00:00"
+    },
+    "Anuelss/makefun-clean-hourly-solana-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:36:34.551412+00:00"
+    },
+    "krrish-1-0/kaptan-workspace-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c67a74d3c02d4e441c7c65df",
+      "exp": "2026-12-26T09:36:34.580964+00:00"
+    },
+    "muskabc/clean-hourly-solana-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:36:34.551758+00:00"
+    },
+    "karmilanerila/luna-clean-dec23-v1": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b4a1aec05ab9ccb7e38dba60",
+      "exp": "2026-12-30T09:36:34.551649+00:00"
+    },
+    "EthereumCommonwealth/Dex223-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:36:34.570791+00:00"
+    },
+    "Regen-Bazaar/regenbazaar-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4edc1d50ceb63af2c3206b94",
+      "exp": "2026-12-26T09:36:34.556128+00:00"
     }
   },
   "etags": {
@@ -59269,9 +59335,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 4,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1274
+  "query_cursor": 10,
+  "cycle": 1275
 }
