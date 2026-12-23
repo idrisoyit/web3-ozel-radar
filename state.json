@@ -31060,6 +31060,84 @@
       "reason": "no_reward_signal",
       "hash": "7d5123f081c3b0cb8a2d58ff",
       "exp": "2026-12-26T11:31:51.529718+00:00"
+    },
+    "telegraph-protocol/telegraph-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "66dae350385245181ca364fc",
+      "exp": "2026-12-26T11:36:29.731956+00:00"
+    },
+    "rayarvan77/solana-washout-ledger-72h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T11:36:29.704154+00:00"
+    },
+    "no-limit-nodes/solana-wallet-alerts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:36:29.689488+00:00"
+    },
+    "rayarvan77/tidepool-rotation-solana-1h-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T11:36:29.703256+00:00"
+    },
+    "EvilisGlenio/agrochain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:36:29.696284+00:00"
+    },
+    "no-limit-nodes/solana-wallet-pnl-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:36:29.689748+00:00"
+    },
+    "arihantbansal/blood-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:36:29.692917+00:00"
+    },
+    "rayarvan77/solana-1h-paper-washout-72h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T11:36:29.689377+00:00"
+    },
+    "coby245/solmandate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "286b16b34eb1c69465bbf52f",
+      "exp": "2026-12-26T11:36:29.695103+00:00"
+    },
+    "thisishaidee/ClaimGuard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2582c3a9a3b018bda224ac00",
+      "exp": "2026-12-26T11:36:29.693722+00:00"
+    },
+    "dhebagus/solclean23-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T11:36:29.692183+00:00"
+    },
+    "MaksimGalatin/fillproof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:36:29.697122+00:00"
+    },
+    "ZyeL13/market-atlas": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "34306377e6826afe2fa7c795",
+      "exp": "2026-12-26T11:36:29.706168+00:00"
     }
   },
   "etags": {
@@ -60500,9 +60578,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 292,
+  "defillama_offset": 372,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1298
+  "query_cursor": 10,
+  "cycle": 1299
 }
