@@ -25765,6 +25765,42 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-26T01:41:30.341850+00:00"
+    },
+    "julio-barrios-dev/05-arcade-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:46:45.634604+00:00"
+    },
+    "him6794/makefun-solana-clean-hourly-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:46:45.593886+00:00"
+    },
+    "him6794/makefun-solana-hourly-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:46:45.593806+00:00"
+    },
+    "sichyo03/makefun-solana-1h-dec22-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T01:46:45.594353+00:00"
+    },
+    "Spirittocrack/kwfmhl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3939c2c343525f988b8d75fe",
+      "exp": "2026-12-26T01:46:45.594148+00:00"
+    },
+    "catloafcoin/catloaf-website": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:46:45.610028+00:00"
     }
   },
   "etags": {
@@ -55187,9 +55223,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 4,
+  "defillama_offset": 84,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1178
+  "query_cursor": 10,
+  "cycle": 1179
 }
