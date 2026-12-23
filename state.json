@@ -29260,6 +29260,102 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T09:02:01.747154+00:00"
+    },
+    "Nghyuu/clean-hourly-solana-dec23-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:06:24.317668+00:00"
+    },
+    "prima1999/solana-dip-bot-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:06:24.325604+00:00"
+    },
+    "amjoice/clean-hourly-solana-bot-k9x2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:06:24.321580+00:00"
+    },
+    "upinhuy/hourly-solana-trading-dec23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:06:24.322574+00:00"
+    },
+    "qingwaUU/capitulation-ledger-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:06:24.318365+00:00"
+    },
+    "qingwaUU/solana-1h-capitulation-basket-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:06:24.324607+00:00"
+    },
+    "imusic-487/hourly-solana-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T09:06:24.339613+00:00"
+    },
+    "m1651/solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:06:24.318723+00:00"
+    },
+    "smjgz/trading-strategy-on-the-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:06:24.336564+00:00"
+    },
+    "mikeytenji/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:06:24.317906+00:00"
+    },
+    "qingwaUU/clean-hourly-solana-dip-ledger": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:06:24.318126+00:00"
+    },
+    "adenragilnasrulloh/solana-long-tail-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d584bd27861e8de6a66ec08e",
+      "exp": "2026-12-26T09:06:24.332612+00:00"
+    },
+    "Alhazard29/clean-hourly-solana-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:06:24.330576+00:00"
+    },
+    "PQWeb3/slh-dsa-verifier-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2be5a36d977dc32a4c714d57",
+      "exp": "2026-12-26T09:06:24.320573+00:00"
+    },
+    "Kroco365/solana-1h-bar-paper-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:06:24.329355+00:00"
+    },
+    "Xutep/makefun-u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:06:24.331545+00:00"
     }
   },
   "etags": {
@@ -58687,9 +58783,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 140,
+  "defillama_offset": 220,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1267
+  "query_cursor": 8,
+  "cycle": 1268
 }
