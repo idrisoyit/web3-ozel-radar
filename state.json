@@ -33726,6 +33726,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T17:26:54.494850+00:00"
+    },
+    "Solizardking/Crust": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "08992b433bc1da884ddd7165",
+      "exp": "2026-12-26T17:31:55.597314+00:00"
+    },
+    "ElapixLabs/elapix": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "129cc86b99976090a29b7f83",
+      "exp": "2026-12-26T17:31:55.587276+00:00"
+    },
+    "jekojek/solana-lantern-concentrated": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2499c963e91a02364c108189",
+      "exp": "2026-12-26T17:31:55.595355+00:00"
+    },
+    "flagsheikhemporium/htdrdg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:31:55.587071+00:00"
+    },
+    "MythicCaretakerTally/sqincl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:31:55.587003+00:00"
+    },
+    "vergeseniorshack/mamgqe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:31:55.587468+00:00"
+    },
+    "AbhineetSarkar/SecureFirmwareUpdater-master": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:31:55.590297+00:00"
+    },
+    "forcescreenconceal83/bsluit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:31:55.608172+00:00"
+    },
+    "emotionoximagine/jsjwmf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:31:55.586723+00:00"
+    },
+    "BuzzBallz/vigil": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:31:55.586623+00:00"
+    },
+    "jekojek/solana-lantern-momentum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3bdf6c94158556b98b8fad36",
+      "exp": "2026-12-26T17:31:55.595975+00:00"
+    },
+    "VineshFlo/technique-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:31:56.081637+00:00"
+    },
+    "four-corner-circle/obsidian-centered": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "42d0c0ce2c398a37c5ba0070",
+      "exp": "2026-12-26T17:31:56.612657+00:00"
     }
   },
   "etags": {
@@ -63167,9 +63245,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 152,
+  "defillama_offset": 232,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1369
+  "query_cursor": 12,
+  "cycle": 1370
 }
