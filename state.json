@@ -33354,6 +33354,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T16:21:33.881524+00:00"
+    },
+    "hadia12-ui/Blockchain-Assignment-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:26:29.953560+00:00"
+    },
+    "solanachetis/jupiter-kotlin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd55d213d92ebf6fdc4fb665",
+      "exp": "2026-12-26T16:26:29.951170+00:00"
+    },
+    "irham3/veilpass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f10f0e81cb7b0a31201600ff",
+      "exp": "2026-12-26T16:26:29.948115+00:00"
+    },
+    "vickman787/vaultline": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "90dec6865a214e0515060d0d",
+      "exp": "2026-12-26T16:26:29.939786+00:00"
     }
   },
   "etags": {
@@ -62795,9 +62819,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 276,
+  "defillama_offset": 356,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1356
+  "query_cursor": 6,
+  "cycle": 1357
 }
