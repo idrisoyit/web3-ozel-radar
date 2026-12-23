@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@06b691955d010c332a07bfcb5f468b828a3520d0": "2026-12-22T03:20:50.152832+00:00",
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@3c1597e181d516cedcf8571f00a8d43a8120dffc": "2026-12-22T03:20:50.168119+00:00",
     "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@129defcd88518cf303d489c3b7c3e325a51fef70": "2026-12-22T03:20:50.178690+00:00",
     "kudsoleze7544/how-to-configure-web3-arbitrage-bot-offchain-components@9c6626aaf9b59fd264f9bd4d7ec41a370893333e": "2026-12-22T03:20:50.186559+00:00",
@@ -6001,7 +6000,8 @@
     "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00",
     "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00",
     "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00",
-    "vectorialdata/terminal-mcp@1d43f95f3d9f905cf304e78aef99a655bb4c04ef": "2026-12-23T18:31:56.832321+00:00"
+    "vectorialdata/terminal-mcp@1d43f95f3d9f905cf304e78aef99a655bb4c04ef": "2026-12-23T18:31:56.832321+00:00",
+    "Gloriachinedu/lumenflow-contracts@703f6bde08e815be4d90e467082aaa1174f6329b": "2026-12-23T18:51:45.160814+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6615,6 +6615,15 @@
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
       "last_sha": "25405445f0365bc1f36fa6eadf12ac9a9014f5b5"
+    },
+    "Gloriachinedu/lumenflow-contracts": {
+      "branch": "main",
+      "size": 6959,
+      "homepage": "",
+      "lang": "rust",
+      "stars": 4,
+      "created_at": "2026-05-17T16:54:14Z",
+      "last_sha": "703f6bde08e815be4d90e467082aaa1174f6329b"
     }
   },
   "pending_reverify": {},
@@ -7300,6 +7309,10 @@
     "vectorialdata/terminal-mcp": {
       "open": false,
       "exp": "2026-12-25T18:31:57.231300+00:00"
+    },
+    "Gloriachinedu/lumenflow-contracts": {
+      "open": false,
+      "exp": "2026-12-25T18:51:45.345231+00:00"
     }
   },
   "policy_cache": {
@@ -34388,6 +34401,60 @@
       "reason": "no_reward_signal",
       "hash": "8eb9c5792b355d49bffb80f0",
       "exp": "2026-12-26T18:47:14.361346+00:00"
+    },
+    "Gloriachinedu/lumenflow-contracts": {
+      "ok": true,
+      "hash": "9d2858fcaa2a95ccbe13b38d",
+      "info": {
+        "channels": [
+          "E-posta: security@lumenflow.dev"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/Gloriachinedu/lumenflow-contracts/blob/main/SECURITY.md",
+        "homepage": "",
+        "reward_snippet": "not reproducible, we will explain our reasoning to the reporter.  ## Bug Bounty  We maintain a bug bounty program for eligible reports. Rewards are offered at our discre"
+      },
+      "exp": "2026-12-25T06:51:45.160822+00:00"
+    },
+    "Shah-Limon/elysium-hypershield-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "15a2b6ede57cf07fa4cb3f6a",
+      "exp": "2026-12-26T18:51:45.177764+00:00"
+    },
+    "Jennycruzy/harvo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ca76ada263091b46e7b17cd",
+      "exp": "2026-12-26T18:51:45.157878+00:00"
+    },
+    "XYZyrAI/geckoscan-seeker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:51:45.163206+00:00"
+    },
+    "IdoLabAI/idolab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:51:45.158029+00:00"
+    },
+    "janvinsha/starknet-private-vaults": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b60850eb70da92b3ef9b7bc0",
+      "exp": "2026-12-26T18:51:45.196071+00:00"
+    },
+    "AI-Ops1/Parry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b6e56e4bf6ea63b1c887b6f5",
+      "exp": "2026-12-26T18:51:45.157523+00:00"
     }
   },
   "etags": {
@@ -42085,7 +42152,8 @@
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
-    "commit:vectorialdata/terminal-mcp:main": "\"6992de206399fd267b09258b469db24edbf89f2a6e5d0668ea91428872a3be7f\""
+    "commit:vectorialdata/terminal-mcp:main": "\"6992de206399fd267b09258b469db24edbf89f2a6e5d0668ea91428872a3be7f\"",
+    "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\""
   },
   "org_checked": {
     "AquaToken": "2026-12-23T12:10:43.172037+00:00",
@@ -63831,9 +63899,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 268,
+  "defillama_offset": 348,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1385
+  "query_cursor": 12,
+  "cycle": 1386
 }
