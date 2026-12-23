@@ -28172,6 +28172,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T07:26:21.878724+00:00"
+    },
+    "arunim-sinha/PasswordManager-Vault-ext": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cc54f9f2c1548166df7d951a",
+      "exp": "2026-12-26T07:31:57.345628+00:00"
+    },
+    "alqaqitark-eng/sector-compass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:31:57.326365+00:00"
+    },
+    "solanachetis/skr-kotlin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:31:57.304490+00:00"
+    },
+    "sapto199990-cloud/solana-liquidity-half-life": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f33654d320f875c085adc7b",
+      "exp": "2026-12-26T07:31:57.325661+00:00"
+    },
+    "sircharli3/fillbench-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "26f86bc7f33d2bf0ebae83d4",
+      "exp": "2026-12-26T07:31:57.310920+00:00"
+    },
+    "CopyPumpApp/CopyPump-Website": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c23d5d22390373477cf2a893",
+      "exp": "2026-12-26T07:31:57.311066+00:00"
+    },
+    "BlackAIGuru/Crypto-Polygon-Staking-SmartContract-Solidity-React-Public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:31:57.313459+00:00"
     }
   },
   "etags": {
@@ -57597,9 +57639,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 172,
+  "defillama_offset": 252,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1248
+  "query_cursor": 14,
+  "cycle": 1249
 }
