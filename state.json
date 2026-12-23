@@ -34822,6 +34822,42 @@
       "reason": "platform",
       "hash": "9830114f1ffece8c93c1536b",
       "exp": "2026-12-30T19:56:44.179307+00:00"
+    },
+    "kinganyi/dsh-superfish": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "892067425d678ac608646788",
+      "exp": "2026-12-26T20:02:02.894317+00:00"
+    },
+    "Shah-Limon/solana-colosseum-solshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2dcb4e8f55c774ac8bcd2ed",
+      "exp": "2026-12-26T20:02:02.866931+00:00"
+    },
+    "olahamid/TC10Grades": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:02:02.851863+00:00"
+    },
+    "Shah-Limon/starknet-starkshield-aa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:02:02.904825+00:00"
+    },
+    "genoryn/genoryn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "65c3124966f511b81b2df4b6",
+      "exp": "2026-12-26T20:02:02.869706+00:00"
+    },
+    "MiguelMods/arcade-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:02:02.896095+00:00"
     }
   },
   "etags": {
@@ -64266,9 +64302,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1399
+  "query_cursor": 0,
+  "cycle": 1400
 }
