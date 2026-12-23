@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "joezzy-web3/Setae@dcb88982cfcd897f0bb231657fe81898bd49e240": "2026-12-22T03:20:43.261494+00:00",
     "shaodi2026/solgrid-radar@5f681acc4f3b41db49aca8068cb4e697330fb196": "2026-12-22T03:20:43.283951+00:00",
     "silver-wren-74/sol-1h-8d67937f-entry@829e2bc623ef524b18d0d3eb6c673a045db0d21f": "2026-12-22T03:20:43.291556+00:00",
     "hzpwe/mantis@2857bbc761a6a7f9e3f1d9cfaef5928b565f5d37": "2026-12-22T03:20:43.425274+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/contract@3751f8a44945e2d7117e6ee9bf2256f911bb8eaa": "2026-12-23T10:01:05.141512+00:00",
     "armanalabsai/arlcoin.io@9b98df0bc90684b978eff5406fda8c0e3445fe44": "2026-12-23T10:05:34.799390+00:00",
     "ExitEvidenceLayer/exit-protocol-public@12c4023299ffc72031c3ee9d706dc0c148974cef": "2026-12-23T10:06:44.228669+00:00",
-    "LFDT-Lineth/lineth-monorepo@79aade0b630abc94d4353d2585f644632ac710d1": "2026-12-23T10:15:41.425953+00:00"
+    "LFDT-Lineth/lineth-monorepo@79aade0b630abc94d4353d2585f644632ac710d1": "2026-12-23T10:15:41.425953+00:00",
+    "armanalabsai/arlcoin.io@6f66d7575c8684f65b7644db2f77aecabb068c1b": "2026-12-23T10:25:34.978771+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "9b98df0bc90684b978eff5406fda8c0e3445fe44"
+      "last_sha": "6f66d7575c8684f65b7644db2f77aecabb068c1b"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -30436,6 +30436,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T10:21:33.024824+00:00"
+    },
+    "Rickybit/clipkura-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d6444f2141f195b4cc7f648e",
+      "exp": "2026-12-26T10:26:27.285459+00:00"
+    },
+    "Anggit98tkj/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:26:27.294012+00:00"
+    },
+    "Anggit98tkj/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:26:27.294645+00:00"
+    },
+    "CrackerCat/Web3HackBook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:26:27.295366+00:00"
+    },
+    "mradjt/web3-market-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:26:27.296088+00:00"
+    },
+    "FanBroWell/Crypto-Top-Papers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "99d8f25386a4c1bd819575ae",
+      "exp": "2026-12-26T10:26:27.296460+00:00"
+    },
+    "blockchainappfactory-data/telegram-mini-app-ton-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa448e9a96ccb2f28d0b6295",
+      "exp": "2026-12-26T10:26:27.303071+00:00"
     }
   },
   "etags": {
@@ -32496,7 +32538,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"59fecc92056758ede7eb88d5835b178c698b31f118c11529677ebaad7a1d8f77\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"4b996c3655b3d3bf01efcec4af9e05dd447b21f3f3c3942560667c890d92c262\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -59863,9 +59905,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 28,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1284
+  "query_cursor": 6,
+  "cycle": 1285
 }
