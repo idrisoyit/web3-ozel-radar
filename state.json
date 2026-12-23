@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "alina-dev626/sol-hourly-luna22@e5959a2ee0437036171f189ed96577b86225f3ac": "2026-12-22T03:20:42.017031+00:00",
     "NeuronNetwork-AI/neuron-network@f10c73b4dd507164ab83d2039130e54c1ff7dd6b": "2026-12-22T03:20:42.024964+00:00",
     "Masque999/u-anhtan7d123-hourly-solana-trading-c7512e04@52f098378a2b6f84be06fc0438b32cc2ec0c01f2": "2026-12-22T03:20:42.033506+00:00",
     "Spirittocrack/efmopv@728213f44f70e5a1454b60b1590910903b87dcab": "2026-12-22T03:20:42.168111+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@846d9d428e8b0efa384e4dd2d8f69141c277050b": "2026-12-23T03:01:02.936339+00:00",
     "maikershq/x402-referral@08849c1a611f009e62cc2e2019123cf7a231f594": "2026-12-23T04:11:35.377720+00:00",
     "armanalabsai/arlcoin.io@c1815e41d6b9dae46b402011107d5be84283c299": "2026-12-23T04:30:54.554309+00:00",
-    "ConcatenaLabs/compages@caad0ee94a83f70c7eecdcaf7d0bd6bf390d5b18": "2026-12-23T04:35:32.244943+00:00"
+    "ConcatenaLabs/compages@caad0ee94a83f70c7eecdcaf7d0bd6bf390d5b18": "2026-12-23T04:35:32.244943+00:00",
+    "ExitEvidenceLayer/exit-protocol-public@d8bc750fa5dd0f872e811d83b8e6656cec903a6c": "2026-12-23T04:51:40.338823+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7231,6 +7231,10 @@
     "MesarisLabs/core": {
       "open": false,
       "exp": "2026-12-25T03:32:00.590933+00:00"
+    },
+    "ExitEvidenceLayer/exit-protocol-public": {
+      "open": false,
+      "exp": "2026-12-25T04:51:40.506903+00:00"
     }
   },
   "policy_cache": {
@@ -26961,6 +26965,85 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T04:46:30.129652+00:00"
+    },
+    "ExitEvidenceLayer/exit-protocol-public": {
+      "ok": true,
+      "hash": "c84a7c8e1527fa7c659ae81c",
+      "info": {
+        "channels": [
+          "E-posta: security@exit-protocol.io",
+          "Site/Form: https://exit-protocol.io/.well-known/security.txt"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/ExitEvidenceLayer/exit-protocol-public/blob/main/SECURITY.md",
+        "homepage": "https://exit-protocol.io",
+        "reward_snippet": "sending the details. No encrypted mailbox, response-time guarantee or paid bounty is promised here.  ## Scope and safe handling  Use local reproductions and controlled inp"
+      },
+      "exp": "2026-12-24T16:51:40.338832+00:00"
+    },
+    "Solizardking/OpenClawd-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "baa8ca1014584529b5c3746b",
+      "exp": "2026-12-26T04:51:40.341925+00:00"
+    },
+    "MaksimGalatin/shieldpay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:51:40.335839+00:00"
+    },
+    "ubaidullah37/Decentralized-Security-DApp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:51:40.345953+00:00"
+    },
+    "HeTianyi-gh/evmlift": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:51:40.335943+00:00"
+    },
+    "jakegu1/vetagent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "64fa297b649922cc633a7d8e",
+      "exp": "2026-12-26T04:51:40.360409+00:00"
+    },
+    "JoeStrangeQ/ratum-verify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c7a4754dda1f8f52edd90572",
+      "exp": "2026-12-26T04:51:40.364841+00:00"
+    },
+    "rahaman786mys/autoresolve": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0e9b9347f57a59b116275a53",
+      "exp": "2026-12-26T04:51:40.367845+00:00"
+    },
+    "Rikivcstar/SIARISA-PW": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:51:40.368010+00:00"
+    },
+    "baronguyen001/wallet-cluster-detector": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbd6effe5993898c39a4a05e",
+      "exp": "2026-12-26T04:51:40.338989+00:00"
+    },
+    "antheducation/solana-ecosystem-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:51:40.361502+00:00"
     }
   },
   "etags": {
@@ -34650,7 +34733,8 @@
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
-    "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\""
+    "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
+    "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -56383,9 +56467,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 328,
+  "defillama_offset": 20,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1216
+  "query_cursor": 14,
+  "cycle": 1217
 }
