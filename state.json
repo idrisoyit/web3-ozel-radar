@@ -34696,6 +34696,66 @@
       "reason": "no_reward_signal",
       "hash": "eff653082afbee3c0c77b625",
       "exp": "2026-12-26T19:41:40.834117+00:00"
+    },
+    "didkanon/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e1f52b0b83fca605620fed7a",
+      "exp": "2026-12-26T19:46:36.940592+00:00"
+    },
+    "iamneilroberts/recollect": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.922966+00:00"
+    },
+    "aroojrazzaq714/Student-Management-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.945212+00:00"
+    },
+    "ViniluzCX/chainpulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.940746+00:00"
+    },
+    "kristinwinfredgi705-ship-it/make-fun-solana-1h-bar-dec21": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T19:46:36.936740+00:00"
+    },
+    "bugshunter666/steth-invariant-harness": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.944758+00:00"
+    },
+    "mramdann/solana-1h-bar-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T19:46:36.934452+00:00"
+    },
+    "MahnoorMaalik066/Student-Management-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.944607+00:00"
+    },
+    "PQC-bug-bounty/ML-DSA-44-experiment": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:46:36.937550+00:00"
+    },
+    "mohid3009/Automata-Mint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8bb1f8753845f633aa0bd92c",
+      "exp": "2026-12-26T19:46:36.945796+00:00"
     }
   },
   "etags": {
@@ -64140,9 +64200,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 372,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1396
+  "query_cursor": 6,
+  "cycle": 1397
 }
