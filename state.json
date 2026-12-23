@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Calm-harbor611529/how-to-understand-web3-arbitrage-bot-offchain-components@9cd9a844ad76ed1188c4d442a2ba23af95b59dae": "2026-12-22T03:20:50.234238+00:00",
     "meadowfox280382/how-to-build-uniswap-arbitrage-bot-swap-routes@37e3b57d92449181d3eedc2b1c2645f93184549f": "2026-12-22T03:20:50.312908+00:00",
     "Violetse504340/how-to-get-started-with-web3-arbitrage-bot-offchain-components@0996a22cb8bfe2959958c3b65a414d71079303f3": "2026-12-22T03:20:50.524046+00:00",
     "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics@647a3d171a8ddfce3057b238e93b10137b5db9c8": "2026-12-22T03:20:50.610398+00:00",
@@ -6001,7 +6000,8 @@
     "Veinium/veinium@a3eaa4cdfd89db856f5bfe1a2016596399c42d5f": "2026-12-23T19:35:34.087887+00:00",
     "hifriendbot/agentwallet-mcp@98444c78a7f69fe80ccc81214b357af10c0e41d9": "2026-12-23T20:11:38.694760+00:00",
     "Senpi-ai/senpi-skills@63b77cf8cc731bbd648806bef722509105270707": "2026-12-23T20:46:46.503698+00:00",
-    "SaabFi/token@9f9fafcbd2484974912fda7ff951293a495c1608": "2026-12-23T21:05:33.415261+00:00"
+    "SaabFi/token@9f9fafcbd2484974912fda7ff951293a495c1608": "2026-12-23T21:05:33.415261+00:00",
+    "provenance-io/provenance@9d26aab3a2df43f13586c70f4af66af09a87c3ac": "2026-12-23T21:30:56.890434+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6560,7 +6560,7 @@
       "lang": "go",
       "stars": 123,
       "created_at": "2021-01-11T15:31:56Z",
-      "last_sha": "35a2d49e45669f2c1244f158604bfdc083de8d74"
+      "last_sha": "9d26aab3a2df43f13586c70f4af66af09a87c3ac"
     },
     "1inch/fusion-protocol": {
       "branch": "main",
@@ -35262,6 +35262,24 @@
       "reason": "no_reward_signal",
       "hash": "1e25e578596ee12cd5b978bd",
       "exp": "2026-12-26T21:29:59.767190+00:00"
+    },
+    "phyntech/solana-devnet-notes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:32:04.713189+00:00"
+    },
+    "Zenish2001/DeFi-Blockchain-Analytics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8057913c3f3a9f882095fe56",
+      "exp": "2026-12-26T21:32:04.713319+00:00"
+    },
+    "renezander030/pi-crypto-gate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "30575fb32afdb7b03dee9b3a",
+      "exp": "2026-12-26T21:32:04.711489+00:00"
     }
   },
   "etags": {
@@ -42947,8 +42965,8 @@
     "commit:Senpi-ai/senpi-skills:main": "\"df301d4f2632e25c7f993e5f233cdcd1d8c346bca466eb5ab810259626f54695\"",
     "commit:lifinance/sdk:main": "\"2f24a3efd72afd3d064dcd7bb42a5075948469e222bc711d4bba4c0a80e05401\"",
     "rel:osmosis-labs/osmosis": "\"0f14852d16ea908a9a1cb83e1d6114e280c0b71a01cba16edbdaaeaf7249d554\"",
-    "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
-    "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
+    "commit:provenance-io/provenance:main": "\"74b0c95a65a7ac5cf7f7f4de647362f025d253dbacc552349a1c17e81ce42f2e\"",
+    "rel:provenance-io/provenance": "\"6faf4347f02fe7f8b3e8f3ecfd62d7206b199de1a904b1f7e6ea4719aac64a12\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
@@ -64706,9 +64724,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1418
+  "query_cursor": 10,
+  "cycle": 1419
 }
