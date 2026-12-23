@@ -33408,6 +33408,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T16:36:35.387600+00:00"
+    },
+    "soggybiscuits02/dshap": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "8435e6d735ad0b768352c4a7",
+      "exp": "2026-12-30T16:41:39.471515+00:00"
     }
   },
   "etags": {
@@ -62849,9 +62855,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1359
+  "query_cursor": 0,
+  "cycle": 1360
 }
