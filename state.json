@@ -26727,6 +26727,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T04:02:06.312215+00:00"
+    },
+    "StayCurrent/snapvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "febfab72d22ee05998b5d439",
+      "exp": "2026-12-26T04:06:26.985891+00:00"
     }
   },
   "etags": {
@@ -56149,9 +56155,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 384,
+  "defillama_offset": 76,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1207
+  "query_cursor": 0,
+  "cycle": 1208
 }
