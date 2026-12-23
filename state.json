@@ -25309,6 +25309,48 @@
         "reward_snippet": "Security rewards · Sequentia Emissio Sequentia Emissio Tasks Competitions Bugs Security Address guide Sign"
       },
       "exp": "2026-12-24T12:26:23.452088+00:00"
+    },
+    "DeASI-INTERFACE/rp-jup-aggregator-v6": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1f25731a4856102b77b58e5b",
+      "exp": "2026-12-26T00:31:45.641383+00:00"
+    },
+    "benie20-G/charity-donation-dApp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:31:45.640784+00:00"
+    },
+    "FOX0740/makefun-solana-1h-dec22-1223": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b1071ea88343490ecb6f4be8",
+      "exp": "2026-12-30T00:31:45.630695+00:00"
+    },
+    "kampungamanah/sol-luna-dec22-b31": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T00:31:45.630586+00:00"
+    },
+    "livebags-team/livebags": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce974ce46350b21799821660",
+      "exp": "2026-12-26T00:31:45.630954+00:00"
+    },
+    "cjohnsongh/guild-saga-analytics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b2903d5cd6f7d0ea6ee8aec",
+      "exp": "2026-12-26T00:31:45.641617+00:00"
+    },
+    "anontzi/brainblox": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:31:45.640992+00:00"
     }
   },
   "etags": {
@@ -54731,9 +54773,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 356,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1163
+  "query_cursor": 8,
+  "cycle": 1164
 }
