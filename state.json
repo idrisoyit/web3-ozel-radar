@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "devshaydez/scrub@b8bc115a97b8b065eac90e83b8a8c9c9af5c9179": "2026-12-22T03:20:41.999657+00:00",
     "alina-dev626/sol-hourly-luna22@e5959a2ee0437036171f189ed96577b86225f3ac": "2026-12-22T03:20:42.017031+00:00",
     "NeuronNetwork-AI/neuron-network@f10c73b4dd507164ab83d2039130e54c1ff7dd6b": "2026-12-22T03:20:42.024964+00:00",
     "Masque999/u-anhtan7d123-hourly-solana-trading-c7512e04@52f098378a2b6f84be06fc0438b32cc2ec0c01f2": "2026-12-22T03:20:42.033506+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@9d9e89e5862af6ea698c89e7a7fb860ebe340471": "2026-12-23T02:45:43.943353+00:00",
     "corsur/swarm-tips@846d9d428e8b0efa384e4dd2d8f69141c277050b": "2026-12-23T03:01:02.936339+00:00",
     "maikershq/x402-referral@08849c1a611f009e62cc2e2019123cf7a231f594": "2026-12-23T04:11:35.377720+00:00",
-    "armanalabsai/arlcoin.io@c1815e41d6b9dae46b402011107d5be84283c299": "2026-12-23T04:30:54.554309+00:00"
+    "armanalabsai/arlcoin.io@c1815e41d6b9dae46b402011107d5be84283c299": "2026-12-23T04:30:54.554309+00:00",
+    "ConcatenaLabs/compages@caad0ee94a83f70c7eecdcaf7d0bd6bf390d5b18": "2026-12-23T04:35:32.244943+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6587,7 +6587,7 @@
       "lang": "javascript",
       "stars": 0,
       "created_at": "2026-07-02T18:01:34Z",
-      "last_sha": "f385fd9f60c285b7db40d96b0073f783afde2187"
+      "last_sha": "caad0ee94a83f70c7eecdcaf7d0bd6bf390d5b18"
     }
   },
   "pending_reverify": {},
@@ -26889,6 +26889,36 @@
       "reason": "no_reward_signal",
       "hash": "47f2ffb69ca857a16ba33346",
       "exp": "2026-12-26T04:31:46.005648+00:00"
+    },
+    "aivaynhi1999-png/solshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:36:19.096336+00:00"
+    },
+    "arayautis/makefun-solana-1h-bar-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3c357b9166daf31ad273503a",
+      "exp": "2026-12-26T04:36:19.099170+00:00"
+    },
+    "alisimsek55/launchpad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa235c0a7ac5474eaf42cfd9",
+      "exp": "2026-12-26T04:36:19.096470+00:00"
+    },
+    "tysun-gw2/tysun-defi-fights": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:36:19.096216+00:00"
+    },
+    "packsaviorcleanse/yuxvcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "700e8bae68e9b97ec30dcf72",
+      "exp": "2026-12-26T04:36:19.094267+00:00"
     }
   },
   "etags": {
@@ -34578,7 +34608,7 @@
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
-    "commit:ConcatenaLabs/compages:main": "\"66e152b529b9bdeb2702e6b1b9a4b1d9fb4c481d8c95e20ef9c8ca73967c35d0\""
+    "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -56311,9 +56341,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 88,
+  "defillama_offset": 168,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1213
+  "query_cursor": 4,
+  "cycle": 1214
 }
