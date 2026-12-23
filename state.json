@@ -26685,6 +26685,48 @@
       "reason": "no_reward_signal",
       "hash": "bf70c1af4bedb165a47082dd",
       "exp": "2026-12-26T03:56:16.604756+00:00"
+    },
+    "Nagesy7/xtraction-watch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:02:06.304253+00:00"
+    },
+    "CyberspaceVii/4ft3rd4rk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a27a23cbcbc9d6c704958a91",
+      "exp": "2026-12-26T04:02:06.300948+00:00"
+    },
+    "sachinbatra1971-byte/memecoin-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:02:06.309292+00:00"
+    },
+    "jeffrey-graham/seekerguard-android": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87f2e879243e68527fc4170b",
+      "exp": "2026-12-26T04:02:06.309148+00:00"
+    },
+    "Syrongodx/saucex-calls-dataset": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:02:06.308601+00:00"
+    },
+    "ekkopinkman/btc-quantum-watch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1231a460c0f8434b0ca815d5",
+      "exp": "2026-12-26T04:02:06.309363+00:00"
+    },
+    "sacha292/solana-copytrader": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:02:06.312215+00:00"
     }
   },
   "etags": {
@@ -56107,9 +56149,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 304,
+  "defillama_offset": 384,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1206
+  "query_cursor": 2,
+  "cycle": 1207
 }
