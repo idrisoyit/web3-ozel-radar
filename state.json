@@ -29596,6 +29596,180 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T09:21:30.274659+00:00"
+    },
+    "qzyyzy/solana-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.770615+00:00"
+    },
+    "chaidir63/sol-hourly-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:26:36.775875+00:00"
+    },
+    "prima1999/solana-hourly-clean-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:26:36.758178+00:00"
+    },
+    "bsvbox/hourly-solana-breadth-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T09:26:36.765358+00:00"
+    },
+    "zws0a929/hourly-solana-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:26:36.759189+00:00"
+    },
+    "adzinsyariif/solana1h-dec23-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:36.775186+00:00"
+    },
+    "riniprinces/u-bryanphan-solana-1h-bar-paper-fa2d5333-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:36.761283+00:00"
+    },
+    "upinhuy/clean-hourly-solana-dec23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.774199+00:00"
+    },
+    "funtoons/hourly-solana-20261223-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T09:26:36.757387+00:00"
+    },
+    "mellow-otter-7319/solana-1h-paper-dec21": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.766009+00:00"
+    },
+    "Gading123-alt/solana-1h-momentum-lock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:36.776046+00:00"
+    },
+    "zetinhere/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T09:26:36.754008+00:00"
+    },
+    "AugustusTheGuy/automation-starter-kits": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.754403+00:00"
+    },
+    "mellow-otter-7319/solana-1h-paper-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T09:26:36.775598+00:00"
+    },
+    "mellow-otter-7319/clean-solana-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T09:26:36.765689+00:00"
+    },
+    "mellow-otter-7319/hourly-solana-bot-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T09:26:36.753782+00:00"
+    },
+    "MakeFunWithSuuto/u-bryanphan-solana-1h-bar-paper-fa2d5333-202612231825": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.753931+00:00"
+    },
+    "MakeFunWithSuuto/u-luna-dev-clean-hourly-solana-06360413-202612231824": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:36.754159+00:00"
+    },
+    "UltraNecromancer/vifftp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61e5379a50761835657dab0e",
+      "exp": "2026-12-26T09:26:36.773169+00:00"
+    },
+    "riniprinces/u-luna-dev-clean-hourly-solana-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:26:37.757589+00:00"
+    },
+    "prima1999/solana-1h-bar-paper-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:37.751413+00:00"
+    },
+    "adzinsyariif/clean-sol-dec23-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:26:37.830203+00:00"
+    },
+    "newerrap/solana-1h-bar-paper-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:37.833868+00:00"
+    },
+    "sergiocripto/lector-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:37.777172+00:00"
+    },
+    "iqbalrebel27/sol-paper-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:26:37.780557+00:00"
+    },
+    "newerrap/solana-hourly-clean-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:26:37.771154+00:00"
+    },
+    "plm34554a/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:26:37.814027+00:00"
+    },
+    "ethersphere/bee-factory": {
+      "ok": false,
+      "reason": "copied_upstream",
+      "hash": "7180c0ebdd6a5ff5fb7779f3",
+      "exp": "2026-12-30T09:26:37.867322+00:00"
+    },
+    "Joppy26/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:26:37.811053+00:00"
     }
   },
   "etags": {
@@ -59023,9 +59197,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 152,
+  "defillama_offset": 232,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1272
+  "query_cursor": 14,
+  "cycle": 1273
 }
