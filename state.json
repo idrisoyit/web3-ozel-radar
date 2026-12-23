@@ -34792,6 +34792,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T19:51:57.582923+00:00"
+    },
+    "ArcherStride/fhjele": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T19:56:44.197007+00:00"
+    },
+    "thanhhang542003/apify-oss-bounty-aggregator": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "06e2afd7fbb6a885263d0457",
+      "exp": "2026-12-30T19:56:44.199753+00:00"
+    },
+    "muhammadaldy198/flow-ember-7392": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T19:56:44.198524+00:00"
+    },
+    "ripcars/gacha-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81b804c9541393b1edfcecd0",
+      "exp": "2026-12-26T19:56:44.196630+00:00"
+    },
+    "openfort-xyz/recipes-hub": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "9830114f1ffece8c93c1536b",
+      "exp": "2026-12-30T19:56:44.179307+00:00"
     }
   },
   "etags": {
@@ -64236,9 +64266,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1398
+  "query_cursor": 2,
+  "cycle": 1399
 }
