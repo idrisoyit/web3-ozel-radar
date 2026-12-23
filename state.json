@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@f6509998388fd2d649390ca130c6f9dc91a5741f": "2026-12-22T03:20:50.118345+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@06b691955d010c332a07bfcb5f468b828a3520d0": "2026-12-22T03:20:50.152832+00:00",
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@3c1597e181d516cedcf8571f00a8d43a8120dffc": "2026-12-22T03:20:50.168119+00:00",
     "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@129defcd88518cf303d489c3b7c3e325a51fef70": "2026-12-22T03:20:50.178690+00:00",
@@ -6001,7 +6000,8 @@
     "LFDT-Lineth/lineth-monorepo@e305e5943cc60cca5d8aa80379a7e6ee36af9bc4": "2026-12-23T14:45:42.684474+00:00",
     "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00",
     "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00",
-    "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00"
+    "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00",
+    "vectorialdata/terminal-mcp@1d43f95f3d9f905cf304e78aef99a655bb4c04ef": "2026-12-23T18:31:56.832321+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7296,6 +7296,10 @@
     "lifinance/widget": {
       "open": false,
       "exp": "2026-12-25T18:26:45.665122+00:00"
+    },
+    "vectorialdata/terminal-mcp": {
+      "open": false,
+      "exp": "2026-12-25T18:31:57.231300+00:00"
     }
   },
   "policy_cache": {
@@ -34270,6 +34274,54 @@
         "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
       },
       "exp": "2026-12-25T06:26:44.248390+00:00"
+    },
+    "vectorialdata/terminal-mcp": {
+      "ok": true,
+      "hash": "19e03679f959b869f0c4cb89",
+      "info": {
+        "channels": [
+          "Site/Form: https://terminal.vectorialdata.com/.well-known/security.txt"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://terminal.vectorialdata.com/.well-known/security.txt",
+        "homepage": "https://terminal.vectorialdata.com/agents",
+        "reward_snippet": "# The bug bounty is open. https://terminal.vectorialdata.com/security is always current; no need to email"
+      },
+      "exp": "2026-12-25T06:31:56.832326+00:00"
+    },
+    "yashrajpge/evm-abi-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:31:56.833047+00:00"
+    },
+    "yashrajpge/solguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:31:56.829329+00:00"
+    },
+    "ManahilEjaz10/assignment04-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:31:56.838613+00:00"
+    },
+    "saudmemon/Assign04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:31:56.839055+00:00"
+    },
+    "ARehman66/student-management-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:31:56.828231+00:00"
     }
   },
   "etags": {
@@ -41966,7 +42018,8 @@
     "commit:JupiterMetaLabs/jmdn:main": "\"0c709e79031ff1796cc9d185bdfbf00ca7dbd2d1d306d0c995d93580763d0d00\"",
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
-    "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\""
+    "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
+    "commit:vectorialdata/terminal-mcp:main": "\"6992de206399fd267b09258b469db24edbf89f2a6e5d0668ea91428872a3be7f\""
   },
   "org_checked": {
     "AquaToken": "2026-12-23T12:10:43.172037+00:00",
@@ -63712,9 +63765,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 28,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1381
+  "query_cursor": 4,
+  "cycle": 1382
 }
