@@ -26583,6 +26583,18 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-26T03:36:24.082723+00:00"
+    },
+    "zwahoc/CargoChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d7becbabee1353ea5c9b895",
+      "exp": "2026-12-26T03:41:40.298398+00:00"
+    },
+    "digitalfuture/chaindecode-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d9dae67231d35930ec813672",
+      "exp": "2026-12-26T03:41:40.318679+00:00"
     }
   },
   "etags": {
@@ -56005,9 +56017,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 372,
+  "defillama_offset": 64,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1202
+  "query_cursor": 10,
+  "cycle": 1203
 }
