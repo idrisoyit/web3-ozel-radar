@@ -25429,6 +25429,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T00:51:31.154691+00:00"
+    },
+    "mvrozanti/jade-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2647ff6f527f85156672b9d2",
+      "exp": "2026-12-26T00:56:41.919134+00:00"
+    },
+    "naiputrisan/solana-clean-hourly-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T00:56:41.890247+00:00"
+    },
+    "IgorAndreichen/folkloop-lists": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:56:41.902404+00:00"
+    },
+    "DexTradingApp/dextrading-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d76177ce91fcb4055c848c71",
+      "exp": "2026-12-26T00:56:41.914683+00:00"
+    },
+    "OnlyTerp/trench-turbo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:56:41.887411+00:00"
+    },
+    "RefuteSol/refute": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:56:41.882946+00:00"
+    },
+    "cryptodiablo/diabloarb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:56:41.885343+00:00"
+    },
+    "braylo777/nimbros": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "67a9ac390aa5606aaf09f29e",
+      "exp": "2026-12-26T00:56:41.905037+00:00"
+    },
+    "kaptonia/miknah": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:56:41.919875+00:00"
+    },
+    "BergerBerger/brass-perch-intel-apify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "24a133e37f73564f105173b6",
+      "exp": "2026-12-26T00:56:41.886265+00:00"
+    },
+    "ark-market/ark-market.github.io": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "68259e9803ba03829d576db7",
+      "exp": "2026-12-26T00:56:41.882402+00:00"
+    },
+    "dirtybits/agentvouch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2330a857c4669f0725f7af51",
+      "exp": "2026-12-26T00:56:41.889261+00:00"
+    },
+    "WickedAPI/wicked-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4566b5e7d3ca4427e2db5670",
+      "exp": "2026-12-26T00:56:41.883153+00:00"
     }
   },
   "etags": {
@@ -33441,33 +33519,33 @@
     "fomotsar-commits": "2026-12-23T00:05:35.686309+00:00",
     "mriusd": "2026-12-23T00:05:35.686309+00:00",
     "StableTechnologies": "2026-12-23T00:05:35.686309+00:00",
-    "asentz-org": "2026-12-22T12:39:15.738577+00:00",
-    "Sayed01740": "2026-12-22T12:39:15.738577+00:00",
-    "regents-ai": "2026-12-22T12:39:15.738577+00:00",
-    "MrNjordy": "2026-12-22T12:39:15.738577+00:00",
-    "Lotus-Protocol": "2026-12-22T12:39:15.738577+00:00",
-    "wealthy-org": "2026-12-22T12:39:15.738577+00:00",
-    "frontier-fi": "2026-12-22T12:39:15.738577+00:00",
-    "PUNZIWARS": "2026-12-22T12:39:15.738577+00:00",
-    "zlp-fi": "2026-12-22T12:39:15.738577+00:00",
-    "deeakpan": "2026-12-22T12:39:15.738577+00:00",
-    "tidewellfi": "2026-12-22T12:39:15.738577+00:00",
-    "norceagent": "2026-12-22T12:39:15.738577+00:00",
-    "Anton-Manuilov": "2026-12-22T12:39:15.738577+00:00",
-    "Hadron-Fi": "2026-12-22T12:39:15.738577+00:00",
-    "IDX-SOL": "2026-12-22T12:39:15.738577+00:00",
-    "TesselDev": "2026-12-22T12:39:15.738577+00:00",
-    "achswap": "2026-12-22T12:39:15.738577+00:00",
-    "zeustrade": "2026-12-22T12:39:15.738577+00:00",
-    "succinctlabs": "2026-12-22T12:39:15.738577+00:00",
-    "stoxesfun": "2026-12-22T12:39:15.738577+00:00",
-    "own-protocol": "2026-12-22T12:39:15.738577+00:00",
-    "privoexchange": "2026-12-22T12:39:15.738577+00:00",
-    "madeinzp": "2026-12-22T12:39:15.738577+00:00",
-    "guanacofi": "2026-12-22T12:39:15.738577+00:00",
-    "qhooks": "2026-12-22T12:39:15.738577+00:00",
-    "Xyper-market": "2026-12-22T12:39:15.738577+00:00",
-    "get-bust": "2026-12-22T12:39:15.738577+00:00",
+    "asentz-org": "2026-12-23T00:55:33.746685+00:00",
+    "Sayed01740": "2026-12-23T00:55:33.746685+00:00",
+    "regents-ai": "2026-12-23T00:55:33.746685+00:00",
+    "MrNjordy": "2026-12-23T00:55:33.746685+00:00",
+    "Lotus-Protocol": "2026-12-23T00:55:33.746685+00:00",
+    "wealthy-org": "2026-12-23T00:55:33.746685+00:00",
+    "frontier-fi": "2026-12-23T00:55:33.746685+00:00",
+    "PUNZIWARS": "2026-12-23T00:55:33.746685+00:00",
+    "zlp-fi": "2026-12-23T00:55:33.746685+00:00",
+    "deeakpan": "2026-12-23T00:55:33.746685+00:00",
+    "tidewellfi": "2026-12-23T00:55:33.746685+00:00",
+    "norceagent": "2026-12-23T00:55:33.746685+00:00",
+    "Anton-Manuilov": "2026-12-23T00:55:33.746685+00:00",
+    "Hadron-Fi": "2026-12-23T00:55:33.746685+00:00",
+    "IDX-SOL": "2026-12-23T00:55:33.746685+00:00",
+    "TesselDev": "2026-12-23T00:55:33.746685+00:00",
+    "achswap": "2026-12-23T00:55:33.746685+00:00",
+    "zeustrade": "2026-12-23T00:55:33.746685+00:00",
+    "succinctlabs": "2026-12-23T00:55:33.746685+00:00",
+    "stoxesfun": "2026-12-23T00:55:33.746685+00:00",
+    "own-protocol": "2026-12-23T00:55:33.746685+00:00",
+    "privoexchange": "2026-12-23T00:55:33.746685+00:00",
+    "madeinzp": "2026-12-23T00:55:33.746685+00:00",
+    "guanacofi": "2026-12-23T00:55:33.746685+00:00",
+    "qhooks": "2026-12-23T00:55:33.746685+00:00",
+    "Xyper-market": "2026-12-23T00:55:33.746685+00:00",
+    "get-bust": "2026-12-23T00:55:33.746685+00:00",
     "Aurove": "2026-12-22T12:39:15.738577+00:00",
     "nounyagent": "2026-12-22T12:39:15.738577+00:00",
     "OwlSwapDEX": "2026-12-22T12:39:15.738577+00:00",
@@ -54851,9 +54929,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 60,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1168
+  "query_cursor": 14,
+  "cycle": 1169
 }
