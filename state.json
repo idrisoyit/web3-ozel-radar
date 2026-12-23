@@ -25927,6 +25927,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T02:01:55.946370+00:00"
+    },
+    "Twixxr/SolBeat": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7231479ffc45f6570930862f",
+      "exp": "2026-12-26T02:06:22.732580+00:00"
+    },
+    "pzy-bit/solana-1h-dec22-emberline": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:06:22.722785+00:00"
+    },
+    "Kreig045/sol-provenance": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:06:22.732889+00:00"
+    },
+    "Ajengayukusu/muxport": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "289fbf66e5f349072381b247",
+      "exp": "2026-12-26T02:06:22.716107+00:00"
+    },
+    "noirx402/noir": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3c1969cac8d8ba0ae556a998",
+      "exp": "2026-12-26T02:06:22.720522+00:00"
     }
   },
   "etags": {
@@ -55349,9 +55379,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 324,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1182
+  "query_cursor": 2,
+  "cycle": 1183
 }
