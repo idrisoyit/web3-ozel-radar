@@ -28130,6 +28130,36 @@
       "reason": "no_reward_signal",
       "hash": "8eb68df8cb6dcd76f18e2efe",
       "exp": "2026-12-26T07:16:33.306968+00:00"
+    },
+    "operatoruplift/send-matt-to-breakpoint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2fc52e62565da745d3038da",
+      "exp": "2026-12-26T07:21:40.558177+00:00"
+    },
+    "qiuyulc/Stillbox": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e596ea4d7928131e7f851dd8",
+      "exp": "2026-12-26T07:21:40.552797+00:00"
+    },
+    "arunim-sinha/vault-password-manager": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:21:40.549691+00:00"
+    },
+    "rhythmanbusnips/sqzldn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "afdf7b2e60028613002ba6ea",
+      "exp": "2026-12-26T07:21:40.558640+00:00"
+    },
+    "Next-DAO/meta-foxes-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "74ea64280aaa5679a9cc236e",
+      "exp": "2026-12-26T07:21:40.563804+00:00"
     }
   },
   "etags": {
@@ -57555,9 +57585,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 12,
+  "defillama_offset": 92,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1246
+  "query_cursor": 2,
+  "cycle": 1247
 }
