@@ -30766,6 +30766,48 @@
       "reason": "no_reward_signal",
       "hash": "2192d3cdb12bf303a4e91490",
       "exp": "2026-12-26T10:51:36.873673+00:00"
+    },
+    "ArcherStride/mgplqp": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "1a56508aecc1becf45767c79",
+      "exp": "2026-12-30T10:56:45.155694+00:00"
+    },
+    "Fiendglerejuvenate/usngif": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T10:56:45.156147+00:00"
+    },
+    "katsumitasachiko-afk/cleansol23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:56:45.155504+00:00"
+    },
+    "lightxa/makefun-u-bryanphan-solana-1h-bar-paper-fa2d5333-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:56:45.155224+00:00"
+    },
+    "Pinenovtt/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:56:45.155339+00:00"
+    },
+    "pcaversaccio/fork-testing-evm-compatibility": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:56:45.172272+00:00"
+    },
+    "pcaversaccio/tornado-cash-exploit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fdc9237cdb1931032a887a91",
+      "exp": "2026-12-26T10:56:45.172125+00:00"
     }
   },
   "etags": {
@@ -60193,9 +60235,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 40,
+  "defillama_offset": 120,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1290
+  "query_cursor": 10,
+  "cycle": 1291
 }
