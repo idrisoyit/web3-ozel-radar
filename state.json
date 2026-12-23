@@ -33882,6 +33882,42 @@
       "reason": "no_reward_signal",
       "hash": "fc492a24f439e00f8da9c4ae",
       "exp": "2026-12-26T17:41:31.596598+00:00"
+    },
+    "Fiendglerejuvenate/duqxii": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "f5abb25793575c427c3d2cb4",
+      "exp": "2026-12-30T17:46:39.279862+00:00"
+    },
+    "tactveil/tactveil": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4724baeb1304abed1bde125",
+      "exp": "2026-12-26T17:46:39.273553+00:00"
+    },
+    "tactveil/tactveil-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f81c18939d18a75cfb04a78",
+      "exp": "2026-12-26T17:46:39.273413+00:00"
+    },
+    "kjhcfad/Duo-Vault-Two": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:46:39.266520+00:00"
+    },
+    "Trackergroknit/nbmndz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "242496613eade972d67e39e0",
+      "exp": "2026-12-26T17:46:39.276912+00:00"
+    },
+    "vestrionis/vestria-liquidity-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "29c49347517ff309acf67ed9",
+      "exp": "2026-12-26T17:46:39.274794+00:00"
     }
   },
   "etags": {
@@ -63323,9 +63359,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 4,
+  "defillama_offset": 84,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1372
+  "query_cursor": 6,
+  "cycle": 1373
 }
