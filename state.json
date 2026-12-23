@@ -33852,6 +33852,36 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-26T17:36:38.201767+00:00"
+    },
+    "Fawulana/u-luna-dev-clean-hourly-solana-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T17:41:31.596858+00:00"
+    },
+    "A-RYAN-1/node-connect": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "16235cf9c1ca3bdd7f233522",
+      "exp": "2026-12-26T17:41:31.596267+00:00"
+    },
+    "xiaomomini/solana-1h-bar-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:41:31.596947+00:00"
+    },
+    "Fawulana/u-anhtan7d123-hourly-solana-trading-c7512e04-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "40043fd48616881b8d20bfc3",
+      "exp": "2026-12-26T17:41:31.596362+00:00"
+    },
+    "stitchenvoysack/tnlycm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fc492a24f439e00f8da9c4ae",
+      "exp": "2026-12-26T17:41:31.596598+00:00"
     }
   },
   "etags": {
@@ -63293,9 +63323,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 4,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1371
+  "query_cursor": 8,
+  "cycle": 1372
 }
