@@ -33450,6 +33450,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T16:46:51.135588+00:00"
+    },
+    "valory-xyz/autonolas-governance": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ca8447ef7f3bfbfd6c6aee6b",
+      "exp": "2026-12-30T16:51:43.257545+00:00"
+    },
+    "valory-xyz/autonolas-marketplace": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "9349b4ced3cf6e103b44084a",
+      "exp": "2026-12-30T16:51:43.257923+00:00"
+    },
+    "thisisthewaye/litmus": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:51:43.244730+00:00"
+    },
+    "abrahamy2k/beat-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e599ed6d7653d50c3f5e3516",
+      "exp": "2026-12-26T16:51:43.244975+00:00"
+    },
+    "libernet-xyz/evm-verifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f425729c3705daf0e0422ae5",
+      "exp": "2026-12-26T16:51:43.244463+00:00"
+    },
+    "allowit-hq/allowit-contracts-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:51:43.244864+00:00"
     }
   },
   "etags": {
@@ -62891,9 +62927,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1361
+  "query_cursor": 12,
+  "cycle": 1362
 }
