@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Karoy4809492/how-to-build-web3-arbitrage-bot-offchain-components@faf67c95a8a56268cb1361dcb61e24562c0f4c52": "2026-12-22T03:20:50.082220+00:00",
     "tundracruise5rg1xq/how-to-launch-aave-arbitrage-bot-loan-execution@1e08e711259f97904098f240a50e9c212cccc0f9": "2026-12-22T03:20:50.086066+00:00",
     "ravendaemonzuy556/how-to-build-aave-arbitrage-bot-loan-execution@059afba7c4dbe00c51e6ba26a13847fea413fcc8": "2026-12-22T03:20:50.113768+00:00",
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@f6509998388fd2d649390ca130c6f9dc91a5741f": "2026-12-22T03:20:50.118345+00:00",
@@ -6001,7 +6000,8 @@
     "lifinance/sdk@5c3823be2ad349f27dc52d501e05dab63f835a2f": "2026-12-23T14:26:44.264308+00:00",
     "armanalabsai/arlcoin.io@840208ec463eebcc1a512ba5779bc87c84ed186c": "2026-12-23T14:35:35.661357+00:00",
     "armanalabsai/arlcoin.io@b2d10c00235b25f0481f6bec659b8bee4f6527e7": "2026-12-23T14:45:42.683382+00:00",
-    "LFDT-Lineth/lineth-monorepo@e305e5943cc60cca5d8aa80379a7e6ee36af9bc4": "2026-12-23T14:45:42.684474+00:00"
+    "LFDT-Lineth/lineth-monorepo@e305e5943cc60cca5d8aa80379a7e6ee36af9bc4": "2026-12-23T14:45:42.684474+00:00",
+    "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6317,7 +6317,7 @@
       "lang": "typescript",
       "stars": 218,
       "created_at": "2022-03-04T09:45:28Z",
-      "last_sha": "92b5a2fa9d48bd8aad1795b04265db1cedaea01f"
+      "last_sha": "a145ac6f3f1a63f047e9b84d0eadbac766223e36"
     },
     "95xp4qk8y5-code/veilbounty": {
       "branch": "main",
@@ -8278,7 +8278,7 @@
         "homepage": "https://li.fi",
         "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
       },
-      "exp": "2026-12-23T10:41:41.416114+00:00"
+      "exp": "2026-12-25T03:25:46.609395+00:00"
     },
     "95xp4qk8y5-code/veilbounty": {
       "ok": true,
@@ -32982,6 +32982,72 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T15:21:33.425638+00:00"
+    },
+    "bsvbox/solana-1h-momentum-sprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T15:26:55.641906+00:00"
+    },
+    "luichengshuo-bit/anhtan-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T15:26:55.649911+00:00"
+    },
+    "ashanomage/montrasky": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e57476eb257047b8166d33fb",
+      "exp": "2026-12-26T15:26:55.647299+00:00"
+    },
+    "AyushJuneja11/Blockchain-Based-Ransomware-Negotiation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:26:55.642085+00:00"
+    },
+    "ahihihg/zk-secure-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:26:55.641656+00:00"
+    },
+    "ashanomage/montramuseum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "905e39cab727bd3852b3ad24",
+      "exp": "2026-12-26T15:26:55.676881+00:00"
+    },
+    "lovekshever-dotcom/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:26:55.647615+00:00"
+    },
+    "muk4/cambista-swap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:26:55.641749+00:00"
+    },
+    "CitadelForge-io/reports": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69fe252c6a496a211e346130",
+      "exp": "2026-12-26T15:26:55.645193+00:00"
+    },
+    "CitadelForge-io/exploit-pocs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "63f2fffc2a87efd166d1e42d",
+      "exp": "2026-12-26T15:26:55.642349+00:00"
+    },
+    "nzmpi/LenSym": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:26:55.660652+00:00"
     }
   },
   "etags": {
@@ -38378,7 +38444,7 @@
     "commit:operatoruplift/send-matt-to-breakpoint:main": "\"7994135294a0937aaf655f84967428475b088e89ba1e8c90e2494fd5836b9ded\"",
     "commit:russiankolya/trip-fund:main": "\"3332cfdf4018581afb5ec0b9663489e9699bfca39dda6135ab931f9d3f72574a\"",
     "commit:oursmemeg-dev/ours-contracts:main": "\"818863c6ad9524aab5b6a395efbc686a6a88cf50a7370e0708ac73c1c83224d0\"",
-    "commit:lifinance/contracts:main": "\"783770624f83571fb85a2972a66d230f9de31e80709072e12ed7defe8b0cc0e0\"",
+    "commit:lifinance/contracts:main": "\"52d3b2e7121a45ee56592651900b83bb9d0b3c49504c1046189cfa6c5e5bc9e4\"",
     "commit:haimingx/open-portfolio:main": "\"30bb90051e1ebb8e78df110cfe3d71cb60cd2ccf8194bbb07792d469613983c8\"",
     "commit:KrestMoney/contracts:main": "\"71b189e89ff91d2836ad9d416a9997c959c378a08fd11f70ec5254d57e8119c6\"",
     "commit:newtmex/aurove-on-base-contracts:main": "\"298c2dd113b1fcebe668e5ea8781ea72448166af10fac62338269e11ed593237\"",
@@ -62423,9 +62489,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 92,
+  "defillama_offset": 172,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1344
+  "query_cursor": 14,
+  "cycle": 1345
 }
