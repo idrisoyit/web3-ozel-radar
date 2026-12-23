@@ -27824,6 +27824,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T06:41:31.223895+00:00"
+    },
+    "welsent/contracts": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "298a771ff6d4e594530218f8",
+      "exp": "2026-12-30T06:51:45.141304+00:00"
+    },
+    "wincard8/rentback": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "45ec6c72ab4f4b30abc330ad",
+      "exp": "2026-12-26T06:51:45.140578+00:00"
+    },
+    "BurnSIx-hub/burn-animated-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:51:45.181522+00:00"
+    },
+    "nurettebayosa/launchpad-survival": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3aa92ca489b8b29b181b6a2a",
+      "exp": "2026-12-26T06:51:45.158758+00:00"
+    },
+    "Misterio070/scanpay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b67eab9f07d8e4a36bad809",
+      "exp": "2026-12-26T06:51:45.140839+00:00"
+    },
+    "chainbit113/Solidity-Exercise": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:51:45.140075+00:00"
+    },
+    "The-ABC-Club/SOL-sus": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cb3b4c7cccbaa0a117ab6d51",
+      "exp": "2026-12-26T06:51:45.157792+00:00"
     }
   },
   "etags": {
@@ -57249,9 +57291,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 308,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1240
+  "query_cursor": 14,
+  "cycle": 1241
 }
