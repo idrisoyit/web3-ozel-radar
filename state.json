@@ -34533,6 +34533,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T19:06:27.037608+00:00"
+    },
+    "roshansinha1911-alt/zeroclaw-solana-guardian": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3b1356e7047fd817457da4b8",
+      "exp": "2026-12-26T19:11:40.842075+00:00"
+    },
+    "thanhhang542003/mcp-audit-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "07d50ca1dd4d1138a638bb60",
+      "exp": "2026-12-26T19:11:40.843129+00:00"
+    },
+    "sushmarani1012/solidity-dework-sushma": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:11:40.842283+00:00"
+    },
+    "nadirblazesoar/jqkiob": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T19:11:40.841774+00:00"
+    },
+    "cryptopayserver00/node": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a1c00b882b55710dcc1178b5",
+      "exp": "2026-12-26T19:11:40.812153+00:00"
+    },
+    "ottodevs/mamoru": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea1234b2596e996256503bde",
+      "exp": "2026-12-26T19:11:40.846837+00:00"
     }
   },
   "etags": {
@@ -63977,9 +64013,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 200,
+  "defillama_offset": 280,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1389
+  "query_cursor": 4,
+  "cycle": 1390
 }
