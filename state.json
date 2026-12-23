@@ -25963,6 +25963,84 @@
       "reason": "no_reward_signal",
       "hash": "5f56f32293402a4aaec3b89d",
       "exp": "2026-12-26T02:11:25.354682+00:00"
+    },
+    "LQC-labs/LQC-Liquidity-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2526de9380af19d9fe61e7e2",
+      "exp": "2026-12-26T02:16:44.259601+00:00"
+    },
+    "achields/hourly-solana-pullback-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T02:16:44.260486+00:00"
+    },
+    "hanganteng0209/tailwatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:16:44.259996+00:00"
+    },
+    "achields/solana-1h-momentum-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:16:44.260580+00:00"
+    },
+    "dear44558/makefun-solana-clean-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T02:16:44.265036+00:00"
+    },
+    "faisalridhomp/solana-lamport-converter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:16:44.261118+00:00"
+    },
+    "dear44558/makefun-solana-hourly-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T02:16:44.265162+00:00"
+    },
+    "SmartX-Finance/smartx-agentic-suite": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "cade755a13cdebae0cb722bd",
+      "exp": "2026-12-30T02:16:44.287515+00:00"
+    },
+    "airdropgodx24/longtail-scout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:16:44.287360+00:00"
+    },
+    "nohosa001-pixel/geo-oracle-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a0c1a1ea0215d61b3abfd625",
+      "exp": "2026-12-26T02:16:44.288388+00:00"
+    },
+    "Dengzheng122/paper-arb-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:16:44.288026+00:00"
+    },
+    "dear44558/makefun-solana-1h-dec21": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:16:44.262795+00:00"
+    },
+    "Cooljosh96/early-token-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:16:44.286771+00:00"
     }
   },
   "etags": {
@@ -55385,9 +55463,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1184
+  "query_cursor": 14,
+  "cycle": 1185
 }
