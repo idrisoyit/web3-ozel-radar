@@ -33414,6 +33414,42 @@
       "reason": "no_bounty",
       "hash": "8435e6d735ad0b768352c4a7",
       "exp": "2026-12-30T16:41:39.471515+00:00"
+    },
+    "valory-xyz/autonolas-tokenomics": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "dc35a66dcf488aa464c6c2e8",
+      "exp": "2026-12-30T16:46:51.169972+00:00"
+    },
+    "7tomars/solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T16:46:51.136115+00:00"
+    },
+    "vaibhav0xq/clearbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "929e2786e75d3389f35c6337",
+      "exp": "2026-12-26T16:46:51.135856+00:00"
+    },
+    "lih186452-droid/makefun-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "5d8131df811e5b5140411cf7",
+      "exp": "2026-12-30T16:46:51.135469+00:00"
+    },
+    "MuhammadKashif1289/Blockchain-Assignment-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:46:51.136650+00:00"
+    },
+    "flwindb/makefun-solana-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:46:51.135588+00:00"
     }
   },
   "etags": {
@@ -62855,9 +62891,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 208,
+  "defillama_offset": 288,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1360
+  "query_cursor": 14,
+  "cycle": 1361
 }
