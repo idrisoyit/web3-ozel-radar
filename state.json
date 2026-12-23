@@ -33246,6 +33246,18 @@
       "reason": "no_reward_signal",
       "hash": "e02588b97890d50353d09625",
       "exp": "2026-12-26T15:56:40.511390+00:00"
+    },
+    "AbdullahPro784/student-management-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:02:13.134197+00:00"
+    },
+    "khanhle2810/blockchain-credentials": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:02:13.134106+00:00"
     }
   },
   "etags": {
@@ -62687,9 +62699,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 264,
+  "defillama_offset": 344,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1351
+  "query_cursor": 0,
+  "cycle": 1352
 }
