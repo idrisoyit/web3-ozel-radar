@@ -27419,6 +27419,60 @@
       "reason": "no_reward_signal",
       "hash": "2aba6fd08235c09cffa92398",
       "exp": "2026-12-26T05:51:28.846911+00:00"
+    },
+    "MACHINE-IT/FilesVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8906a020794369c10a4fb15",
+      "exp": "2026-12-26T05:56:17.457280+00:00"
+    },
+    "shencangsheng/Latch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.459823+00:00"
+    },
+    "hayaseta/solana-sniping-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.466608+00:00"
+    },
+    "Abhaykeshri/trustRail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.473736+00:00"
+    },
+    "Arhmagos-Michael-BasaroS/godsarefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69bbcc1655550d0dbde9cb21",
+      "exp": "2026-12-26T05:56:17.469314+00:00"
+    },
+    "ReservoirDogCrypto/SolPulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.469165+00:00"
+    },
+    "lenhublab/sample-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.468501+00:00"
+    },
+    "kitbrianleung/onchain-daily": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:56:17.469613+00:00"
+    },
+    "microbiorna/zarfstack": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "493a980d811b7195fcf3d49b",
+      "exp": "2026-12-26T05:56:17.459657+00:00"
     }
   },
   "etags": {
@@ -56843,9 +56897,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 204,
+  "defillama_offset": 284,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1229
+  "query_cursor": 4,
+  "cycle": 1230
 }
