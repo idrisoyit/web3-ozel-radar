@@ -35280,6 +35280,48 @@
       "reason": "no_reward_signal",
       "hash": "30575fb32afdb7b03dee9b3a",
       "exp": "2026-12-26T21:32:04.711489+00:00"
+    },
+    "SolHorizon/SolHorizon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88e6b21c710d441b76d292bf",
+      "exp": "2026-12-26T21:36:26.976145+00:00"
+    },
+    "QuiXilver777/agave5-preflight": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "96013f87d0c58da6f00886a4",
+      "exp": "2026-12-26T21:36:26.976279+00:00"
+    },
+    "tydavid5/throttle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:36:26.976485+00:00"
+    },
+    "Dexter-DAO/teledexter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "05ff29edae57112d5a7910f4",
+      "exp": "2026-12-26T21:36:26.978805+00:00"
+    },
+    "Dexter-DAO/demos": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6a01ea13fbd4487d5f953901",
+      "exp": "2026-12-26T21:36:26.981907+00:00"
+    },
+    "Dexter-DAO/dexter-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:36:26.982622+00:00"
+    },
+    "Dexter-DAO/dexter-x402-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "68ba6446f8a4b1ab3f7e1a71",
+      "exp": "2026-12-26T21:36:26.982114+00:00"
     }
   },
   "etags": {
@@ -64724,9 +64766,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 272,
+  "defillama_offset": 352,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1419
+  "query_cursor": 8,
+  "cycle": 1420
 }
