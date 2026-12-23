@@ -32760,6 +32760,108 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T14:51:41.596502+00:00"
+    },
+    "vickyair1/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.261210+00:00"
+    },
+    "Jhoni1098/makefun-clean-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T14:57:08.265847+00:00"
+    },
+    "AgusPKusuma/poolscout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dd7c9f5d8ba081fb4b2d0383",
+      "exp": "2026-12-26T14:57:08.261400+00:00"
+    },
+    "Jhoni1098/makefun-solana-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T14:57:08.266960+00:00"
+    },
+    "ronadoai/airdrop-farm-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.267500+00:00"
+    },
+    "Hugo1874/solana-bars-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T14:57:08.261031+00:00"
+    },
+    "chi-man-yeung/policy-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.261604+00:00"
+    },
+    "identity-md-launches/launch-3849-workflow-frontend-stage-context": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.284914+00:00"
+    },
+    "harshshirke66/VoteChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.270239+00:00"
+    },
+    "txwhoyy/clean-solana-426": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T14:57:08.269802+00:00"
+    },
+    "joamag/hello-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.286848+00:00"
+    },
+    "abouyahyamerkezelilm-hue/defi-arabe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.268521+00:00"
+    },
+    "MuhammadHashimKhatri/FundMe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.284744+00:00"
+    },
+    "SHiNE-DAO/SHiNE-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:08.266701+00:00"
+    },
+    "Istiak-ahamed/CinnabarGate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8f4705baf7629751a49e9c7",
+      "exp": "2026-12-26T14:57:09.462361+00:00"
+    },
+    "recordist-app/obsidian-recordist": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "71dd7077ac6f9a195ac543fa",
+      "exp": "2026-12-26T14:57:09.450444+00:00"
+    },
+    "JezhikLaas/echoes-of-history": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:57:09.425303+00:00"
     }
   },
   "etags": {
@@ -62201,9 +62303,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1338
+  "query_cursor": 10,
+  "cycle": 1339
 }
