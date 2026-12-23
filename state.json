@@ -27401,6 +27401,24 @@
       "reason": "no_reward_signal",
       "hash": "c6a14eacac0cb879dfbd4228",
       "exp": "2026-12-26T05:46:26.900195+00:00"
+    },
+    "bhavyasreeveerabathina1-lgtm/decentralized-ehr-audit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fc0e778f0aecb4aa90573968",
+      "exp": "2026-12-26T05:51:28.846561+00:00"
+    },
+    "chatbotshub/p2p-usdt-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:51:28.853869+00:00"
+    },
+    "dlrjsdl200-byte/x402-gas-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2aba6fd08235c09cffa92398",
+      "exp": "2026-12-26T05:51:28.846911+00:00"
     }
   },
   "etags": {
@@ -56825,9 +56843,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 124,
+  "defillama_offset": 204,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1228
+  "query_cursor": 6,
+  "cycle": 1229
 }
