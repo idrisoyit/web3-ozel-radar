@@ -27794,6 +27794,30 @@
       "reason": "no_reward_signal",
       "hash": "d43df1cc57bcaf864d3073a5",
       "exp": "2026-12-26T06:31:46.242004+00:00"
+    },
+    "Lemon-SK/sidecar-plugin-remote": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a65e007d40858a2ca0f8a3e1",
+      "exp": "2026-12-26T06:36:28.736855+00:00"
+    },
+    "barisparlakk/earnest": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "da20f4622629c06999f997bd",
+      "exp": "2026-12-26T06:36:28.744361+00:00"
+    },
+    "minhdonz/rwa-solana-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:36:28.744754+00:00"
+    },
+    "bulletxyz/bullet-bot-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d9854d75e345111a2d7b50aa",
+      "exp": "2026-12-26T06:36:28.718743+00:00"
     }
   },
   "etags": {
@@ -57219,9 +57243,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 68,
+  "defillama_offset": 148,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1237
+  "query_cursor": 4,
+  "cycle": 1238
 }
