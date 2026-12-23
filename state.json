@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@3c1597e181d516cedcf8571f00a8d43a8120dffc": "2026-12-22T03:20:50.168119+00:00",
     "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@129defcd88518cf303d489c3b7c3e325a51fef70": "2026-12-22T03:20:50.178690+00:00",
     "kudsoleze7544/how-to-configure-web3-arbitrage-bot-offchain-components@9c6626aaf9b59fd264f9bd4d7ec41a370893333e": "2026-12-22T03:20:50.186559+00:00",
     "Dujo6p9f7aa4/how-to-launch-arbitrage-bot-execution-parameters@3d4eb8b79b48d5f6169b7b9ee9a65dbde5253c4a": "2026-12-22T03:20:50.203955+00:00",
@@ -6001,7 +6000,8 @@
     "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00",
     "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00",
     "vectorialdata/terminal-mcp@1d43f95f3d9f905cf304e78aef99a655bb4c04ef": "2026-12-23T18:31:56.832321+00:00",
-    "Gloriachinedu/lumenflow-contracts@703f6bde08e815be4d90e467082aaa1174f6329b": "2026-12-23T18:51:45.160814+00:00"
+    "Gloriachinedu/lumenflow-contracts@703f6bde08e815be4d90e467082aaa1174f6329b": "2026-12-23T18:51:45.160814+00:00",
+    "Veinium/veinium@a3eaa4cdfd89db856f5bfe1a2016596399c42d5f": "2026-12-23T19:35:34.087887+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6056,7 +6056,7 @@
       "lang": "go",
       "stars": 0,
       "created_at": "2026-12-17T00:13:40Z",
-      "last_sha": "7d61a649912b729e1925dc9de3d5969334c02e16"
+      "last_sha": "a3eaa4cdfd89db856f5bfe1a2016596399c42d5f"
     },
     "LFDT-Lineth/lineth-monorepo": {
       "branch": "main",
@@ -6635,7 +6635,8 @@
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
-    "JupiterMetaLabs/jmdn": "2026-12-23T08:05:32.967220+00:00"
+    "JupiterMetaLabs/jmdn": "2026-12-23T08:05:32.967220+00:00",
+    "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -6712,7 +6713,7 @@
     },
     "Veinium/veinium": {
       "open": false,
-      "exp": "2026-12-23T18:51:42.055776+00:00"
+      "exp": "2026-12-25T19:35:36.275219+00:00"
     },
     "tirante-dev/gascurve": {
       "open": false,
@@ -7476,9 +7477,9 @@
         "has_money": false,
         "policy_url": "https://veinium.org/security",
         "homepage": "https://veinium.org",
-        "reward_snippet": "security review, December 2026 (internal, not an independent audit) · Bug bounty in VNM · Development fund rules Report a vulnerability Write to security@veinium.org , or"
+        "reward_snippet": "(internal, not an independent audit) · Independent reviewers wanted · Bug bounty in VNM · Fixed issues and credits · Development fund rules Report a vulnerability Write t"
       },
-      "exp": "2026-12-22T18:51:40.200969+00:00"
+      "exp": "2026-12-25T07:35:34.317839+00:00"
     },
     "tirante-dev/gascurve": {
       "ok": true,
@@ -34659,6 +34660,24 @@
       "reason": "no_reward_signal",
       "hash": "06ee910270856f49ad284180",
       "exp": "2026-12-26T19:31:59.312798+00:00"
+    },
+    "Mtwaha99/Assignment4_Blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:36:43.901312+00:00"
+    },
+    "PQC-bug-bounty/ML-DSA-44-public-test": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:36:43.901542+00:00"
+    },
+    "zqzqzq68/clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T19:36:43.901473+00:00"
     }
   },
   "etags": {
@@ -35307,7 +35326,7 @@
     "commit:mini4141/go-evm-consensus-lab:main": "\"02eb9a9e1da2043efac438dd8bfe3bcc94ca97083dd088a696faff2cc30ffe56\"",
     "commit:zer0blockchain1/zer0-chain:main": "\"1ba965455a3f34c1253d5777cfd68dd7a65e5011d485cdc9e4cb27f02a9d06b3\"",
     "commit:autopus-ai/autopus-adk:main": "\"40263fcc9a3d9ddd3c20d5f235a0ced0272c12ceb4619a3c26614e0379de6e9e\"",
-    "commit:Veinium/veinium:main": "\"5f82fd7b7bb0f0a9de84b09eb650ed341fb7d69681226dcb3000910075a3ab4b\"",
+    "commit:Veinium/veinium:main": "\"e336e6e727524227ef55378e27d2b93ad3bf858c67b4d2c6f23cf2c991daa593\"",
     "commit:botreevo/event-log:main": "\"a5d3f9efe3d9b4c8c724aac7a4868cf49d65fbbd31aeb3523d07e6f6d2717426\"",
     "commit:Hermes8905/evm-go:master": "\"e7580b4eab2d7b57dc8067e9437458eb3e360e68753b5cd3f098fa81c78df97b\"",
     "commit:naonao7k7k-cloud/multichain-memo-address-validator-go:main": "\"fad30f0958b59c2b3d967ca4040f121c0af0a2e6ff4b90bea414854ed568c66d\"",
@@ -64103,9 +64122,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1394
+  "query_cursor": 10,
+  "cycle": 1395
 }
