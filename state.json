@@ -26041,6 +26041,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T02:16:44.286771+00:00"
+    },
+    "TrentonNewWorld/solana-ecosystem-report": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8d315389262f541cd4a9b885",
+      "exp": "2026-12-26T02:21:34.679546+00:00"
+    },
+    "element4200-cyber/zeclana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:21:34.670421+00:00"
+    },
+    "meisamnewwork/solana-trend-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:21:34.671836+00:00"
+    },
+    "TheQuantCatalystHQ/.github": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:21:34.665303+00:00"
+    },
+    "jiejianzhidou-blip/evm-proxy-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a46aee41dd01281b4a8d76f7",
+      "exp": "2026-12-26T02:21:34.665554+00:00"
+    },
+    "JimmyOgb/BasaltCredit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "726df79a0befd593fab04f64",
+      "exp": "2026-12-26T02:21:34.681977+00:00"
+    },
+    "AffanImran1303/long-tail-autopsy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:21:34.671182+00:00"
+    },
+    "belenkompani/longtail-sentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "236d46e80edf49cdbeefe065",
+      "exp": "2026-12-26T02:21:34.671950+00:00"
+    },
+    "flopsterino/waxterminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:21:34.680050+00:00"
+    },
+    "commonstate-labs/frostbit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "37c3bcc6d9bdea12922a4dfd",
+      "exp": "2026-12-26T02:21:34.690067+00:00"
     }
   },
   "etags": {
@@ -55463,9 +55523,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1185
+  "query_cursor": 12,
+  "cycle": 1186
 }
