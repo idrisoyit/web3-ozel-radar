@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "tundracruise5rg1xq/how-to-launch-aave-arbitrage-bot-loan-execution@1e08e711259f97904098f240a50e9c212cccc0f9": "2026-12-22T03:20:50.086066+00:00",
     "ravendaemonzuy556/how-to-build-aave-arbitrage-bot-loan-execution@059afba7c4dbe00c51e6ba26a13847fea413fcc8": "2026-12-22T03:20:50.113768+00:00",
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@f6509998388fd2d649390ca130c6f9dc91a5741f": "2026-12-22T03:20:50.118345+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@06b691955d010c332a07bfcb5f468b828a3520d0": "2026-12-22T03:20:50.152832+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@840208ec463eebcc1a512ba5779bc87c84ed186c": "2026-12-23T14:35:35.661357+00:00",
     "armanalabsai/arlcoin.io@b2d10c00235b25f0481f6bec659b8bee4f6527e7": "2026-12-23T14:45:42.683382+00:00",
     "LFDT-Lineth/lineth-monorepo@e305e5943cc60cca5d8aa80379a7e6ee36af9bc4": "2026-12-23T14:45:42.684474+00:00",
-    "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00"
+    "lifinance/contracts@a145ac6f3f1a63f047e9b84d0eadbac766223e36": "2026-12-23T15:25:46.323013+00:00",
+    "osmosis-labs/osmosis@7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb": "2026-12-23T15:35:33.132756+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6173,7 +6173,7 @@
       "lang": "go",
       "stars": 959,
       "created_at": "2020-10-17T09:24:41Z",
-      "last_sha": "b306582e2121a4af6782889bbbc3a3c259335128"
+      "last_sha": "7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb"
     },
     "arkadiko-dao/arkadiko": {
       "branch": "master",
@@ -7917,7 +7917,7 @@
         "homepage": "https://app.osmosis.zone",
         "reward_snippet": "impact                                                          |  ## Bug Bounty  Though we don't have an official bug bounty program, we generally offer rewards to secur"
       },
-      "exp": "2026-12-22T20:56:52.148569+00:00"
+      "exp": "2026-12-25T03:35:33.473484+00:00"
     },
     "arkadiko-dao/arkadiko": {
       "ok": true,
@@ -33084,6 +33084,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T15:31:58.946895+00:00"
+    },
+    "valory-xyz/autonolas-registries": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "e1ee81cb170a0c491ae86bf1",
+      "exp": "2026-12-30T15:36:43.112787+00:00"
+    },
+    "Sercan0x/opeq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c4d548b5299c397d9e384068",
+      "exp": "2026-12-26T15:36:43.093062+00:00"
+    },
+    "edgenetdotfun/edgenet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "31f7eab1fa7dbda2d299f2f4",
+      "exp": "2026-12-26T15:36:43.093522+00:00"
+    },
+    "akoita/resonate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f8b98a4c4847dfe566d46be3",
+      "exp": "2026-12-26T15:36:43.093383+00:00"
+    },
+    "Hoouth33/Ink-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7a71f4d283ba58871acab86f",
+      "exp": "2026-12-26T15:36:43.110823+00:00"
+    },
+    "digitalsolutionsmagic/airdrop-roi-calculator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4b5f7d04699148e37da00fda",
+      "exp": "2026-12-26T15:36:43.096737+00:00"
+    },
+    "lifinance/catapultar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:36:43.113070+00:00"
     }
   },
   "etags": {
@@ -33549,7 +33591,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"db092480b854e215d28ee568e56303642d588a54a650960325a54768d1fe24ee\"",
+    "commit:osmosis-labs/osmosis:main": "\"23125bc01c1bbc29e76809989f858cc17329cc910e2c58a55d69111d3b634ba4\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"490395b55e51f92a36f144da7b915eaba80df031c37d798ba9ab5953795c14a2\"",
     "commit:djshellshoxxx/poppercert:main": "\"724d27099bd949d45c76b4bc92d0f42f79d4d70dce18435669bcdd12ac072abc\"",
@@ -40768,7 +40810,7 @@
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
     "commit:Senpi-ai/senpi-skills:main": "\"7260a4624932a569c89cadea97548a556d00825d233f6ddf735d1ea23fa1f951\"",
     "commit:lifinance/sdk:main": "\"2f24a3efd72afd3d064dcd7bb42a5075948469e222bc711d4bba4c0a80e05401\"",
-    "rel:osmosis-labs/osmosis": "\"36e3aebabf8d2922897066e77f6ce45d319d62545da88c2b62a531fea0bd8816\"",
+    "rel:osmosis-labs/osmosis": "\"0f14852d16ea908a9a1cb83e1d6114e280c0b71a01cba16edbdaaeaf7249d554\"",
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
@@ -62525,9 +62567,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 252,
+  "defillama_offset": 332,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1346
+  "query_cursor": 10,
+  "cycle": 1347
 }
