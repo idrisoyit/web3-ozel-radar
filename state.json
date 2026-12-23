@@ -35682,6 +35682,24 @@
       "reason": "no_reward_signal",
       "hash": "63a59e56b8409c2d541847c0",
       "exp": "2026-12-26T22:46:36.625333+00:00"
+    },
+    "daydreamsai/taskmarket-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0eec41ff1948b81fcb880546",
+      "exp": "2026-12-26T22:51:59.347378+00:00"
+    },
+    "logicencoder/eth-chain-swaps-monitor-overview": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0bd76ff891127a035e0174dd",
+      "exp": "2026-12-26T22:51:59.332509+00:00"
+    },
+    "logicencoder/eth-swaps-monitor-plugin-overview": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0bd76ff891127a035e0174dd",
+      "exp": "2026-12-26T22:51:59.332383+00:00"
     }
   },
   "etags": {
@@ -65126,9 +65144,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 308,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1434
+  "query_cursor": 10,
+  "cycle": 1435
 }
