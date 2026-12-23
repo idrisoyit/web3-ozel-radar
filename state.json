@@ -29404,6 +29404,78 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T09:08:46.826796+00:00"
+    },
+    "etclabscore/core-geth": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fdabc74d95243056c05632ea",
+      "exp": "2026-12-26T09:11:45.716803+00:00"
+    },
+    "gemarizkyu/u-luna-dev-clean-hourly-solana-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:11:45.742238+00:00"
+    },
+    "zsayx77/hourly-solana-20261223-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:11:45.741972+00:00"
+    },
+    "iqbalrebel27/sol-hourly-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:11:45.743405+00:00"
+    },
+    "Xutep/makefun-u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:11:45.744167+00:00"
+    },
+    "karmilanerila/solana-1h-bar-dec23-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:11:45.741721+00:00"
+    },
+    "Richat1801/u-luna-dev-clean-hourly-solana-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T09:11:45.743271+00:00"
+    },
+    "Vedrathod21/exit-ramp-fsm-data-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:11:45.734182+00:00"
+    },
+    "groothuismaikel-king/clean-hourly-solana-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:11:45.742829+00:00"
+    },
+    "vishaldeo71-art/Guard_rail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:11:45.757557+00:00"
+    },
+    "plm34554a/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:11:45.743112+00:00"
+    },
+    "zetinhere/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T09:11:45.742959+00:00"
     }
   },
   "etags": {
@@ -58831,9 +58903,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 300,
+  "defillama_offset": 380,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1269
+  "query_cursor": 4,
+  "cycle": 1270
 }
