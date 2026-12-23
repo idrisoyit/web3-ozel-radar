@@ -34340,6 +34340,12 @@
       "reason": "no_reward_signal",
       "hash": "0f3b9101a55a561485b6f8eb",
       "exp": "2026-12-26T18:36:28.709408+00:00"
+    },
+    "sattihifza4/Assignment4-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:41:42.284360+00:00"
     }
   },
   "etags": {
@@ -63783,9 +63789,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 108,
+  "defillama_offset": 188,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1383
+  "query_cursor": 0,
+  "cycle": 1384
 }
