@@ -27044,6 +27044,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T04:51:40.361502+00:00"
+    },
+    "kantera657-blip/solproof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:56:27.940199+00:00"
+    },
+    "goncharov-artur/solana-tape": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:56:27.957137+00:00"
+    },
+    "Starsski/rust-zkp-evm-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:56:27.940557+00:00"
+    },
+    "Codekeeper45/liquidity-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "89a1fa7f36c53bc4b444b322",
+      "exp": "2026-12-26T04:56:27.939938+00:00"
+    },
+    "ashusatyarthi-wq/solaegis-defai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "af6cafd885bf64773adc286f",
+      "exp": "2026-12-26T04:56:27.957382+00:00"
+    },
+    "IntensiveCoLearning/DeFi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:56:27.940284+00:00"
+    },
+    "angelraph/VERIQA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d3a65519c2504796eaa17bd1",
+      "exp": "2026-12-26T04:56:27.956819+00:00"
     }
   },
   "etags": {
@@ -56467,9 +56509,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1217
+  "query_cursor": 12,
+  "cycle": 1218
 }
