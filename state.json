@@ -33978,6 +33978,24 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-26T17:51:41.974567+00:00"
+    },
+    "botwallet-co/botwallet-sign": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "916675503f5e6ea1ed7c29bd",
+      "exp": "2026-12-26T17:56:35.073937+00:00"
+    },
+    "studywithprit-cloud/guardian-ai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:56:35.073661+00:00"
+    },
+    "musadosmeme/Solana-Blood": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:56:35.074142+00:00"
     }
   },
   "etags": {
@@ -63419,9 +63437,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 164,
+  "defillama_offset": 244,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1374
+  "query_cursor": 2,
+  "cycle": 1375
 }
