@@ -35406,6 +35406,18 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-26T21:51:40.677414+00:00"
+    },
+    "mhizer-fatai/veyro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f46c89fe7e5f7702d9c9c6b1",
+      "exp": "2026-12-26T21:56:23.116008+00:00"
+    },
+    "Gunjannnn30/headspace": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "839f1e432e2422475a8b4a54",
+      "exp": "2026-12-26T21:56:23.136326+00:00"
     }
   },
   "etags": {
@@ -64850,9 +64862,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 204,
+  "defillama_offset": 284,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1423
+  "query_cursor": 0,
+  "cycle": 1424
 }
