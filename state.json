@@ -30406,6 +30406,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T10:16:42.956878+00:00"
+    },
+    "silver-wren-74/sol-clean-06360413-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:21:33.024287+00:00"
+    },
+    "dankurniaone/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:21:33.024011+00:00"
+    },
+    "silver-wren-74/sol-1h-fa2d5333-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:21:33.024513+00:00"
+    },
+    "acakacak099-creator/solbar23-20261223-repo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:21:33.024974+00:00"
+    },
+    "BIDGDCB/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:21:33.024824+00:00"
     }
   },
   "etags": {
@@ -59833,9 +59863,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1283
+  "query_cursor": 8,
+  "cycle": 1284
 }
