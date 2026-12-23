@@ -26347,6 +26347,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T03:02:01.443577+00:00"
+    },
+    "jito-foundation/jito-solana": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "d85c08a71d8412028470f51d",
+      "exp": "2026-12-30T03:06:18.683156+00:00"
+    },
+    "gmsol-labs/gmx-solana": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "3d2a87e61d294874f8a501a2",
+      "exp": "2026-12-30T03:06:18.685866+00:00"
+    },
+    "rayarvan77/solana-hourly-tilt-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T03:06:18.661739+00:00"
+    },
+    "ludaceng68-arch/sharpe-climb-desk-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5953d40583c7a020e8981e47",
+      "exp": "2026-12-26T03:06:18.661604+00:00"
+    },
+    "Decicliraise/ossufi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T03:06:18.662052+00:00"
+    },
+    "gtg7784/solana-kms-signer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "13703eee175d516172244e23",
+      "exp": "2026-12-26T03:06:18.668086+00:00"
     }
   },
   "etags": {
@@ -55769,9 +55805,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 200,
+  "defillama_offset": 280,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1195
+  "query_cursor": 8,
+  "cycle": 1196
 }
