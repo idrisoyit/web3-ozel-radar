@@ -34455,6 +34455,36 @@
       "reason": "no_reward_signal",
       "hash": "b6e56e4bf6ea63b1c887b6f5",
       "exp": "2026-12-26T18:51:45.157523+00:00"
+    },
+    "QuiXilver777/n8n-web3-compliance-workflows": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b3f84cf6e6608f8d947cd2c8",
+      "exp": "2026-12-26T18:56:42.959274+00:00"
+    },
+    "Solizardking/crust-svm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:56:42.968717+00:00"
+    },
+    "Shah-Limon/base-erc8021-agent-receipts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6f2752d51303bd5098a0e1e8",
+      "exp": "2026-12-26T18:56:42.980368+00:00"
+    },
+    "shincanx/solana-annealed-quartet-k7p3x9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T18:56:42.959067+00:00"
+    },
+    "podiumpeak-hue/solana-backrun-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:56:42.958928+00:00"
     }
   },
   "etags": {
@@ -63899,9 +63929,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 348,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1386
+  "query_cursor": 10,
+  "cycle": 1387
 }
