@@ -34942,6 +34942,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T20:32:13.229484+00:00"
+    },
+    "TheSereyn/Thirl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f76c27248fa0330fe5ae7f25",
+      "exp": "2026-12-26T20:36:33.502136+00:00"
+    },
+    "shincanx/solana-annealed-quartet-m8q2z5": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:36:33.511773+00:00"
+    },
+    "Emellane/Vault-X": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b13029c8f8b2c4973f524f1",
+      "exp": "2026-12-26T20:36:33.499773+00:00"
+    },
+    "tcabanski/pf2e-chat-card-clarity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:36:33.510613+00:00"
     }
   },
   "etags": {
@@ -64386,9 +64410,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 8,
+  "defillama_offset": 88,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1406
+  "query_cursor": 2,
+  "cycle": 1407
 }
