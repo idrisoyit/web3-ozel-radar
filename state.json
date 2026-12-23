@@ -7288,6 +7288,10 @@
     "oceanprotocol/ocean.js": {
       "open": false,
       "exp": "2026-12-25T12:46:44.541026+00:00"
+    },
+    "aave/aave-v4": {
+      "open": false,
+      "exp": "2026-12-25T14:01:58.104672+00:00"
     }
   },
   "policy_cache": {
@@ -32348,6 +32352,24 @@
       "reason": "no_reward_signal",
       "hash": "d3106585048c96c24e86c074",
       "exp": "2026-12-26T13:56:31.114442+00:00"
+    },
+    "freemarx/lido-lend-settlement-invariants": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:01:57.445652+00:00"
+    },
+    "celo-org/celo-monorepo": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "9b7a9a3bf5685a39007d230d",
+      "exp": "2026-12-30T14:01:57.456125+00:00"
+    },
+    "aave/aave-v4": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "0e7712d5d349fa7fe43c03f0",
+      "exp": "2026-12-28T14:01:57.456392+00:00"
     }
   },
   "etags": {
@@ -61789,9 +61811,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 284,
+  "defillama_offset": 364,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1327
+  "query_cursor": 0,
+  "cycle": 1328
 }
