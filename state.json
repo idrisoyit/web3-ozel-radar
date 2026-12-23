@@ -29200,6 +29200,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T08:56:41.481002+00:00"
+    },
+    "heruruben-hub/solana-1h-paper-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T09:02:01.751682+00:00"
+    },
+    "heruruben-hub/sol-clean-hourly-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T09:02:01.751419+00:00"
+    },
+    "dankurniaone/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:02:01.747224+00:00"
+    },
+    "xsrazy/makefun-solana-1h-paper-2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:02:01.751159+00:00"
+    },
+    "Bangzo1708/hourly-solana-trading-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:02:01.750493+00:00"
+    },
+    "jakivvv12-ui/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:02:01.750395+00:00"
+    },
+    "JPG09/defi-fribourg-7districts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:02:01.752225+00:00"
+    },
+    "acta-markets/agent-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c93bf94924eee96939ada352",
+      "exp": "2026-12-26T09:02:01.749317+00:00"
+    },
+    "ciper/tactrifree-78": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:02:01.746137+00:00"
+    },
+    "orakle-7th-sda/defi-searcher": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:02:01.747154+00:00"
     }
   },
   "etags": {
@@ -58627,9 +58687,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 60,
+  "defillama_offset": 140,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1266
+  "query_cursor": 10,
+  "cycle": 1267
 }
