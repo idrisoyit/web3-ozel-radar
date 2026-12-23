@@ -26799,6 +26799,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T04:16:30.928815+00:00"
+    },
+    "forkproven/accountable-scout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "67247c30b890a94c934d1f29",
+      "exp": "2026-12-26T04:21:40.021583+00:00"
+    },
+    "soden46/hyperlux-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:21:40.021388+00:00"
+    },
+    "madinzgod/clean-solana-regime-gate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T04:21:40.027017+00:00"
+    },
+    "FlipLabsAI/signo-shield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c7b838d8e40f4aa4726d2cf",
+      "exp": "2026-12-26T04:21:40.026935+00:00"
     }
   },
   "etags": {
@@ -56221,9 +56245,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 236,
+  "defillama_offset": 316,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1210
+  "query_cursor": 10,
+  "cycle": 1211
 }
