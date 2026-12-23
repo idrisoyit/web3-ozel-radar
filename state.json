@@ -27235,6 +27235,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T05:26:34.900800+00:00"
+    },
+    "Abdulla-Nurislam/Roofic": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "292636fe74cdbb7125d78b49",
+      "exp": "2026-12-26T05:32:00.962762+00:00"
+    },
+    "hadziqmtqn/devella-obsidian": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:32:00.987916+00:00"
+    },
+    "profit44/gio-longtail-intelligence": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "23c358a60a9c0a104a2dd425",
+      "exp": "2026-12-26T05:32:00.963169+00:00"
+    },
+    "aniketde9/aniketde9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:32:00.961239+00:00"
+    },
+    "33cn/plugin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:32:00.979898+00:00"
+    },
+    "riptidesim/riptide": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7959ef817a46cdd6fc9150b3",
+      "exp": "2026-12-26T05:32:00.962924+00:00"
     }
   },
   "etags": {
@@ -56659,9 +56695,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1224
+  "query_cursor": 14,
+  "cycle": 1225
 }
