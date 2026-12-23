@@ -33048,6 +33048,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T15:26:55.660652+00:00"
+    },
+    "labsofaroma/ovelo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4322c0c14194ac921fd61a77",
+      "exp": "2026-12-26T15:31:58.953771+00:00"
+    },
+    "Jhoni1098/makefun-hourly-solana-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T15:31:58.947361+00:00"
+    },
+    "abdul-kabe-ER/testing": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:31:58.963275+00:00"
+    },
+    "tringuyen71/devpass-primus-studio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:31:58.963595+00:00"
+    },
+    "saintzak/lifeboat-stellar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "af95df36865dcba9a57b8c6c",
+      "exp": "2026-12-26T15:31:58.986027+00:00"
+    },
+    "sarivenia84-netizen/bars-sprint-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:31:58.946895+00:00"
     }
   },
   "etags": {
@@ -62489,9 +62525,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 172,
+  "defillama_offset": 252,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1345
+  "query_cursor": 12,
+  "cycle": 1346
 }
