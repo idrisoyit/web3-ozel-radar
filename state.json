@@ -26191,6 +26191,42 @@
       "reason": "no_reward_signal",
       "hash": "bbafa5ecdde6fce5e06435ee",
       "exp": "2026-12-26T02:36:20.626397+00:00"
+    },
+    "KyoruuR/clean-hourly-sol-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T02:41:34.972922+00:00"
+    },
+    "piaottmer-design/theclarity-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:41:34.968200+00:00"
+    },
+    "BlockRazorinc/blockrazor_docs_tc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5cd76f32f83dcf9e11da7eb0",
+      "exp": "2026-12-26T02:41:34.975985+00:00"
+    },
+    "Felabs1/last-second": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c79ac19be5204484689d0375",
+      "exp": "2026-12-26T02:41:34.963910+00:00"
+    },
+    "MythicCaretakerTally/uxyify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "35b77e6349ec486108787e85",
+      "exp": "2026-12-26T02:41:34.974959+00:00"
+    },
+    "ChieftainDisconnect/pdkruq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cf308c96139f64aa244f7584",
+      "exp": "2026-12-26T02:41:34.970096+00:00"
     }
   },
   "etags": {
@@ -55613,9 +55649,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 108,
+  "defillama_offset": 188,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1189
+  "query_cursor": 4,
+  "cycle": 1190
 }
