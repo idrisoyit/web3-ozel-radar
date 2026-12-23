@@ -28516,6 +28516,102 @@
       "reason": "no_reward_signal",
       "hash": "3b43763c582395c5c784b8f6",
       "exp": "2026-12-26T08:11:39.952029+00:00"
+    },
+    "Nagesy7/qubitstead": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a9efd380d635f2cd0ffc1acc",
+      "exp": "2026-12-26T08:16:34.276661+00:00"
+    },
+    "warcomander/solana-rot12-top4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.276785+00:00"
+    },
+    "nnt94/solana-hourly-dec23-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.275333+00:00"
+    },
+    "Chapo1245/u-anhtan7d123-hourly-solana-trading-3554cf3e-chapo124574-r2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.275582+00:00"
+    },
+    "yin993/hourly-solana-trading-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.295292+00:00"
+    },
+    "hujiahu/myToken": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.321175+00:00"
+    },
+    "cryptokom-tech/makefun-hourly-solana-trading-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.275684+00:00"
+    },
+    "silver-wren-74/sol-hourly-3554cf3e-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.296009+00:00"
+    },
+    "hioraeriska/solana-washout-rider-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.276407+00:00"
+    },
+    "newerasolanamaxi/solwatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.312068+00:00"
+    },
+    "jeffrey-graham/solana-curvature-dispersion-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.290828+00:00"
+    },
+    "Totoiswanto23/hourly-solana-bot-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.276091+00:00"
+    },
+    "Nghyuu/hourly-solana-dec23-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.283972+00:00"
+    },
+    "Rivboy/solwatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:16:34.288104+00:00"
+    },
+    "Alhazard29/solana-donchian-breakout-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:16:34.290303+00:00"
+    },
+    "telcoray/LighterDeck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0bd66c1207debb2681d948e2",
+      "exp": "2026-12-26T08:16:34.284934+00:00"
     }
   },
   "etags": {
@@ -57943,9 +58039,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 116,
+  "defillama_offset": 196,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1257
+  "query_cursor": 12,
+  "cycle": 1258
 }
