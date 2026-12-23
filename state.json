@@ -25525,6 +25525,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T01:02:33.731262+00:00"
+    },
+    "xian-technology/xian-stable-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88959ef7c2b1edb33371cc09",
+      "exp": "2026-12-26T01:06:49.797382+00:00"
+    },
+    "espirito-santo-arthais/defi-lottery-protocol-simulator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:06:49.797202+00:00"
+    },
+    "kaptonia/chelek": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:06:49.809588+00:00"
+    },
+    "RayZ228/Solana_Projects": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:06:49.801600+00:00"
+    },
+    "faisalridhomp/solana-mint-safety-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:06:49.797648+00:00"
+    },
+    "sborxyz/sbor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dd3a9321ca3d0538bbc42508",
+      "exp": "2026-12-26T01:06:49.808867+00:00"
     }
   },
   "etags": {
@@ -54947,9 +54983,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 140,
+  "defillama_offset": 220,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1170
+  "query_cursor": 10,
+  "cycle": 1171
 }
