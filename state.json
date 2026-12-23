@@ -25561,6 +25561,42 @@
       "reason": "no_reward_signal",
       "hash": "dd3a9321ca3d0538bbc42508",
       "exp": "2026-12-26T01:06:49.808867+00:00"
+    },
+    "yovmiar19/hourly-solana-dec22-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:11:24.481669+00:00"
+    },
+    "sadok77/DemosVote": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:11:24.496132+00:00"
+    },
+    "techfundoffice/qsc-private-payments": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:11:24.481528+00:00"
+    },
+    "smadavv-airdrop/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:11:24.481901+00:00"
+    },
+    "NoelKhan/web3-blockchain-mastery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "56687875525e14d5a226b41d",
+      "exp": "2026-12-26T01:11:24.492577+00:00"
+    },
+    "smartcontractkit/chainlink-local": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4e9b452010b09fb3d72b6a83",
+      "exp": "2026-12-26T01:11:24.498452+00:00"
     }
   },
   "etags": {
@@ -54983,9 +55019,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 220,
+  "defillama_offset": 300,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1171
+  "query_cursor": 8,
+  "cycle": 1172
 }
