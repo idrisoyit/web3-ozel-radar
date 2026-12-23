@@ -26919,6 +26919,42 @@
       "reason": "no_reward_signal",
       "hash": "700e8bae68e9b97ec30dcf72",
       "exp": "2026-12-26T04:36:19.094267+00:00"
+    },
+    "allocrfi/mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "219a6256bdd4fe69130da164",
+      "exp": "2026-12-26T04:41:31.175562+00:00"
+    },
+    "onlybugs05/sol-fastlane-rs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:41:31.176756+00:00"
+    },
+    "nikolaskahris-png/raise-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f4ec594494d7e7114d24b497",
+      "exp": "2026-12-26T04:41:31.180173+00:00"
+    },
+    "WicakMEN/predict-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1337ae7fa81d4ef53856f660",
+      "exp": "2026-12-26T04:41:31.186228+00:00"
+    },
+    "MeghVyas3132/Floor.eth": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6bfdcce7e73752fe473780b1",
+      "exp": "2026-12-26T04:41:31.179262+00:00"
+    },
+    "RidDleZ33/eliza-sol-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:41:31.183379+00:00"
     }
   },
   "etags": {
@@ -56341,9 +56377,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 168,
+  "defillama_offset": 248,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1214
+  "query_cursor": 2,
+  "cycle": 1215
 }
