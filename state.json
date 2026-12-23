@@ -32096,6 +32096,42 @@
       "reason": "no_reward_signal",
       "hash": "72cd2bbd3d023ca47d2f99c6",
       "exp": "2026-12-26T13:26:34.617177+00:00"
+    },
+    "devorun/halyard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "074870c365f801b6f6008b61",
+      "exp": "2026-12-26T13:31:58.653183+00:00"
+    },
+    "Fawulana/u-bryanphan-solana-1h-bar-paper-fa2d5333-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T13:31:58.619368+00:00"
+    },
+    "Ali3N110/avalanche-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T13:31:58.617194+00:00"
+    },
+    "Fiendglerejuvenate/cigaye": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T13:31:58.616898+00:00"
+    },
+    "SidNamo/origin-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T13:31:58.653719+00:00"
+    },
+    "vivekanope123/rubber-band-sol-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T13:31:58.616981+00:00"
     }
   },
   "etags": {
@@ -61537,9 +61573,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1321
+  "query_cursor": 12,
+  "cycle": 1322
 }
