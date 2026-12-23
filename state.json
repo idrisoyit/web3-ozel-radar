@@ -27086,6 +27086,30 @@
       "reason": "no_reward_signal",
       "hash": "d3a65519c2504796eaa17bd1",
       "exp": "2026-12-26T04:56:27.956819+00:00"
+    },
+    "Eleuss/flaconvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4541c0b6e0f5ca9264e59ad6",
+      "exp": "2026-12-26T05:01:59.547319+00:00"
+    },
+    "iGroza/Solana-Validator-IP-Geolocation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "06f22037dc2dbc802d4081de",
+      "exp": "2026-12-26T05:01:59.557140+00:00"
+    },
+    "Sidharth004/solana-lst-lens": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "27827d7630a16ca9f03694db",
+      "exp": "2026-12-26T05:01:59.562720+00:00"
+    },
+    "lista-dao/lista-new-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:01:59.567877+00:00"
     }
   },
   "etags": {
@@ -56509,9 +56533,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 100,
+  "defillama_offset": 180,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1218
+  "query_cursor": 10,
+  "cycle": 1219
 }
