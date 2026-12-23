@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "zynthlabsio/u-bryanphan-solana-1h-bar-paper-1071b92d-entry-codex@181ee8ff2662fa09022f6bcb08cd8f7398d8aa09": "2026-12-22T03:20:44.004495+00:00",
     "MrDraxxen/memecoin-scanner@f8328af09f3f954062a10e8b26766425db88c02f": "2026-12-22T03:20:44.399277+00:00",
     "robot781/defi-yield-dashboard@4e593761491f1a956165eb94d02d5743390d515d": "2026-12-22T03:20:44.505965+00:00",
     "margarinx2000/drainwatch@338ead8b182124932a9ac86bc2d4d7c4853a5ca8": "2026-12-22T03:20:44.582907+00:00",
@@ -6001,7 +6000,8 @@
     "JupiterMetaLabs/jmdn@25405445f0365bc1f36fa6eadf12ac9a9014f5b5": "2026-12-23T11:30:54.755998+00:00",
     "HipoFinance/website@f26377b26688887a0cbd6c50256263d17f0895ba": "2026-12-23T11:51:59.475347+00:00",
     "armanalabsai/arlcoin.io@711a63a37d9ebb2517f48eb1de138769cd2e3a1e": "2026-12-23T12:05:33.797892+00:00",
-    "armanalabsai/arlcoin.io@c7ead5089f4207d2f90aa6bcb54728b02b34c926": "2026-12-23T12:20:41.352196+00:00"
+    "armanalabsai/arlcoin.io@c7ead5089f4207d2f90aa6bcb54728b02b34c926": "2026-12-23T12:20:41.352196+00:00",
+    "armanalabsai/arlcoin.io@c8fe14681ca317181f6d7e1b4df749eae48411b5": "2026-12-23T12:31:08.680429+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6029,7 +6029,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "c7ead5089f4207d2f90aa6bcb54728b02b34c926"
+      "last_sha": "c8fe14681ca317181f6d7e1b4df749eae48411b5"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -31576,6 +31576,36 @@
       "reason": "no_reward_signal",
       "hash": "2682b341a2238c1d9d61fa3b",
       "exp": "2026-12-26T12:27:20.296754+00:00"
+    },
+    "rudraprasad69/Blue-Carbon-Registry-MRV-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b3c99b2bf843cb2b7a4a3a51",
+      "exp": "2026-12-26T12:32:22.795403+00:00"
+    },
+    "Zikri167/makefun-solana-1h-bar-paper-fa2d5333-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T12:32:22.791884+00:00"
+    },
+    "Shimizu019/Cova-vault-windows": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:32:22.788852+00:00"
+    },
+    "akibaratakusei520-source/hourly-solana-bot-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T12:32:22.794296+00:00"
+    },
+    "1322monitors/kol-tweet-alert-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4d8c027d89cde4ac0582566",
+      "exp": "2026-12-26T12:32:22.791395+00:00"
     }
   },
   "etags": {
@@ -33636,7 +33666,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"003b7dc5a35a8cde6d484012edb9e025b2d06b49b80a4f707368ae6d61673bd3\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"baac174b769146b2c54a20fc654b1d83e32a0bdc264ae47129aaf9ffdde5ff46\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -39567,32 +39597,32 @@
     "SaabFi": "2026-12-23T12:25:55.920756+00:00",
     "taoshidev": "2026-12-23T12:25:55.920756+00:00",
     "jpretak": "2026-12-23T12:25:55.920756+00:00",
-    "erdemsaikhan-718": "2026-12-23T00:05:35.686309+00:00",
-    "madebyshun": "2026-12-23T00:05:35.686309+00:00",
-    "Supro-Finance": "2026-12-23T00:05:35.686309+00:00",
-    "apexl4": "2026-12-23T00:05:35.686309+00:00",
-    "starkware-libs": "2026-12-23T00:05:35.686309+00:00",
-    "SpinOnRH": "2026-12-23T00:05:35.686309+00:00",
-    "Plether-Fi": "2026-12-23T00:05:35.686309+00:00",
-    "hermes-xyz": "2026-12-23T00:05:35.686309+00:00",
-    "mintterminal": "2026-12-23T00:05:35.686309+00:00",
-    "MeritSwap": "2026-12-23T00:05:35.686309+00:00",
-    "Goton-Labs": "2026-12-23T00:05:35.686309+00:00",
-    "retain-count": "2026-12-23T00:05:35.686309+00:00",
-    "bower-stake": "2026-12-23T00:05:35.686309+00:00",
-    "prigo1977": "2026-12-23T00:05:35.686309+00:00",
-    "BulmoLabs": "2026-12-23T00:05:35.686309+00:00",
-    "Onrail": "2026-12-23T00:05:35.686309+00:00",
-    "lockoutgate": "2026-12-23T00:05:35.686309+00:00",
-    "fobodotfun": "2026-12-23T00:05:35.686309+00:00",
-    "0xheiy": "2026-12-23T00:05:35.686309+00:00",
-    "bagwatcherxrpl": "2026-12-23T00:05:35.686309+00:00",
-    "pathdecay": "2026-12-23T00:05:35.686309+00:00",
-    "L2PASS": "2026-12-23T00:05:35.686309+00:00",
-    "looputo-finance": "2026-12-23T00:05:35.686309+00:00",
-    "fomotsar-commits": "2026-12-23T00:05:35.686309+00:00",
-    "mriusd": "2026-12-23T00:05:35.686309+00:00",
-    "StableTechnologies": "2026-12-23T00:05:35.686309+00:00",
+    "erdemsaikhan-718": "2026-12-23T12:31:09.769798+00:00",
+    "madebyshun": "2026-12-23T12:31:09.769798+00:00",
+    "Supro-Finance": "2026-12-23T12:31:09.769798+00:00",
+    "apexl4": "2026-12-23T12:31:09.769798+00:00",
+    "starkware-libs": "2026-12-23T12:31:09.769798+00:00",
+    "SpinOnRH": "2026-12-23T12:31:09.769798+00:00",
+    "Plether-Fi": "2026-12-23T12:31:09.769798+00:00",
+    "hermes-xyz": "2026-12-23T12:31:09.769798+00:00",
+    "mintterminal": "2026-12-23T12:31:09.769798+00:00",
+    "MeritSwap": "2026-12-23T12:31:09.769798+00:00",
+    "Goton-Labs": "2026-12-23T12:31:09.769798+00:00",
+    "retain-count": "2026-12-23T12:31:09.769798+00:00",
+    "bower-stake": "2026-12-23T12:31:09.769798+00:00",
+    "prigo1977": "2026-12-23T12:31:09.769798+00:00",
+    "BulmoLabs": "2026-12-23T12:31:09.769798+00:00",
+    "Onrail": "2026-12-23T12:31:09.769798+00:00",
+    "lockoutgate": "2026-12-23T12:31:09.769798+00:00",
+    "fobodotfun": "2026-12-23T12:31:09.769798+00:00",
+    "0xheiy": "2026-12-23T12:31:09.769798+00:00",
+    "bagwatcherxrpl": "2026-12-23T12:31:09.769798+00:00",
+    "pathdecay": "2026-12-23T12:31:09.769798+00:00",
+    "L2PASS": "2026-12-23T12:31:09.769798+00:00",
+    "looputo-finance": "2026-12-23T12:31:09.769798+00:00",
+    "fomotsar-commits": "2026-12-23T12:31:09.769798+00:00",
+    "mriusd": "2026-12-23T12:31:09.769798+00:00",
+    "StableTechnologies": "2026-12-23T12:31:09.769798+00:00",
     "asentz-org": "2026-12-23T00:55:33.746685+00:00",
     "Sayed01740": "2026-12-23T00:55:33.746685+00:00",
     "regents-ai": "2026-12-23T00:55:33.746685+00:00",
@@ -61016,9 +61046,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 8,
+  "defillama_offset": 88,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1309
+  "query_cursor": 4,
+  "cycle": 1310
 }
