@@ -27473,6 +27473,54 @@
       "reason": "no_reward_signal",
       "hash": "493a980d811b7195fcf3d49b",
       "exp": "2026-12-26T05:56:17.459657+00:00"
+    },
+    "BotShelfVampire/chainexit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f4b257936d43fa3dfbd72d27",
+      "exp": "2026-12-26T06:02:00.250741+00:00"
+    },
+    "BotShelfVampire/suisweep": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "31b400eeed8e411da9569f0e",
+      "exp": "2026-12-26T06:02:00.250607+00:00"
+    },
+    "BotShelfVampire/marginshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "080249f5e3287fcc13017a6b",
+      "exp": "2026-12-26T06:02:00.247637+00:00"
+    },
+    "Moh-dakai/solana-1h-regime-pullback-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T06:02:00.251939+00:00"
+    },
+    "jamesondh/defidle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bb2e7d060bf156e3884ebe70",
+      "exp": "2026-12-26T06:02:00.258639+00:00"
+    },
+    "rungwise/index-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8b4c0228688e65fb7f72985b",
+      "exp": "2026-12-26T06:02:00.242735+00:00"
+    },
+    "Obafgkmrns123/arc-defi-analytics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:02:00.258042+00:00"
+    },
+    "BotShelfVampire/dexfeecheck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "21cee552c6f561c312c3da03",
+      "exp": "2026-12-26T06:02:00.245856+00:00"
     }
   },
   "etags": {
@@ -56897,9 +56945,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 284,
+  "defillama_offset": 364,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1230
+  "query_cursor": 2,
+  "cycle": 1231
 }
