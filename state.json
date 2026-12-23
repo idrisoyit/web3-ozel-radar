@@ -28364,6 +28364,42 @@
       "reason": "no_reward_signal",
       "hash": "a8fce4c7935ef9110b78761a",
       "exp": "2026-12-26T07:56:20.601303+00:00"
+    },
+    "hopsol-labs/hopsol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "44401d130959bf8f17647a44",
+      "exp": "2026-12-26T08:02:05.181116+00:00"
+    },
+    "JenjohnsJohn/awesome-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0752111ce9e187973acccb51",
+      "exp": "2026-12-26T08:02:05.185925+00:00"
+    },
+    "yurii-spa/SPA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:02:05.193586+00:00"
+    },
+    "sanqiy/sol-bars-trend-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T08:02:05.190939+00:00"
+    },
+    "spookyghost-dev/trapwire": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5f890fc10fce45530795af8",
+      "exp": "2026-12-26T08:02:05.188996+00:00"
+    },
+    "spookyghost-dev/blockone": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8c3e6d496aadeb017bff7387",
+      "exp": "2026-12-26T08:02:05.186066+00:00"
     }
   },
   "etags": {
@@ -57789,9 +57825,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 264,
+  "defillama_offset": 344,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1254
+  "query_cursor": 2,
+  "cycle": 1255
 }
