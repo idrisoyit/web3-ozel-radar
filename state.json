@@ -33996,6 +33996,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T17:56:35.074142+00:00"
+    },
+    "sanupagunarathne/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "85553d5eeba4ad632462c622",
+      "exp": "2026-12-26T18:02:02.858804+00:00"
+    },
+    "mateitywuj/LUCIFER.-SWEEP": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:02:02.821884+00:00"
+    },
+    "Shamsuddin-Memon/Blockchain-A4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:02:02.821769+00:00"
+    },
+    "mutalisk999/gpWallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "70f02e137bda1c5f2a921108",
+      "exp": "2026-12-26T18:02:02.840194+00:00"
     }
   },
   "etags": {
@@ -63437,9 +63461,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 244,
+  "defillama_offset": 324,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1375
+  "query_cursor": 0,
+  "cycle": 1376
 }
