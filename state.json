@@ -35088,6 +35088,54 @@
       "reason": "no_reward_signal",
       "hash": "9036f2ed329f80bfaba1d79f",
       "exp": "2026-12-26T21:06:32.370874+00:00"
+    },
+    "yksanjo/gmem": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7deaeaed563258d71045c569",
+      "exp": "2026-12-26T21:11:35.806073+00:00"
+    },
+    "tribulnation/catalogue": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9accf15d81c7d57548e0b620",
+      "exp": "2026-12-26T21:11:35.820838+00:00"
+    },
+    "shincanx/solana-annealed-quartet-t6w9k3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T21:11:35.811253+00:00"
+    },
+    "shincanx/clean-hourly-solana-dec23-e3-4e0f03": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T21:11:35.806465+00:00"
+    },
+    "muhammadaldy198/banked-reclaim-harbor-4824": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T21:11:35.814752+00:00"
+    },
+    "velmere-hq/token-risk-checklist": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "20e0de22cc7f8da5dbb9eef9",
+      "exp": "2026-12-26T21:11:35.810742+00:00"
+    },
+    "markeljan/longtail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cc08cdc80633222a7013dc72",
+      "exp": "2026-12-26T21:11:35.810881+00:00"
+    },
+    "CryptoAPIs-io/cryptoapis-mcp-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e25e578596ee12cd5b978bd",
+      "exp": "2026-12-26T21:11:35.805293+00:00"
     }
   },
   "etags": {
@@ -64532,9 +64580,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 180,
+  "defillama_offset": 260,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1413
+  "query_cursor": 4,
+  "cycle": 1414
 }
