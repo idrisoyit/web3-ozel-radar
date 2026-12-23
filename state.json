@@ -26547,6 +26547,42 @@
       "reason": "no_reward_signal",
       "hash": "9fc08c90baa03a2e20dcef68",
       "exp": "2026-12-26T03:32:00.418976+00:00"
+    },
+    "wnfxZ31/makefun-solana-paper-sprint-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:36:24.083241+00:00"
+    },
+    "staccDOTsol/qwencoin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:36:24.094651+00:00"
+    },
+    "staccDOTsol/lping-social-swap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:36:24.130400+00:00"
+    },
+    "mosn-agent/mosn-solana-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f15af7166a669b05ad13e776",
+      "exp": "2026-12-26T03:36:24.082218+00:00"
+    },
+    "watermelonsashimi/defi-brief": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:36:24.082411+00:00"
+    },
+    "Tuapaaas/solana-1h-bar-paper-sprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T03:36:24.082723+00:00"
     }
   },
   "etags": {
@@ -55969,9 +56005,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 292,
+  "defillama_offset": 372,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1201
+  "query_cursor": 12,
+  "cycle": 1202
 }
