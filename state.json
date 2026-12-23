@@ -30808,6 +30808,102 @@
       "reason": "no_reward_signal",
       "hash": "fdc9237cdb1931032a887a91",
       "exp": "2026-12-26T10:56:45.172125+00:00"
+    },
+    "DEDONFXOFFICIAL/Ratpool-OpenSource": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4f577568d3859f3ef22fc1ad",
+      "exp": "2026-12-26T11:02:10.639968+00:00"
+    },
+    "acakacak099-creator/sol23-20261223-repo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:02:10.639657+00:00"
+    },
+    "qaz19qpl/solana-1h-bar-paper-2-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T11:02:10.640051+00:00"
+    },
+    "0xsolsepatu/clean-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T11:02:10.639852+00:00"
+    },
+    "0xsolsepatu/solana-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T11:02:10.640368+00:00"
+    },
+    "acakacak099-creator/cleansol23-20261223-repo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T11:02:10.640662+00:00"
+    },
+    "ilyakasterinbn-maker/perp-funding-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f817b7b33267c6f2eb6d60f",
+      "exp": "2026-12-26T11:02:10.651156+00:00"
+    },
+    "ryukaa853/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T11:02:10.661613+00:00"
+    },
+    "Kikuk00/makefun-u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T11:02:10.657082+00:00"
+    },
+    "heruruben-hub/solana-hourly-dec23-20261223b": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T11:02:10.647836+00:00"
+    },
+    "qaz19qpl/clean-hourly-solana-2-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T11:02:10.639476+00:00"
+    },
+    "rendelsu/clean-hourly-solana-dec23-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T11:02:10.648606+00:00"
+    },
+    "dongcidaci111/makefun-sol1h-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T11:02:10.650893+00:00"
+    },
+    "GhaziTrueAlpha/alpha-stream-payroll": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:02:10.669668+00:00"
+    },
+    "katsumitasachiko-afk/solhourly23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T11:02:10.646189+00:00"
+    },
+    "walletprediction/voice-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:02:10.655735+00:00"
     }
   },
   "etags": {
@@ -60235,9 +60331,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 120,
+  "defillama_offset": 200,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1291
+  "query_cursor": 8,
+  "cycle": 1292
 }
