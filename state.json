@@ -25957,6 +25957,12 @@
       "reason": "no_reward_signal",
       "hash": "3c1969cac8d8ba0ae556a998",
       "exp": "2026-12-26T02:06:22.720522+00:00"
+    },
+    "markeljan/web3gpt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f56f32293402a4aaec3b89d",
+      "exp": "2026-12-26T02:11:25.354682+00:00"
     }
   },
   "etags": {
@@ -55379,9 +55385,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1183
+  "query_cursor": 0,
+  "cycle": 1184
 }
