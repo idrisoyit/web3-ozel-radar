@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "stfu-onad/cleansol-20261222-1002@822267671fb885d9617c28a585e527ebfaaa3b3e": "2026-12-22T03:20:42.409776+00:00",
     "RoQuKftas/tabsplit@a354a70c372d7bb397ff7aee0af72a23ffc15bb5": "2026-12-22T03:20:42.511103+00:00",
     "gyfps/allot@e75f9101401ca264b7e6ea2da91649083aa10e6f": "2026-12-22T03:20:42.532863+00:00",
     "Hagai17/hourly-solana-dec22@ec05bd33c9e811d80930281c33965b1c7e00c439": "2026-12-22T03:20:42.689862+00:00",
@@ -6001,7 +6000,8 @@
     "zcash/lightwalletd@f8914be9e49b19616eeec0be2099f569891ec44d": "2026-12-23T06:16:33.208770+00:00",
     "armanalabsai/arlcoin.io@d689f83e1a0d9477db161f03e7160e9104873d6f": "2026-12-23T06:20:43.399691+00:00",
     "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00",
-    "armanalabsai/arlcoin.io@bd1c24bf93ac645b4f66df68728e91b09249aba4": "2026-12-23T06:40:42.007967+00:00"
+    "armanalabsai/arlcoin.io@bd1c24bf93ac645b4f66df68728e91b09249aba4": "2026-12-23T06:40:42.007967+00:00",
+    "JanoTheDev/paylix@fa08acad0222faf2ab0b941d80fd3488492ac79a": "2026-12-23T06:55:37.810028+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6596,7 +6596,7 @@
       "lang": "typescript",
       "stars": 2,
       "created_at": "2026-04-09T22:16:28Z",
-      "last_sha": "f8e3508651d0d9e7b86066dd3ef2a1a605025f63"
+      "last_sha": "fa08acad0222faf2ab0b941d80fd3488492ac79a"
     },
     "UnrigProtocol/unrig-contracts": {
       "branch": "main",
@@ -27866,6 +27866,54 @@
       "reason": "no_reward_signal",
       "hash": "cb3b4c7cccbaa0a117ab6d51",
       "exp": "2026-12-26T06:51:45.157792+00:00"
+    },
+    "nao1215/block": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "587560742d95e026d129684f",
+      "exp": "2026-12-26T06:56:28.047286+00:00"
+    },
+    "txwhoyy/solana-hourly-423": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:56:28.013262+00:00"
+    },
+    "txwhoyy/solana-bar-407": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:56:28.013701+00:00"
+    },
+    "Oluwa-Laughter/prigenfi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c5db4ee56a49b7277579d313",
+      "exp": "2026-12-26T06:56:28.013365+00:00"
+    },
+    "mitgajera/parallax": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f5cb3b6e75f9e793efac099b",
+      "exp": "2026-12-26T06:56:28.031997+00:00"
+    },
+    "kenilikecats/yieldpilot-defi-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:56:28.032339+00:00"
+    },
+    "belyrs/Defi-Bank": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:56:28.030252+00:00"
+    },
+    "kamillash999/solana-liquidity-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "db302f6c805ed242c3855713",
+      "exp": "2026-12-26T06:56:28.035304+00:00"
     }
   },
   "etags": {
@@ -35558,7 +35606,7 @@
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
     "commit:ConcatenaLabs/pignus:main": "\"d243c405aa1bdad2c42b4f03731eb354c5365bd922ed27afe8a4e8a2cd79e7b9\"",
-    "commit:JanoTheDev/paylix:master": "\"ee57075ffc21acf219c9abd94cbe79200d3273b0e04331a24a52fdcd3b6079a7\""
+    "commit:JanoTheDev/paylix:master": "\"f176a92437f392d203aaf71c52de261ce10b88ad9bf238a9780276150858987f\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -57291,9 +57339,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 0,
+  "defillama_offset": 80,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1241
+  "query_cursor": 12,
+  "cycle": 1242
 }
