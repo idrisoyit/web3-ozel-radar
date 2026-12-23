@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "liuyue449-spec/u-anhtan7d123-hourly-solana-trading-c7512e04@41f0bfccd399564bac2202a35a6505fdc837563f": "2026-12-22T03:20:42.717533+00:00",
     "alina-dev626/sol-hourly-luna21@22e88f76054ec19ab51b2e3ccd97ef09d40085f7": "2026-12-22T03:20:42.728405+00:00",
     "adensvaz/nobacktest@ad20bc74cab7870988844d728f83bb5b10c505ec": "2026-12-22T03:20:42.741102+00:00",
     "bmbngn/solana-clean-harvest-1222@f0d15f552556e9f3a8f4a49716860e74369e2de0": "2026-12-22T03:20:42.758728+00:00",
@@ -6001,7 +6000,8 @@
     "xnotok-ops/bounty-radar@3b6192a51f156ad47bc79cf04d93ef7a0dce34e5": "2026-12-23T07:01:59.587433+00:00",
     "ConcatenaLabs/pignus@1fc6412460b04bfad224614c2f0f75fbd77d84be": "2026-12-23T07:06:17.457097+00:00",
     "HipoFinance/contract@b8bdd1d394b38c1d33bc6e969e680248f672a495": "2026-12-23T07:35:36.599561+00:00",
-    "JupiterMetaLabs/jmdn@73a66a202dbee6ef3842db727daffda435570a7e": "2026-12-23T08:05:32.967220+00:00"
+    "JupiterMetaLabs/jmdn@73a66a202dbee6ef3842db727daffda435570a7e": "2026-12-23T08:05:32.967220+00:00",
+    "JanoTheDev/paylix@60d0131b13d32944013ec4626bf5b82ff9d02430": "2026-12-23T08:35:34.185746+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6596,7 +6596,7 @@
       "lang": "typescript",
       "stars": 2,
       "created_at": "2026-04-09T22:16:28Z",
-      "last_sha": "fa08acad0222faf2ab0b941d80fd3488492ac79a"
+      "last_sha": "60d0131b13d32944013ec4626bf5b82ff9d02430"
     },
     "UnrigProtocol/unrig-contracts": {
       "branch": "main",
@@ -28810,6 +28810,48 @@
       "reason": "no_reward_signal",
       "hash": "2682b341a2238c1d9d61fa3b",
       "exp": "2026-12-26T08:31:51.342597+00:00"
+    },
+    "victoraranguren/vcode": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "631cba05a190280a544b711e",
+      "exp": "2026-12-26T08:36:31.095544+00:00"
+    },
+    "m1651/makefun-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:36:31.092189+00:00"
+    },
+    "algifarri/makefun-u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:36:31.098376+00:00"
+    },
+    "rismzz/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T08:36:31.102194+00:00"
+    },
+    "GBNK619/hourly-solana-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:36:31.104068+00:00"
+    },
+    "tidy-marten-51/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:36:31.095386+00:00"
+    },
+    "rismzz/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:36:31.102032+00:00"
     }
   },
   "etags": {
@@ -36502,7 +36544,7 @@
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
-    "commit:JanoTheDev/paylix:master": "\"f176a92437f392d203aaf71c52de261ce10b88ad9bf238a9780276150858987f\"",
+    "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
     "commit:JupiterMetaLabs/jmdn:main": "\"b862dd565588310cdc4addab8d3de85c855a0176315816248db0809a71b11839\"",
     "rel:JupiterMetaLabs/jmdn": "\"21d9046174d36802ffbac7b3e599472b4e476088254b1111244b9502199bda1d\""
   },
@@ -58237,9 +58279,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 48,
+  "defillama_offset": 128,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1261
+  "query_cursor": 4,
+  "cycle": 1262
 }
