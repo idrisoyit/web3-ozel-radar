@@ -29908,6 +29908,84 @@
       "reason": "no_reward_signal",
       "hash": "4edc1d50ceb63af2c3206b94",
       "exp": "2026-12-26T09:36:34.556128+00:00"
+    },
+    "akibaratakusei520-source/clean-solana-trend-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:41:26.542740+00:00"
+    },
+    "Anuelss/makefun-solana-hourly-compass-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:41:26.537586+00:00"
+    },
+    "Zikri167/makefun-clean-hourly-solana-06360413-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:41:26.535780+00:00"
+    },
+    "janiyabautista613/solana-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:41:26.533246+00:00"
+    },
+    "akibaratakusei520-source/solana-ema-rotation-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:41:26.546620+00:00"
+    },
+    "qaz19qpl/clean-hourly-solana-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:41:26.532838+00:00"
+    },
+    "muherilobak-web/solana-1h-bar-paper-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:41:26.532594+00:00"
+    },
+    "jlam000/crypto-cross-market-alpha-risk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:41:26.542615+00:00"
+    },
+    "Totoiswanto23/solana-1h-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:41:26.540563+00:00"
+    },
+    "xsrazy/makefun-solana-clean-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:41:26.541337+00:00"
+    },
+    "Totoiswanto23/clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:41:26.540157+00:00"
+    },
+    "KaelOnRa/kaelon-preswap-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b3ebfac4458b859f4ed3fd75",
+      "exp": "2026-12-26T09:41:26.540293+00:00"
+    },
+    "mst-chain/bridgekey-pq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:41:26.574333+00:00"
     }
   },
   "etags": {
@@ -59335,9 +59413,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 4,
+  "defillama_offset": 84,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1275
+  "query_cursor": 8,
+  "cycle": 1276
 }
