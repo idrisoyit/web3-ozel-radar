@@ -34984,6 +34984,24 @@
       "reason": "no_reward_signal",
       "hash": "8bb79b3f618510997cfb8b08",
       "exp": "2026-12-26T20:46:46.503606+00:00"
+    },
+    "Prie2st/outpost": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:51:38.983103+00:00"
+    },
+    "corbinpage/crypto-pm-skill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:51:38.991427+00:00"
+    },
+    "ramyareddy04/amm_challenge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:51:38.999219+00:00"
     }
   },
   "etags": {
@@ -64428,9 +64446,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 248,
+  "defillama_offset": 328,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1409
+  "query_cursor": 12,
+  "cycle": 1410
 }
