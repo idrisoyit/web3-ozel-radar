@@ -30274,6 +30274,96 @@
       "reason": "no_reward_signal",
       "hash": "4cc8503fdc82fad3faff4108",
       "exp": "2026-12-26T10:06:44.222829+00:00"
+    },
+    "Mvua-Protocol/mvua-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bb5adfad24438f2b98410797",
+      "exp": "2026-12-26T10:11:56.554896+00:00"
+    },
+    "yyyu07/makefun-solana-1h-paper-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:11:56.529898+00:00"
+    },
+    "faisalridhomp/clean-washout-ensemble-solana-watch1655": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:11:56.525870+00:00"
+    },
+    "isyaweb-a11y/clean-solana-washout-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:11:56.526055+00:00"
+    },
+    "mkini5700-lang/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:11:56.525718+00:00"
+    },
+    "yyyu07/makefun-solana-clean-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:11:56.525500+00:00"
+    },
+    "seongyun0128/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:11:56.529526+00:00"
+    },
+    "tidy-marten-51/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T10:11:56.535640+00:00"
+    },
+    "horserosemilkshake/CS6290-Group-8-Project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8d53ca47cc2298c096904ae2",
+      "exp": "2026-12-26T10:11:56.553004+00:00"
+    },
+    "zws0a929/solana-1h-paper-20261223-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:11:56.536339+00:00"
+    },
+    "febry10/clean-hourly-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:11:56.549115+00:00"
+    },
+    "blazeapps007/evm-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:11:56.550840+00:00"
+    },
+    "NikitaKuydin08/BuildNear": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "38376ddadafe535f92612e89",
+      "exp": "2026-12-26T10:11:56.532184+00:00"
+    },
+    "Milliebanned/arrabon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:11:57.015002+00:00"
+    },
+    "mkini5700-lang/solana-1h-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:11:56.528871+00:00"
     }
   },
   "etags": {
@@ -59701,9 +59791,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1281
+  "query_cursor": 12,
+  "cycle": 1282
 }
