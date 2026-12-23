@@ -25831,6 +25831,60 @@
       "reason": "no_reward_signal",
       "hash": "75b02330b3866eba557e73a8",
       "exp": "2026-12-26T01:51:31.766723+00:00"
+    },
+    "hushmonkey/makefun-u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.510206+00:00"
+    },
+    "sanqiy/hourly-seven-coin-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.509897+00:00"
+    },
+    "sanqiy/sol-bars-momentum-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T01:56:28.510090+00:00"
+    },
+    "LvAzusa/cloud-soul": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.497001+00:00"
+    },
+    "VerssX/polymer-template": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.514501+00:00"
+    },
+    "tradingstation111/solana-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.524210+00:00"
+    },
+    "tidebuildlabs-lang/tide-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.510879+00:00"
+    },
+    "hiLainhi/solana-launchpad-survival": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:56:28.522341+00:00"
+    },
+    "mtee3979/docforge-auto-revenue": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eebb7fd745661abdf2f67e6c",
+      "exp": "2026-12-26T01:56:28.524355+00:00"
     }
   },
   "etags": {
@@ -55253,9 +55307,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 164,
+  "defillama_offset": 244,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1180
+  "query_cursor": 6,
+  "cycle": 1181
 }
