@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "RoQuKftas/tabsplit@a354a70c372d7bb397ff7aee0af72a23ffc15bb5": "2026-12-22T03:20:42.511103+00:00",
     "gyfps/allot@e75f9101401ca264b7e6ea2da91649083aa10e6f": "2026-12-22T03:20:42.532863+00:00",
     "Hagai17/hourly-solana-dec22@ec05bd33c9e811d80930281c33965b1c7e00c439": "2026-12-22T03:20:42.689862+00:00",
     "alina-dev626/sol-hourly-bryan22@c75dc0ca996beec9448aab31b184c90cb8e7fbec": "2026-12-22T03:20:42.692505+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@d689f83e1a0d9477db161f03e7160e9104873d6f": "2026-12-23T06:20:43.399691+00:00",
     "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00",
     "armanalabsai/arlcoin.io@bd1c24bf93ac645b4f66df68728e91b09249aba4": "2026-12-23T06:40:42.007967+00:00",
-    "JanoTheDev/paylix@fa08acad0222faf2ab0b941d80fd3488492ac79a": "2026-12-23T06:55:37.810028+00:00"
+    "JanoTheDev/paylix@fa08acad0222faf2ab0b941d80fd3488492ac79a": "2026-12-23T06:55:37.810028+00:00",
+    "xnotok-ops/bounty-radar@3b6192a51f156ad47bc79cf04d93ef7a0dce34e5": "2026-12-23T07:01:59.587433+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -27914,6 +27914,66 @@
       "reason": "no_reward_signal",
       "hash": "db302f6c805ed242c3855713",
       "exp": "2026-12-26T06:56:28.035304+00:00"
+    },
+    "topmember-build/portcullis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.588787+00:00"
+    },
+    "Sagar133/0x": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d17e0319f7e8003adaae9c8f",
+      "exp": "2026-12-26T07:01:59.587894+00:00"
+    },
+    "bukhori669/solana-daily-recap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.601548+00:00"
+    },
+    "Jabiz00/Jabiz-Flash": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.603082+00:00"
+    },
+    "Uniswap/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.617876+00:00"
+    },
+    "1AGEthe3rd/1agepage": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2cef6c3dc89f908ef439dadb",
+      "exp": "2026-12-26T07:01:59.603330+00:00"
+    },
+    "scsona/wallet-wrapped": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.601945+00:00"
+    },
+    "janhenrikhoellger-code/resurrection-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.606269+00:00"
+    },
+    "jennhly/solana-signal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:01:59.610155+00:00"
+    },
+    "MrPrinceAli/bagipanen": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e2a1345f6a9705db43ec9c32",
+      "exp": "2026-12-26T07:01:59.608807+00:00"
     }
   },
   "etags": {
@@ -29913,7 +29973,7 @@
     "commit:shinthink/blitzstrike:main": "\"545deeedde1ef4d279b1b22094d9c95ff5f14997319d2d2a01f023b227c77263\"",
     "commit:turfin-logic/bounty-finder-bot:master": "\"869b1a04142d67ac34e597a1e2b7da303bd373983397ef180cdd999e6e8ee04f\"",
     "commit:rjrajput-web3/defi-bug-patterns:main": "\"b36d8b371bf28a1dee9d3ec4f876bf5437749fae265da264aa5e0a5c574a53a6\"",
-    "commit:xnotok-ops/bounty-radar:main": "\"59c745a0644ee7bd06e485b66a38b8610dce4f8292dbc9ef95a23a6a206182eb\"",
+    "commit:xnotok-ops/bounty-radar:main": "\"21397ee8a684f353409f9e60a2917865f9f00a55afa413b40d9886f6f8d90dbe\"",
     "commit:damnz-dev/scope-radar:main": "\"d9a09d8cf84c3bc5504eeba721a776459c991ece9b26c1adbc1680974ab64b5a\"",
     "commit:ryder777777/darwin-omega-wealth-swarm:main": "\"384bbe7ccd40a45d8fe27fe407991eff264662b6920536799bf8e0685bc9b505\"",
     "commit:ofirbaranesad-agent/bounty-radar:master": "\"f2f65e6b51902d3c4ffd0451c41c188925841c3b067c8532fc2de87bf499ea0c\"",
@@ -57339,9 +57399,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1242
+  "query_cursor": 10,
+  "cycle": 1243
 }
