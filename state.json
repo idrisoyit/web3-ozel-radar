@@ -26251,6 +26251,48 @@
       "reason": "no_reward_signal",
       "hash": "75b02330b3866eba557e73a8",
       "exp": "2026-12-26T02:43:03.920414+00:00"
+    },
+    "FluxNimbusAi/tanda": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d21564cf4a1096656fe616a7",
+      "exp": "2026-12-26T02:51:38.348115+00:00"
+    },
+    "aa13187236175-creator/solana-hourly-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T02:51:38.349092+00:00"
+    },
+    "aa13187236175-creator/solana-bar-dec21-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:51:38.347935+00:00"
+    },
+    "aa13187236175-creator/luna-clean-sol-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T02:51:38.347269+00:00"
+    },
+    "ijlaltauqir/piggy-bank-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:51:38.344245+00:00"
+    },
+    "BlockRazorinc/blockrazor_docs_en": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5cd76f32f83dcf9e11da7eb0",
+      "exp": "2026-12-26T02:51:38.344581+00:00"
+    },
+    "KyoruuR/solana-1h-dec21-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:51:38.344321+00:00"
     }
   },
   "etags": {
@@ -55673,9 +55715,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 348,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1192
+  "query_cursor": 14,
+  "cycle": 1193
 }
