@@ -26823,6 +26823,36 @@
       "reason": "no_reward_signal",
       "hash": "7c7b838d8e40f4aa4726d2cf",
       "exp": "2026-12-26T04:21:40.026935+00:00"
+    },
+    "jackmaster99/solsentry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f998283763282979c4ebee42",
+      "exp": "2026-12-26T04:26:23.547213+00:00"
+    },
+    "starl3xx/lexigotchi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5e9f4f5b338507971baad754",
+      "exp": "2026-12-26T04:26:23.542655+00:00"
+    },
+    "hasannulhuda8/tailscout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:26:23.547076+00:00"
+    },
+    "kab1rs/solana-perps-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:26:23.546573+00:00"
+    },
+    "manuelfeb056-max/stocknine-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:26:23.546316+00:00"
     }
   },
   "etags": {
@@ -56245,9 +56275,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 316,
+  "defillama_offset": 8,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1211
+  "query_cursor": 8,
+  "cycle": 1212
 }
