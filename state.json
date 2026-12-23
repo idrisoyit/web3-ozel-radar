@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "bmbngn/solana-clean-harvest-1222@f0d15f552556e9f3a8f4a49716860e74369e2de0": "2026-12-22T03:20:42.758728+00:00",
     "nnt94/solana-clean-dec22-makefun@6f4b315780b9ead7b9768e6a0b016ff455517487": "2026-12-22T03:20:42.896937+00:00",
     "adarshapadhan/padhan-paper-desk@a41fe668b9846a6bcda95e48726b56412827b50b": "2026-12-22T03:20:42.911066+00:00",
     "damir1233212/dlmm-pro-wallets@b1535eff741beab0f4c3363d93437c45ad3042ca": "2026-12-22T03:20:42.932246+00:00",
@@ -6001,7 +6000,8 @@
     "JupiterMetaLabs/jmdn@73a66a202dbee6ef3842db727daffda435570a7e": "2026-12-23T08:05:32.967220+00:00",
     "JanoTheDev/paylix@60d0131b13d32944013ec4626bf5b82ff9d02430": "2026-12-23T08:35:34.185746+00:00",
     "JupiterMetaLabs/jmdn@b8b1a601ffab81a70aeafa0125a4bdc4bd52181a": "2026-12-23T08:50:39.989282+00:00",
-    "lifinance/contracts@92b5a2fa9d48bd8aad1795b04265db1cedaea01f": "2026-12-23T08:55:44.857340+00:00"
+    "lifinance/contracts@92b5a2fa9d48bd8aad1795b04265db1cedaea01f": "2026-12-23T08:55:44.857340+00:00",
+    "HipoFinance/contract@0c0bdd6f8cafefaf629d309c2ce0440015252944": "2026-12-23T09:07:56.057673+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6110,7 +6110,7 @@
       "lang": "typescript",
       "stars": 306,
       "created_at": "2023-03-04T04:56:42Z",
-      "last_sha": "b8bdd1d394b38c1d33bc6e969e680248f672a495"
+      "last_sha": "0c0bdd6f8cafefaf629d309c2ce0440015252944"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -29356,6 +29356,54 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-26T09:06:24.331545+00:00"
+    },
+    "gemarizkyu/u-anhtan7d123-hourly-solana-trading-3554cf3e-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:08:46.827159+00:00"
+    },
+    "gemarizkyu/u-bryanphan-solana-1h-bar-paper-fa2d5333-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:08:46.829423+00:00"
+    },
+    "Nghyuu/solana-1h-dec23-entry-1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:08:46.827609+00:00"
+    },
+    "amjoice/solana-1h-momentum-paper-k9x2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:08:46.832428+00:00"
+    },
+    "nandorp28/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T09:08:46.827425+00:00"
+    },
+    "giber76/selective-twelve-momentum-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:08:46.837480+00:00"
+    },
+    "plm34554a/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:08:46.835048+00:00"
+    },
+    "febry10/sol1h-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:08:46.826796+00:00"
     }
   },
   "etags": {
@@ -32140,7 +32188,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"e8b6c10d5adf50f1b8e8713a8ce695556618ca7c14c03f54c853f51b985d8fcf\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
-    "commit:HipoFinance/contract:main": "\"be7570676c2802a04ae96645d76f025360ec8d2d3f6cb19d867983534350d37d\"",
+    "commit:HipoFinance/contract:main": "\"6cd697e94ed0833a61d3332f1dae035ba92f65a0bcc1765fe778fc0d27b8096d\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -58783,9 +58831,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 220,
+  "defillama_offset": 300,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1268
+  "query_cursor": 6,
+  "cycle": 1269
 }
