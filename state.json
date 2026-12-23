@@ -28244,6 +28244,24 @@
       "reason": "no_reward_signal",
       "hash": "1ceb7f0379f436c79a00f193",
       "exp": "2026-12-26T07:36:31.057146+00:00"
+    },
+    "marc-aurele-besner/deployment-tool": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:41:38.683371+00:00"
+    },
+    "Sophie77shalom/DeFi-Hedging-Copilot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:41:38.678771+00:00"
+    },
+    "etherfi-protocol/smart-contracts": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ad4ed6ef0278bff5d3f278a2",
+      "exp": "2026-12-30T07:41:38.690781+00:00"
     }
   },
   "etags": {
@@ -57669,9 +57687,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 332,
+  "defillama_offset": 24,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1250
+  "query_cursor": 10,
+  "cycle": 1251
 }
