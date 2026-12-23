@@ -28160,6 +28160,18 @@
       "reason": "no_reward_signal",
       "hash": "74ea64280aaa5679a9cc236e",
       "exp": "2026-12-26T07:21:40.563804+00:00"
+    },
+    "jdwjqifjwqo/Developer-Address-0x71C9A4E2F0B81D3C5A6E90F2B4D18C7E5A9B3F12": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:26:21.863324+00:00"
+    },
+    "charles-cty/zkHOL": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:26:21.878724+00:00"
     }
   },
   "etags": {
@@ -57585,9 +57597,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 92,
+  "defillama_offset": 172,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1247
+  "query_cursor": 0,
+  "cycle": 1248
 }
