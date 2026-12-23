@@ -33504,6 +33504,54 @@
       "reason": "no_reward_signal",
       "hash": "678f3faa7cdd1d15e33f6252",
       "exp": "2026-12-26T16:56:54.914283+00:00"
+    },
+    "PatrickTGD/hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T17:02:06.427186+00:00"
+    },
+    "sercanatalik/galata-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:02:06.428054+00:00"
+    },
+    "GBNK619/clean-hourly-sol-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T17:02:06.430676+00:00"
+    },
+    "PatrickTGD/sol-1h-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T17:02:06.427539+00:00"
+    },
+    "hoglet-DAO/Buffer_contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:02:06.422334+00:00"
+    },
+    "ApexQuant369/solana-hunter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:02:06.428616+00:00"
+    },
+    "oluwafunmilayo-coder/sepcheck40": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:02:06.433055+00:00"
+    },
+    "rpcpool/yellowstone-jet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "133ad23dd6d724e3b66b8357",
+      "exp": "2026-12-26T17:02:06.441439+00:00"
     }
   },
   "etags": {
@@ -62945,9 +62993,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 60,
+  "defillama_offset": 140,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1363
+  "query_cursor": 8,
+  "cycle": 1364
 }
