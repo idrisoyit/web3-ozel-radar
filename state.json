@@ -34756,6 +34756,42 @@
       "reason": "no_reward_signal",
       "hash": "8bb1f8753845f633aa0bd92c",
       "exp": "2026-12-26T19:46:36.945796+00:00"
+    },
+    "veermshah/CrowdfundingDapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4c8987745f85ea67a1179632",
+      "exp": "2026-12-26T19:51:57.599200+00:00"
+    },
+    "21abdou/Solbridge-global": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:51:57.594003+00:00"
+    },
+    "newgodev/newgodev": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "04a5c6e22c74bf164f7b2123",
+      "exp": "2026-12-26T19:51:57.594915+00:00"
+    },
+    "kunala23/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:51:57.597849+00:00"
+    },
+    "kunala23/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:51:57.595196+00:00"
+    },
+    "rexdavinci/browser-solidity-compiler": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:51:57.582923+00:00"
     }
   },
   "etags": {
@@ -64200,9 +64236,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 64,
+  "defillama_offset": 144,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1397
+  "query_cursor": 4,
+  "cycle": 1398
 }
