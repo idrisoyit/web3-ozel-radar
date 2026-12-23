@@ -35358,6 +35358,54 @@
       "reason": "no_reward_signal",
       "hash": "83d208ffb25f940a0d83c4a6",
       "exp": "2026-12-26T21:46:39.265450+00:00"
+    },
+    "agirails/actp-kernel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9f0b607226bdaca3354a4661",
+      "exp": "2026-12-26T21:51:40.650556+00:00"
+    },
+    "modarresi1913/AIONARA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6774907571b4c923bbd50778",
+      "exp": "2026-12-26T21:51:40.679771+00:00"
+    },
+    "BitStronghold/ai-crypto-wallet-finder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:51:40.679560+00:00"
+    },
+    "abhilov23/token-launchpad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d955f86c1acc133fc63951fa",
+      "exp": "2026-12-26T21:51:40.677031+00:00"
+    },
+    "KOMPAI-DEV/sheet-music-licence-proof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:51:40.683028+00:00"
+    },
+    "twentyOne2x/vvv-token-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a195598d311892a14274068f",
+      "exp": "2026-12-26T21:51:40.686469+00:00"
+    },
+    "sarivenia84-netizen/solpaper-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:51:40.686129+00:00"
+    },
+    "ArcherStride/phtgfo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T21:51:40.677414+00:00"
     }
   },
   "etags": {
@@ -64802,9 +64850,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 124,
+  "defillama_offset": 204,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1422
+  "query_cursor": 2,
+  "cycle": 1423
 }
