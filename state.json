@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "damir1233212/dlmm-pro-wallets@b1535eff741beab0f4c3363d93437c45ad3042ca": "2026-12-22T03:20:42.932246+00:00",
-    "hzpwe/selene-observer@b38b76309f2b8a2e0790c6fb852c86cba07da3f4": "2026-12-22T03:20:43.070477+00:00",
     "gyfps/plimsol@f5471dc6c0df98fe712f755d4082fe45899c682c": "2026-12-22T03:20:43.164322+00:00",
     "aangerk/solana-hourly-20261222@355b80293b9352077fcf4aa8a12532316f82017e": "2026-12-22T03:20:43.181101+00:00",
     "IamIamIam22/Solana@32fe5ad66d8525895ba9cbf0032be1ee8e3d3b36": "2026-12-22T03:20:43.217479+00:00",
@@ -6001,7 +5999,9 @@
     "lifinance/contracts@92b5a2fa9d48bd8aad1795b04265db1cedaea01f": "2026-12-23T08:55:44.857340+00:00",
     "HipoFinance/contract@0c0bdd6f8cafefaf629d309c2ce0440015252944": "2026-12-23T09:07:56.057673+00:00",
     "armanalabsai/arlcoin.io@2c8b3061d71f1d8474ca8b4dcded563c69ed4c63": "2026-12-23T09:15:39.637675+00:00",
-    "armanalabsai/arlcoin.io@403ae96fe2f5362bbbfb77c74ec7cd18f775a0cc": "2026-12-23T09:50:42.783581+00:00"
+    "armanalabsai/arlcoin.io@403ae96fe2f5362bbbfb77c74ec7cd18f775a0cc": "2026-12-23T09:50:42.783581+00:00",
+    "JupiterMetaLabs/jmdn@d1b98ab9a42899e36ff7995d774a13ea34347a7b": "2026-12-23T09:55:45.331001+00:00",
+    "ExitEvidenceLayer/exit-protocol-public@cff951384ce60a2284e08dcb78956565d3268354": "2026-12-23T09:56:40.689579+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
-      "last_sha": "b8b1a601ffab81a70aeafa0125a4bdc4bd52181a"
+      "last_sha": "d1b98ab9a42899e36ff7995d774a13ea34347a7b"
     }
   },
   "pending_reverify": {},
@@ -30082,6 +30082,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T09:51:44.316037+00:00"
+    },
+    "pcaversaccio/batch-distributor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "219dcef460ee53b19de24d7e",
+      "exp": "2026-12-26T09:56:40.677793+00:00"
+    },
+    "pcaversaccio/hardhat-project-template-ts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a187b7c7eeec778025e7b667",
+      "exp": "2026-12-26T09:56:40.682388+00:00"
+    },
+    "qaz19qpl/hourly-solana-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T09:56:40.690888+00:00"
+    },
+    "michealrunninghigh-glitch/solana-1h-momentum-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-26T09:56:40.690759+00:00"
+    },
+    "kzwarycz/epub-to-daily-obsidian": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:56:40.684658+00:00"
+    },
+    "Mitselwixel/solana-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:56:40.693468+00:00"
+    },
+    "Frrostless/makefun-solbar2-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:56:40.695788+00:00"
+    },
+    "Frrostless/makefun-solclean2-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T09:56:40.690148+00:00"
+    },
+    "recx82-ship-it/solana-clean-luna-makefun-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:56:40.696877+00:00"
+    },
+    "recx82-ship-it/solana-1h-bryanphan-makefun-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T09:56:40.695550+00:00"
+    },
+    "jakivvv12-ui/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T09:56:40.694431+00:00"
+    },
+    "Yuvi8990/Foundry-Smart-Contract-Lottery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ac0570304c4334f119ce36a7",
+      "exp": "2026-12-26T09:56:40.701295+00:00"
+    },
+    "akuntestinger/sol-breadth-basket-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T09:56:40.699434+00:00"
     }
   },
   "etags": {
@@ -37772,10 +37850,10 @@
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
-    "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
+    "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"46f5bb1d1a1ece5a87e114a00a513fee83c92481a1d45a4509959c0e576fbdfa\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
-    "commit:JupiterMetaLabs/jmdn:main": "\"f549750fc750cab9a78c2f903e0e98618371c5bae32d2b6c30b0faf2a161684a\"",
+    "commit:JupiterMetaLabs/jmdn:main": "\"69421bdebc7e954f4016a2aa5e0a2b0a5f38299b4b74d59edcb56d1e1d6dcdbb\"",
     "rel:JupiterMetaLabs/jmdn": "\"21d9046174d36802ffbac7b3e599472b4e476088254b1111244b9502199bda1d\""
   },
   "org_checked": {
@@ -59509,9 +59587,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 244,
+  "defillama_offset": 324,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1278
+  "query_cursor": 2,
+  "cycle": 1279
 }
