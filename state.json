@@ -25717,6 +25717,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T01:36:34.419349+00:00"
+    },
+    "vibheksoni/axiomtrade-rs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ff6e618881a6a9595d3bc93a",
+      "exp": "2026-12-26T01:41:30.342108+00:00"
+    },
+    "ellenhuang-makefun/solsprintdec21-cash-first": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T01:41:30.341773+00:00"
+    },
+    "ssjeje998-afk/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T01:41:30.345097+00:00"
+    },
+    "ssjeje998-afk/sol-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T01:41:30.346112+00:00"
+    },
+    "ssjeje998-afk/hourly-solana-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:41:30.345319+00:00"
+    },
+    "f-lab-jd/pool-citation-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:41:30.362946+00:00"
+    },
+    "wangentong50-cmyk/solana-momentum-rotation-1223-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T01:41:30.342204+00:00"
+    },
+    "wangentong50-cmyk/solana-breakout-rotation-1223-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T01:41:30.341850+00:00"
     }
   },
   "etags": {
@@ -55139,9 +55187,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 4,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1177
+  "query_cursor": 12,
+  "cycle": 1178
 }
