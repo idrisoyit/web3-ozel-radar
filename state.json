@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@129defcd88518cf303d489c3b7c3e325a51fef70": "2026-12-22T03:20:50.178690+00:00",
     "kudsoleze7544/how-to-configure-web3-arbitrage-bot-offchain-components@9c6626aaf9b59fd264f9bd4d7ec41a370893333e": "2026-12-22T03:20:50.186559+00:00",
     "Dujo6p9f7aa4/how-to-launch-arbitrage-bot-execution-parameters@3d4eb8b79b48d5f6169b7b9ee9a65dbde5253c4a": "2026-12-22T03:20:50.203955+00:00",
     "Calm-harbor611529/how-to-understand-web3-arbitrage-bot-offchain-components@9cd9a844ad76ed1188c4d442a2ba23af95b59dae": "2026-12-22T03:20:50.234238+00:00",
@@ -6001,7 +6000,8 @@
     "lifinance/widget@f4526cf386c3ea41d41c05eb8928de6c825d12c0": "2026-12-23T18:26:44.248388+00:00",
     "vectorialdata/terminal-mcp@1d43f95f3d9f905cf304e78aef99a655bb4c04ef": "2026-12-23T18:31:56.832321+00:00",
     "Gloriachinedu/lumenflow-contracts@703f6bde08e815be4d90e467082aaa1174f6329b": "2026-12-23T18:51:45.160814+00:00",
-    "Veinium/veinium@a3eaa4cdfd89db856f5bfe1a2016596399c42d5f": "2026-12-23T19:35:34.087887+00:00"
+    "Veinium/veinium@a3eaa4cdfd89db856f5bfe1a2016596399c42d5f": "2026-12-23T19:35:34.087887+00:00",
+    "hifriendbot/agentwallet-mcp@98444c78a7f69fe80ccc81214b357af10c0e41d9": "2026-12-23T20:11:38.694760+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -7902,7 +7902,7 @@
         "homepage": "https://hifriendbot.com/wallet",
         "reward_snippet": "for anything exploitable.\n\nWe pay for real findings in USDC on Base, per the tiers published at https://hifriendbot.com/wallet/#security: $50 (low), $150 (medium), $500 (high or critical). Two researchers have been paid through this channel in 2026. We answer "
       },
-      "exp": "2026-12-22T20:41:31.585202+00:00"
+      "exp": "2026-12-25T08:11:38.694765+00:00"
     },
     "satlayer/satlayer-sui": {
       "ok": true,
@@ -34870,6 +34870,24 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-26T20:06:37.889191+00:00"
+    },
+    "franchyreyes/ticketing-system": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T20:11:38.694252+00:00"
+    },
+    "ikun52521-max/solana-momentum-rotator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T20:11:38.694110+00:00"
+    },
+    "ikun52521-max/solana-clean-trend-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T20:11:38.693775+00:00"
     }
   },
   "etags": {
@@ -38210,7 +38228,7 @@
     "commit:anapests-2panted/Solscan-PC-Explorer-Tools:main": "\"da778267ea844adc8e3fa993ead3a9b546a0c8b13972e91bd134747cf2ec0529\"",
     "commit:lunged-34912-parade/1inch-Desktop-Aggregator-Enhanced:main": "\"774efaa28aa22f24c64d91e7e11c1563c4c941f2ba7d86dae67936635b2d03b0\"",
     "commit:ZK-VOTE/ZK-VOTE:main": "\"b8691dfa72ef98e696a1b1977010a5ec18a063debacc2f7c292650530229919e\"",
-    "commit:hifriendbot/agentwallet-mcp:main": "\"8abdf35e2090e987b70747278fcc62d5c2236a512e68ddfffefc88a2c473ab26\"",
+    "commit:hifriendbot/agentwallet-mcp:main": "\"e3d8fcdb9cf7b5c5625ca906c30b807d919ce55abbe26215df8cf5fb416bee95\"",
     "commit:Ajibobo-3/rune-rush-duel:main": "\"5fb65ad5e61cdaa53e0fef4dd7f04499573bba06490b687de719ac952bc9bc89\"",
     "commit:Yasir-Rehan/fixreview:main": "\"5fe4cc32275e1b448bf6b5654f9c1fef63771e15bae760069ad1acf12ba3d8f3\"",
     "commit:JpFernandes77/lastro-mvp:main": "\"5c169170d990dde8fd39c28d8009f96235305c0c77fe4f751a1fd68865f37ac6\"",
@@ -64314,9 +64332,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 384,
+  "defillama_offset": 76,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1401
+  "query_cursor": 12,
+  "cycle": 1402
 }
