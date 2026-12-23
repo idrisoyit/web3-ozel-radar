@@ -34623,6 +34623,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T19:26:56.829234+00:00"
+    },
+    "Certora/autoprover-skill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "56d08866929af37651fe1ef3",
+      "exp": "2026-12-26T19:31:59.316461+00:00"
+    },
+    "rhythmanbusnips/nkonel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T19:31:59.319402+00:00"
+    },
+    "ergodex/mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "32c01b07a9a93dadaf4caa44",
+      "exp": "2026-12-26T19:31:59.313121+00:00"
+    },
+    "1tonymoon/atlas-pulse-replay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:31:59.319019+00:00"
+    },
+    "ganjathang/perpup-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fccf4d561556f3aabf764283",
+      "exp": "2026-12-26T19:31:59.313504+00:00"
+    },
+    "ergodex/agent-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "06ee910270856f49ad284180",
+      "exp": "2026-12-26T19:31:59.312798+00:00"
     }
   },
   "etags": {
@@ -64067,9 +64103,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 132,
+  "defillama_offset": 212,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1393
+  "query_cursor": 12,
+  "cycle": 1394
 }
