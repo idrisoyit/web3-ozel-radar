@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Dujo6p9f7aa4/how-to-launch-arbitrage-bot-execution-parameters@3d4eb8b79b48d5f6169b7b9ee9a65dbde5253c4a": "2026-12-22T03:20:50.203955+00:00",
     "Calm-harbor611529/how-to-understand-web3-arbitrage-bot-offchain-components@9cd9a844ad76ed1188c4d442a2ba23af95b59dae": "2026-12-22T03:20:50.234238+00:00",
     "meadowfox280382/how-to-build-uniswap-arbitrage-bot-swap-routes@37e3b57d92449181d3eedc2b1c2645f93184549f": "2026-12-22T03:20:50.312908+00:00",
     "Violetse504340/how-to-get-started-with-web3-arbitrage-bot-offchain-components@0996a22cb8bfe2959958c3b65a414d71079303f3": "2026-12-22T03:20:50.524046+00:00",
@@ -6001,18 +6000,10 @@
     "Gloriachinedu/lumenflow-contracts@703f6bde08e815be4d90e467082aaa1174f6329b": "2026-12-23T18:51:45.160814+00:00",
     "Veinium/veinium@a3eaa4cdfd89db856f5bfe1a2016596399c42d5f": "2026-12-23T19:35:34.087887+00:00",
     "hifriendbot/agentwallet-mcp@98444c78a7f69fe80ccc81214b357af10c0e41d9": "2026-12-23T20:11:38.694760+00:00",
-    "Senpi-ai/senpi-skills@63b77cf8cc731bbd648806bef722509105270707": "2026-12-23T20:46:46.503698+00:00"
+    "Senpi-ai/senpi-skills@63b77cf8cc731bbd648806bef722509105270707": "2026-12-23T20:46:46.503698+00:00",
+    "SaabFi/token@9f9fafcbd2484974912fda7ff951293a495c1608": "2026-12-23T21:05:33.415261+00:00"
   },
   "verified_watched": {
-    "SaabFi/token": {
-      "branch": "main",
-      "size": 67,
-      "homepage": "https://saabfi.com/",
-      "lang": "solidity",
-      "stars": 0,
-      "last_sha": "80ec84529d6f7ee6c5eff2eae74e1864e3eb07f7",
-      "created_at": "2026-12-16T18:07:38Z"
-    },
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
       "branch": "main",
       "size": 22610,
@@ -7318,23 +7309,10 @@
   },
   "policy_cache": {
     "SaabFi/token": {
-      "ok": true,
+      "ok": false,
+      "reason": "no_reward_signal",
       "hash": "0ab1b1adbde9de6c1f9fc036",
-      "info": {
-        "channels": [
-          "E-posta: security@saabfi.com",
-          "Site/Form: https://docs.saabfi.com/bounty"
-        ],
-        "pvr": false,
-        "has_email": true,
-        "has_form": true,
-        "has_security_md": true,
-        "has_money": true,
-        "policy_url": "https://docs.saabfi.com/bounty",
-        "homepage": "https://saabfi.com/",
-        "reward_snippet": "ect; any future change will apply prospectively. Payment table Severity Payment Notes Critical 1,000 USDC Reproducible proof of concept required High 400 USDC Reproducible proof of concept required Medium 200 USDC Reproducible proof of concept required Low and"
-      },
-      "exp": "2026-12-22T18:23:08.214298+00:00"
+      "exp": "2026-12-26T21:05:33.774493+00:00"
     },
     "xnotok-ops/bounty-radar": {
       "ok": true,
@@ -35074,6 +35052,42 @@
       "reason": "no_reward_signal",
       "hash": "1e25e578596ee12cd5b978bd",
       "exp": "2026-12-26T21:02:18.240925+00:00"
+    },
+    "imsadur/Dexponentapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:06:32.373556+00:00"
+    },
+    "Shah-Limon/mantle-yieldguard-grant": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a753e29878cb55471401ee3a",
+      "exp": "2026-12-26T21:06:32.383504+00:00"
+    },
+    "newgodev/hopdesk-multihopper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "98e85f3aeff10ccc8539dd9a",
+      "exp": "2026-12-26T21:06:32.367146+00:00"
+    },
+    "Darkartt/Audit_Reports": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "c51b352fdea7adb50e3d84d1",
+      "exp": "2026-12-30T21:06:32.373143+00:00"
+    },
+    "emwaz/SnippingTool-Linux": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:06:32.369604+00:00"
+    },
+    "societyhatematt/aegis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9036f2ed329f80bfaba1d79f",
+      "exp": "2026-12-26T21:06:32.370874+00:00"
     }
   },
   "etags": {
@@ -35480,7 +35494,7 @@
     "commit:IngenieurKonate/Votons:main": "\"e8bcfabe0f780c42aa38521ea6c63fe365a0191f9cfc82286a1767a25dcdf8a8\"",
     "commit:mdronyvai1626-code/Edict:main": "\"7b3bdb5a7c48a5c1ebf3812aeb3e48e3fc72a78d730d8f9b235ec587fb15383a\"",
     "commit:ilsuocero/fsmp:main": "\"1dd7bd42063b46d4875c7cdd2716f8ee780708d773a3d7622c311446c0b5ae01\"",
-    "commit:SaabFi/token:main": "\"59e552846d54f9e7d6ebcf0fa875738bdf00dab24379fb67e14f8295a25e61d4\"",
+    "commit:SaabFi/token:main": "\"66a1a007fa4746161875a757fce3a7d08d45523157eff06367d77b89c8cfd05c\"",
     "commit:solana-dad/terminal:main": "\"ff7e381566f33673d2067cdde3e1df9f2d52b28dd17195e09037bd8aec4364e6\"",
     "commit:darkcodi/armageddon:main": "\"87cd036ad2c0d473302a88a6747939f4bc6caa2d66a40bb66720a3f59efab81b\"",
     "commit:term-finance/term-finance-listing-contracts:main": "\"dede40a109f74145321883e3ca8fb471bd9e2f1b0d0728ec1f81d676acb2b7b3\"",
@@ -64518,9 +64532,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 100,
+  "defillama_offset": 180,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1412
+  "query_cursor": 6,
+  "cycle": 1413
 }
