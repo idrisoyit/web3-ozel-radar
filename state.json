@@ -35844,6 +35844,36 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-26T23:26:29.705983+00:00"
+    },
+    "tomdebres/nockmark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ca30b0839406d32291a145f5",
+      "exp": "2026-12-26T23:31:52.168051+00:00"
+    },
+    "Trackergroknit/dbnzkp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dcd0944dcf43a9316717695c",
+      "exp": "2026-12-26T23:31:52.163622+00:00"
+    },
+    "MythicCaretakerTally/zueviv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T23:31:52.163811+00:00"
+    },
+    "choan616/password-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T23:31:52.192866+00:00"
+    },
+    "ButterflyDive/uugdvh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2161dc2fe4dc8c51d04e2bf1",
+      "exp": "2026-12-26T23:31:52.163542+00:00"
     }
   },
   "etags": {
@@ -65305,9 +65335,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 173,
+  "defillama_offset": 253,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1442
+  "query_cursor": 10,
+  "cycle": 1443
 }
