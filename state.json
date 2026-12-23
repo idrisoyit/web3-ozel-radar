@@ -33126,6 +33126,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T15:36:43.113070+00:00"
+    },
+    "Pr3eve6ti2o/bawa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a80dd2e5debdc718f2d63ba3",
+      "exp": "2026-12-26T15:41:44.000347+00:00"
+    },
+    "cutupdev/Solana-Copytrading-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:41:43.996797+00:00"
+    },
+    "cryptoadsagecny-tech/crypto-ads-agency": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:41:43.997015+00:00"
+    },
+    "UltraNecromancer/zjvurc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T15:41:43.996690+00:00"
+    },
+    "mba0003/Student-management-smart-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T15:41:44.009067+00:00"
     }
   },
   "etags": {
@@ -62567,9 +62597,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 332,
+  "defillama_offset": 24,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1347
+  "query_cursor": 8,
+  "cycle": 1348
 }
