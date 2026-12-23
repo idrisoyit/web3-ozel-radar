@@ -32180,6 +32180,54 @@
       "reason": "no_reward_signal",
       "hash": "72960c492e458e115f2abae6",
       "exp": "2026-12-26T13:41:35.989519+00:00"
+    },
+    "PolarisQ-xyz/polaris-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "39449741ebdf319deeffedbd",
+      "exp": "2026-12-26T13:46:38.711200+00:00"
+    },
+    "rayhelsabo954-glitch/clean-hourly-solana-quiet-ledger-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T13:46:38.718616+00:00"
+    },
+    "chenweibo751-blip/solana-bot-dec23-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T13:46:38.714061+00:00"
+    },
+    "useopenshare/openshare": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "36223dc1063e39ba6e09140c",
+      "exp": "2026-12-30T13:46:38.711685+00:00"
+    },
+    "luichengshuo-bit/bryanphan-solana-1h-bar-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T13:46:38.723285+00:00"
+    },
+    "XH1994/solscope-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T13:46:38.717077+00:00"
+    },
+    "Coder-bel/nft-mint-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "85eb4dd9ef0cc045896f4c1b",
+      "exp": "2026-12-26T13:46:38.727078+00:00"
+    },
+    "m-yusufuysal/baseguard-agent-plugins": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84acc2cc93f8349a2c0c528a",
+      "exp": "2026-12-26T13:46:38.720116+00:00"
     }
   },
   "etags": {
@@ -61621,9 +61669,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 44,
+  "defillama_offset": 124,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1324
+  "query_cursor": 6,
+  "cycle": 1325
 }
