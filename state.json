@@ -27377,6 +27377,30 @@
       "reason": "no_reward_signal",
       "hash": "ef9b07c49d8e70cf2816f688",
       "exp": "2026-12-26T05:41:33.710807+00:00"
+    },
+    "Oraclizer/statesync-gkr-settlement-evm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9808eefae953cb750de928ad",
+      "exp": "2026-12-26T05:46:26.901178+00:00"
+    },
+    "Edgywol/Solana_Ecosystem": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6e7b774e12424a04f25de5ff",
+      "exp": "2026-12-26T05:46:26.903754+00:00"
+    },
+    "ceyptoslim/custos-paperbot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:46:26.900476+00:00"
+    },
+    "artablok/crypto-security-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c6a14eacac0cb879dfbd4228",
+      "exp": "2026-12-26T05:46:26.900195+00:00"
     }
   },
   "etags": {
@@ -56801,9 +56825,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 44,
+  "defillama_offset": 124,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1227
+  "query_cursor": 8,
+  "cycle": 1228
 }
