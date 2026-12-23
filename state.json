@@ -35256,6 +35256,12 @@
       "reason": "no_reward_signal",
       "hash": "5e0bfbce0dc74e021ae9481d",
       "exp": "2026-12-26T21:26:39.143835+00:00"
+    },
+    "CryptoAPIs-io/cryptoapis-mcp-transactions-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e25e578596ee12cd5b978bd",
+      "exp": "2026-12-26T21:29:59.767190+00:00"
     }
   },
   "etags": {
@@ -64700,9 +64706,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 112,
+  "defillama_offset": 192,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1417
+  "query_cursor": 12,
+  "cycle": 1418
 }
