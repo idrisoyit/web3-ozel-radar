@@ -25885,6 +25885,48 @@
       "reason": "no_reward_signal",
       "hash": "eebb7fd745661abdf2f67e6c",
       "exp": "2026-12-26T01:56:28.524355+00:00"
+    },
+    "sosksksjxjsjsjsus-creator/eclipse-sniper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:01:55.938205+00:00"
+    },
+    "sanqiy/clean-sol-hourly-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T02:01:55.940791+00:00"
+    },
+    "Fibinachi/solana-bars-momentum-sprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T02:01:55.937608+00:00"
+    },
+    "pq-mesh/aetherweave": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bc5d9bdafeeb81affd9c63bf",
+      "exp": "2026-12-26T02:01:55.938947+00:00"
+    },
+    "LeonardoRyuta/weekend-bell": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf49c65debe3f0bb314a0d28",
+      "exp": "2026-12-26T02:01:55.935135+00:00"
+    },
+    "wavy012/solana-ecosystem-report": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:01:55.945858+00:00"
+    },
+    "0xkinno/causora": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T02:01:55.946370+00:00"
     }
   },
   "etags": {
@@ -55307,9 +55349,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 244,
+  "defillama_offset": 324,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1181
+  "query_cursor": 4,
+  "cycle": 1182
 }
