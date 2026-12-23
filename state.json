@@ -32472,6 +32472,24 @@
       "reason": "no_reward_signal",
       "hash": "110247e9bb44258f55fce7a5",
       "exp": "2026-12-26T14:11:40.807493+00:00"
+    },
+    "Shanumameyra/clean-hourly-solana-paper-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T14:16:40.788777+00:00"
+    },
+    "solanachetis/sgt-kotlin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7382e2137a6cb5c8339b0e70",
+      "exp": "2026-12-26T14:16:40.788454+00:00"
+    },
+    "Maxlarons/solana-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:16:40.788703+00:00"
     }
   },
   "etags": {
@@ -61913,9 +61931,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 136,
+  "defillama_offset": 216,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1330
+  "query_cursor": 10,
+  "cycle": 1331
 }
