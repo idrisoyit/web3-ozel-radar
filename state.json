@@ -28432,6 +28432,90 @@
         "reward_snippet": "production 6. Public disclosure is coordinated with the reporter  ## Bug Bounty  We are launching a formal bug bounty program. Until it is live, we commit to:  - **Credi"
       },
       "exp": "2026-12-24T20:06:24.336887+00:00"
+    },
+    "yovmiar19/clean-hourly-solana-dec22-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T08:11:39.915744+00:00"
+    },
+    "Diamondpeter/hourly-solana-dec23-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.932012+00:00"
+    },
+    "xsrazy/makefun-solana-breadth-23dec": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.914931+00:00"
+    },
+    "qavelxyz/qavel-prices": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e8b998890d52f1f627284842",
+      "exp": "2026-12-26T08:11:39.928724+00:00"
+    },
+    "Auuuaa/u-anhtan7d123-hourly-solana-trading-3554cf3e-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.914684+00:00"
+    },
+    "Mitselwixel/hourly-solana-rotation-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.922437+00:00"
+    },
+    "mhmadrfqh-fps/hourly-solana-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T08:11:39.920387+00:00"
+    },
+    "Dimah28/makefun-solana-hourly-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.915103+00:00"
+    },
+    "yyzsksk/solana-hourly-3554-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T08:11:39.915292+00:00"
+    },
+    "bmasterlab/nda-mvp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:11:39.955097+00:00"
+    },
+    "rupika-agent/hourly-solana-trading-bot-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T08:11:39.932323+00:00"
+    },
+    "pradoaguiarcesar-coder/defi-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:11:39.953733+00:00"
+    },
+    "munimtechnologies/contest-exploit-overlap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T08:11:39.926716+00:00"
+    },
+    "Shubham-Singh-Shoora/Beacon-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3b43763c582395c5c784b8f6",
+      "exp": "2026-12-26T08:11:39.952029+00:00"
     }
   },
   "etags": {
@@ -57859,9 +57943,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 36,
+  "defillama_offset": 116,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1256
+  "query_cursor": 14,
+  "cycle": 1257
 }
