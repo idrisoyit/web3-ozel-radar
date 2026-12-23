@@ -33666,6 +33666,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T17:21:38.643951+00:00"
+    },
+    "Glimorr/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:26:54.472708+00:00"
+    },
+    "feralcloudshaft/ncuroi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:26:54.472791+00:00"
+    },
+    "ChieftainDisconnect/mdnexl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:26:54.489536+00:00"
+    },
+    "nadirblazesoar/tuxkuz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:26:54.473132+00:00"
+    },
+    "LeopardDetonate/jqsepy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:26:54.487265+00:00"
+    },
+    "Vasant18/X-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:26:54.507537+00:00"
+    },
+    "FernandoLisee/crypto-skyscaper-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9055e2da5de7a7eafa1b1f67",
+      "exp": "2026-12-26T17:26:54.474657+00:00"
+    },
+    "identity-md-launches/launch-3857-workflow-frontend-stage-context": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:26:54.487058+00:00"
+    },
+    "Forcechelocate/tealvl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T17:26:54.492548+00:00"
+    },
+    "kassandraoftroy/lean-account": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:26:54.494850+00:00"
     }
   },
   "etags": {
@@ -63107,9 +63167,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 72,
+  "defillama_offset": 152,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1368
+  "query_cursor": 14,
+  "cycle": 1369
 }
