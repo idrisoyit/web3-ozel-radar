@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "RobOHt/metorial-gate-xray@a96b751c86339ead255f34cb1511ebdc8126a365": "2026-12-22T03:16:53.497749+00:00",
     "meridianxfun/MeridianX@cfefc85765a05aaed9537abd14bbb65d27705ec6": "2026-12-22T03:16:56.936038+00:00",
     "harbourlark/crypto-copilotkit-agent@65395bd561a305a5f382e4037ff8e9afda4f8748": "2026-12-22T03:16:57.005772+00:00",
     "Nadizin/noir-vault@5c86c93a8731ad5124485b14208d3f0f06361290": "2026-12-22T03:20:41.738392+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/website@7c1365064641da1525890526348e66a52f3e2f8a": "2026-12-22T23:52:03.080452+00:00",
     "1inch/fusion-protocol@b68b27b537079214ade923ed1fd54cd81cca668d": "2026-12-23T00:02:20.664748+00:00",
     "ConcatenaLabs/compages@2f77dbeab1561f9710cd749855a2b2bb022ad7c9": "2026-12-23T00:26:23.452083+00:00",
-    "ConcatenaLabs/compages@f385fd9f60c285b7db40d96b0073f783afde2187": "2026-12-23T00:40:41.446108+00:00"
+    "ConcatenaLabs/compages@f385fd9f60c285b7db40d96b0073f783afde2187": "2026-12-23T00:40:41.446108+00:00",
+    "corsur/swarm-tips@9d9e89e5862af6ea698c89e7a7fb860ebe340471": "2026-12-23T02:45:43.943353+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6137,7 +6137,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "5b85742189f0b9bf988f8f0e0256dc3e5daf5267"
+      "last_sha": "9d9e89e5862af6ea698c89e7a7fb860ebe340471"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6595,7 +6595,7 @@
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
-    "corsur/swarm-tips": "2026-12-22T17:05:51.006604+00:00",
+    "corsur/swarm-tips": "2026-12-23T02:45:43.943353+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00"
   },
@@ -26846,7 +26846,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"27ea22c66d0658b4697651f5430e7775aabcc9d051d57de1917aee48d1b92b53\"",
+    "commit:corsur/swarm-tips:main": "\"5f577cf599680143e4294398ac9131afa355c6477cc6f69378db8de2fb2043e2\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -55673,9 +55673,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 268,
+  "defillama_offset": 348,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1191
+  "query_cursor": 0,
+  "cycle": 1192
 }
