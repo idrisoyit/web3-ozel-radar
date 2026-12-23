@@ -25681,6 +25681,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T01:32:00.666333+00:00"
+    },
+    "evanmedi91/solana-bar-paper-steady-climb-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:36:34.408690+00:00"
+    },
+    "him6794/makefun-solana-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T01:36:34.408087+00:00"
+    },
+    "Tuapaaas/hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:36:34.408236+00:00"
+    },
+    "packsaviorcleanse/rtetpn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T01:36:34.420082+00:00"
+    },
+    "duongnq2798/real-depth-index": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b8dbfe312387411818d25c04",
+      "exp": "2026-12-26T01:36:34.419487+00:00"
+    },
+    "paultimfv/ore-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:36:34.419349+00:00"
     }
   },
   "etags": {
@@ -55103,9 +55139,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 232,
+  "defillama_offset": 312,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1176
+  "query_cursor": 14,
+  "cycle": 1177
 }
