@@ -7223,6 +7223,10 @@
     "ConcatenaLabs/compages": {
       "open": false,
       "exp": "2026-12-25T00:26:24.262177+00:00"
+    },
+    "metaplex-foundation/metaplex-program-library": {
+      "open": false,
+      "exp": "2026-12-25T03:16:36.072670+00:00"
     }
   },
   "policy_cache": {
@@ -26425,6 +26429,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T03:11:32.573062+00:00"
+    },
+    "metaplex-foundation/metaplex-program-library": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "4141156487373671b69cb294",
+      "exp": "2026-12-28T03:16:35.785541+00:00"
+    },
+    "Townsvilledh/fluid-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "240d0fc846ee90d7f76d0c9c",
+      "exp": "2026-12-26T03:16:35.812995+00:00"
+    },
+    "solana-rpc/shipstern": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:16:35.786385+00:00"
+    },
+    "sava-software/idl-clients": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:16:35.813951+00:00"
+    },
+    "metaplex-foundation/mpl-inscription": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "78d384ce220979edc5c59185",
+      "exp": "2026-12-26T03:16:35.785438+00:00"
+    },
+    "JPark620/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:16:35.811223+00:00"
+    },
+    "emotionoximagine/eraduk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "63845e06fcf31626081b2e47",
+      "exp": "2026-12-26T03:16:35.808256+00:00"
+    },
+    "ChieftainDisconnect/zekycr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6aad1837a3a711f716fdb4d6",
+      "exp": "2026-12-26T03:16:35.805622+00:00"
     }
   },
   "etags": {
@@ -55847,9 +55899,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 360,
+  "defillama_offset": 52,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1197
+  "query_cursor": 4,
+  "cycle": 1198
 }
