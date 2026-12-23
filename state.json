@@ -26513,6 +26513,18 @@
       "reason": "no_reward_signal",
       "hash": "dafacafe16f767f8d72d465d",
       "exp": "2026-12-26T03:21:26.775056+00:00"
+    },
+    "blinkenstephanie/nofalta-pay-evm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:26:19.136759+00:00"
+    },
+    "NatGeo-DAO/museum-sandbox": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:26:19.136674+00:00"
     }
   },
   "etags": {
@@ -55935,9 +55947,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 132,
+  "defillama_offset": 212,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1199
+  "query_cursor": 0,
+  "cycle": 1200
 }
