@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "shaodi2026/solgrid-radar@5f681acc4f3b41db49aca8068cb4e697330fb196": "2026-12-22T03:20:43.283951+00:00",
     "silver-wren-74/sol-1h-8d67937f-entry@829e2bc623ef524b18d0d3eb6c673a045db0d21f": "2026-12-22T03:20:43.291556+00:00",
     "hzpwe/mantis@2857bbc761a6a7f9e3f1d9cfaef5928b565f5d37": "2026-12-22T03:20:43.425274+00:00",
     "Nkai2024/memebot-cloud@d46a10b059291a6690c3ba52d64a987abb414390": "2026-12-22T03:20:43.494209+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@9b98df0bc90684b978eff5406fda8c0e3445fe44": "2026-12-23T10:05:34.799390+00:00",
     "ExitEvidenceLayer/exit-protocol-public@12c4023299ffc72031c3ee9d706dc0c148974cef": "2026-12-23T10:06:44.228669+00:00",
     "LFDT-Lineth/lineth-monorepo@79aade0b630abc94d4353d2585f644632ac710d1": "2026-12-23T10:15:41.425953+00:00",
-    "armanalabsai/arlcoin.io@6f66d7575c8684f65b7644db2f77aecabb068c1b": "2026-12-23T10:25:34.978771+00:00"
+    "armanalabsai/arlcoin.io@6f66d7575c8684f65b7644db2f77aecabb068c1b": "2026-12-23T10:25:34.978771+00:00",
+    "HipoFinance/contract@6f3fbe0dde5534963258b654fcf9f101debe734a": "2026-12-23T10:31:13.830331+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6110,7 +6110,7 @@
       "lang": "typescript",
       "stars": 306,
       "created_at": "2023-03-04T04:56:42Z",
-      "last_sha": "3751f8a44945e2d7117e6ee9bf2256f911bb8eaa"
+      "last_sha": "6f3fbe0dde5534963258b654fcf9f101debe734a"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -30478,6 +30478,96 @@
       "reason": "no_reward_signal",
       "hash": "aa448e9a96ccb2f28d0b6295",
       "exp": "2026-12-26T10:26:27.303071+00:00"
+    },
+    "veriq-protocol/Veriq-Protocol": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "cef2ed56e728306fb09a5d88",
+      "exp": "2026-12-30T10:32:12.277815+00:00"
+    },
+    "Rapisterr/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:32:12.269883+00:00"
+    },
+    "Mitselwixel/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:32:12.273371+00:00"
+    },
+    "imusic-487/solana-1h-bar-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T10:32:12.263575+00:00"
+    },
+    "frz14/cryptomania": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bde7b81cb963c85cc8619707",
+      "exp": "2026-12-26T10:32:12.269323+00:00"
+    },
+    "MakeFunWithSuuto/u-bryanphan-solana-1h-bar-paper-8d67937f-202612231928": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:32:12.269533+00:00"
+    },
+    "MakeFunWithSuuto/u-luna-dev-clean-hourly-solana-7ff27998-202612231929": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:32:12.266236+00:00"
+    },
+    "MakeFunWithSuuto/u-anhtan7d123-hourly-solana-trading-c7512e04-202612231928": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:32:12.269210+00:00"
+    },
+    "ruri08219/solana1h-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:32:12.277676+00:00"
+    },
+    "Minergold121/solana-clean-20261223-w1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:32:12.275257+00:00"
+    },
+    "sw897636-web/hourly-solana-regime-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T10:32:12.284226+00:00"
+    },
+    "zsayx77/solana-hourly-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:32:12.273149+00:00"
+    },
+    "qaz19qpl/hourly-solana-bot-2-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T10:32:12.275435+00:00"
+    },
+    "conwayailabs-wq/conway-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a3fc6f0202801b4a03538aa5",
+      "exp": "2026-12-26T10:32:12.280343+00:00"
+    },
+    "didimsi/inspection-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:32:13.360978+00:00"
     }
   },
   "etags": {
@@ -33262,7 +33352,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"e8b6c10d5adf50f1b8e8713a8ce695556618ca7c14c03f54c853f51b985d8fcf\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
-    "commit:HipoFinance/contract:main": "\"896c7f23d149f010b8bb83afd97209954fc0b7171780e4fcf0ed95f5f41a671e\"",
+    "commit:HipoFinance/contract:main": "\"600807c6c2f3378ed32855a58478eb8b0e1624bb27b82702171ceddcfbcbe399\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -59905,9 +59995,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 28,
+  "defillama_offset": 108,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1285
+  "query_cursor": 4,
+  "cycle": 1286
 }
