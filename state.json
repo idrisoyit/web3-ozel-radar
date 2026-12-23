@@ -35418,6 +35418,66 @@
       "reason": "no_reward_signal",
       "hash": "839f1e432e2422475a8b4a54",
       "exp": "2026-12-26T21:56:23.136326+00:00"
+    },
+    "newgodev/veilclear": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6b2be3db159bba738f597177",
+      "exp": "2026-12-26T22:02:30.445814+00:00"
+    },
+    "deva1999/hourly-solana-reversion-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T22:02:30.426814+00:00"
+    },
+    "hioraeriska/clean-anneal-ledger-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-26T22:02:30.422670+00:00"
+    },
+    "Rapidshaterminal46/jexoes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T22:02:30.444801+00:00"
+    },
+    "karmilanerila/solana-1h-bar-dec22-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3c357b9166daf31ad273503a",
+      "exp": "2026-12-26T22:02:30.424920+00:00"
+    },
+    "QuiXilver777/QuiXilver777": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T22:02:30.422038+00:00"
+    },
+    "newgodev/veillaunch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "395e12e33f0a5fb239a5b2d2",
+      "exp": "2026-12-26T22:02:30.445354+00:00"
+    },
+    "newgodev/veilflap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "37f5f1c2b218330efb3677f2",
+      "exp": "2026-12-26T22:02:30.445489+00:00"
+    },
+    "transgreen-io/transgreen-glocal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b6c8f6613e08808ff5cbf5d0",
+      "exp": "2026-12-26T22:02:30.421744+00:00"
+    },
+    "DASMAC-com/dropset": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "81af65b8eb82244433b24ed4",
+      "exp": "2026-12-26T22:02:30.422194+00:00"
     }
   },
   "etags": {
@@ -64862,9 +64922,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 284,
+  "defillama_offset": 364,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1424
+  "query_cursor": 14,
+  "cycle": 1425
 }
