@@ -32724,6 +32724,42 @@
       "reason": "no_reward_signal",
       "hash": "ffcdddea9add249cbce234ea",
       "exp": "2026-12-26T14:46:54.688944+00:00"
+    },
+    "shincanx/sol-hourly-dec22-e3-5wiif0": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T14:51:41.566724+00:00"
+    },
+    "crystas-sc/Casslock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80c67d7b214bd128376c2436",
+      "exp": "2026-12-26T14:51:41.596983+00:00"
+    },
+    "Miniswarm/biq-vercel-ai-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:51:41.566441+00:00"
+    },
+    "moonwell-fi/moonwell-contracts-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:51:41.583154+00:00"
+    },
+    "identity-md-launches/launch-3847-workflow-contract-stage-context": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:51:41.579836+00:00"
+    },
+    "muhammedsileola94-cyber/Home-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:51:41.596502+00:00"
     }
   },
   "etags": {
@@ -62165,9 +62201,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 308,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1337
+  "query_cursor": 12,
+  "cycle": 1338
 }
