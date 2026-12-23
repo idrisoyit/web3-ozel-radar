@@ -27521,6 +27521,60 @@
       "reason": "no_reward_signal",
       "hash": "21cee552c6f561c312c3da03",
       "exp": "2026-12-26T06:02:00.245856+00:00"
+    },
+    "BotShelfVampire/chain-intel-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bb2341dca9221ea14929a412",
+      "exp": "2026-12-26T06:11:38.347325+00:00"
+    },
+    "deepdivepoint-jpg/solana-feed-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92aae786d9a1d749d555d13f",
+      "exp": "2026-12-26T06:11:38.344093+00:00"
+    },
+    "Moh-dakai/solana-regime-momentum-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T06:11:38.343695+00:00"
+    },
+    "stephanet88/onchain-stocks-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:11:38.348344+00:00"
+    },
+    "mikegianfelice/Hunter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fca82388795f71340b183f31",
+      "exp": "2026-12-26T06:11:38.363965+00:00"
+    },
+    "ilhamfachrudin-24/blunder-radar-ai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a11eb10ad5150a68f672c352",
+      "exp": "2026-12-26T06:11:38.346623+00:00"
+    },
+    "Pkaulsjs/solana-ecosystem-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:11:38.363532+00:00"
+    },
+    "kingofseas2/Zk-Rollup-Validator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:11:38.364211+00:00"
+    },
+    "Conflux-Chain/conflux-mcp-defi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:11:38.344220+00:00"
     }
   },
   "etags": {
@@ -56945,9 +56999,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 56,
+  "defillama_offset": 136,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1232
+  "query_cursor": 14,
+  "cycle": 1233
 }
