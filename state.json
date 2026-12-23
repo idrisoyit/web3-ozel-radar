@@ -26763,6 +26763,42 @@
       "reason": "no_reward_signal",
       "hash": "cc15dff2ef55a352a63077ef",
       "exp": "2026-12-26T04:11:35.378173+00:00"
+    },
+    "kazah-png/lattice-stark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "44a7b5ddd17162f6c03227ab",
+      "exp": "2026-12-26T04:16:30.914432+00:00"
+    },
+    "MaksimGalatin/longtail-truth-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4630283692f0477760cd5c0",
+      "exp": "2026-12-26T04:16:30.914095+00:00"
+    },
+    "alqamarzz/solana-ecosystem-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:16:30.913934+00:00"
+    },
+    "MaksimGalatin/blinkshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e731197d89eefd7b0fb5390a",
+      "exp": "2026-12-26T04:16:30.914273+00:00"
+    },
+    "Hel-Phone/HelPhone": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a7e0561fd645644f042d8405",
+      "exp": "2026-12-26T04:16:30.914625+00:00"
+    },
+    "leticiaalmeida-prod/solana-endpoint-record": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:16:30.928815+00:00"
     }
   },
   "etags": {
@@ -56185,9 +56221,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 156,
+  "defillama_offset": 236,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1209
+  "query_cursor": 12,
+  "cycle": 1210
 }
