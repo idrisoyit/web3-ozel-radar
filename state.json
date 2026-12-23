@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "bmbngn/solana-hourly-trail-1222@2b116b021057d0f4a43e85ab1461766b425b6ea3": "2026-12-22T03:20:43.249598+00:00",
     "joezzy-web3/Setae@dcb88982cfcd897f0bb231657fe81898bd49e240": "2026-12-22T03:20:43.261494+00:00",
     "shaodi2026/solgrid-radar@5f681acc4f3b41db49aca8068cb4e697330fb196": "2026-12-22T03:20:43.283951+00:00",
     "silver-wren-74/sol-1h-8d67937f-entry@829e2bc623ef524b18d0d3eb6c673a045db0d21f": "2026-12-22T03:20:43.291556+00:00",
@@ -6001,7 +6000,8 @@
     "ExitEvidenceLayer/exit-protocol-public@cff951384ce60a2284e08dcb78956565d3268354": "2026-12-23T09:56:40.689579+00:00",
     "HipoFinance/contract@3751f8a44945e2d7117e6ee9bf2256f911bb8eaa": "2026-12-23T10:01:05.141512+00:00",
     "armanalabsai/arlcoin.io@9b98df0bc90684b978eff5406fda8c0e3445fe44": "2026-12-23T10:05:34.799390+00:00",
-    "ExitEvidenceLayer/exit-protocol-public@12c4023299ffc72031c3ee9d706dc0c148974cef": "2026-12-23T10:06:44.228669+00:00"
+    "ExitEvidenceLayer/exit-protocol-public@12c4023299ffc72031c3ee9d706dc0c148974cef": "2026-12-23T10:06:44.228669+00:00",
+    "LFDT-Lineth/lineth-monorepo@79aade0b630abc94d4353d2585f644632ac710d1": "2026-12-23T10:15:41.425953+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6065,7 +6065,7 @@
       "lang": "go",
       "stars": 129,
       "created_at": "2023-08-22T13:30:11Z",
-      "last_sha": "63e1c52b5c3425387e01de4407ee1684791befdf"
+      "last_sha": "79aade0b630abc94d4353d2585f644632ac710d1"
     },
     "kerne-protocol/contracts-public": {
       "branch": "main",
@@ -7485,7 +7485,7 @@
         "homepage": "https://linea.build",
         "reward_snippet": "Developer documentation Lineascan Blockchain explorer Network Status Bug Bounty Resources Linea Names Your Linea username Blog Latest updates from Linea Community Forum"
       },
-      "exp": "2026-12-22T18:51:42.697464+00:00"
+      "exp": "2026-12-24T22:15:41.709462+00:00"
     },
     "kerne-protocol/contracts-public": {
       "ok": true,
@@ -30364,6 +30364,48 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-26T10:11:56.528871+00:00"
+    },
+    "m1651/makefun-bryan-solana-paper-1800": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:16:42.920102+00:00"
+    },
+    "kunikuoas/hourly-sol-bot-dec23b": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T10:16:42.926476+00:00"
+    },
+    "sanschiko3-dotcom/clean-hourly-solana-20261223-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:16:42.919981+00:00"
+    },
+    "yin993/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:16:42.920212+00:00"
+    },
+    "sanschiko3-dotcom/solana-1h-sprint-20261223-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:16:42.925627+00:00"
+    },
+    "yin993/solana-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:16:42.922354+00:00"
+    },
+    "marinade-finance/liquid-staking-program": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:16:42.956878+00:00"
     }
   },
   "etags": {
@@ -30528,7 +30570,7 @@
     "commit:corbet-cal/calg:main": "\"7ff40308643fe8e5af2a5e629ca8801a365c36644e6ae4faa2900e3c421b1a30\"",
     "commit:o3ku/agent-browse-bridge:main": "\"86d437c02a875c22aff7be9de7ba2761996b7f640fd3902084c3a1d35b1d8dc0\"",
     "commit:bsv-blockchain/teranode:main": "\"70a14572b007e592665fadd7795cc50ecc50e591415a2af4ac6dadb2d2059188\"",
-    "commit:LFDT-Lineth/lineth-monorepo:main": "\"dd7745d6f041945843538f5e385bdd6296fd3ae2bcd99ff32e7cb80e2ab2ddf5\"",
+    "commit:LFDT-Lineth/lineth-monorepo:main": "\"312080fefa2b5fad6ad61922187a48f0e7394a7dc6fe1679e53c6160eb2b03aa\"",
     "commit:whoyoujoshin/aether:main": "\"568c680431a21a8c8cfc2a81b02bbc90e347e8ba79fd8dd2888cde2c3532e7d7\"",
     "commit:sorotrail/SoroBeacon:main": "\"657ab414c63968a750997e5a89aeab137d23cc993783088c2956f00043777524\"",
     "commit:adamdecaf/hardest-blocks:master": "\"8b7c1c46bfc81c66b4d0cc7bcb0d889bb2a7be81f216e52fa4a9b820a38bec22\"",
@@ -32781,7 +32823,7 @@
     "commit:hyperionez/zeNitH-BE:main": "\"6bfc69d316e792e572d52f839acaea025b02de9ad341c5622642697ef77e1ceb\"",
     "commit:vidichain/vidi-models:main": "\"02cf353553a02b6b13f664f36c01448f2248f0216a72afa1432fd7e85923c5d2\"",
     "commit:celestiaorg/cosmos-sdk:main": "\"b7c60b7e8b2599f54cddb26762bb013dfcf37cdf6e0783c317fe3660ccc498a7\"",
-    "rel:LFDT-Lineth/lineth-monorepo": "\"802fc8b9e4457a3857c07d6c4069ab5877e1cede4527ec54bea3aba8b8593c36\"",
+    "rel:LFDT-Lineth/lineth-monorepo": "\"4a1c198b1453d690f03fcd8fec54283c5804c1d455961dea3ba0450ba493f70d\"",
     "commit:cosmos/gaia:main": "\"49942678e91ea209d326acec9d9ddc7b8b24d3b38aa35f96ccf0d6712644a7e1\"",
     "commit:barestate-ai/rowan-demo-vault:main": "\"6fe24fe7d10c135a0f37d6e315eab9f8d4d83c8280c3f6b2adb85b3fb2cce29c\"",
     "commit:emiperez997/code-foundry:main": "\"7354f147f4406e3aea41b2b84e819899b3bde07fe0a4c374ba41ff64dd772ac2\"",
@@ -59791,9 +59833,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1282
+  "query_cursor": 10,
+  "cycle": 1283
 }
