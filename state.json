@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "harbourlark/crypto-copilotkit-agent@65395bd561a305a5f382e4037ff8e9afda4f8748": "2026-12-22T03:16:57.005772+00:00",
     "Nadizin/noir-vault@5c86c93a8731ad5124485b14208d3f0f06361290": "2026-12-22T03:20:41.738392+00:00",
     "devshaydez/scrub@b8bc115a97b8b065eac90e83b8a8c9c9af5c9179": "2026-12-22T03:20:41.999657+00:00",
     "alina-dev626/sol-hourly-luna22@e5959a2ee0437036171f189ed96577b86225f3ac": "2026-12-22T03:20:42.017031+00:00",
@@ -6001,7 +6000,8 @@
     "ConcatenaLabs/compages@2f77dbeab1561f9710cd749855a2b2bb022ad7c9": "2026-12-23T00:26:23.452083+00:00",
     "ConcatenaLabs/compages@f385fd9f60c285b7db40d96b0073f783afde2187": "2026-12-23T00:40:41.446108+00:00",
     "corsur/swarm-tips@9d9e89e5862af6ea698c89e7a7fb860ebe340471": "2026-12-23T02:45:43.943353+00:00",
-    "corsur/swarm-tips@846d9d428e8b0efa384e4dd2d8f69141c277050b": "2026-12-23T03:01:02.936339+00:00"
+    "corsur/swarm-tips@846d9d428e8b0efa384e4dd2d8f69141c277050b": "2026-12-23T03:01:02.936339+00:00",
+    "maikershq/x402-referral@08849c1a611f009e62cc2e2019123cf7a231f594": "2026-12-23T04:11:35.377720+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -8109,7 +8109,7 @@
         "homepage": "https://x402-referral-app.vercel.app",
         "reward_snippet": "## Security  - Smart contracts audited: ❌ (TODO) - Bug bounty program: ❌ (TODO) - Report vulnerabilities: security@maikers.com"
       },
-      "exp": "2026-12-23T01:56:21.310274+00:00"
+      "exp": "2026-12-24T16:11:35.377722+00:00"
     },
     "bolyra/bolyra": {
       "ok": true,
@@ -26733,6 +26733,36 @@
       "reason": "no_reward_signal",
       "hash": "febfab72d22ee05998b5d439",
       "exp": "2026-12-26T04:06:26.985891+00:00"
+    },
+    "CrossProductionSense/izqtgt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T04:11:35.370882+00:00"
+    },
+    "klintworthbowthorpe/chainlink-cre-migration-lint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "68c92fcd0df1c64647976640",
+      "exp": "2026-12-26T04:11:35.384657+00:00"
+    },
+    "iamdanielyun/caldera": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "609ec08f815f6d066b2bf729",
+      "exp": "2026-12-26T04:11:35.384916+00:00"
+    },
+    "rxz2628/data-memecoin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T04:11:35.372155+00:00"
+    },
+    "fairmarktrade/fairmark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cc15dff2ef55a352a63077ef",
+      "exp": "2026-12-26T04:11:35.378173+00:00"
     }
   },
   "etags": {
@@ -31610,7 +31640,7 @@
     "commit:DefiAudit0x/smart-contract-auditor:main": "\"6080349b8caac8ace1fe5e36dfd926534abbc9fc242bd280bf6b5b503b78c38b\"",
     "commit:awelist/awesome-defi:main": "\"5396bcb67506b8cb5991d8aa6560f7c51c249d8d7bad3cc083bf7b698fce6666\"",
     "commit:agadape/ghost-index:main": "\"055bbeec281b75c3c6dffd2c4d6e0c2886d5753a17e84d7e0feb63fcc0122d0a\"",
-    "commit:maikershq/x402-referral:main": "\"1d27af4f9ea7f018c45fab2b623d2c04180a7dd6eb4ab4d96164b50b36fef87d\"",
+    "commit:maikershq/x402-referral:main": "\"de55ff57db4e71872137bf21ec6e3657568cce53ba56f080072473c5a14f3a83\"",
     "commit:LabsCrypt/flowfi:main": "\"3e92ec61a94fb00091c8c32a11a9ad31ffce76b2445f0e1f7f02ab9ed1d58580\"",
     "commit:wujunweis/web3-university:main": "\"543f849fd0b5ca7c65a258df2aa90fc77b75f60a181eb06c93c4ee6bbe5f617f\"",
     "commit:radcrew/cryptopets:main": "\"ec13eb3edec98cc8f97939261747c14fd8dab2ff497d2e5ef4daeb23f3c05f6c\"",
@@ -56155,9 +56185,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 76,
+  "defillama_offset": 156,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1208
+  "query_cursor": 14,
+  "cycle": 1209
 }
