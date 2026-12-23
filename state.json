@@ -35874,6 +35874,36 @@
       "reason": "no_reward_signal",
       "hash": "2161dc2fe4dc8c51d04e2bf1",
       "exp": "2026-12-26T23:31:52.163542+00:00"
+    },
+    "Richat1801/u-anhtan7d123-hourly-solana-trading-c7512e04-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T23:36:25.393208+00:00"
+    },
+    "x7/vale-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T23:36:25.396131+00:00"
+    },
+    "QuiXilver777/7702shield-lite": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "60a7adc81567d5c72ac332f8",
+      "exp": "2026-12-26T23:36:25.396458+00:00"
+    },
+    "pq402/pq402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T23:36:25.393578+00:00"
+    },
+    "Sentinel-Bluebuilder/sentinel-solana-dvpn-macos": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0d064961ae6ec94b015984cb",
+      "exp": "2026-12-26T23:36:25.406780+00:00"
     }
   },
   "etags": {
@@ -65335,9 +65365,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 253,
+  "defillama_offset": 333,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1443
+  "query_cursor": 8,
+  "cycle": 1444
 }
