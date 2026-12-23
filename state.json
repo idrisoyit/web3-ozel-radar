@@ -27317,6 +27317,66 @@
       "reason": "no_reward_signal",
       "hash": "7e9c800870517b87ced21434",
       "exp": "2026-12-26T05:36:23.074562+00:00"
+    },
+    "jokly/stackwatch": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "ca6bdc577259a0e9a24357bc",
+      "exp": "2026-12-30T05:41:33.764435+00:00"
+    },
+    "flwindb/makefun-solana-sprint-dec22": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "7f567b82c7e40c9719cbcb0a",
+      "exp": "2026-12-30T05:41:33.710912+00:00"
+    },
+    "dingyouGM/agent-plaza": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0aa2e1c3889dc2529b3bc892",
+      "exp": "2026-12-26T05:41:33.710548+00:00"
+    },
+    "blinkenstephanie/nofalta-pay-bnb-privacy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:41:33.745898+00:00"
+    },
+    "tenmilia/solana-cherry-pick": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:41:33.710448+00:00"
+    },
+    "anabrous1/blockchainiq-solana-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T05:41:33.711575+00:00"
+    },
+    "th3nolo/aave-v3-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a7d779b278d87e008a5d10f2",
+      "exp": "2026-12-26T05:41:33.738414+00:00"
+    },
+    "creasylol/stoa-rhc-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e3f22aa3d6a563d4682ef7c5",
+      "exp": "2026-12-26T05:41:33.735252+00:00"
+    },
+    "elhadjipapealaminesarr-creator/ndimbal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ad6324d93054415c8f29c739",
+      "exp": "2026-12-26T05:41:33.737887+00:00"
+    },
+    "funboy322/solborn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef9b07c49d8e70cf2816f688",
+      "exp": "2026-12-26T05:41:33.710807+00:00"
     }
   },
   "etags": {
@@ -56741,9 +56801,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 352,
+  "defillama_offset": 44,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1226
+  "query_cursor": 10,
+  "cycle": 1227
 }
