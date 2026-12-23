@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "liuyue449-spec/u-luna-dev-clean-hourly-solana-7ff27998@ffcdbe4e133c5a5f7ea3039007f613a590b2dbc1": "2026-12-22T03:20:42.188349+00:00",
-    "liuyue449-spec/u-bryanphan-solana-1h-bar-paper-8d67937f@9e35b16eea3b6e11c9ee062cd2a1139b3f322c5f": "2026-12-22T03:20:42.225660+00:00",
     "stfu-onad/soltrade-20261222-1002@661e1c52b7f5a3d8d243b4673871f78a4b1c2e39": "2026-12-22T03:20:42.231851+00:00",
     "alina-dev626/sol-hourly-bryan21@b7ae2ad98d9e27e4464ed784d4a0af33bee999bc": "2026-12-22T03:20:42.238883+00:00",
     "maelaozera/solana-hourly-momentum-c7512e04@b078ee276d294ab9239cdb5f5ea3fa8db847e0bc": "2026-12-22T03:20:42.248651+00:00",
@@ -6001,7 +5999,9 @@
     "ConcatenaLabs/pignus@1f12bf9b3926a2503c690f013deb95138c9f44de": "2026-12-23T05:11:31.867883+00:00",
     "armanalabsai/arlcoin.io@ed48d27b5d52bb5622d2507edd80182c32955aba": "2026-12-23T05:25:49.161965+00:00",
     "armanalabsai/arlcoin.io@b2c93303c89fff4faf9cc04e36890daa2cdf590f": "2026-12-23T05:35:30.764096+00:00",
-    "armanalabsai/arlcoin.io@96a9e0201cc99513ea9fab0c303dcd6254b5b398": "2026-12-23T06:05:54.904954+00:00"
+    "armanalabsai/arlcoin.io@96a9e0201cc99513ea9fab0c303dcd6254b5b398": "2026-12-23T06:05:54.904954+00:00",
+    "JanoTheDev/paylix@f8e3508651d0d9e7b86066dd3ef2a1a605025f63": "2026-12-23T06:16:33.189624+00:00",
+    "zcash/lightwalletd@f8914be9e49b19616eeec0be2099f569891ec44d": "2026-12-23T06:16:33.208770+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6588,6 +6588,15 @@
       "stars": 0,
       "created_at": "2026-07-02T18:01:34Z",
       "last_sha": "caad0ee94a83f70c7eecdcaf7d0bd6bf390d5b18"
+    },
+    "JanoTheDev/paylix": {
+      "branch": "master",
+      "size": 8287,
+      "homepage": "",
+      "lang": "typescript",
+      "stars": 2,
+      "created_at": "2026-04-09T22:16:28Z",
+      "last_sha": "f8e3508651d0d9e7b86066dd3ef2a1a605025f63"
     }
   },
   "pending_reverify": {},
@@ -7243,6 +7252,10 @@
     "quantapay/quantapay": {
       "open": false,
       "exp": "2026-12-25T05:36:23.244952+00:00"
+    },
+    "JanoTheDev/paylix": {
+      "open": false,
+      "exp": "2026-12-25T06:16:33.278151+00:00"
     }
   },
   "policy_cache": {
@@ -27575,6 +27588,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T06:11:38.344220+00:00"
+    },
+    "JanoTheDev/paylix": {
+      "ok": true,
+      "hash": "5731fb011d066bbaa94f8a81",
+      "info": {
+        "channels": [
+          "E-posta: security@paylix.dev"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/JanoTheDev/paylix/blob/master/SECURITY.md",
+        "homepage": "",
+        "reward_snippet": "whether an action is in scope, ask first in the advisory thread.  ## Bug Bounty  There is **no funded bug bounty programme at this time.** We do not want to imply a rewa"
+      },
+      "exp": "2026-12-24T18:16:33.189627+00:00"
+    },
+    "usb-star001/clean-solana-washout-rider": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T06:16:33.189901+00:00"
+    },
+    "0xwhalex/detective-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:16:33.195771+00:00"
+    },
+    "qhuanwrites/solana-authority-history": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:16:33.195677+00:00"
+    },
+    "7tomars/vaultgate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T06:16:33.212317+00:00"
+    },
+    "EPW80/decentralized-todo-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d22c72979a1930c6c6660e8b",
+      "exp": "2026-12-26T06:16:33.195575+00:00"
     }
   },
   "etags": {
@@ -27948,7 +28009,7 @@
     "commit:Oto199/BinaKey:main": "\"cabb07b08dd885bed1be46344744c42e0b1a98a2764cd0e40dd554c898322f25\"",
     "commit:ASTROIDX556/astroid-contract:main": "\"7c3842f10728fcca53bb5c105fef1b9a7e5b9acddcfff78c9af1c0c468fcdffe\"",
     "commit:piotrnar/gocoin:master": "\"e6329ed80ba4af5921c04d97537c8d6b2c0fc76cc05ad7fb09a1d7cb5580d173\"",
-    "commit:zcash/lightwalletd:master": "\"07e5bcbcaa05c04eb59b5bf2e18d4b2fe26aacf781c95a7630205f473dd46f06\"",
+    "commit:zcash/lightwalletd:master": "\"9cbd40f5c01a43120d03cd794e983aefe1acf32437c2b80b25081945cf6b787a\"",
     "commit:artem67rus2000-eng/TorusTap:main": "\"6c564703f50b965604afe6db47077b8e74b1289acb83c2de1fde28fe8e85160f\"",
     "commit:AndreCarvalho2024290/ca2-urbanmove-taxi-blockchain:main": "\"c0f99fd8bb970a7f2d8958f61c5bbf05a5f13533e52e50cbacb3b31f8d67771f\"",
     "commit:jeffreyfortnight/SIX-MOD-MASTER:main": "\"8b3d577c6b845da0dde3615f73a40b7af43122196df41b320f09b7eac8a2dd89\"",
@@ -35266,7 +35327,8 @@
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
-    "commit:ConcatenaLabs/pignus:main": "\"d243c405aa1bdad2c42b4f03731eb354c5365bd922ed27afe8a4e8a2cd79e7b9\""
+    "commit:ConcatenaLabs/pignus:main": "\"d243c405aa1bdad2c42b4f03731eb354c5365bd922ed27afe8a4e8a2cd79e7b9\"",
+    "commit:JanoTheDev/paylix:master": "\"ee57075ffc21acf219c9abd94cbe79200d3273b0e04331a24a52fdcd3b6079a7\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -56999,9 +57061,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 136,
+  "defillama_offset": 216,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1233
+  "query_cursor": 12,
+  "cycle": 1234
 }
