@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Ledova/ledova@20f6c978d1ac42957ec45699c647120b072fbd35": "2026-12-22T03:16:49.355513+00:00",
     "Onchain-Matrix/matrix-platform@07ce6c01299f892fd84ff7333fd6c9973e417b68": "2026-12-22T03:16:49.850882+00:00",
     "RobOHt/metorial-gate-xray@a96b751c86339ead255f34cb1511ebdc8126a365": "2026-12-22T03:16:53.497749+00:00",
     "meridianxfun/MeridianX@cfefc85765a05aaed9537abd14bbb65d27705ec6": "2026-12-22T03:16:56.936038+00:00",
@@ -6001,7 +6000,8 @@
     "Senpi-ai/senpi-skills@7f0ab1eb17e8db413b6c1fcd425301976f22cc3e": "2026-12-22T23:16:39.114536+00:00",
     "HipoFinance/borrower@b1d59aee5b785ae821429357cbfd347644c2bf8a": "2026-12-22T23:52:02.797459+00:00",
     "HipoFinance/website@7c1365064641da1525890526348e66a52f3e2f8a": "2026-12-22T23:52:03.080452+00:00",
-    "1inch/fusion-protocol@b68b27b537079214ade923ed1fd54cd81cca668d": "2026-12-23T00:02:20.664748+00:00"
+    "1inch/fusion-protocol@b68b27b537079214ade923ed1fd54cd81cca668d": "2026-12-23T00:02:20.664748+00:00",
+    "ConcatenaLabs/compages@2f77dbeab1561f9710cd749855a2b2bb022ad7c9": "2026-12-23T00:26:23.452083+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6579,6 +6579,15 @@
       "stars": 70,
       "created_at": "2022-08-23T14:55:22Z",
       "last_sha": "b68b27b537079214ade923ed1fd54cd81cca668d"
+    },
+    "ConcatenaLabs/compages": {
+      "branch": "main",
+      "size": 1294,
+      "homepage": "https://sequentiatestnet.com/bridge/",
+      "lang": "javascript",
+      "stars": 0,
+      "created_at": "2026-07-02T18:01:34Z",
+      "last_sha": "2f77dbeab1561f9710cd749855a2b2bb022ad7c9"
     }
   },
   "pending_reverify": {},
@@ -7210,6 +7219,10 @@
     "Altumptic/Noro": {
       "open": false,
       "exp": "2026-12-25T00:02:22.536642+00:00"
+    },
+    "ConcatenaLabs/compages": {
+      "open": false,
+      "exp": "2026-12-25T00:26:24.262177+00:00"
     }
   },
   "policy_cache": {
@@ -25241,6 +25254,61 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T00:21:28.480236+00:00"
+    },
+    "cambridgetcg/whitehack": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8138e911690e8e49102ee04e",
+      "exp": "2026-12-26T00:26:23.428111+00:00"
+    },
+    "yemreak/clarityos-bridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:26:23.426189+00:00"
+    },
+    "FOX0740/makefun-clean-hourly-solana-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:26:23.427748+00:00"
+    },
+    "Pavilion-devs/namesake": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0cbfa6fbca607eca53dfceca",
+      "exp": "2026-12-26T00:26:23.428340+00:00"
+    },
+    "abyalax/ZK-Credential": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:26:23.440231+00:00"
+    },
+    "doltspence0-afk/Solana-sniper-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:26:23.453647+00:00"
+    },
+    "ConcatenaLabs/compages": {
+      "ok": true,
+      "hash": "c7d5fb36fff4711e7ee4c47a",
+      "info": {
+        "channels": [
+          "E-posta: security@sequentiatestnet.com",
+          "Site/Form: https://sequentiatestnet.com/emissio/security, https://sequentiatestnet.com/emissio/static/security-pgp.asc"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://sequentiatestnet.com/emissio/security",
+        "homepage": "https://sequentiatestnet.com/bridge/",
+        "reward_snippet": "Security rewards · Sequentia Emissio Sequentia Emissio Tasks Competitions Bugs Security Address guide Sign"
+      },
+      "exp": "2026-12-24T12:26:23.452088+00:00"
     }
   },
   "etags": {
@@ -32929,7 +32997,8 @@
     "commit:provenance-io/provenance:main": "\"dd3742fc024df4dd3c25f6e2117b5a57989e62b3c43115f61427d5c38912010e\"",
     "rel:provenance-io/provenance": "\"d1833a23cea9de9903dce9c4f9d0c11c41ea0bcea5cf4d5f1e68b0bf1753fa2d\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
-    "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\""
+    "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
+    "commit:ConcatenaLabs/compages:main": "\"d6e9f8407faed4c3bd4c9f5610d2c160aedb8a4e92488d9a00b836181444a4c7\""
   },
   "org_checked": {
     "AquaToken": "2026-12-22T23:46:03.578991+00:00",
@@ -54662,9 +54731,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 276,
+  "defillama_offset": 356,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1162
+  "query_cursor": 10,
+  "cycle": 1163
 }
