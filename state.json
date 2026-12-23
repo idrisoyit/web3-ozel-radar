@@ -34569,6 +34569,24 @@
       "reason": "no_reward_signal",
       "hash": "ea1234b2596e996256503bde",
       "exp": "2026-12-26T19:11:40.846837+00:00"
+    },
+    "femidaali537-afk/ryder-machine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b8747fe6a3a2a70fc4126848",
+      "exp": "2026-12-26T19:16:50.935839+00:00"
+    },
+    "0xmichalis/seavault-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T19:16:50.935223+00:00"
+    },
+    "mrabhigyan/quasar-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fe678931e8481ca7d8143c38",
+      "exp": "2026-12-26T19:16:50.923478+00:00"
     }
   },
   "etags": {
@@ -64013,9 +64031,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1390
+  "query_cursor": 2,
+  "cycle": 1391
 }
