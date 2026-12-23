@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "PyreCoin/PyreCoin@ea2f1f351284bdfd969f128a5404bfb98cdc8164": "2026-12-22T03:20:43.671493+00:00",
     "nnt94/solana-1h-dec22-makefun@edd480bd8853459417994913f71ad07498c2e170": "2026-12-22T03:20:43.721075+00:00",
     "meimght-cmyk/mei-vault@cf6d920414ab94c1d9ded1355c19dee1e94948e3": "2026-12-22T03:20:43.921323+00:00",
     "terra-xyz/terra@35c72a7823f96832185c08a4af1e515fafa53c3b": "2026-12-22T03:20:43.928861+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@5932b90393461a3ea7243e0999aa3594d0b04d72": "2026-12-23T10:40:40.917417+00:00",
     "JupiterMetaLabs/jmdn@64cc83647eba45985a3a4cd97ef213bba4d16f8f": "2026-12-23T10:40:41.414557+00:00",
     "armanalabsai/arlcoin.io@8b4d1cc29f92088e16a8d92cdd1ca94dc138ecd8": "2026-12-23T11:20:41.082506+00:00",
-    "corsur/swarm-tips@e37c5791e640e646a91e4de553a950c40c2f7972": "2026-12-23T11:25:32.440721+00:00"
+    "corsur/swarm-tips@e37c5791e640e646a91e4de553a950c40c2f7972": "2026-12-23T11:25:32.440721+00:00",
+    "JupiterMetaLabs/jmdn@25405445f0365bc1f36fa6eadf12ac9a9014f5b5": "2026-12-23T11:30:54.755998+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
-      "last_sha": "64cc83647eba45985a3a4cd97ef213bba4d16f8f"
+      "last_sha": "25405445f0365bc1f36fa6eadf12ac9a9014f5b5"
     }
   },
   "pending_reverify": {},
@@ -31030,6 +31030,36 @@
       "reason": "no_reward_signal",
       "hash": "cdc0df0b284d99d7ae715be2",
       "exp": "2026-12-26T11:26:30.343444+00:00"
+    },
+    "BIDGDCB/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:31:51.529936+00:00"
+    },
+    "X3070968507/makefun-hourly-solana-1913": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T11:31:51.530044+00:00"
+    },
+    "mhmadrfqh-fps/solana-bryan-dec23-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:31:51.535686+00:00"
+    },
+    "TideBuildLabs/tide-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T11:31:51.530464+00:00"
+    },
+    "newgodev/solscope": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d5123f081c3b0cb8a2d58ff",
+      "exp": "2026-12-26T11:31:51.529718+00:00"
     }
   },
   "etags": {
@@ -38723,7 +38753,7 @@
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"1cffedee64f6afdb64013cce58fb992512589a3af556bc44ad79b71c0972b77a\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
-    "commit:JupiterMetaLabs/jmdn:main": "\"e560caf927d50e2e1597bcd19a1523cb7cafb9b5570e5f0a3889712a9d8d01cb\"",
+    "commit:JupiterMetaLabs/jmdn:main": "\"0c709e79031ff1796cc9d185bdfbf00ca7dbd2d1d306d0c995d93580763d0d00\"",
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\""
   },
   "org_checked": {
@@ -60470,9 +60500,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1297
+  "query_cursor": 12,
+  "cycle": 1298
 }
