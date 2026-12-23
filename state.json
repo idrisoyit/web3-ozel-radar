@@ -34966,6 +34966,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T20:36:33.510613+00:00"
+    },
+    "piyushgargog/Ember": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5577e53d4ef62d2b888aecec",
+      "exp": "2026-12-26T20:41:37.619100+00:00"
+    },
+    "jito-foundation/jito-programs": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "437a63df97d3104a3cff8055",
+      "exp": "2026-12-30T20:41:37.595426+00:00"
     }
   },
   "etags": {
@@ -64410,9 +64422,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 88,
+  "defillama_offset": 168,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1407
+  "query_cursor": 0,
+  "cycle": 1408
 }
