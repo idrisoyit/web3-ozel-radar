@@ -32616,6 +32616,36 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-26T14:36:34.040320+00:00"
+    },
+    "stockingclaus/stocking": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "86684319e025ddab5e347e0c",
+      "exp": "2026-12-30T14:41:39.498642+00:00"
+    },
+    "ZAINULABIDEEN29/Blockchain-Assignment-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:41:39.473355+00:00"
+    },
+    "aleksandar-veljkovic/KDS-26-27": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:41:39.473600+00:00"
+    },
+    "opensciencegraph/opensciencegraph": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd74b0f63a26bd6f6c05231a",
+      "exp": "2026-12-26T14:41:39.497621+00:00"
+    },
+    "Balabibalabon/damn-vulnerable-defi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T14:41:39.476583+00:00"
     }
   },
   "etags": {
@@ -62057,9 +62087,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 148,
+  "defillama_offset": 228,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1335
+  "query_cursor": 0,
+  "cycle": 1336
 }
