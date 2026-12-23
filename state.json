@@ -31766,6 +31766,72 @@
       "reason": "no_reward_signal",
       "hash": "aef3a9faa8d0a5af2d7514e4",
       "exp": "2026-12-26T12:46:43.644871+00:00"
+    },
+    "cryptuon/switchboard": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "fd32b3973151d8725869b788",
+      "exp": "2026-12-30T12:51:37.671981+00:00"
+    },
+    "cryptuon/streamsync": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "484fa3fd0a9aa663a5fed161",
+      "exp": "2026-12-28T12:51:37.668735+00:00"
+    },
+    "cryptuon/blockchain-compression": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "aea29b96ef1058a0d1857018",
+      "exp": "2026-12-28T12:51:37.669007+00:00"
+    },
+    "CryptoGnome/hive-passkey-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a61b1d0340fb746a62f8e329",
+      "exp": "2026-12-26T12:51:37.694376+00:00"
+    },
+    "faisalridhomp/nft-royalty-erc2981": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:51:37.679255+00:00"
+    },
+    "faisalridhomp/multisig-wallet-lite": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:51:37.681957+00:00"
+    },
+    "faisalridhomp/timelock-controller-lite": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:51:37.679405+00:00"
+    },
+    "faisalridhomp/erc20-vault-patterns": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:51:37.682889+00:00"
+    },
+    "sharmis-tp/smalloc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:51:37.665516+00:00"
+    },
+    "moraclem/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T12:51:37.665162+00:00"
+    },
+    "emotionoximagine/jrurrq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9a9d18f2648c68e4ec4caf96",
+      "exp": "2026-12-26T12:51:37.665233+00:00"
     }
   },
   "etags": {
@@ -61207,9 +61273,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 328,
+  "defillama_offset": 20,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1313
+  "query_cursor": 12,
+  "cycle": 1314
 }
