@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "gyfps/allot@e75f9101401ca264b7e6ea2da91649083aa10e6f": "2026-12-22T03:20:42.532863+00:00",
     "Hagai17/hourly-solana-dec22@ec05bd33c9e811d80930281c33965b1c7e00c439": "2026-12-22T03:20:42.689862+00:00",
     "alina-dev626/sol-hourly-bryan22@c75dc0ca996beec9448aab31b184c90cb8e7fbec": "2026-12-22T03:20:42.692505+00:00",
     "liuyue449-spec/u-anhtan7d123-hourly-solana-trading-c7512e04@41f0bfccd399564bac2202a35a6505fdc837563f": "2026-12-22T03:20:42.717533+00:00",
@@ -6001,7 +6000,8 @@
     "UnrigProtocol/unrig-contracts@1cf8a85a2b99b24fb476d709e189cd27fce59143": "2026-12-23T06:25:47.220725+00:00",
     "armanalabsai/arlcoin.io@bd1c24bf93ac645b4f66df68728e91b09249aba4": "2026-12-23T06:40:42.007967+00:00",
     "JanoTheDev/paylix@fa08acad0222faf2ab0b941d80fd3488492ac79a": "2026-12-23T06:55:37.810028+00:00",
-    "xnotok-ops/bounty-radar@3b6192a51f156ad47bc79cf04d93ef7a0dce34e5": "2026-12-23T07:01:59.587433+00:00"
+    "xnotok-ops/bounty-radar@3b6192a51f156ad47bc79cf04d93ef7a0dce34e5": "2026-12-23T07:01:59.587433+00:00",
+    "ConcatenaLabs/pignus@1fc6412460b04bfad224614c2f0f75fbd77d84be": "2026-12-23T07:06:17.457097+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -27974,6 +27974,36 @@
       "reason": "no_reward_signal",
       "hash": "e2a1345f6a9705db43ec9c32",
       "exp": "2026-12-26T07:01:59.608807+00:00"
+    },
+    "ilhamfachrudin-24/crypto-hunter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4724ff0024177d6c2450ad39",
+      "exp": "2026-12-26T07:06:17.461655+00:00"
+    },
+    "YamadaOhmnichi/solana-narrative-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:06:17.465489+00:00"
+    },
+    "irfanmokhtar/tail-or-fade": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92a0ac6001c7f02f84396bec",
+      "exp": "2026-12-26T07:06:17.464871+00:00"
+    },
+    "Celebit-Labs/awesome-hyperliquid": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "792ffea85f421594697266e3",
+      "exp": "2026-12-26T07:06:17.456925+00:00"
+    },
+    "Celebit-Labs/awesome-hyperliquid-stocks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a92b56072c3bbe86093b0c61",
+      "exp": "2026-12-26T07:06:17.456832+00:00"
     }
   },
   "etags": {
@@ -35665,7 +35695,7 @@
     "commit:1inch/fusion-protocol:main": "\"6f3c660c697803c2e751116323f5d85d6caa2bd73d56e94ac9cfc8dffe8203c6\"",
     "commit:ConcatenaLabs/compages:main": "\"7af8b17dfc636288bd2c582a49286274cf92ea2a43cd904202d892eef575810d\"",
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"795788b44f112068754ae67b3da1909e41fa888c4abe7fa5259e90077507b67d\"",
-    "commit:ConcatenaLabs/pignus:main": "\"d243c405aa1bdad2c42b4f03731eb354c5365bd922ed27afe8a4e8a2cd79e7b9\"",
+    "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"f176a92437f392d203aaf71c52de261ce10b88ad9bf238a9780276150858987f\""
   },
   "org_checked": {
@@ -57399,9 +57429,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 160,
+  "defillama_offset": 240,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1243
+  "query_cursor": 8,
+  "cycle": 1244
 }
