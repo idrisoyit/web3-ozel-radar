@@ -35478,6 +35478,24 @@
       "reason": "no_reward_signal",
       "hash": "81af65b8eb82244433b24ed4",
       "exp": "2026-12-26T22:02:30.422194+00:00"
+    },
+    "muhammadaldy198/tight-ember-7392": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T22:06:39.793180+00:00"
+    },
+    "kushwahaamar-dev/kartein": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d0668b2704c6ca0062044965",
+      "exp": "2026-12-26T22:06:39.793045+00:00"
+    },
+    "Cage4D/Keel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92248222a84d0e04e1a38159",
+      "exp": "2026-12-26T22:06:39.826291+00:00"
     }
   },
   "etags": {
@@ -64922,9 +64940,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 364,
+  "defillama_offset": 56,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1425
+  "query_cursor": 12,
+  "cycle": 1426
 }
