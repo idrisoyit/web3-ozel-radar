@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "gyfps/plimsol@f5471dc6c0df98fe712f755d4082fe45899c682c": "2026-12-22T03:20:43.164322+00:00",
     "aangerk/solana-hourly-20261222@355b80293b9352077fcf4aa8a12532316f82017e": "2026-12-22T03:20:43.181101+00:00",
     "IamIamIam22/Solana@32fe5ad66d8525895ba9cbf0032be1ee8e3d3b36": "2026-12-22T03:20:43.217479+00:00",
     "bmbngn/solana-hourly-trail-1222@2b116b021057d0f4a43e85ab1461766b425b6ea3": "2026-12-22T03:20:43.249598+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@2c8b3061d71f1d8474ca8b4dcded563c69ed4c63": "2026-12-23T09:15:39.637675+00:00",
     "armanalabsai/arlcoin.io@403ae96fe2f5362bbbfb77c74ec7cd18f775a0cc": "2026-12-23T09:50:42.783581+00:00",
     "JupiterMetaLabs/jmdn@d1b98ab9a42899e36ff7995d774a13ea34347a7b": "2026-12-23T09:55:45.331001+00:00",
-    "ExitEvidenceLayer/exit-protocol-public@cff951384ce60a2284e08dcb78956565d3268354": "2026-12-23T09:56:40.689579+00:00"
+    "ExitEvidenceLayer/exit-protocol-public@cff951384ce60a2284e08dcb78956565d3268354": "2026-12-23T09:56:40.689579+00:00",
+    "HipoFinance/contract@3751f8a44945e2d7117e6ee9bf2256f911bb8eaa": "2026-12-23T10:01:05.141512+00:00"
   },
   "verified_watched": {
     "SaabFi/token": {
@@ -6110,7 +6110,7 @@
       "lang": "typescript",
       "stars": 306,
       "created_at": "2023-03-04T04:56:42Z",
-      "last_sha": "0c0bdd6f8cafefaf629d309c2ce0440015252944"
+      "last_sha": "3751f8a44945e2d7117e6ee9bf2256f911bb8eaa"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -30160,6 +30160,48 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-26T09:56:40.699434+00:00"
+    },
+    "pcaversaccio/create2deployer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "219dcef460ee53b19de24d7e",
+      "exp": "2026-12-26T10:01:55.791917+00:00"
+    },
+    "pcaversaccio/escrow-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "219dcef460ee53b19de24d7e",
+      "exp": "2026-12-26T10:01:55.794430+00:00"
+    },
+    "mattglory/Flashstack": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "243b13fe3d6626d1a6bb08e7",
+      "exp": "2026-12-30T10:01:55.808742+00:00"
+    },
+    "pcaversaccio/create-util": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:01:55.792052+00:00"
+    },
+    "vinkius-labs/obsidian-ai-agents": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f6617cb3e6ce5a51b9bc07e0",
+      "exp": "2026-12-26T10:01:55.803060+00:00"
+    },
+    "Khalid-000-ME/Icebreak": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "719f96c8edfb046328ad9835",
+      "exp": "2026-12-26T10:01:55.798997+00:00"
+    },
+    "shipper-0to1/sealed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d0f45cdcac079ac02291091d",
+      "exp": "2026-12-26T10:01:55.799370+00:00"
     }
   },
   "etags": {
@@ -32944,7 +32986,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"e8b6c10d5adf50f1b8e8713a8ce695556618ca7c14c03f54c853f51b985d8fcf\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
-    "commit:HipoFinance/contract:main": "\"6cd697e94ed0833a61d3332f1dae035ba92f65a0bcc1765fe778fc0d27b8096d\"",
+    "commit:HipoFinance/contract:main": "\"896c7f23d149f010b8bb83afd97209954fc0b7171780e4fcf0ed95f5f41a671e\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -59587,9 +59629,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 324,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1279
+  "query_cursor": 0,
+  "cycle": 1280
 }
