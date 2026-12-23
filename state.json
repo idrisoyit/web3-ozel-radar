@@ -33378,6 +33378,30 @@
       "reason": "no_reward_signal",
       "hash": "90dec6865a214e0515060d0d",
       "exp": "2026-12-26T16:26:29.939786+00:00"
+    },
+    "7tomars/hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T16:31:58.661423+00:00"
+    },
+    "atu098/sol-hourly-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T16:31:58.666973+00:00"
+    },
+    "Rapisterr/solana-hourly-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T16:31:58.663384+00:00"
+    },
+    "zheniaterehanew-ui/flap-veil": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T16:31:58.653328+00:00"
     }
   },
   "etags": {
@@ -62819,9 +62843,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 356,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1357
+  "query_cursor": 4,
+  "cycle": 1358
 }
