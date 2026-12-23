@@ -28298,6 +28298,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T07:46:29.560343+00:00"
+    },
+    "him6794/makefun-solana-bar-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:51:32.150337+00:00"
+    },
+    "ArcherStride/yponws": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-26T07:51:32.150075+00:00"
+    },
+    "jr11ikhsan/unlock-sentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:51:32.156462+00:00"
+    },
+    "windvex/windstack-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "64d8be331a2e4bdad673b7ee",
+      "exp": "2026-12-26T07:51:32.150783+00:00"
     }
   },
   "etags": {
@@ -57723,9 +57747,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 104,
+  "defillama_offset": 184,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1252
+  "query_cursor": 6,
+  "cycle": 1253
 }
