@@ -25801,6 +25801,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T01:46:45.610028+00:00"
+    },
+    "lih186452-droid/makefun-solana-breakout-paper": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "0344fb1adeddb113d19f2938",
+      "exp": "2026-12-30T01:51:31.769849+00:00"
+    },
+    "skndmae/port-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cb3e3c775bc956a429df0420",
+      "exp": "2026-12-26T01:51:31.763045+00:00"
+    },
+    "Vacas-Coded/dentro-seeker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:51:31.763627+00:00"
+    },
+    "solanaleanapp/hermes-solana-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T01:51:31.763248+00:00"
+    },
+    "sichyo03/makefun-hourly-solana-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T01:51:31.766723+00:00"
     }
   },
   "etags": {
@@ -55223,9 +55253,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 84,
+  "defillama_offset": 164,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1179
+  "query_cursor": 8,
+  "cycle": 1180
 }
