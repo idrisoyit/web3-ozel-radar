@@ -26383,6 +26383,48 @@
       "reason": "no_reward_signal",
       "hash": "13703eee175d516172244e23",
       "exp": "2026-12-26T03:06:18.668086+00:00"
+    },
+    "dianaz02/eventpass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:11:32.582214+00:00"
+    },
+    "teop23/opendex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:11:32.579995+00:00"
+    },
+    "Erin-Blockchain/2.6-Million-Pump.fun-token-launches-with-28-features": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:11:32.580260+00:00"
+    },
+    "skwaters/solidity-pqc-auditor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4cc76721fc370d458559014",
+      "exp": "2026-12-26T03:11:32.585080+00:00"
+    },
+    "ranaufalmuha/garudachain-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:11:32.587273+00:00"
+    },
+    "edceds/solana-wallet-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "340079ed34a52f32f35eefe4",
+      "exp": "2026-12-26T03:11:32.579743+00:00"
+    },
+    "myagh1/Ticket-demo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T03:11:32.573062+00:00"
     }
   },
   "etags": {
@@ -55805,9 +55847,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1196
+  "query_cursor": 6,
+  "cycle": 1197
 }
