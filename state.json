@@ -35178,6 +35178,84 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T21:21:33.570721+00:00"
+    },
+    "akhmadabid123-source/makefun-hourly-sol-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T21:26:37.978174+00:00"
+    },
+    "akhmadabid123-source/makefun-solana-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T21:26:37.980431+00:00"
+    },
+    "akhmadabid123-source/makefun-clean-sol-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T21:26:37.977952+00:00"
+    },
+    "matrixcube-1/solana-arb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:26:37.994968+00:00"
+    },
+    "selawartelului/defi-checker-for-tvl-revenue-app-fees-for-cosmos-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:26:37.986711+00:00"
+    },
+    "akhmadabid123-source/makefun-solana-paper-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T21:26:37.980706+00:00"
+    },
+    "shincanx/solbar22-e3-xrmh8s": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3c357b9166daf31ad273503a",
+      "exp": "2026-12-26T21:26:37.993614+00:00"
+    },
+    "wighawag/template-ethereum-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:26:38.008928+00:00"
+    },
+    "akhmadabid123-source/makefun-clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T21:26:37.978634+00:00"
+    },
+    "vickyair1/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T21:26:37.977848+00:00"
+    },
+    "alimozafari/solguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3bd9787cc747b68463b85101",
+      "exp": "2026-12-26T21:26:37.990614+00:00"
+    },
+    "akhmadabid123-source/makefun-sol-1h-paper-dec21": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T21:26:37.978348+00:00"
+    },
+    "CaliAthlete/WhatCherryThinks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5e0bfbce0dc74e021ae9481d",
+      "exp": "2026-12-26T21:26:39.143835+00:00"
     }
   },
   "etags": {
@@ -64622,9 +64700,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 32,
+  "defillama_offset": 112,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1416
+  "query_cursor": 14,
+  "cycle": 1417
 }
