@@ -28040,6 +28040,96 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T07:11:30.234466+00:00"
+    },
+    "Karnchoudhary-99/gas-arena": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6b9e714a2b03767217873dfd",
+      "exp": "2026-12-26T07:16:32.197880+00:00"
+    },
+    "pachecoluciano964-lab/u10-solana-rugcheck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:16:32.194888+00:00"
+    },
+    "qhuanwrites/solana-token-risk-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "af4231560bb871ae37ee9e90",
+      "exp": "2026-12-26T07:16:32.194801+00:00"
+    },
+    "Anekenonso/Basis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cf1a4dd63a12bb442500f3e5",
+      "exp": "2026-12-26T07:16:32.198190+00:00"
+    },
+    "saornek/defi-webpage": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "24f42b85dca9e30aa310aa8b",
+      "exp": "2026-12-26T07:16:32.198980+00:00"
+    },
+    "savyznv1/longtail-scout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:16:32.210743+00:00"
+    },
+    "Kshot3000/nightdream.xyz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "defd9fd72c4ad55bcd948602",
+      "exp": "2026-12-26T07:16:32.207266+00:00"
+    },
+    "thomsandev/ripsi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0cc889abd4bb5f96989b6d2b",
+      "exp": "2026-12-26T07:16:32.209380+00:00"
+    },
+    "zairithm/launchpad-survival-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f9c1b4509dc9698d7554e74c",
+      "exp": "2026-12-26T07:16:32.205968+00:00"
+    },
+    "liamliang0/perpscope-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d48785589a4fc0ffc50953e1",
+      "exp": "2026-12-26T07:16:32.200864+00:00"
+    },
+    "JoseCuervo92008/solana-token-half-life": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b59ffdaca8840ce4ccd90c65",
+      "exp": "2026-12-26T07:16:32.200257+00:00"
+    },
+    "denyafr14/narrative-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T07:16:32.355795+00:00"
+    },
+    "SheldonParsons/Siphon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f8798f5b01e6faefe9d9cb5",
+      "exp": "2026-12-26T07:16:32.191473+00:00"
+    },
+    "alexcarney460-hue/ledger-and-loom-agent-commerce": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e6467f1498127564403a9414",
+      "exp": "2026-12-26T07:16:32.197664+00:00"
+    },
+    "fardinslh/solana-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8eb68df8cb6dcd76f18e2efe",
+      "exp": "2026-12-26T07:16:33.306968+00:00"
     }
   },
   "etags": {
@@ -57465,9 +57555,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 12,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1245
+  "query_cursor": 4,
+  "cycle": 1246
 }
