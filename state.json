@@ -34134,6 +34134,60 @@
       "reason": "no_reward_signal",
       "hash": "ccca59f12d7ad66ace86811d",
       "exp": "2026-12-26T18:16:44.793363+00:00"
+    },
+    "irham3/blackball": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "474444e5cc9259b79a727dfc",
+      "exp": "2026-12-26T18:21:34.251509+00:00"
+    },
+    "irham3/topeng": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9394befb6f1cdb17c7fd5b65",
+      "exp": "2026-12-26T18:21:34.235282+00:00"
+    },
+    "layerhop/layerhop-python": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "20d0d0eb45527b777d4bea73",
+      "exp": "2026-12-26T18:21:34.242114+00:00"
+    },
+    "antproof/antproof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b25d0cb84043a00d53ef3df5",
+      "exp": "2026-12-26T18:21:34.238661+00:00"
+    },
+    "it2kvku/BNBDev": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:21:34.236210+00:00"
+    },
+    "iqbalrebel27/sol-clean-1222c": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T18:21:34.241882+00:00"
+    },
+    "larahfelipe/coingate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d3671ea3cd232cca0af80cf3",
+      "exp": "2026-12-26T18:21:34.235902+00:00"
+    },
+    "benedict-drio/quits": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:21:34.251770+00:00"
+    },
+    "layerhop/layerhop-js": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aab8107c8f233f257d2d0340",
+      "exp": "2026-12-26T18:21:34.241763+00:00"
     }
   },
   "etags": {
@@ -63575,9 +63629,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1379
+  "query_cursor": 8,
+  "cycle": 1380
 }
