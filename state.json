@@ -34020,6 +34020,60 @@
       "reason": "no_reward_signal",
       "hash": "70f02e137bda1c5f2a921108",
       "exp": "2026-12-26T18:02:02.840194+00:00"
+    },
+    "Krookedstix/solana-meme-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:06:39.737226+00:00"
+    },
+    "shincanx/solbar-dec22-256ths-annealed-nx35jt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T18:06:39.741401+00:00"
+    },
+    "snckwf/network-music-player-zk-502mt2-raspberry-pi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d06e8912847df5b03cd6062a",
+      "exp": "2026-12-26T18:06:39.737295+00:00"
+    },
+    "gregorionainggolan8-tech/makefun-u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T18:06:39.737465+00:00"
+    },
+    "shincanx/solana-annealed-quartet-q7m2x9f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T18:06:39.737541+00:00"
+    },
+    "Ahadjan1/student-management-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:06:39.737121+00:00"
+    },
+    "maram-aljadabi/VERDICT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a8a164744fac20c0aae9e3f0",
+      "exp": "2026-12-26T18:06:39.766106+00:00"
+    },
+    "mateitywuj/Angel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:06:39.751141+00:00"
+    },
+    "Astra-Lab-Group/astra-dsh-vault-keepassxc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T18:06:39.767596+00:00"
     }
   },
   "etags": {
@@ -63461,9 +63515,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 324,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1376
+  "query_cursor": 14,
+  "cycle": 1377
 }
