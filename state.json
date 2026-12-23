@@ -33648,6 +33648,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-26T17:16:45.094081+00:00"
+    },
+    "aleena-hash/StudentManagment-A4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:21:38.644231+00:00"
+    },
+    "DebugMahnoor/Blockchain-Assignment-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:21:38.643831+00:00"
+    },
+    "md-invt05/parserfl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T17:21:38.643951+00:00"
     }
   },
   "etags": {
@@ -63089,9 +63107,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1367
+  "query_cursor": 0,
+  "cycle": 1368
 }
