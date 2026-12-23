@@ -25145,6 +25145,84 @@
       "reason": "no_reward_signal",
       "hash": "29bb935bdf7c79b11d8dfd4c",
       "exp": "2026-12-26T00:06:56.758737+00:00"
+    },
+    "logicencoder/sol-pump-app-overview": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.210699+00:00"
+    },
+    "askarabiru/makefun-sol-paper-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "75b02330b3866eba557e73a8",
+      "exp": "2026-12-26T00:16:59.210022+00:00"
+    },
+    "askarabiru/makefun-sol-paper-7ff27998": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "72960c492e458e115f2abae6",
+      "exp": "2026-12-26T00:16:59.206783+00:00"
+    },
+    "askarabiru/makefun-sol-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-26T00:16:59.206669+00:00"
+    },
+    "SrMessiSOL/rootbit-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.216517+00:00"
+    },
+    "SrMessiSOL/rootbit-bounded": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.215348+00:00"
+    },
+    "askarabiru/makefun-sol-paper-1071b92d": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b6ba557f53833196da0de0c",
+      "exp": "2026-12-26T00:16:59.209470+00:00"
+    },
+    "wantorieta15/solana-1hbar23-akun1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f29b5016834720453e6da2c0",
+      "exp": "2026-12-26T00:16:59.209795+00:00"
+    },
+    "SrMessiSOL/rootbit-amounts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.213721+00:00"
+    },
+    "wantorieta15/solana-1hbar23-akun2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f29b5016834720453e6da2c0",
+      "exp": "2026-12-26T00:16:59.209610+00:00"
+    },
+    "zelucian/u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.209948+00:00"
+    },
+    "yuyanranq-commits/solana-stablecoin-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T00:16:59.229426+00:00"
+    },
+    "medialane-io/medialane-docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4919580f4ed3186dab06ed37",
+      "exp": "2026-12-26T00:16:59.228353+00:00"
     }
   },
   "etags": {
@@ -54566,9 +54644,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 116,
+  "defillama_offset": 196,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1160
+  "query_cursor": 14,
+  "cycle": 1161
 }
