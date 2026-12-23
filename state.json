@@ -31606,6 +31606,30 @@
       "reason": "no_reward_signal",
       "hash": "a4d8c027d89cde4ac0582566",
       "exp": "2026-12-26T12:32:22.791395+00:00"
+    },
+    "chipgaodn/clean-hourly-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T12:36:43.159971+00:00"
+    },
+    "bexjeh/hourly-solana-dec23-r2-repo-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-26T12:36:43.160240+00:00"
+    },
+    "aneviem441-lab/ton-lens-pro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0542c2467697bcb8a0f05a51",
+      "exp": "2026-12-26T12:36:43.159829+00:00"
+    },
+    "junhoyeo/ranvier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T12:36:43.153937+00:00"
     }
   },
   "etags": {
@@ -61046,9 +61070,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 88,
+  "defillama_offset": 168,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1310
+  "query_cursor": 2,
+  "cycle": 1311
 }
