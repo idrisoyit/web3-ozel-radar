@@ -30658,6 +30658,66 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-26T10:41:32.261095+00:00"
+    },
+    "muskabc/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T10:46:56.969723+00:00"
+    },
+    "shincanx/solpaper23-washout-m4q8z1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-26T10:46:56.963339+00:00"
+    },
+    "groothuismaikel-king/solana-dip-sniper-1h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:46:56.963227+00:00"
+    },
+    "m1651/makefun-luna-solana-paper-1800": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-26T10:46:56.963597+00:00"
+    },
+    "anjayammar74-ship-it/makefun-solana-1h-191": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-26T10:46:56.969170+00:00"
+    },
+    "afox63375-maker/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-26T10:46:56.972188+00:00"
+    },
+    "Terrakin99/taoevm-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "47a48dde21713a62021dcaa2",
+      "exp": "2026-12-26T10:46:56.972319+00:00"
+    },
+    "pcaversaccio/malleable-signatures": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:46:56.990193+00:00"
+    },
+    "rguillou118/news-sent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T10:46:56.963115+00:00"
+    },
+    "lopushok9/Agent-Layer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "997b634620d4e083c57ed260",
+      "exp": "2026-12-26T10:46:56.969270+00:00"
     }
   },
   "etags": {
@@ -60085,9 +60145,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 268,
+  "defillama_offset": 348,
   "last_defillama_sync": "2026-12-22T23:10:41.513940+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1288
+  "query_cursor": 14,
+  "cycle": 1289
 }
