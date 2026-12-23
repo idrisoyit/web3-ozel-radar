@@ -35044,6 +35044,36 @@
       "reason": "no_reward_signal",
       "hash": "f4d49ec086c7647414ed79f4",
       "exp": "2026-12-26T20:56:46.925135+00:00"
+    },
+    "nixprotocol/nix-wallet-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "93c419e5d6ad98ca96515df6",
+      "exp": "2026-12-26T21:02:18.263329+00:00"
+    },
+    "keeganthomp/wyklo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4d2c030d1af0a29b8cbf261c",
+      "exp": "2026-12-26T21:02:18.240664+00:00"
+    },
+    "newgodev/token-vesting-vault-demo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:02:18.258938+00:00"
+    },
+    "newgodev/staking-vault-demo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-26T21:02:18.260360+00:00"
+    },
+    "CryptoAPIs-io/cryptoapis-mcp-address-latest": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e25e578596ee12cd5b978bd",
+      "exp": "2026-12-26T21:02:18.240925+00:00"
     }
   },
   "etags": {
@@ -64488,9 +64518,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-23T11:10:43.163971+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1411
+  "query_cursor": 8,
+  "cycle": 1412
 }
