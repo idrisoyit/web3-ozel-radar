@@ -39804,6 +39804,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T12:02:03.209529+00:00"
+    },
+    "Unr3leas3d/PanicSell": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c144962c4c1218d9abbe71a",
+      "exp": "2026-12-27T12:06:45.940695+00:00"
+    },
+    "Boluson-sei/unlit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd870f68de843dcb84103b61",
+      "exp": "2026-12-27T12:06:45.953193+00:00"
+    },
+    "rajeshCreate72/freelance-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3e77fbcd4e6279247439feb7",
+      "exp": "2026-12-27T12:06:45.940562+00:00"
+    },
+    "saifsajjad456/Student-Management-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:06:45.952733+00:00"
+    },
+    "nspcc-dev/neo-bench": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:06:45.958679+00:00"
+    },
+    "aimanmalib/sampan": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b28c79fbf5980aee37c8fda6",
+      "exp": "2026-12-27T12:06:45.943386+00:00"
+    },
+    "open-rails/openrails": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:06:45.941250+00:00"
     }
   },
   "etags": {
@@ -47892,11 +47934,11 @@
     "team-finance": "2026-12-24T01:25:33.189231+00:00",
     "reserve-protocol": "2026-12-24T01:25:33.189231+00:00",
     "MakinaHQ": "2026-12-24T01:25:33.189231+00:00",
-    "Rig-Labs": "2026-12-23T23:40:43.814101+00:00",
+    "Rig-Labs": "2026-12-24T12:05:50.857810+00:00",
     "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
     "iclighthouse": "2026-12-24T11:15:39.264093+00:00",
-    "Snowball-Finance": "2026-12-23T23:40:43.814101+00:00",
-    "CardBoxIO": "2026-12-23T23:40:43.814101+00:00",
+    "Snowball-Finance": "2026-12-24T12:05:50.857810+00:00",
+    "CardBoxIO": "2026-12-24T12:05:50.857810+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-24T11:40:40.361380+00:00",
     "UserVau1t": "2026-12-24T11:20:40.026582+00:00",
@@ -69298,9 +69340,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 330,
+  "defillama_offset": 20,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1594
+  "query_cursor": 10,
+  "cycle": 1595
 }
