@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "RobOHt/metorial-gate-xray@b6b9e37037ac6e280fea8e6b09af16707719af37": "2026-12-22T03:26:05.899774+00:00",
     "AlexCaen/Alexs-Protector@a0267e97db4c0ae451c3be525d65812fec81dc9038bb1ddf60d4ed2597510dbd": "2026-12-22T03:26:09.066881+00:00",
     "TheHydratedPelicanCoder/orbit-pay@63d633556e1c30818828068d7ee0b18cd9e9c25c": "2026-12-22T03:26:09.076906+00:00",
     "kyrvear/vault@fe957675bb3b3e03888740c72ff52efdd8f5cec3": "2026-12-22T03:26:09.080932+00:00",
@@ -6001,7 +6000,8 @@
     "UnrigProtocol/unrig-contracts@078474b3de8d86c8ecde2c946effa2520ad92b49": "2026-12-24T08:30:52.192647+00:00",
     "armanalabsai/arlcoin.io@298e333961b19833886112bbd0dbd8d2118ce1bd": "2026-12-24T08:40:39.737579+00:00",
     "UnrigProtocol/unrig-contracts@b8fe7a3d3fcb6b6ab303584b486bbf608b816be8": "2026-12-24T08:40:40.316703+00:00",
-    "corsur/swarm-tips@b400d5106417b9d978f876ffc10169ae64d9135a": "2026-12-24T08:50:40.741145+00:00"
+    "corsur/swarm-tips@b400d5106417b9d978f876ffc10169ae64d9135a": "2026-12-24T08:50:40.741145+00:00",
+    "corsur/swarm-tips@b45322c2e7e5d70a67fa24387149a9ce6eb3baa5": "2026-12-24T09:01:17.028639+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "b400d5106417b9d978f876ffc10169ae64d9135a"
+      "last_sha": "b45322c2e7e5d70a67fa24387149a9ce6eb3baa5"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -38864,6 +38864,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T08:56:20.920003+00:00"
+    },
+    "RFT-SIRM/UltraCore-RFT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "867bf4accccf0d509b590351",
+      "exp": "2026-12-27T09:02:09.222601+00:00"
+    },
+    "icewolf-li/weblite-device-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:02:09.218824+00:00"
+    },
+    "vergeseniorshack/rscqto": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T09:02:09.221944+00:00"
+    },
+    "feralcloudshaft/wdlvfp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T09:02:09.222469+00:00"
+    },
+    "jp979690/hourly-solana-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T09:02:09.228660+00:00"
+    },
+    "znzn-gyumin/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:02:09.225602+00:00"
+    },
+    "u3588064/defi-systemic-risk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:02:09.233308+00:00"
     }
   },
   "etags": {
@@ -39459,7 +39501,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"f89b0f85e5541e94f308e19fa4c5012a18ac1c3c5f681dd6567163af2f11cff5\"",
+    "commit:corsur/swarm-tips:main": "\"d762580ada06f3eb29b397ab7a095411ba320030f2e74ede22d1049b23e63d86\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -68328,9 +68370,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 85,
+  "defillama_offset": 165,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1557
+  "query_cursor": 4,
+  "cycle": 1558
 }
