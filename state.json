@@ -42096,6 +42096,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T19:26:16.078434+00:00"
+    },
+    "stevewhy404/solana-1h-momentum-sprint-dec24": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b24db55a9ebe1f80cdeb4fc0",
+      "exp": "2026-12-31T19:31:49.580369+00:00"
+    },
+    "hanaich/makefun-hourly-solana-paper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:31:49.580905+00:00"
+    },
+    "Panmoni/yapbay-solana-anchor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7175dd1d719533d1763f555f",
+      "exp": "2026-12-27T19:31:49.583796+00:00"
+    },
+    "pattool/foundry-Defi-Stablecoin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:31:49.589403+00:00"
+    },
+    "Panmoni/pushflip": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a250bb26cf8fad174452fff8",
+      "exp": "2026-12-27T19:31:49.579832+00:00"
+    },
+    "Panmoni/yapbay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61f8ed280a7b5e7fe29c69ce",
+      "exp": "2026-12-27T19:31:49.588599+00:00"
+    },
+    "Panmoni/solanacolombia-www": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4c9f31756f388b59450cd1d9",
+      "exp": "2026-12-27T19:31:49.588966+00:00"
     }
   },
   "etags": {
@@ -71592,9 +71634,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 120,
+  "defillama_offset": 200,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1684
+  "query_cursor": 6,
+  "cycle": 1685
 }
