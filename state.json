@@ -42498,6 +42498,30 @@
       "reason": "no_reward_signal",
       "hash": "5a79934e57448cc51f7ea68a",
       "exp": "2026-12-27T21:21:25.867848+00:00"
+    },
+    "vibewalletsol/vibe-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7ac2ccfde5296651440d8151",
+      "exp": "2026-12-27T21:26:22.276189+00:00"
+    },
+    "jawahar-mca/dev-notes-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:26:22.256553+00:00"
+    },
+    "chuyyakamil/anchorguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8a8d0932abc927b3cf70e699",
+      "exp": "2026-12-27T21:26:22.276303+00:00"
+    },
+    "UplinkMessenger/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:26:22.275224+00:00"
     }
   },
   "etags": {
@@ -71994,9 +72018,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 90,
+  "defillama_offset": 170,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1708
+  "query_cursor": 6,
+  "cycle": 1709
 }
