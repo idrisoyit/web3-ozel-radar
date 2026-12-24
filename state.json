@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "cosmos-talon-spruce/cosmos-talon-spruce-notes@1e0c56ef22607668f34382e7c66eac2557e97e1c": "2026-12-22T03:20:58.538189+00:00",
     "innomon/git-notary@160dd35884fb74907d1307f93456e6ea5ce4e2c5": "2026-12-22T03:20:58.556754+00:00",
     "kerne-protocol/contracts-public@faadeb446b97d42c92c0924757fb4ab859c29a1f": "2026-12-22T03:25:32.313527+00:00",
     "kerne-protocol/b20-test-kit@723f1771875da7578131032282dd0d661603a1b2": "2026-12-22T03:25:32.313985+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@f99a810acc3b089b0b9e9bb82a97d237621ab6cc": "2026-12-24T07:01:14.185980+00:00",
     "Gloriachinedu/lumenflow-contracts@91f8224bfac0b1670059f447fa71cd5ed771f1ed": "2026-12-24T07:05:47.659030+00:00",
     "Gloriachinedu/lumenflow-contracts@a088c0f219f648b688e7a22ada2abb66cf83fcf5": "2026-12-24T07:10:42.637688+00:00",
-    "xnotok-ops/bounty-radar@d7316efbe805d12c2d42ec56ba2cf7b17cd7efc7": "2026-12-24T07:11:30.365555+00:00"
+    "xnotok-ops/bounty-radar@d7316efbe805d12c2d42ec56ba2cf7b17cd7efc7": "2026-12-24T07:11:30.365555+00:00",
+    "armanalabsai/arlcoin.io@a845f90707e1408255af2797569d401b8d85ca4c": "2026-12-24T07:15:41.806763+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "87c3b9f4864eedaacb0072196ba11f1fdc974a29"
+      "last_sha": "a845f90707e1408255af2797569d401b8d85ca4c"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -38342,6 +38342,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T07:11:30.374927+00:00"
+    },
+    "RichGen69/rich-gang-os": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "335951ba466d73ec692e3512",
+      "exp": "2026-12-27T07:16:44.952717+00:00"
+    },
+    "pamahorl99/makefun-solbryan-20261224-morning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T07:16:44.955510+00:00"
+    },
+    "pamahorl99/makefun-solluna-20261224-morning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T07:16:44.949615+00:00"
+    },
+    "hJvRXyG/merkle-allowlist": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T07:16:44.949226+00:00"
+    },
+    "Coconatrm/agent-ward": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ce4a07b79f1e942a89cbbe7",
+      "exp": "2026-12-27T07:16:44.949935+00:00"
+    },
+    "saeed-fi/student-management-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T07:16:44.979593+00:00"
+    },
+    "carbium-sh/carbium-js": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b383d2392c4246fba8ea048",
+      "exp": "2026-12-27T07:16:44.949095+00:00"
+    },
+    "KeystoneHQ/keystone3-firmware": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d053e8148715edfc796a1c6e",
+      "exp": "2026-12-27T07:16:44.959004+00:00"
     }
   },
   "etags": {
@@ -40402,7 +40450,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"df762b33697c37deba8d4b264070128b68481746a6ecd16d031d1ab9661dd2b8\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"e0094251821b20a46e4e71a6d22500224385996dc08fd65a1394ee8a377fe887\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -67806,9 +67854,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 340,
+  "defillama_offset": 33,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1536
+  "query_cursor": 14,
+  "cycle": 1537
 }
