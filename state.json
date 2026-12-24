@@ -42492,6 +42492,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T21:16:36.023962+00:00"
+    },
+    "gyfps/spotted": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a79934e57448cc51f7ea68a",
+      "exp": "2026-12-27T21:21:25.867848+00:00"
     }
   },
   "etags": {
@@ -71988,9 +71994,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 10,
+  "defillama_offset": 90,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1707
+  "query_cursor": 8,
+  "cycle": 1708
 }
