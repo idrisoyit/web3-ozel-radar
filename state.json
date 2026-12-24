@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@313548cf4ebbc7e3b0a6eab6d13130d777b2959a": "2026-12-22T03:20:51.191260+00:00",
     "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@8db5191eb47f3f21991d493089ff6f1499f67fc0": "2026-12-22T03:20:51.234893+00:00",
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@918dbacb895d77d3fcebf3998f897bee00c08e47": "2026-12-22T03:20:51.244040+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@00c9842e6d629107e63bebf9dbb0bf4af0020774": "2026-12-22T03:20:51.259277+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@0271f92f4fb12dd539556c14d4c3bf51e5260380": "2026-12-24T05:01:16.286369+00:00",
     "otter-sec/anchor@bcc23b3d53cddae86db1a5aebe1d4ff758199cfc": "2026-12-24T05:06:25.976268+00:00",
     "vectorialdata/terminal-mcp@5628186aa0eca8a804509dd29330c4d0e60d19dc": "2026-12-24T05:16:43.473934+00:00",
-    "armanalabsai/arlcoin.io@8097c29f0ca7330bfc34fed3e7e673814e95abbd": "2026-12-24T05:20:54.220322+00:00"
+    "armanalabsai/arlcoin.io@8097c29f0ca7330bfc34fed3e7e673814e95abbd": "2026-12-24T05:20:54.220322+00:00",
+    "corsur/swarm-tips@a4e55adba29c9e9a3f6172815589ecf7fdc52455": "2026-12-24T05:25:31.394189+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "33fa05f115ed0507576d47155e28ed122d885341"
+      "last_sha": "a4e55adba29c9e9a3f6172815589ecf7fdc52455"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -37908,6 +37908,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T05:21:43.018148+00:00"
+    },
+    "rpcvitals/rpcvitals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "25ba3f46c2f04f80f4340b3e",
+      "exp": "2026-12-27T05:26:25.099101+00:00"
+    },
+    "ravendummy002/clean-solana-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T05:26:25.099316+00:00"
+    },
+    "newerasolanamaxi/contract-audit-service": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7a70f1e2d9b9e9098fd1eeef",
+      "exp": "2026-12-27T05:26:25.098969+00:00"
     }
   },
   "etags": {
@@ -38503,7 +38521,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"b950c577b824a2e8194a981d4254b113af89c575c0e135fe46b0598e8604785f\"",
+    "commit:corsur/swarm-tips:main": "\"527310158890710897c72854e73ff23e67624fef8055f91f096eb0276b2d40b7\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -67372,9 +67390,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1514
+  "query_cursor": 10,
+  "cycle": 1515
 }
