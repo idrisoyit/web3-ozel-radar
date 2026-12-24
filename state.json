@@ -40840,6 +40840,42 @@
       "reason": "no_reward_signal",
       "hash": "5f94ffdeec7a3fb6ae6e0f21",
       "exp": "2026-12-27T14:56:24.286899+00:00"
+    },
+    "xunyuezhang931-hub/obsidian-doubao-code": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:02:12.407335+00:00"
+    },
+    "amaduesCS/solana-multihopper-routeguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:02:12.414658+00:00"
+    },
+    "amaduesCS/arbitrum-arbshield-policy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:02:12.414427+00:00"
+    },
+    "Forcechelocate/jwasvd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T15:02:12.404812+00:00"
+    },
+    "speedalchemistremain/jmxwyw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T15:02:12.411985+00:00"
+    },
+    "dexedrne/solana-wallet-trace": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:02:12.415318+00:00"
     }
   },
   "etags": {
@@ -70335,9 +70371,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 10,
+  "defillama_offset": 90,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1629
+  "query_cursor": 4,
+  "cycle": 1630
 }
