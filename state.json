@@ -40414,6 +40414,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T13:51:35.901886+00:00"
+    },
+    "mahofmahof/cloak-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1691cac9da38b423781b21f7",
+      "exp": "2026-12-27T13:56:42.593517+00:00"
+    },
+    "cryoras/makefun-solpaper3-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T13:56:42.556188+00:00"
+    },
+    "robinnnn0101-ship-it/VexloreBot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fc6cba6ca455a8a95c0ed7f3",
+      "exp": "2026-12-27T13:56:42.556002+00:00"
+    },
+    "fanteraxyz/fantera": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "af3b9d09ee862475392387b7",
+      "exp": "2026-12-31T13:56:42.555782+00:00"
+    },
+    "alphahubdesk/alpha-hub-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "12585d23bd940247b86070ec",
+      "exp": "2026-12-27T13:56:42.556362+00:00"
+    },
+    "andrebrener/smart_contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:56:42.575008+00:00"
+    },
+    "ZiadMohamed33/nft-marketplace": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:56:42.559065+00:00"
     }
   },
   "etags": {
@@ -69909,9 +69951,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 140,
+  "defillama_offset": 220,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1616
+  "query_cursor": 14,
+  "cycle": 1617
 }
