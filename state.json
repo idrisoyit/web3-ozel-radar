@@ -39720,6 +39720,24 @@
       "reason": "no_reward_signal",
       "hash": "d6c6689d7d5e582628bf744b",
       "exp": "2026-12-27T11:41:32.543120+00:00"
+    },
+    "vechain/thor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3d3838a7a4d9b5fa900ca4c2",
+      "exp": "2026-12-27T11:46:33.036577+00:00"
+    },
+    "JoshFransix/foundry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c23f9061b25f46d00ce799dd",
+      "exp": "2026-12-27T11:46:33.053561+00:00"
+    },
+    "bugshunter666/solcheck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:46:33.054380+00:00"
     }
   },
   "etags": {
@@ -69214,9 +69232,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 10,
+  "defillama_offset": 90,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1590
+  "query_cursor": 2,
+  "cycle": 1591
 }
