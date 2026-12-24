@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels@abab5a4ad513169befa5e6fa1f144da3a11d221a": "2026-12-22T03:26:10.900554+00:00",
     "Prashant-thakur77/sealed-call@46af702dd730f5752d55b2b918dadf732c136504": "2026-12-22T03:26:11.489510+00:00",
     "aangerk/solana-clean-20261222@65ee4fb5d1359291ab3cc2f0fbf5d2ff11a12b0e": "2026-12-22T03:26:11.586270+00:00",
     "kaivornxbt/afterlaunch@dcaa0a7fe4ca38fe0b527d45e4943e72ca9083cd": "2026-12-22T03:26:11.657973+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@f8c24f8c854818310972443757772a48431d0a36": "2026-12-24T14:55:31.045456+00:00",
     "armanalabsai/arlcoin.io@1b7fe257b9d84bc7b26aa71c255e00b658946240": "2026-12-24T15:10:38.916723+00:00",
     "Gloriachinedu/lumenflow-contracts@f11e1abdfdc0a95073841fbc14316c58c53b12b5": "2026-12-24T15:55:33.226860+00:00",
-    "Gloriachinedu/lumenflow-contracts@0aff83d2a8ae484fa38e699d2f7cf78e5f854d37": "2026-12-24T16:01:08.034669+00:00"
+    "Gloriachinedu/lumenflow-contracts@0aff83d2a8ae484fa38e699d2f7cf78e5f854d37": "2026-12-24T16:01:08.034669+00:00",
+    "osmosis-labs/osmosis@f67883243da8ba603076073db36d58f63d25daab": "2026-12-24T16:05:45.381264+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6164,7 +6164,7 @@
       "lang": "go",
       "stars": 959,
       "created_at": "2020-10-17T09:24:41Z",
-      "last_sha": "7fa09e02638a5ea2198b9e9d26f3d44ef7f92fdb"
+      "last_sha": "f67883243da8ba603076073db36d58f63d25daab"
     },
     "arkadiko-dao/arkadiko": {
       "branch": "master",
@@ -41179,6 +41179,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T16:02:20.650729+00:00"
+    },
+    "derouterapp/pi-derouter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8e4c18bfe43b4822eadec900",
+      "exp": "2026-12-27T16:06:30.788809+00:00"
+    },
+    "primedentalcrm-rgb/solpulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ca56df01487c1087d1c59bf2",
+      "exp": "2026-12-27T16:06:30.788555+00:00"
+    },
+    "xam-dev-ux/latch-pq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:06:30.800126+00:00"
+    },
+    "LegendLattice/chaindesk-tracker-crypto": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:06:30.788461+00:00"
+    },
+    "damianoecker26/crypto-tracker-38": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:06:30.799720+00:00"
     }
   },
   "etags": {
@@ -41644,7 +41674,7 @@
     "commit:ad5992/merkle-airdrop-sol:main": "\"f007861d6f6e3a45a50f01bb54f8950532f6ef5cbd0650179e9b7457bacb6bdc\"",
     "commit:slimshot/yrs-bridge:main": "\"74a5ddd618fb36737a671cad38983dfbbc1fb9b7fe8638f1accbd05f7ef2d0ea\"",
     "commit:qntx/siwx:main": "\"d60318812e8f88abf06d525070ef14ba8af7030249d3fbb69499ae3a77212dda\"",
-    "commit:osmosis-labs/osmosis:main": "\"23125bc01c1bbc29e76809989f858cc17329cc910e2c58a55d69111d3b634ba4\"",
+    "commit:osmosis-labs/osmosis:main": "\"4a1551a426742bd531833993f55bafca2130edbc3f9bd1fceadfbe006821dceb\"",
     "commit:MAHI-10-BARCA/ExploitIQ_Test_Dataset:main": "\"623b1b8dc2a53322e01ab6cd7610c3d8224eabb54fa5146bb9a5bb6547fd112b\"",
     "commit:itsm3abena/rust-hdwallet:main": "\"490395b55e51f92a36f144da7b915eaba80df031c37d798ba9ab5953795c14a2\"",
     "commit:djshellshoxxx/poppercert:main": "\"724d27099bd949d45c76b4bc92d0f42f79d4d70dce18435669bcdd12ac072abc\"",
@@ -48863,7 +48893,7 @@
     "commit:iDMA-dev/SheetWarden:main": "\"5d728eb8cfb66b8a73cf770d7ef88963712ca8b46d89ca101442de62e8b03ea4\"",
     "commit:Senpi-ai/senpi-skills:main": "\"df301d4f2632e25c7f993e5f233cdcd1d8c346bca466eb5ab810259626f54695\"",
     "commit:lifinance/sdk:main": "\"2f24a3efd72afd3d064dcd7bb42a5075948469e222bc711d4bba4c0a80e05401\"",
-    "rel:osmosis-labs/osmosis": "\"0f14852d16ea908a9a1cb83e1d6114e280c0b71a01cba16edbdaaeaf7249d554\"",
+    "rel:osmosis-labs/osmosis": "\"b32da85db9bbd0a6c1e1ddbe013c70f609d17aca5f953db8c30eef436155b437\"",
     "commit:provenance-io/provenance:main": "\"74b0c95a65a7ac5cf7f7f4de647362f025d253dbacc552349a1c17e81ce42f2e\"",
     "rel:provenance-io/provenance": "\"6faf4347f02fe7f8b3e8f3ecfd62d7206b199de1a904b1f7e6ea4719aac64a12\"",
     "commit:onishimura/awesome-ethereum-development:master": "\"7cfa8988a32fdba78aa978aa6e1c7e667e9cb62cfc537cab740cb2b46d87f106\"",
@@ -70674,9 +70704,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 350,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1643
+  "query_cursor": 8,
+  "cycle": 1644
 }
