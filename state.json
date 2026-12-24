@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "waz5211/u-luna-dev-clean-hourly-solana-7ff27998@fa59bd1c485fd553a69880ed906ca9fe51a58a03": "2026-12-22T03:26:10.628226+00:00",
     "alina-dev626/sol-hourly-anhtan@364d4185c56cd7c77aa3cec75ce3dbd481020032": "2026-12-22T03:26:10.736265+00:00",
     "hill010/solana-bars-paper-sprint@41b0c165f366a04d933e7a1b717ec26a29deea40": "2026-12-22T03:26:10.742364+00:00",
     "JulianRodriguezETH/SeventySeven@4b6063c3162785ebef98c4ba400a465ca92fac53": "2026-12-22T03:26:10.744000+00:00",
@@ -6001,7 +6000,8 @@
     "UnrigProtocol/unrig-contracts@3008c3cc25f72e506463279a8b4d34c5b94cf722": "2026-12-24T09:50:41.169575+00:00",
     "corsur/swarm-tips@cb3005daf1f2c6f6efc97077b869df17999a1cfc": "2026-12-24T10:01:18.184530+00:00",
     "corsur/swarm-tips@53ff974b4d6479951e50538b87aabbeaeab607d4": "2026-12-24T10:10:42.353865+00:00",
-    "UnrigProtocol/unrig-contracts@56fc314551c4e21a5af96349f170dc0dd111e528": "2026-12-24T10:10:43.138855+00:00"
+    "UnrigProtocol/unrig-contracts@56fc314551c4e21a5af96349f170dc0dd111e528": "2026-12-24T10:10:43.138855+00:00",
+    "UnrigProtocol/unrig-contracts@6063ad9ba537f560f35b4266de604cd591c3d256": "2026-12-24T10:35:40.658790+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6596,7 +6596,7 @@
       "lang": "solidity",
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
-      "last_sha": "56fc314551c4e21a5af96349f170dc0dd111e528"
+      "last_sha": "6063ad9ba537f560f35b4266de604cd591c3d256"
     },
     "JupiterMetaLabs/jmdn": {
       "branch": "main",
@@ -39302,6 +39302,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T10:26:23.776144+00:00"
+    },
+    "safelife4200-ship-it/sentinel-solana-js-sdk-tests": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:36:36.462829+00:00"
+    },
+    "shanhaider602-beep/Assigment-4-of-blockchain-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:36:36.483936+00:00"
+    },
+    "MrBladeX2/axiom-signal-dot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:36:36.463589+00:00"
+    },
+    "Wolemp/0zsolana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:36:36.462713+00:00"
+    },
+    "hristovdimitri2-hub/kristo-intelligence-6": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ff4c00072c6b7b9fc61e9ab2",
+      "exp": "2026-12-27T10:36:36.462534+00:00"
     }
   },
   "etags": {
@@ -39542,7 +39572,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"45d8fc7c576ad1f5e0c236805b2d401226c7209e3c000eb73454cc6199d73804\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"a7666ed969da3850be01037535e506b8f66ae026a6e28fe95377f11ce5f045ff\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -68766,9 +68796,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 57,
+  "defillama_offset": 137,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1576
+  "query_cursor": 14,
+  "cycle": 1577
 }
