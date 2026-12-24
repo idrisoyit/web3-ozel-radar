@@ -36778,6 +36778,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T02:16:30.755884+00:00"
+    },
+    "stratidex/hyperliquid-telegram-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ff2f664ce7187ae326edd3d0",
+      "exp": "2026-12-27T02:21:29.909281+00:00"
+    },
+    "hioraeriska/clean-anneal3-ledger-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-27T02:21:29.906633+00:00"
+    },
+    "dundrheim/qwen-vault-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:21:29.897117+00:00"
+    },
+    "shincanx/hourly-solana-dec23-rider-cbb4c804": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-27T02:21:29.908670+00:00"
+    },
+    "Zhaoyikaiii/wuwei": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:21:29.897716+00:00"
+    },
+    "akbarrrputraa/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:21:29.907154+00:00"
+    },
+    "hopeteex-boop/solana-1h-bar-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:21:29.908839+00:00"
     }
   },
   "etags": {
@@ -66239,9 +66281,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 264,
+  "defillama_offset": 344,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1477
+  "query_cursor": 4,
+  "cycle": 1478
 }
