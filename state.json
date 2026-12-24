@@ -38852,6 +38852,18 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-27T08:51:26.974819+00:00"
+    },
+    "hishammoo/solidity-learning-journey": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:56:20.920606+00:00"
+    },
+    "jsteneros/solana-token-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:56:20.920003+00:00"
     }
   },
   "etags": {
@@ -68316,9 +68328,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 5,
+  "defillama_offset": 85,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1556
+  "query_cursor": 6,
+  "cycle": 1557
 }
