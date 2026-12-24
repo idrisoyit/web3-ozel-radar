@@ -36730,6 +36730,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T02:11:25.505367+00:00"
+    },
+    "pointgroup-labs/solana-slipstream": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1870c599d0310a1bdad57ff3",
+      "exp": "2026-12-27T02:16:30.768641+00:00"
+    },
+    "stratidex/hyperliquid-long-short-ratio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4ce2f770f5ec47dc7f405b21",
+      "exp": "2026-12-27T02:16:30.764579+00:00"
+    },
+    "hioraeriska/sol1h-anneal-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-27T02:16:30.758065+00:00"
+    },
+    "lisi359/solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:16:30.757764+00:00"
+    },
+    "lisi359/solana-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T02:16:30.760774+00:00"
+    },
+    "juscoder/app-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:16:30.748607+00:00"
+    },
+    "Jhon-anti/solsentinel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6b4e8c1f7f70ba863027b754",
+      "exp": "2026-12-27T02:16:30.761788+00:00"
+    },
+    "hoglet-DAO/POEL_contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:16:30.755884+00:00"
     }
   },
   "etags": {
@@ -66191,9 +66239,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 184,
+  "defillama_offset": 264,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1476
+  "query_cursor": 6,
+  "cycle": 1477
 }
