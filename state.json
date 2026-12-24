@@ -40660,6 +40660,24 @@
       "reason": "no_reward_signal",
       "hash": "ea7a7f5a93d1b8cc651f0022",
       "exp": "2026-12-27T14:21:28.797387+00:00"
+    },
+    "pegion-xyz/pegion": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "f26b779f727953be016919d1",
+      "exp": "2026-12-31T14:26:21.195218+00:00"
+    },
+    "gateof21th/kairn-clean-solana-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ec8fb54618f8d91bcaab9224",
+      "exp": "2026-12-31T14:26:21.194929+00:00"
+    },
+    "groundmasterwhisper/akdqki": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ba76eed562da0c3cb9213f9a",
+      "exp": "2026-12-27T14:26:21.198297+00:00"
     }
   },
   "etags": {
@@ -70155,9 +70173,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 230,
+  "defillama_offset": 310,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1622
+  "query_cursor": 2,
+  "cycle": 1623
 }
