@@ -41611,6 +41611,24 @@
       "reason": "no_reward_signal",
       "hash": "8468359aa02c32fa773d5366",
       "exp": "2026-12-27T17:56:22.532728+00:00"
+    },
+    "kslamph/tronlib": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "355cce47c41186b3bc909e51",
+      "exp": "2026-12-27T18:02:00.560741+00:00"
+    },
+    "BeanstalkFarms/Beanstalk": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "838bc6baaa4fc32b63e70331",
+      "exp": "2026-12-31T18:02:00.575633+00:00"
+    },
+    "sava-software/solana-version-catalog": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:02:00.563376+00:00"
     }
   },
   "etags": {
@@ -71106,9 +71124,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1666
+  "query_cursor": 10,
+  "cycle": 1667
 }
