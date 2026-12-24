@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "innomon/git-notary@160dd35884fb74907d1307f93456e6ea5ce4e2c5": "2026-12-22T03:20:58.556754+00:00",
     "kerne-protocol/contracts-public@faadeb446b97d42c92c0924757fb4ab859c29a1f": "2026-12-22T03:25:32.313527+00:00",
     "kerne-protocol/b20-test-kit@723f1771875da7578131032282dd0d661603a1b2": "2026-12-22T03:25:32.313985+00:00",
     "pacho007/darkpool-programs@6289e341b0974d05d05858539c10bfb294c95f8d": "2026-12-22T03:25:32.927375+00:00",
@@ -6001,7 +6000,8 @@
     "Gloriachinedu/lumenflow-contracts@91f8224bfac0b1670059f447fa71cd5ed771f1ed": "2026-12-24T07:05:47.659030+00:00",
     "Gloriachinedu/lumenflow-contracts@a088c0f219f648b688e7a22ada2abb66cf83fcf5": "2026-12-24T07:10:42.637688+00:00",
     "xnotok-ops/bounty-radar@d7316efbe805d12c2d42ec56ba2cf7b17cd7efc7": "2026-12-24T07:11:30.365555+00:00",
-    "armanalabsai/arlcoin.io@a845f90707e1408255af2797569d401b8d85ca4c": "2026-12-24T07:15:41.806763+00:00"
+    "armanalabsai/arlcoin.io@a845f90707e1408255af2797569d401b8d85ca4c": "2026-12-24T07:15:41.806763+00:00",
+    "UnrigProtocol/unrig-contracts@078474b3de8d86c8ecde2c946effa2520ad92b49": "2026-12-24T08:30:52.192647+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6596,7 +6596,7 @@
       "lang": "solidity",
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
-      "last_sha": "1cf8a85a2b99b24fb476d709e189cd27fce59143"
+      "last_sha": "078474b3de8d86c8ecde2c946effa2520ad92b49"
     },
     "JupiterMetaLabs/jmdn": {
       "branch": "main",
@@ -27725,7 +27725,7 @@
     },
     "UnrigProtocol/unrig-contracts": {
       "ok": true,
-      "hash": "5299ef2ab81aa0031e3c014a",
+      "hash": "541b231acddb4cf7b84532e0",
       "info": {
         "channels": [
           "E-posta: security@unrig.io"
@@ -27737,9 +27737,9 @@
         "has_money": false,
         "policy_url": "https://github.com/UnrigProtocol/unrig-contracts/blob/main/SECURITY.md",
         "homepage": "https://unrig.world",
-        "reward_snippet": "`StakingSplit` and the `_BuildCheck` contracts) are out of scope.  ## Bug bounty  Rewards are paid in USDC on Ethereum according to the severity of the issue. The maximum"
+        "reward_snippet": "h a description of the issue, its impact and a proof of concept. The [bug bounty terms](./docs/bug-bounty.md) are the binding version of the bounty; this file summarizes"
       },
-      "exp": "2026-12-24T18:26:35.122927+00:00"
+      "exp": "2026-12-25T20:30:52.443422+00:00"
     },
     "kkzee92/automated-crypto-trading-secure-v122": {
       "ok": false,
@@ -38966,7 +38966,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"76942526c2ab1b43757c11c907736826d14321fa9aefa0831cb5d4f8e6f4ad91\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"5760558ba59789a03041c8c40a49f86fad2c8509067c7be2ea3fed1fbc975d82\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -68190,9 +68190,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 379,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1551
+  "query_cursor": 0,
+  "cycle": 1552
 }
