@@ -40942,6 +40942,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T15:11:25.703267+00:00"
+    },
+    "rome-protocol/rome-sdk": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "b00850f6efacd9d5ed549a2e",
+      "exp": "2026-12-31T15:16:39.981382+00:00"
+    },
+    "Noir0130/study-vault-sync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8499cfe92f1acfde3b83b6be",
+      "exp": "2026-12-27T15:16:40.008610+00:00"
+    },
+    "GwiberCompute/gwiber": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b5f1cefe75f9f0cc41e01f8f",
+      "exp": "2026-12-27T15:16:39.978522+00:00"
+    },
+    "Tuanson3105/solcard-vibed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:16:39.978439+00:00"
+    },
+    "apexfaucet-hub/apex-arcade-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "864f1c5be371952454138f18",
+      "exp": "2026-12-27T15:16:39.980427+00:00"
+    },
+    "apexfaucet-hub/apex-x1-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c2b430875e4bfb665f8b946b",
+      "exp": "2026-12-27T15:16:39.979137+00:00"
+    },
+    "LiquidAgent/liquidagentx402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "63eb3c36de8753cd0eac6296",
+      "exp": "2026-12-27T15:16:39.982371+00:00"
     }
   },
   "etags": {
@@ -70437,9 +70479,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 250,
+  "defillama_offset": 330,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1632
+  "query_cursor": 14,
+  "cycle": 1633
 }
