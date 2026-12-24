@@ -42276,6 +42276,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T20:06:19.521189+00:00"
+    },
+    "zuqka73/QKeep": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "220d39592f52f6f2d569eda8",
+      "exp": "2026-12-27T20:11:33.589668+00:00"
+    },
+    "Alter2728/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c82300f21eca85ff15d81401",
+      "exp": "2026-12-27T20:11:33.599779+00:00"
+    },
+    "pubkey/eth-crypto": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:11:33.607082+00:00"
+    },
+    "pepper-research/spice-token-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "33685c1ffb3aa00947eef8ea",
+      "exp": "2026-12-27T20:11:33.607808+00:00"
     }
   },
   "etags": {
@@ -71772,9 +71796,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 370,
+  "defillama_offset": 60,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1692
+  "query_cursor": 6,
+  "cycle": 1693
 }
