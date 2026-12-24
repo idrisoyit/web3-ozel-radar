@@ -42384,6 +42384,30 @@
       "reason": "no_reward_signal",
       "hash": "5fed1fdb43818268738c98c8",
       "exp": "2026-12-27T20:41:37.622078+00:00"
+    },
+    "manu-sola/sandwich-top": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:51:25.617510+00:00"
+    },
+    "SlockAhuja/ScholarKit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:51:25.608440+00:00"
+    },
+    "ignaciofagian/evm-lottery": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:51:25.620237+00:00"
+    },
+    "Cavenfish/bonanca": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92045ba3559b9a31f4afffb8",
+      "exp": "2026-12-27T20:51:25.617748+00:00"
     }
   },
   "etags": {
@@ -71880,9 +71904,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 310,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1701
+  "query_cursor": 4,
+  "cycle": 1702
 }
