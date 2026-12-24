@@ -39636,6 +39636,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T11:21:35.937593+00:00"
+    },
+    "ongunakaycom/crypto-rag-assistant": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f2812da50b35ccf982bc31b",
+      "exp": "2026-12-27T11:31:38.975645+00:00"
+    },
+    "kayagoban/mmr-rust": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:31:38.975367+00:00"
+    },
+    "m-yusufuysal/baseguard-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84acc2cc93f8349a2c0c528a",
+      "exp": "2026-12-27T11:31:38.975488+00:00"
+    },
+    "robindevamp/goatfarm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:31:38.984242+00:00"
     }
   },
   "etags": {
@@ -69130,9 +69154,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 160,
+  "defillama_offset": 240,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1587
+  "query_cursor": 8,
+  "cycle": 1588
 }
