@@ -37649,6 +37649,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T04:36:37.740455+00:00"
+    },
+    "newerasolanamaxi/base-contract-auditor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b551a8106599088f29631e6",
+      "exp": "2026-12-27T04:46:31.046447+00:00"
+    },
+    "yosh1o0/solana-1h-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T04:46:31.046700+00:00"
+    },
+    "yosh1o0/clean-hourly-solana-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T04:46:31.046522+00:00"
     }
   },
   "etags": {
@@ -67112,9 +67130,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 262,
+  "defillama_offset": 342,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1506
+  "query_cursor": 10,
+  "cycle": 1507
 }
