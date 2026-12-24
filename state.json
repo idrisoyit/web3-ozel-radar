@@ -42696,6 +42696,18 @@
       "reason": "no_bounty",
       "hash": "030bbedfb7c60a7974ddd9fe",
       "exp": "2026-12-31T22:06:21.816036+00:00"
+    },
+    "Eilodon/KARMA-Eilodon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6953ae26023834770d05faf5",
+      "exp": "2026-12-27T22:11:26.097214+00:00"
+    },
+    "tsum323/DeFI": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T22:11:26.095870+00:00"
     }
   },
   "etags": {
@@ -72192,9 +72204,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 30,
+  "defillama_offset": 110,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1717
+  "query_cursor": 4,
+  "cycle": 1718
 }
