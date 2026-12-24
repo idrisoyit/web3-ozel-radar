@@ -39660,6 +39660,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T11:31:38.984242+00:00"
+    },
+    "tuantqse90/moltnode-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6d47e2ef74de5c0507cfcf72",
+      "exp": "2026-12-27T11:36:29.358003+00:00"
+    },
+    "lamports-dev/richat": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:36:29.356911+00:00"
+    },
+    "RimeEL/votaris": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:36:29.360167+00:00"
+    },
+    "jlam000/solana-clmm-lvr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:36:29.357823+00:00"
+    },
+    "GERMANKBR/signal-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "accf51309ccea008069deba7",
+      "exp": "2026-12-27T11:36:29.359542+00:00"
+    },
+    "zheniaterehanew-ui/trace-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:36:29.344480+00:00"
     }
   },
   "etags": {
@@ -69154,9 +69190,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1588
+  "query_cursor": 6,
+  "cycle": 1589
 }
