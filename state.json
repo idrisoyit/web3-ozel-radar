@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "pacho007/darkpool-programs@6289e341b0974d05d05858539c10bfb294c95f8d": "2026-12-22T03:25:32.927375+00:00",
     "RobOHt/metorial-gate-xray@b6b9e37037ac6e280fea8e6b09af16707719af37": "2026-12-22T03:26:05.899774+00:00",
     "AlexCaen/Alexs-Protector@a0267e97db4c0ae451c3be525d65812fec81dc9038bb1ddf60d4ed2597510dbd": "2026-12-22T03:26:09.066881+00:00",
     "TheHydratedPelicanCoder/orbit-pay@63d633556e1c30818828068d7ee0b18cd9e9c25c": "2026-12-22T03:26:09.076906+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@a845f90707e1408255af2797569d401b8d85ca4c": "2026-12-24T07:15:41.806763+00:00",
     "UnrigProtocol/unrig-contracts@078474b3de8d86c8ecde2c946effa2520ad92b49": "2026-12-24T08:30:52.192647+00:00",
     "armanalabsai/arlcoin.io@298e333961b19833886112bbd0dbd8d2118ce1bd": "2026-12-24T08:40:39.737579+00:00",
-    "UnrigProtocol/unrig-contracts@b8fe7a3d3fcb6b6ab303584b486bbf608b816be8": "2026-12-24T08:40:40.316703+00:00"
+    "UnrigProtocol/unrig-contracts@b8fe7a3d3fcb6b6ab303584b486bbf608b816be8": "2026-12-24T08:40:40.316703+00:00",
+    "corsur/swarm-tips@b400d5106417b9d978f876ffc10169ae64d9135a": "2026-12-24T08:50:40.741145+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "f99a810acc3b089b0b9e9bb82a97d237621ab6cc"
+      "last_sha": "b400d5106417b9d978f876ffc10169ae64d9135a"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6640,7 +6640,7 @@
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
-    "corsur/swarm-tips": "2026-12-24T02:05:32.094450+00:00",
+    "corsur/swarm-tips": "2026-12-24T08:50:40.741145+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
@@ -7824,7 +7824,7 @@
     },
     "corsur/swarm-tips": {
       "ok": true,
-      "hash": "2059e70c7859846f982adc7c",
+      "hash": "678880190181235409d6486c",
       "info": {
         "channels": [
           "Site/Form: https://swarm.tips/.well-known/bounty-scope.json, https://swarm.tips/.well-known/bounty-scope.json`"
@@ -7838,7 +7838,7 @@
         "homepage": "https://swarm.tips/docs",
         "reward_snippet": "oards, never forwarded to auto-responder LLMs, never auto-acked).  ## Bug Bounty Scope (Default-Deny Allowlist)  Canonical machine-readable allowlist: [`policies/bounty-s"
       },
-      "exp": "2026-12-25T14:05:32.307450+00:00"
+      "exp": "2026-12-25T20:50:40.985254+00:00"
     },
     "qwid-org/qwid-node": {
       "ok": true,
@@ -38834,6 +38834,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T08:46:34.109154+00:00"
+    },
+    "cypher007/defi-quatre": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:51:26.976725+00:00"
+    },
+    "Ledgerbeyond/student-management-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:51:26.982869+00:00"
+    },
+    "MythicCaretakerTally/ryaxeg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T08:51:26.974819+00:00"
     }
   },
   "etags": {
@@ -39429,7 +39447,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"5ddca15db706e4cfd5b678041f92b9979c1f24e65606bfab3df1e8c01194d97d\"",
+    "commit:corsur/swarm-tips:main": "\"f89b0f85e5541e94f308e19fa4c5012a18ac1c3c5f681dd6567163af2f11cff5\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -68298,9 +68316,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 5,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1555
+  "query_cursor": 8,
+  "cycle": 1556
 }
