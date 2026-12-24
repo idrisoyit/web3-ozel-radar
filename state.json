@@ -42360,6 +42360,18 @@
       "reason": "no_reward_signal",
       "hash": "3cb9c00e1ccfa9410c40ccbd",
       "exp": "2026-12-27T20:31:49.593831+00:00"
+    },
+    "abhme9-cmyii44/jhola-obsidian-plugin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1efe3022ff01df7e572d2e8f",
+      "exp": "2026-12-27T20:36:36.134163+00:00"
+    },
+    "Androlic1/Shoal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "db4d9c48365e8e2b6ed76b2e",
+      "exp": "2026-12-27T20:36:36.110578+00:00"
     }
   },
   "etags": {
@@ -71856,9 +71868,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 70,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1697
+  "query_cursor": 12,
+  "cycle": 1698
 }
