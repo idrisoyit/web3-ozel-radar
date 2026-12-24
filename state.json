@@ -39780,6 +39780,30 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-27T11:56:39.911269+00:00"
+    },
+    "ilovecrypt0/fomo-chrome-extension": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1b8118c1a2f7b3f8db0fba01",
+      "exp": "2026-12-27T12:02:03.200534+00:00"
+    },
+    "perizatalmaz/gildy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:02:03.209698+00:00"
+    },
+    "Toklove/AegisAgent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b00021971a10642947a29f88",
+      "exp": "2026-12-27T12:02:03.200085+00:00"
+    },
+    "hareemayy/Student-Management-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:02:03.209529+00:00"
     }
   },
   "etags": {
@@ -69274,9 +69298,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 250,
+  "defillama_offset": 330,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1593
+  "query_cursor": 12,
+  "cycle": 1594
 }
