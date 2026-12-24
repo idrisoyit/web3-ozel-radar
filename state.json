@@ -42582,6 +42582,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T21:41:25.881087+00:00"
+    },
+    "apexhive-hq/chainguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b006280521623bd22c2c76d7",
+      "exp": "2026-12-27T21:46:41.527668+00:00"
     }
   },
   "etags": {
@@ -43177,7 +43183,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"9356a854a87cc0fce3b5ad23faeedf1bd03c1f7dbb27a8ed6a8f0597b8dc88ec\"",
+    "commit:corsur/swarm-tips:main": "\"2fde4a9ab502fc9191ba0d065e53687e1505ed0702564052eb16f973861c02d0\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -72078,9 +72084,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1712
+  "query_cursor": 14,
+  "cycle": 1713
 }
