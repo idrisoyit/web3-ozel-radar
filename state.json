@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "green-cometri9163/how-to-start-solidity-arbitrage-bot@738145a4e133059793b58c3dd980cdbea9b9d567": "2026-12-22T03:20:50.716553+00:00",
     "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup@a6adf6cb5b4e200fae943cfa24903296bafd0719": "2026-12-22T03:20:50.721256+00:00",
     "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness@199656bc5fe7d83834264ed75c5bccd81e09e38d": "2026-12-22T03:20:50.794052+00:00",
     "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@4f9806338e1900505003f016361ca87c86e2c034": "2026-12-22T03:20:50.889800+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@de20e8936076d8b85af2266fa4e4e2a0ad5a0d08": "2026-12-24T02:05:32.094450+00:00",
     "maikershq/maikers-mainframe@810e84a1fa83c312a92988dd9833d333eafce22d": "2026-12-24T02:45:44.755143+00:00",
     "qsdm-tech/QSDM@bdf4784ea9314d492197281b7ec8b37ad0be0369": "2026-12-24T03:26:36.465546+00:00",
-    "vectorialdata/terminal-mcp@a14f89521275365ad65a6648cdda25b939e934a1": "2026-12-24T03:56:27.879955+00:00"
+    "vectorialdata/terminal-mcp@a14f89521275365ad65a6648cdda25b939e934a1": "2026-12-24T03:56:27.879955+00:00",
+    "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "de20e8936076d8b85af2266fa4e4e2a0ad5a0d08"
+      "last_sha": "33fa05f115ed0507576d47155e28ed122d885341"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -37451,6 +37451,30 @@
       "reason": "no_reward_signal",
       "hash": "db2ad3377d9d7e1e12fcae8f",
       "exp": "2026-12-27T03:56:27.876706+00:00"
+    },
+    "Cling-1019/sol-clean-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T04:01:54.023955+00:00"
+    },
+    "rhythmanbusnips/fqvzmq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "db3f92776578b68e6a6c8bfd",
+      "exp": "2026-12-27T04:01:54.024421+00:00"
+    },
+    "ArcherStride/kksfal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ecf0e47f67b6dc6385755156",
+      "exp": "2026-12-27T04:01:54.024629+00:00"
+    },
+    "lotaway/meta-web-three": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "198bb8f3ecf995b1a74dfd65",
+      "exp": "2026-12-27T04:01:54.024133+00:00"
     }
   },
   "etags": {
@@ -38046,7 +38070,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"637afb0909ff6e71bf0b253d4c5b000231c22fed7586c1cd2e7ea7b77d5f4f3a\"",
+    "commit:corsur/swarm-tips:main": "\"b950c577b824a2e8194a981d4254b113af89c575c0e135fe46b0598e8604785f\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -66914,9 +66938,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 316,
+  "defillama_offset": 9,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1497
+  "query_cursor": 12,
+  "cycle": 1498
 }
