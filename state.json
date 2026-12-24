@@ -41713,6 +41713,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T18:16:31.892913+00:00"
+    },
+    "EmirhanSimsek2/teslim-monad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bbe5f40e1e58632a70fde773",
+      "exp": "2026-12-27T18:21:33.805405+00:00"
+    },
+    "ahmlvs/troniti-web": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5bc502d6119eb766d982def",
+      "exp": "2026-12-27T18:21:33.806841+00:00"
+    },
+    "echohtp/blood58": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "66ac0206c1d3ce3a44a0ca9c",
+      "exp": "2026-12-27T18:21:33.802579+00:00"
     }
   },
   "etags": {
@@ -71208,9 +71226,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 170,
+  "defillama_offset": 250,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1670
+  "query_cursor": 2,
+  "cycle": 1671
 }
