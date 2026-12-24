@@ -36174,6 +36174,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T00:36:22.973002+00:00"
+    },
+    "kampungamanah/sol-dec23-b32": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T00:41:49.913746+00:00"
+    },
+    "kampungamanah/clean-sol-b32": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T00:41:49.913594+00:00"
+    },
+    "navincodesalot/cryptX": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7e3ddd73fbbd467c69b99723",
+      "exp": "2026-12-27T00:41:49.922763+00:00"
+    },
+    "FOX0740/makefun-clean-solana-dec23-1224": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "3214656d84c5f4b6689c6fb5",
+      "exp": "2026-12-31T00:41:49.916438+00:00"
+    },
+    "nadirblazesoar/bdrfst": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "09ca2414d9f09db8fc92a1dc",
+      "exp": "2026-12-27T00:41:49.917463+00:00"
+    },
+    "FOX0740/makefun-solana-1h-dec23-1224": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "a8ca0d63be8fcf1cd3231d91",
+      "exp": "2026-12-31T00:41:49.916599+00:00"
     }
   },
   "etags": {
@@ -43964,20 +44000,20 @@
     "api3dao": "2026-12-23T23:55:32.114841+00:00",
     "hakkafinance": "2026-12-23T23:51:01.899281+00:00",
     "Stakingverse": "2026-12-23T23:51:01.899281+00:00",
-    "trovesfi": "2026-12-23T12:16:02.360813+00:00",
-    "multiversx": "2026-12-23T12:16:02.360813+00:00",
-    "stafiprotocol": "2026-12-23T12:16:02.360813+00:00",
-    "youves-com": "2026-12-23T12:16:02.360813+00:00",
-    "PancakeBunny-finance": "2026-12-23T12:16:02.360813+00:00",
-    "hop-protocol": "2026-12-23T12:16:02.360813+00:00",
-    "SplashingStaking": "2026-12-23T12:16:02.360813+00:00",
-    "layerbank": "2026-12-23T12:16:02.360813+00:00",
-    "IndigoProtocol": "2026-12-23T12:16:02.360813+00:00",
-    "blueshift-fi": "2026-12-23T12:16:02.360813+00:00",
-    "Neverland-Money": "2026-12-23T12:16:02.360813+00:00",
-    "LlamaPay": "2026-12-23T12:16:02.360813+00:00",
-    "FluidTokens": "2026-12-23T12:16:02.360813+00:00",
-    "flow-lending": "2026-12-23T12:16:02.360813+00:00",
+    "trovesfi": "2026-12-24T00:40:42.129204+00:00",
+    "multiversx": "2026-12-24T00:40:42.129204+00:00",
+    "stafiprotocol": "2026-12-24T00:40:42.129204+00:00",
+    "youves-com": "2026-12-24T00:40:42.129204+00:00",
+    "PancakeBunny-finance": "2026-12-24T00:40:42.129204+00:00",
+    "hop-protocol": "2026-12-24T00:40:42.129204+00:00",
+    "SplashingStaking": "2026-12-24T00:40:42.129204+00:00",
+    "layerbank": "2026-12-24T00:40:42.129204+00:00",
+    "IndigoProtocol": "2026-12-24T00:40:42.129204+00:00",
+    "blueshift-fi": "2026-12-24T00:40:42.129204+00:00",
+    "Neverland-Money": "2026-12-24T00:40:42.129204+00:00",
+    "LlamaPay": "2026-12-24T00:40:42.129204+00:00",
+    "FluidTokens": "2026-12-24T00:40:42.129204+00:00",
+    "flow-lending": "2026-12-24T00:40:42.129204+00:00",
     "surgecredit": "2026-12-24T00:20:45.834869+00:00",
     "iaeroProtocol": "2026-12-24T00:20:45.834869+00:00",
     "sunnyside-io": "2026-12-24T00:20:45.834869+00:00",
@@ -65635,9 +65671,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 132,
+  "defillama_offset": 212,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1456
+  "query_cursor": 14,
+  "cycle": 1457
 }
