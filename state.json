@@ -39738,6 +39738,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T11:46:33.054380+00:00"
+    },
+    "envilabs/envi-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3fd67166653fa219d420e36b",
+      "exp": "2026-12-27T11:51:26.757865+00:00"
     }
   },
   "etags": {
@@ -69232,9 +69238,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 90,
+  "defillama_offset": 170,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1591
+  "query_cursor": 0,
+  "cycle": 1592
 }
