@@ -42024,6 +42024,18 @@
       "reason": "no_reward_signal",
       "hash": "3d13561515520feb0e16ccd7",
       "exp": "2026-12-27T19:11:36.055257+00:00"
+    },
+    "vivcupu21/solana-bar-paper-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T19:16:32.204891+00:00"
+    },
+    "Kirkeelee/AuditReports": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84580663e0ecbbc3f30750f8",
+      "exp": "2026-12-27T19:16:32.205064+00:00"
     }
   },
   "etags": {
@@ -71520,9 +71532,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 270,
+  "defillama_offset": 350,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1681
+  "query_cursor": 12,
+  "cycle": 1682
 }
