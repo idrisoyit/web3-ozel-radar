@@ -41897,6 +41897,42 @@
       "reason": "no_reward_signal",
       "hash": "cdc0df0b284d99d7ae715be2",
       "exp": "2026-12-27T18:51:36.165899+00:00"
+    },
+    "bunnyyxtan/MIDNAT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8b38c6554709ee610ed0aaf",
+      "exp": "2026-12-27T18:56:21.706221+00:00"
+    },
+    "duborui117-jpg/solana-dip-reversion": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T18:56:21.705311+00:00"
+    },
+    "esamjouda/blockchain-certificate-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:56:21.714029+00:00"
+    },
+    "enfocadosenfocados-bot/JP-AI-HARNESS": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "12b8d0a1e6de9d38e094baba",
+      "exp": "2026-12-27T18:56:21.700050+00:00"
+    },
+    "Victoryfreak7/loyalty-reward-system": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:56:21.705109+00:00"
+    },
+    "tetsuo-ai/AgenC": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b31486be90c6136284df9f48",
+      "exp": "2026-12-27T18:56:21.685592+00:00"
     }
   },
   "etags": {
@@ -71392,9 +71428,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 340,
+  "defillama_offset": 30,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1677
+  "query_cursor": 4,
+  "cycle": 1678
 }
