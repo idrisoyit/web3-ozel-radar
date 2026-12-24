@@ -38708,6 +38708,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T08:21:33.836433+00:00"
+    },
+    "LeopardDetonate/jdtkhu": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T08:26:24.333761+00:00"
+    },
+    "Suraj-kummar/Lumen-Ledger": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:26:24.296819+00:00"
+    },
+    "noutbook2000/ratchet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4cb03690e9e4c456801c1890",
+      "exp": "2026-12-27T08:26:24.328432+00:00"
     }
   },
   "etags": {
@@ -68172,9 +68190,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 299,
+  "defillama_offset": 379,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1550
+  "query_cursor": 2,
+  "cycle": 1551
 }
