@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "koalabay649825/how-to-create-arbitrage-bot-compilation-workflow@089cc5bdb183713cd92d0204bc8e704aca7722d3": "2026-12-22T03:20:50.709319+00:00",
     "Badgerprairieluxnu6254/how-to-get-started-with-arbitrage-bot-deployment-steps@56e5299439bf35ab2d0df4116b388ac7e8ad65cd": "2026-12-22T03:20:50.715320+00:00",
     "green-cometri9163/how-to-start-solidity-arbitrage-bot@738145a4e133059793b58c3dd980cdbea9b9d567": "2026-12-22T03:20:50.716553+00:00",
     "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup@a6adf6cb5b4e200fae943cfa24903296bafd0719": "2026-12-22T03:20:50.721256+00:00",
@@ -6001,7 +6000,8 @@
     "vectorialdata/terminal-mcp@a8a3aa695970bcb4b05a27a30acf4bb408292aec": "2026-12-24T00:51:45.095360+00:00",
     "corsur/swarm-tips@b168d8eb08a44f140082f3355785ae60702af799": "2026-12-24T00:55:32.345984+00:00",
     "corsur/swarm-tips@de20e8936076d8b85af2266fa4e4e2a0ad5a0d08": "2026-12-24T02:05:32.094450+00:00",
-    "maikershq/maikers-mainframe@810e84a1fa83c312a92988dd9833d333eafce22d": "2026-12-24T02:45:44.755143+00:00"
+    "maikershq/maikers-mainframe@810e84a1fa83c312a92988dd9833d333eafce22d": "2026-12-24T02:45:44.755143+00:00",
+    "qsdm-tech/QSDM@bdf4784ea9314d492197281b7ec8b37ad0be0369": "2026-12-24T03:26:36.465546+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6615,6 +6615,15 @@
       "stars": 4,
       "created_at": "2026-05-17T16:54:14Z",
       "last_sha": "703f6bde08e815be4d90e467082aaa1174f6329b"
+    },
+    "qsdm-tech/QSDM": {
+      "branch": "main",
+      "size": 41517,
+      "homepage": "https://qsdm.tech",
+      "lang": "go",
+      "stars": 4,
+      "created_at": "2026-04-22T17:17:17Z",
+      "last_sha": "bdf4784ea9314d492197281b7ec8b37ad0be0369"
     }
   },
   "pending_reverify": {},
@@ -7309,6 +7318,10 @@
     "swarmproof/cairn-protocol": {
       "open": false,
       "exp": "2026-12-26T00:46:49.536160+00:00"
+    },
+    "qsdm-tech/QSDM": {
+      "open": false,
+      "exp": "2026-12-26T03:26:36.554472+00:00"
     }
   },
   "policy_cache": {
@@ -19720,7 +19733,7 @@
         "homepage": "https://li.fi/sdk",
         "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
       },
-      "exp": "2026-12-24T03:26:30.557319+00:00"
+      "exp": "2026-12-25T15:26:36.475470+00:00"
     },
     "Drakkar-Software/OctoBot": {
       "ok": false,
@@ -37132,6 +37145,42 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-27T03:21:29.427033+00:00"
+    },
+    "qsdm-tech/QSDM": {
+      "ok": true,
+      "hash": "c2087de92dd0a218a0f81c26",
+      "info": {
+        "channels": [
+          "Site/Form: https://qsdm.tech/.well-known/security.txt, https://qsdm.tech/bounty.html"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/qsdm-tech/QSDM/blob/main/SECURITY.md",
+        "homepage": "https://qsdm.tech",
+        "reward_snippet": "s, or accounts you do not own or have explicit permission to use.  ## Bug bounty and community review  The [bug bounty](QSDM/docs/docs/BUG_BOUNTY.md) sets out the scope,"
+      },
+      "exp": "2026-12-25T15:26:36.465549+00:00"
+    },
+    "jlam000/solana-credit-stablecoins": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:26:36.449575+00:00"
+    },
+    "MarcoPascalini/multihopper-router": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:26:36.449046+00:00"
+    },
+    "MarcoPascalini/solana-autonomous-capital-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f90180164ad0279116ce00af",
+      "exp": "2026-12-27T03:26:36.449269+00:00"
     }
   },
   "etags": {
@@ -44830,7 +44879,9 @@
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"735b1f7dea6aad7960eb4632c20ea9dbca4588328b5df7cbc1552f10339d38d7\"",
-    "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\""
+    "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
+    "commit:qsdm-tech/QSDM:main": "\"e7cfba3efa1c11903fcf307ad7a130aba0970e50c3a845e25a0a7448a8fb9e04\"",
+    "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T00:35:33.003685+00:00",
@@ -66593,9 +66644,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 143,
+  "defillama_offset": 223,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1490
+  "query_cursor": 10,
+  "cycle": 1491
 }
