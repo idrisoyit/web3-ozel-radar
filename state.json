@@ -42318,6 +42318,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T20:16:33.849697+00:00"
+    },
+    "Rapisterr/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b-entry1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d9b4e391e9b6b893282e8b3",
+      "exp": "2026-12-27T20:21:44.405065+00:00"
+    },
+    "ethersphere/storage-incentives": {
+      "ok": false,
+      "reason": "copied_upstream",
+      "hash": "7180c0ebdd6a5ff5fb7779f3",
+      "exp": "2026-12-31T20:21:44.398826+00:00"
     }
   },
   "etags": {
@@ -71814,9 +71826,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 140,
+  "defillama_offset": 220,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1694
+  "query_cursor": 2,
+  "cycle": 1695
 }
