@@ -37060,6 +37060,12 @@
       "reason": "no_reward_signal",
       "hash": "4f7324dec2e3dbde83e09e81",
       "exp": "2026-12-27T03:06:26.250617+00:00"
+    },
+    "packsaviorcleanse/sdzmmj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T03:11:23.821272+00:00"
     }
   },
   "etags": {
@@ -66521,9 +66527,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 290,
+  "defillama_offset": 370,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1487
+  "query_cursor": 0,
+  "cycle": 1488
 }
