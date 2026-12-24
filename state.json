@@ -36508,6 +36508,24 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-27T01:41:34.823780+00:00"
+    },
+    "jlam000/solana-staking-cip": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:44:57.209670+00:00"
+    },
+    "shadiyounis98-source/solana-wallet-alert-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:44:57.212517+00:00"
+    },
+    "Forcechelocate/uegnva": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d3c908b41ef6b59443669167",
+      "exp": "2026-12-27T01:44:57.209896+00:00"
     }
   },
   "etags": {
@@ -65969,9 +65987,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 11,
+  "defillama_offset": 91,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1469
+  "query_cursor": 4,
+  "cycle": 1470
 }
