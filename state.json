@@ -40876,6 +40876,60 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T15:02:12.415318+00:00"
+    },
+    "0xdewy/tight_arrays": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c643ab74557d8675091aa891",
+      "exp": "2026-12-27T15:06:38.727258+00:00"
+    },
+    "0xdewy/quicksort-huff": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.727634+00:00"
+    },
+    "viliusbartainis/sip-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.751716+00:00"
+    },
+    "web3-frozen/defi-lending-frontend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.753596+00:00"
+    },
+    "imakagi/fomotradelol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7a6d49da59560aa3cb19b0b8",
+      "exp": "2026-12-27T15:06:38.752673+00:00"
+    },
+    "anggahsyarezah-lab/solana-phantom-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.753056+00:00"
+    },
+    "web3-frozen/defi-lending-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.753870+00:00"
+    },
+    "honghonghonggit/Token-Securities-Platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8e2bcb0f3bec65cdc8c4b3f3",
+      "exp": "2026-12-27T15:06:38.754269+00:00"
+    },
+    "0xdewy/weiroll-huff": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:06:38.727536+00:00"
     }
   },
   "etags": {
@@ -70371,9 +70425,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 90,
+  "defillama_offset": 170,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1630
+  "query_cursor": 2,
+  "cycle": 1631
 }
