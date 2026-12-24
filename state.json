@@ -7417,22 +7417,10 @@
       "exp": "2026-12-24T16:30:54.842714+00:00"
     },
     "zcash/lightwalletd": {
-      "ok": true,
-      "hash": "f769c53aa6b2c1f330a04c5c",
-      "info": {
-        "channels": [
-          "E-posta: security@horizen.io"
-        ],
-        "pvr": false,
-        "has_email": true,
-        "has_form": false,
-        "has_security_md": true,
-        "has_money": false,
-        "policy_url": "https://github.com/zcash/.github/blob/main/SECURITY.md",
-        "homepage": "",
-        "reward_snippet": "needs to be fixed; it's not a metric to be gamed for payouts from any bounty program.  ### Critical  * Violations of the monetary base * Violations of consensus rules that re"
-      },
-      "exp": "2026-12-25T18:46:37.828574+00:00"
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fa5384abe52f16592f915323",
+      "exp": "2026-12-27T21:11:39.196449+00:00"
     },
     "ProYield-fi/pro-yield-audit": {
       "ok": true,
@@ -42474,6 +42462,18 @@
       "reason": "no_reward_signal",
       "hash": "410844be06678723b852e2c1",
       "exp": "2026-12-27T21:06:42.834139+00:00"
+    },
+    "kumplyprotocol/Kumply": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2be7503ec374e612cb3a3cf0",
+      "exp": "2026-12-27T21:11:39.166658+00:00"
+    },
+    "DiamondzShadow/doggy-diamondz-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f1125a1b4b2ea0c4e15bf487",
+      "exp": "2026-12-27T21:11:39.166783+00:00"
     }
   },
   "etags": {
@@ -71970,9 +71970,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 240,
+  "defillama_offset": 320,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1705
+  "query_cursor": 12,
+  "cycle": 1706
 }
