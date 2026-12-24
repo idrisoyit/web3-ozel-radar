@@ -38636,6 +38636,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T08:11:25.094029+00:00"
+    },
+    "junod1908/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-27T08:16:30.121646+00:00"
+    },
+    "junod1908/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8605d9501c640403071dd5e5",
+      "exp": "2026-12-27T08:16:30.122747+00:00"
+    },
+    "aihbusiness77-pixel/liqproof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9908d832239cd92d7abfdc45",
+      "exp": "2026-12-27T08:16:30.127155+00:00"
+    },
+    "Pleand-inc/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:16:30.113055+00:00"
+    },
+    "cofund-org/protocol-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:16:30.126426+00:00"
     }
   },
   "etags": {
@@ -68100,9 +68130,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 139,
+  "defillama_offset": 219,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1548
+  "query_cursor": 6,
+  "cycle": 1549
 }
