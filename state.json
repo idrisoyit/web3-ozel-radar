@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness@b4dbe930396f0e4e5d7660d729d137aa6a2a60ab": "2026-12-22T03:20:51.052040+00:00",
     "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@968999d7457eec0e518b4ad6e942e9667c9f434b": "2026-12-22T03:20:51.144341+00:00",
     "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans@03da212468af8d436222e39d0c83ffd01a22abc4": "2026-12-22T03:20:51.154851+00:00",
     "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@313548cf4ebbc7e3b0a6eab6d13130d777b2959a": "2026-12-22T03:20:51.191260+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00",
     "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00",
     "JupiterMetaLabs/jmdn@940ef10826032af9ce82962571452a11d529c62d": "2026-12-24T04:50:49.750700+00:00",
-    "armanalabsai/arlcoin.io@0271f92f4fb12dd539556c14d4c3bf51e5260380": "2026-12-24T05:01:16.286369+00:00"
+    "armanalabsai/arlcoin.io@0271f92f4fb12dd539556c14d4c3bf51e5260380": "2026-12-24T05:01:16.286369+00:00",
+    "otter-sec/anchor@bcc23b3d53cddae86db1a5aebe1d4ff758199cfc": "2026-12-24T05:06:25.976268+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6624,6 +6624,15 @@
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
       "last_sha": "e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006"
+    },
+    "otter-sec/anchor": {
+      "branch": "master",
+      "size": 75818,
+      "homepage": "https://anchor-lang.com",
+      "lang": "rust",
+      "stars": 5178,
+      "created_at": "2021-01-01T00:03:10Z",
+      "last_sha": "bcc23b3d53cddae86db1a5aebe1d4ff758199cfc"
     }
   },
   "pending_reverify": {},
@@ -7322,6 +7331,10 @@
     "qsdm-tech/QSDM": {
       "open": false,
       "exp": "2026-12-26T03:26:36.554472+00:00"
+    },
+    "otter-sec/anchor": {
+      "open": false,
+      "exp": "2026-12-26T05:06:26.086739+00:00"
     }
   },
   "policy_cache": {
@@ -37769,6 +37782,42 @@
       "reason": "no_reward_signal",
       "hash": "cdc0df0b284d99d7ae715be2",
       "exp": "2026-12-27T05:02:03.959614+00:00"
+    },
+    "otter-sec/anchor": {
+      "ok": true,
+      "hash": "94510fb9d6a992b5bcea8cfd",
+      "info": {
+        "channels": [
+          "E-posta: anchor-security@solana.org"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": true,
+        "policy_url": "https://github.com/otter-sec/anchor/blob/master/SECURITY.md",
+        "homepage": "https://anchor-lang.com",
+        "reward_snippet": "de a mitigation to qualify.\n\n#### IMPORTANT | PLEASE NOTE\n_Note: Payments will continue to be paid out in 12-month locked SOL._\n\n#### Critical:\n_Max: 1176 SOL tokens. Min: 118 SOL tokens_\n\n* Bypassing fundamental Anchor checks, such as account ownership, discr"
+      },
+      "exp": "2026-12-25T17:06:25.976271+00:00"
+    },
+    "dimasbagas/makefun-solana-clean-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T05:06:25.992788+00:00"
+    },
+    "akiweb8528/x-home-anchor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:06:25.977734+00:00"
+    },
+    "oasisprotocol/sapphire-paratime": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "938321e22dc706713fa78b2d",
+      "exp": "2026-12-31T05:06:25.981668+00:00"
     }
   },
   "etags": {
@@ -45469,7 +45518,8 @@
     "commit:vectorialdata/terminal-mcp:main": "\"c9aa4023ae23be35dd29532ac604f190dfb9ae12678f06900174db4337c0a0d9\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
     "commit:qsdm-tech/QSDM:main": "\"96aad0e8c672ee8edb1956a9f972ca4d393eba56b70a5be199cf11b21ec6a151\"",
-    "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\""
+    "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
+    "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T00:35:33.003685+00:00",
@@ -67232,9 +67282,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 195,
+  "defillama_offset": 275,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1510
+  "query_cursor": 2,
+  "cycle": 1511
 }
