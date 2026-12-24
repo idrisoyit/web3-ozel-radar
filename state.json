@@ -42708,6 +42708,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T22:11:26.095870+00:00"
+    },
+    "0xheiy/ZAEXA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3460dcfba668801f29723c30",
+      "exp": "2026-12-27T22:16:32.114647+00:00"
     }
   },
   "etags": {
@@ -72204,9 +72210,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 110,
+  "defillama_offset": 190,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1718
+  "query_cursor": 2,
+  "cycle": 1719
 }
