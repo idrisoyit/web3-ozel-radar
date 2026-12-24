@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@918dbacb895d77d3fcebf3998f897bee00c08e47": "2026-12-22T03:20:51.244040+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@00c9842e6d629107e63bebf9dbb0bf4af0020774": "2026-12-22T03:20:51.259277+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@66b982b164641e09e31e3518296aa76e03ca4b4b": "2026-12-22T03:20:51.274849+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@ceb857e284a8ecd12a8f1109d3f046443d42349c": "2026-12-22T03:20:51.276085+00:00",
@@ -6001,7 +6000,8 @@
     "vectorialdata/terminal-mcp@5628186aa0eca8a804509dd29330c4d0e60d19dc": "2026-12-24T05:16:43.473934+00:00",
     "armanalabsai/arlcoin.io@8097c29f0ca7330bfc34fed3e7e673814e95abbd": "2026-12-24T05:20:54.220322+00:00",
     "corsur/swarm-tips@a4e55adba29c9e9a3f6172815589ecf7fdc52455": "2026-12-24T05:25:31.394189+00:00",
-    "armanalabsai/arlcoin.io@9eae3b6944b9601000fb60a8314499666bd32506": "2026-12-24T05:40:38.277286+00:00"
+    "armanalabsai/arlcoin.io@9eae3b6944b9601000fb60a8314499666bd32506": "2026-12-24T05:40:38.277286+00:00",
+    "armanalabsai/arlcoin.io@de89c2de6fe525b9be107ef1487769d996478dca": "2026-12-24T05:55:31.364911+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "9eae3b6944b9601000fb60a8314499666bd32506"
+      "last_sha": "de89c2de6fe525b9be107ef1487769d996478dca"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -37992,6 +37992,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T05:46:33.746694+00:00"
+    },
+    "FarisAbuShaqra/walletdesk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8f0da1aa620c8610dcfc7e0e",
+      "exp": "2026-12-27T05:56:27.201089+00:00"
+    },
+    "harshilnayi/BlockScope": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "22b42fe33e50a35b77c16bff",
+      "exp": "2026-12-31T05:56:27.209081+00:00"
+    },
+    "jhammond045/2fang": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e3d8dfd5a16694592ad10f62",
+      "exp": "2026-12-27T05:56:27.249459+00:00"
+    },
+    "vaultkit-stellar/vaultkit-stellar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "661cd1055eb0eaa5a235187a",
+      "exp": "2026-12-27T05:56:27.249056+00:00"
+    },
+    "0XFREEAI/0XFREEAI": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:56:27.200510+00:00"
+    },
+    "ReserveWatch/ReserveWatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2d4f78bc22b36da4e0732102",
+      "exp": "2026-12-27T05:56:27.209167+00:00"
     }
   },
   "etags": {
@@ -40052,7 +40088,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"a5e7c9e8470e64435dc5f1a9d562162b7e111b91f2b24316136ffdeeca72b277\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"12f9cac0225c5131cbf50dc6ce4675da7633d998bc1f8ac4b31508f2308c92f8\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -67456,9 +67492,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 221,
+  "defillama_offset": 301,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1520
+  "query_cursor": 14,
+  "cycle": 1521
 }
