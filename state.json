@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "yosh1o0/solana-1h-bar-paper-dec22@5dbc7953602e284946f1f6d7e1a1c73306650ffa": "2026-12-22T03:26:13.123161+00:00",
     "yosh1o0/clean-hourly-solana-dec22@c9afc277722117aecea7dbfec51838ac790e55f7": "2026-12-22T03:26:13.138649+00:00",
     "yosh1o0/hourly-solana-bot-dec22@23fb248baa10d99573fea6b265ca0b13e31dec6b": "2026-12-22T03:26:13.212962+00:00",
     "yosh1o0/solana-1h-bar-paper-dec21@c3f4e5503bf5f9ab73858e7d233c9dbc911d8dcb": "2026-12-22T03:26:13.316534+00:00",
@@ -6001,7 +6000,8 @@
     "Trust-Lesson/Trust-Lesson@073bbacd95d18cc7b484e5abbb526b143a299eb9": "2026-12-24T19:11:36.032235+00:00",
     "Trust-Lesson/Trust-Lesson@a1ae73f3e0f6429c75c20c1d9f334064d637e56e": "2026-12-24T19:50:40.928238+00:00",
     "Trust-Lesson/Trust-Lesson@81b1a9a4359494f1113a8248a7096df67565f5db": "2026-12-24T19:55:53.411719+00:00",
-    "Trust-Lesson/Trust-Lesson@ad16ed0e2f1ed00f5ba0fcb6b881fe5cbe2f19f4": "2026-12-24T20:01:04.922642+00:00"
+    "Trust-Lesson/Trust-Lesson@ad16ed0e2f1ed00f5ba0fcb6b881fe5cbe2f19f4": "2026-12-24T20:01:04.922642+00:00",
+    "qsdm-tech/QSDM@14e08f8efb6bb0789539b5be1fba9fc79d7dcd8e": "2026-12-24T21:01:01.314741+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "7edb6af6a21e3b337be2c7efc63266d73b44bacf"
+      "last_sha": "14e08f8efb6bb0789539b5be1fba9fc79d7dcd8e"
     },
     "otter-sec/anchor": {
       "branch": "master",
@@ -6646,7 +6646,7 @@
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
     "JupiterMetaLabs/jmdn": "2026-12-24T04:50:49.750700+00:00",
     "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00",
-    "qsdm-tech/QSDM": "2026-12-24T06:20:39.206980+00:00",
+    "qsdm-tech/QSDM": "2026-12-24T21:01:01.314741+00:00",
     "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00"
   },
   "pvr_cache": {
@@ -50131,8 +50131,8 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"b17a11469e914fa1944e5a8aa1cf61ae9b75f72c825f3891439f5e3c95da444e\"",
-    "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
-    "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
+    "commit:qsdm-tech/QSDM:main": "\"4923048e20bfc56526bdc3ae2d18d6470659f93be0e1e759d3c93334898bd2fc\"",
+    "rel:qsdm-tech/QSDM": "\"fcf46081d9af6cba5e7f0de20e03443ecd67b634999b5420545a91bf78851c2f\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
     "commit:Trust-Lesson/Trust-Lesson:main": "\"adcd0c82686c179ee57edcf5bdf115df331eee4db72af99710f39ce2effabb9f\""
@@ -71928,9 +71928,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 80,
+  "defillama_offset": 160,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1703
+  "query_cursor": 0,
+  "cycle": 1704
 }
