@@ -7337,6 +7337,10 @@
     "otter-sec/anchor": {
       "open": false,
       "exp": "2026-12-26T05:06:26.086739+00:00"
+    },
+    "cryptuon/sarpoy": {
+      "open": false,
+      "exp": "2026-12-26T10:56:21.154327+00:00"
     }
   },
   "policy_cache": {
@@ -39404,6 +39408,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T10:51:46.466379+00:00"
+    },
+    "cryptuon/sarpoy": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "af34347110c649f99ad2120c",
+      "exp": "2026-12-29T10:56:20.991701+00:00"
+    },
+    "vedreal/clean-hourly-solana-dec24-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T10:56:20.989911+00:00"
+    },
+    "srAgustll/defi-risk-notes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:56:20.991186+00:00"
+    },
+    "ZultX/ZultX": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:56:20.991112+00:00"
+    },
+    "rdin777/defi-security-blueprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e6fc32979dbe39b37f5d2bb6",
+      "exp": "2026-12-27T10:56:20.991348+00:00"
+    },
+    "jiumeng55/cipher-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:56:20.993223+00:00"
+    },
+    "xxinzian-ship-too/makefun-u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T10:56:20.990973+00:00"
+    },
+    "vedreal/solana-1h-paper-dec24-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T10:56:20.990259+00:00"
     }
   },
   "etags": {
@@ -68868,9 +68920,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 377,
+  "defillama_offset": 70,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1580
+  "query_cursor": 6,
+  "cycle": 1581
 }
