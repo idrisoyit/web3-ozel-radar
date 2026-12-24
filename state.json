@@ -6912,7 +6912,7 @@
     },
     "cryptuon/mobymarket": {
       "open": false,
-      "exp": "2026-12-23T23:46:34.158284+00:00"
+      "exp": "2026-12-26T11:06:25.025447+00:00"
     },
     "DeFiCh/ain": {
       "open": false,
@@ -39504,6 +39504,30 @@
       "reason": "no_reward_signal",
       "hash": "fa6b31050ee3bf603f476b91",
       "exp": "2026-12-27T11:02:00.121340+00:00"
+    },
+    "cryptuon/mobymarket": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "b7d7b465c1eec33a75944a95",
+      "exp": "2026-12-29T11:06:24.904652+00:00"
+    },
+    "tongsang199712-cyber/makefun-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T11:06:24.897289+00:00"
+    },
+    "nandorp28/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:06:24.899172+00:00"
+    },
+    "mr-zwets/bch-zk-verifiers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:06:24.901202+00:00"
     }
   },
   "etags": {
@@ -68968,9 +68992,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 150,
+  "defillama_offset": 230,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1582
+  "query_cursor": 2,
+  "cycle": 1583
 }
