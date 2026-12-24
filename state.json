@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@968999d7457eec0e518b4ad6e942e9667c9f434b": "2026-12-22T03:20:51.144341+00:00",
     "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans@03da212468af8d436222e39d0c83ffd01a22abc4": "2026-12-22T03:20:51.154851+00:00",
     "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@313548cf4ebbc7e3b0a6eab6d13130d777b2959a": "2026-12-22T03:20:51.191260+00:00",
     "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@8db5191eb47f3f21991d493089ff6f1499f67fc0": "2026-12-22T03:20:51.234893+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00",
     "JupiterMetaLabs/jmdn@940ef10826032af9ce82962571452a11d529c62d": "2026-12-24T04:50:49.750700+00:00",
     "armanalabsai/arlcoin.io@0271f92f4fb12dd539556c14d4c3bf51e5260380": "2026-12-24T05:01:16.286369+00:00",
-    "otter-sec/anchor@bcc23b3d53cddae86db1a5aebe1d4ff758199cfc": "2026-12-24T05:06:25.976268+00:00"
+    "otter-sec/anchor@bcc23b3d53cddae86db1a5aebe1d4ff758199cfc": "2026-12-24T05:06:25.976268+00:00",
+    "vectorialdata/terminal-mcp@5628186aa0eca8a804509dd29330c4d0e60d19dc": "2026-12-24T05:16:43.473934+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -37836,6 +37836,48 @@
       "reason": "no_reward_signal",
       "hash": "a12b5b7bff8b064e75ee6484",
       "exp": "2026-12-27T05:11:22.693468+00:00"
+    },
+    "ansyahh/hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T05:16:43.469722+00:00"
+    },
+    "michealrunninghigh-glitch/hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-27T05:16:43.476026+00:00"
+    },
+    "Marcussy34/awesome-prediction-markets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:16:43.469152+00:00"
+    },
+    "syaladinnazir-cyber/Sol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:16:43.469287+00:00"
+    },
+    "gempal007/tailreceipt-solana-scout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:16:43.494424+00:00"
+    },
+    "Kadafimuamar/defi-arb-playbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88590fef21292a8a35c770c7",
+      "exp": "2026-12-27T05:16:43.494213+00:00"
+    },
+    "rpcpool/yellowstone-grpc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "133ad23dd6d724e3b66b8357",
+      "exp": "2026-12-27T05:16:43.506351+00:00"
     }
   },
   "etags": {
@@ -45533,7 +45575,7 @@
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
-    "commit:vectorialdata/terminal-mcp:main": "\"c9aa4023ae23be35dd29532ac604f190dfb9ae12678f06900174db4337c0a0d9\"",
+    "commit:vectorialdata/terminal-mcp:main": "\"93d4d1de07c23f6e936bf373e7c4f0812baa189c2c9e155b5e4f01280435c29a\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
     "commit:qsdm-tech/QSDM:main": "\"96aad0e8c672ee8edb1956a9f972ca4d393eba56b70a5be199cf11b21ec6a151\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
@@ -67300,9 +67342,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 355,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1512
+  "query_cursor": 14,
+  "cycle": 1513
 }
