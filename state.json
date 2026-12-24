@@ -41389,6 +41389,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T16:51:49.996526+00:00"
+    },
+    "blinklabs-io/handshake-node": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "191ad5e0612bbe89cebd32c8",
+      "exp": "2026-12-27T16:56:24.240430+00:00"
+    },
+    "togaxhu/solana-hourly-trend-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T16:56:24.270327+00:00"
+    },
+    "awdemos/usdai-gpu-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "052ea846614d8837e5e211d7",
+      "exp": "2026-12-27T16:56:24.269676+00:00"
     }
   },
   "etags": {
@@ -70884,9 +70902,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 370,
+  "defillama_offset": 60,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1653
+  "query_cursor": 4,
+  "cycle": 1654
 }
