@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "vedreal/solana-bar-dec22-01@5861e7564a2dfdb589341ed5aa2d82c6f4c50984": "2026-12-22T03:26:10.808299+00:00",
     "maelaozera/solana-1h-paper-sprint-8d67937f@013e8362697e041002846825519b962c3a74e8a5": "2026-12-22T03:26:10.828803+00:00",
     "RunTimeAdmin/fatemap@440c0b142c27d40f07b5f1074730386dbc08e54d": "2026-12-22T03:26:10.844195+00:00",
     "pixel-web-solutions/polymarket-clone-script@196e007061bac364abc5c186366bc7e0dad823a7": "2026-12-22T03:26:10.845543+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/website@49d429cd903212428896e1038acb12fcbe43c867": "2026-12-24T12:16:50.028613+00:00",
     "koative/hyperliquid-go@075f230095c068cf2105645d34b8ea832e05f48d": "2026-12-24T13:27:02.703511+00:00",
     "UnrigProtocol/unrig-contracts@9aff19257b269656b1501f7944c1d3ef0ced12ae": "2026-12-24T14:05:36.684981+00:00",
-    "armanalabsai/arlcoin.io@a97afb00530d9c7ed228c14fb3846ad2d3518ff5": "2026-12-24T14:10:44.261825+00:00"
+    "armanalabsai/arlcoin.io@a97afb00530d9c7ed228c14fb3846ad2d3518ff5": "2026-12-24T14:10:44.261825+00:00",
+    "armanalabsai/arlcoin.io@c50949ab8bdb287890e19cf6f339d60c1503a06d": "2026-12-24T14:20:39.141490+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "a97afb00530d9c7ed228c14fb3846ad2d3518ff5"
+      "last_sha": "c50949ab8bdb287890e19cf6f339d60c1503a06d"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -40630,6 +40630,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T14:16:31.925602+00:00"
+    },
+    "jibran-jpeg/Assignment-04-Blockchain-Technology": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T14:21:28.802174+00:00"
+    },
+    "gateof21th/kairn-solana-1h-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "14941d52732a6ca3723d9b8e",
+      "exp": "2026-12-31T14:21:28.791959+00:00"
+    },
+    "nomanarshad4/Treasure-Hunt-Game": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e30315b017c20b27fab712dc",
+      "exp": "2026-12-27T14:21:28.788967+00:00"
+    },
+    "heiseaxy/tide-perps": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T14:21:28.797563+00:00"
+    },
+    "Ranjeet2063/awesome-soroban": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea7a7f5a93d1b8cc651f0022",
+      "exp": "2026-12-27T14:21:28.797387+00:00"
     }
   },
   "etags": {
@@ -42690,7 +42720,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"69a749ab1685968469c7eae8bcd5bffdd9142a6f245ba02d61ec9e420fc4c255\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"896d38cc08ec4812d8f8d96b3ac6f73a7da47b2b6e05374cbd83f97ebeb2ae4c\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -70125,9 +70155,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 150,
+  "defillama_offset": 230,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1621
+  "query_cursor": 4,
+  "cycle": 1622
 }
