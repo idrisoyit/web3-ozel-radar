@@ -7336,6 +7336,10 @@
     "koative/hyperliquid-go": {
       "open": false,
       "exp": "2026-12-26T13:27:02.913503+00:00"
+    },
+    "muffy86/web3stack": {
+      "open": false,
+      "exp": "2026-12-26T18:46:29.350770+00:00"
     }
   },
   "policy_cache": {
@@ -41833,6 +41837,42 @@
       "reason": "no_reward_signal",
       "hash": "82d8c81355468a7c3e89acc5",
       "exp": "2026-12-27T18:41:40.596244+00:00"
+    },
+    "tienmanh28/TrustLaunch": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "0c1eb28428dcba707e10413c",
+      "exp": "2026-12-31T18:46:28.667527+00:00"
+    },
+    "alanmds/trackdefi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aaf6ded345343ae6ec23095e",
+      "exp": "2026-12-27T18:46:28.667796+00:00"
+    },
+    "Ryanmitchell-web3/defi-protocol-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:46:28.667379+00:00"
+    },
+    "choirunnisa1504-gif/inspection-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:46:28.682847+00:00"
+    },
+    "muffy86/web3stack": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "e88f5f4cafed81716bffd966",
+      "exp": "2026-12-29T18:46:28.682565+00:00"
+    },
+    "sriharideveloper/thamara-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b16f7dfba20725559bf71241",
+      "exp": "2026-12-27T18:46:28.682150+00:00"
     }
   },
   "etags": {
@@ -71328,9 +71368,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 180,
+  "defillama_offset": 260,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1675
+  "query_cursor": 8,
+  "cycle": 1676
 }
