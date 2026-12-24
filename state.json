@@ -40330,6 +40330,36 @@
       "reason": "no_reward_signal",
       "hash": "123783d39664bd05eb9c2d49",
       "exp": "2026-12-27T13:31:47.111046+00:00"
+    },
+    "SolyaUk/sonda": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "32020dea8ec757e0bab28e5e",
+      "exp": "2026-12-27T13:36:26.278374+00:00"
+    },
+    "daMarxrider/web3_chainer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:36:26.277806+00:00"
+    },
+    "akagyani/SplitVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f6f2eb278b81720c5d4b826c",
+      "exp": "2026-12-27T13:36:26.269055+00:00"
+    },
+    "FelipeSouza132/neural-memory-obsidian": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:36:26.267860+00:00"
+    },
+    "cryoras/makefun-solpaper2-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T13:36:26.277497+00:00"
     }
   },
   "etags": {
@@ -69825,9 +69855,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 210,
+  "defillama_offset": 290,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1612
+  "query_cursor": 6,
+  "cycle": 1613
 }
