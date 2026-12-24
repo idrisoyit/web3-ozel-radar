@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "reef-ster876935/aave-flash-loan-bot-tutorial@66b982b164641e09e31e3518296aa76e03ca4b4b": "2026-12-22T03:20:51.274849+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@ceb857e284a8ecd12a8f1109d3f046443d42349c": "2026-12-22T03:20:51.276085+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@154f13f7eba34f2436e7f2c30fb8240ffedffbe7": "2026-12-22T03:20:51.277153+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@142293892217d167a63dcdd85b07b5c6b31188f7": "2026-12-22T03:20:51.328676+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@a4e55adba29c9e9a3f6172815589ecf7fdc52455": "2026-12-24T05:25:31.394189+00:00",
     "armanalabsai/arlcoin.io@9eae3b6944b9601000fb60a8314499666bd32506": "2026-12-24T05:40:38.277286+00:00",
     "armanalabsai/arlcoin.io@de89c2de6fe525b9be107ef1487769d996478dca": "2026-12-24T05:55:31.364911+00:00",
-    "armanalabsai/arlcoin.io@5dde3906af9123107e7b302b92b4e99ef6544820": "2026-12-24T06:10:40.225238+00:00"
+    "armanalabsai/arlcoin.io@5dde3906af9123107e7b302b92b4e99ef6544820": "2026-12-24T06:10:40.225238+00:00",
+    "qsdm-tech/QSDM@7edb6af6a21e3b337be2c7efc63266d73b44bacf": "2026-12-24T06:20:39.206980+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6623,7 +6623,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006"
+      "last_sha": "7edb6af6a21e3b337be2c7efc63266d73b44bacf"
     },
     "otter-sec/anchor": {
       "branch": "master",
@@ -6645,7 +6645,8 @@
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
     "JupiterMetaLabs/jmdn": "2026-12-24T04:50:49.750700+00:00",
-    "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00"
+    "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00",
+    "qsdm-tech/QSDM": "2026-12-24T06:20:39.206980+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -38100,6 +38101,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T06:16:44.427479+00:00"
+    },
+    "aroswen/memory-vault": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a49d423c34c9fbc6c02fb8b5",
+      "exp": "2026-12-31T06:21:25.178731+00:00"
+    },
+    "sumit-kotiya789/Kosha": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:21:25.186538+00:00"
+    },
+    "ryanwaits/secondlayer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "010e00a264f730201fb766f5",
+      "exp": "2026-12-27T06:21:25.183431+00:00"
     }
   },
   "etags": {
@@ -45799,7 +45818,7 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"93d4d1de07c23f6e936bf373e7c4f0812baa189c2c9e155b5e4f01280435c29a\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
-    "commit:qsdm-tech/QSDM:main": "\"96aad0e8c672ee8edb1956a9f972ca4d393eba56b70a5be199cf11b21ec6a151\"",
+    "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\""
   },
@@ -67564,9 +67583,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 234,
+  "defillama_offset": 314,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1525
+  "query_cursor": 4,
+  "cycle": 1526
 }
