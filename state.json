@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "yosh1o0/solana-1h-bar-paper-dec21@c3f4e5503bf5f9ab73858e7d233c9dbc911d8dcb": "2026-12-22T03:26:13.316534+00:00",
     "meimght-cmyk/mei-vault@dcd5a2e425a90ba9683a895c7937fde561ac5050": "2026-12-22T03:26:13.385144+00:00",
     "Twigpine/openlaunch@9b9551f6e8fabf2fe0c66469a159879812700fab": "2026-12-22T03:26:14.073322+00:00",
     "MrDraxxen/memecoin-scanner@97ed7d1372214aa3336ef7b4331231923bd38d43": "2026-12-22T03:26:14.175174+00:00",
@@ -6001,7 +6000,8 @@
     "Trust-Lesson/Trust-Lesson@ad16ed0e2f1ed00f5ba0fcb6b881fe5cbe2f19f4": "2026-12-24T20:01:04.922642+00:00",
     "qsdm-tech/QSDM@14e08f8efb6bb0789539b5be1fba9fc79d7dcd8e": "2026-12-24T21:01:01.314741+00:00",
     "corsur/swarm-tips@ee235340a1aca67280a1058ff234f2113cb61663": "2026-12-24T21:35:30.301097+00:00",
-    "qsdm-tech/QSDM@c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135": "2026-12-24T21:50:41.187121+00:00"
+    "qsdm-tech/QSDM@c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135": "2026-12-24T21:50:41.187121+00:00",
+    "bolyra/bolyra@5445d054f17fe015e9a0f806dd807933a9035f3d": "2026-12-24T22:20:43.504339+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "c2f83084f51838557f0f645de442e122d90659c8"
+      "last_sha": "5445d054f17fe015e9a0f806dd807933a9035f3d"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -42714,6 +42714,18 @@
       "reason": "no_reward_signal",
       "hash": "3460dcfba668801f29723c30",
       "exp": "2026-12-27T22:16:32.114647+00:00"
+    },
+    "Maleklouati-git/DemosVote_Blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "149965df4eb792d73fe6ab26",
+      "exp": "2026-12-27T22:21:28.542094+00:00"
+    },
+    "vedantdubal-141/clipboard-no-bs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "70887005ad0e1e10b2ff38a1",
+      "exp": "2026-12-27T22:21:28.571225+00:00"
     }
   },
   "etags": {
@@ -47858,7 +47870,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"90a5a2886c8b36e4ed860326092021e035f6abd3c34b5809a939cc89f89ca518\"",
+    "commit:bolyra/bolyra:main": "\"fa14fc26c39216581b56bf0ee6ce099f6ca65dd2f7ad855de6f32a7a09419248\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -72210,9 +72222,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 190,
+  "defillama_offset": 270,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1719
+  "query_cursor": 0,
+  "cycle": 1720
 }
