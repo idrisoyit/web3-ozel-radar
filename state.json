@@ -39224,6 +39224,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T10:02:10.713716+00:00"
+    },
+    "RivicQ/rivicq-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1660d6d4dd79510a410b0839",
+      "exp": "2026-12-27T10:06:46.187608+00:00"
+    },
+    "AschXue/solana-paper-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T10:06:46.177201+00:00"
+    },
+    "vue-solana/vue-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "daefd3f3dd78baf60089ce2c",
+      "exp": "2026-12-27T10:06:46.179540+00:00"
+    },
+    "aimanmalib/kekal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1df740af22e6925e9351d2ae",
+      "exp": "2026-12-27T10:06:46.178253+00:00"
     }
   },
   "etags": {
@@ -68688,9 +68712,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 351,
+  "defillama_offset": 44,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1570
+  "query_cursor": 10,
+  "cycle": 1571
 }
