@@ -41467,6 +41467,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T17:16:39.099080+00:00"
+    },
+    "Stayfinmatch/solana-agent-preflight-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "183bdb87b3f6e6522e6c1344",
+      "exp": "2026-12-27T17:21:36.254206+00:00"
+    },
+    "inkrouters/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4e2012d131ee3f4f72bd619",
+      "exp": "2026-12-27T17:21:36.264790+00:00"
+    },
+    "laco-dev728/defi-intel-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5caffe0b95e2d42807fee7ab",
+      "exp": "2026-12-27T17:21:36.254433+00:00"
     }
   },
   "etags": {
@@ -70962,9 +70980,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 70,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1658
+  "query_cursor": 10,
+  "cycle": 1659
 }
