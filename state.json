@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "damir1233212/dlmm-pro-wallets@a4b91419440958ed7103f7f51ae55f7aa76c33df": "2026-12-22T03:26:12.624015+00:00",
     "gyfps/plimsol@9e857fe25650b165355a587a55d3765af8844312": "2026-12-22T03:26:12.636039+00:00",
     "Nkai2024/memebot-cloud@ae5e75a4bc48ca5542f5d223a9a28f3691d92751": "2026-12-22T03:26:12.932190+00:00",
     "PyreCoin/PyreCoin@6f2f05b75e649276a37490a7ad598889ba39f6ec": "2026-12-22T03:26:13.045728+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@c2f83084f51838557f0f645de442e122d90659c8": "2026-12-24T17:10:40.831623+00:00",
     "HipoFinance/contract@222c63559716c3aab87d51f82b97bea6a3afd308": "2026-12-24T17:40:39.445242+00:00",
     "corsur/swarm-tips@6e160f5a95b1e0344e3903bca8cecd5b7b481efe": "2026-12-24T18:50:43.966661+00:00",
-    "corsur/swarm-tips@c52597041c1dee6de6a5deec5612f2434fb321aa": "2026-12-24T19:01:13.524461+00:00"
+    "corsur/swarm-tips@c52597041c1dee6de6a5deec5612f2434fb321aa": "2026-12-24T19:01:13.524461+00:00",
+    "Trust-Lesson/Trust-Lesson@073bbacd95d18cc7b484e5abbb526b143a299eb9": "2026-12-24T19:11:36.032235+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6624,6 +6624,15 @@
       "stars": 5178,
       "created_at": "2021-01-01T00:03:10Z",
       "last_sha": "bcc23b3d53cddae86db1a5aebe1d4ff758199cfc"
+    },
+    "Trust-Lesson/Trust-Lesson": {
+      "branch": "main",
+      "size": 17260,
+      "homepage": "https://trust-lesson.vercel.app",
+      "lang": "javascript",
+      "stars": 1,
+      "created_at": "2026-09-20T18:05:10Z",
+      "last_sha": "073bbacd95d18cc7b484e5abbb526b143a299eb9"
     }
   },
   "pending_reverify": {},
@@ -7340,6 +7349,10 @@
     "muffy86/web3stack": {
       "open": false,
       "exp": "2026-12-26T18:46:29.350770+00:00"
+    },
+    "Trust-Lesson/Trust-Lesson": {
+      "open": false,
+      "exp": "2026-12-26T19:11:36.188476+00:00"
     }
   },
   "policy_cache": {
@@ -41939,6 +41952,78 @@
       "reason": "no_reward_signal",
       "hash": "20e0ef9f02286812b865cd75",
       "exp": "2026-12-27T19:02:04.645283+00:00"
+    },
+    "Trust-Lesson/Trust-Lesson": {
+      "ok": true,
+      "hash": "431068c2bcbcbda7b6d65de3",
+      "info": {
+        "channels": [
+          "E-posta: security@trustlesson.app"
+        ],
+        "pvr": false,
+        "has_email": true,
+        "has_form": false,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/Trust-Lesson/Trust-Lesson/blob/main/SECURITY.md",
+        "homepage": "https://trust-lesson.vercel.app",
+        "reward_snippet": "d and deployed within **72 hours**.  ---  ## Responsible Disclosure & Bug Bounty  We are committed to coordinating with researchers who follow responsible disclosure prac"
+      },
+      "exp": "2026-12-26T07:11:36.032243+00:00"
+    },
+    "Kirkeelee/Kirkeelee": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "760cbf49a86ba68d72acc18b",
+      "exp": "2026-12-31T19:11:36.030723+00:00"
+    },
+    "duborui117-jpg/solana-1h-paper-sprint-a": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T19:11:36.031410+00:00"
+    },
+    "Adityaraj-Gupta-JI/StaffLedger-DApp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:11:36.030942+00:00"
+    },
+    "onbyledger/memecoin-research": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:11:36.031809+00:00"
+    },
+    "meex-works/assay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:11:36.055017+00:00"
+    },
+    "Panmoni/yapbay-contracts-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e0dd2988738d2d75e42b509b",
+      "exp": "2026-12-27T19:11:36.035677+00:00"
+    },
+    "Elements-Studio/starswap-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:11:36.081953+00:00"
+    },
+    "blueshift-gg/solana-ml-dsa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:11:36.065588+00:00"
+    },
+    "AgentSpore/agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3d13561515520feb0e16ccd7",
+      "exp": "2026-12-27T19:11:36.055257+00:00"
     }
   },
   "etags": {
@@ -49641,7 +49726,8 @@
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
-    "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\""
+    "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
+    "commit:Trust-Lesson/Trust-Lesson:main": "\"8bdfef109ca7618dd2ea68d46601bb088a4e1b8c12bd1a72cd29a4ebe9a25039\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T12:35:34.477373+00:00",
@@ -71434,9 +71520,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 190,
+  "defillama_offset": 270,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1680
+  "query_cursor": 14,
+  "cycle": 1681
 }
