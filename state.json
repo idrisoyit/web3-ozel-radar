@@ -41263,6 +41263,42 @@
       "reason": "no_reward_signal",
       "hash": "3bb1cfa54fc7ca67728cbb97",
       "exp": "2026-12-27T16:26:37.854810+00:00"
+    },
+    "Manishkatel/Flashtip": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:32:02.854141+00:00"
+    },
+    "hanaich/makefun-solana-1h-paper-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T16:32:02.853970+00:00"
+    },
+    "lintaskode/belajar-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "98e879938b203f8aca0c8f2c",
+      "exp": "2026-12-27T16:32:02.854371+00:00"
+    },
+    "rguillou118/news-sent-mistral": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:32:02.854619+00:00"
+    },
+    "BitBadges/bitbadgeschain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b04d23c2fb25d00891007ee",
+      "exp": "2026-12-27T16:32:02.863564+00:00"
+    },
+    "alexivenkov/foundry-api-bridge-module": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3104b57f6d9e8ef25d1c80f9",
+      "exp": "2026-12-27T16:32:02.887758+00:00"
     }
   },
   "etags": {
@@ -70758,9 +70794,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 360,
+  "defillama_offset": 50,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1648
+  "query_cursor": 14,
+  "cycle": 1649
 }
