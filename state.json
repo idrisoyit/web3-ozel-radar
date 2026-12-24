@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "MrDraxxen/memecoin-scanner@97ed7d1372214aa3336ef7b4331231923bd38d43": "2026-12-22T03:26:14.175174+00:00",
     "vaipakam/vaipakam@bb7f21ad891c08009d37de49ffe2545d3947bd8b": "2026-12-22T03:26:14.363517+00:00",
     "medellin87/auto-trade-solana@e10ec37dab2c082b6b987cec8a0b4e6cf885e8e8": "2026-12-22T03:26:14.736178+00:00",
     "OFKTR/defi-radar@76b9a31cc6a3387c815c2fffb184c1d525e5fa5f": "2026-12-22T03:26:15.290227+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135": "2026-12-24T21:50:41.187121+00:00",
     "bolyra/bolyra@5445d054f17fe015e9a0f806dd807933a9035f3d": "2026-12-24T22:20:43.504339+00:00",
     "bolyra/bolyra@6db163ab475b93f69c99f9adc0a6f24ca1d4b0a7": "2026-12-24T22:40:39.661255+00:00",
-    "qsdm-tech/QSDM@a61d587895ee10f352f2338989b169b9e05e0a48": "2026-12-24T22:55:31.954611+00:00"
+    "qsdm-tech/QSDM@a61d587895ee10f352f2338989b169b9e05e0a48": "2026-12-24T22:55:31.954611+00:00",
+    "bolyra/bolyra@67974a67c53db701fcc99b3d0aca2c309b4aa071": "2026-12-24T23:01:04.651264+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "6db163ab475b93f69c99f9adc0a6f24ca1d4b0a7"
+      "last_sha": "67974a67c53db701fcc99b3d0aca2c309b4aa071"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -8210,7 +8210,7 @@
     },
     "bolyra/bolyra": {
       "ok": true,
-      "hash": "f356cca14bd598bb1a26f5d4",
+      "hash": "f3178e7be6eb31bf6e145a7c",
       "info": {
         "channels": [
           "E-posta: security@bolyra.ai"
@@ -8224,7 +8224,7 @@
         "homepage": "https://bolyra.ai",
         "reward_snippet": "ory and the project changelog. We do not currently operate a paid bug-bounty program.  ## Known accepted residual Dependabot alerts  We track every Dependabot alert on the de"
       },
-      "exp": "2026-12-26T04:35:33.809831+00:00"
+      "exp": "2026-12-26T11:01:04.939132+00:00"
     },
     "solana-program/stake": {
       "ok": true,
@@ -42822,6 +42822,12 @@
       "reason": "no_reward_signal",
       "hash": "359ace508b00804d9a300fc6",
       "exp": "2026-12-27T22:51:27.479986+00:00"
+    },
+    "malekkl/certichain-blockchain-project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "79afe527153de9353ef25712",
+      "exp": "2026-12-27T23:01:53.608552+00:00"
     }
   },
   "etags": {
@@ -47966,7 +47972,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"0433f649015d3b9058399ac6f725819b6f0175e3d292af6b64a8f60f720d8765\"",
+    "commit:bolyra/bolyra:main": "\"8bf662e237617175a5668a3808f2cc1e08bddf47ec49b65a751b94ccb5d24f6e\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -72318,9 +72324,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 50,
+  "defillama_offset": 130,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1727
+  "query_cursor": 0,
+  "cycle": 1728
 }
