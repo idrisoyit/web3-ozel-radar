@@ -39038,6 +39038,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T09:26:28.397987+00:00"
+    },
+    "Zyra-V21/zyrkom": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88a5f0807890ead0ec20ddd1",
+      "exp": "2026-12-27T09:31:43.535770+00:00"
+    },
+    "WaterRainCat/sol-hourly-bot-1223b-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T09:31:43.523713+00:00"
+    },
+    "vwfest/agentvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5d3dc5447b9c6698007430ee",
+      "exp": "2026-12-27T09:31:43.524210+00:00"
+    },
+    "Elmirataghinasab/EscrowBazaar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:31:43.529851+00:00"
+    },
+    "pumagin/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:31:43.523615+00:00"
+    },
+    "Elmirataghinasab/LuckChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:31:43.527132+00:00"
+    },
+    "cryptoumit/ChainBeacon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "722be53dc51abfd29d9d976d",
+      "exp": "2026-12-27T09:31:43.526933+00:00"
     }
   },
   "etags": {
@@ -68502,9 +68544,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 178,
+  "defillama_offset": 258,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1563
+  "query_cursor": 8,
+  "cycle": 1564
 }
