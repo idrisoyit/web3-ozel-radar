@@ -42930,6 +42930,18 @@
       "reason": "no_reward_signal",
       "hash": "1499d6b5ed1f9fced5213430",
       "exp": "2026-12-27T23:21:23.466444+00:00"
+    },
+    "jjeett0007/realtime-blockchain-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b1e616b88dc7a956f7d9f282",
+      "exp": "2026-12-27T23:26:20.931592+00:00"
+    },
+    "BeanstalkFarms/Basin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92ca575299f4946ceae1e06f",
+      "exp": "2026-12-27T23:26:20.932017+00:00"
     }
   },
   "etags": {
@@ -72440,9 +72452,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 61,
+  "defillama_offset": 141,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1732
+  "query_cursor": 6,
+  "cycle": 1733
 }
