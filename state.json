@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "medellin87/auto-trade-solana@e10ec37dab2c082b6b987cec8a0b4e6cf885e8e8": "2026-12-22T03:26:14.736178+00:00",
     "OFKTR/defi-radar@76b9a31cc6a3387c815c2fffb184c1d525e5fa5f": "2026-12-22T03:26:15.290227+00:00",
     "grainbelter/grainbelter-x402-extract-mcp@2cfcdd15698646c89e057e215dfc7790bee2de8a": "2026-12-22T03:26:15.906801+00:00",
     "bovikatoken/Bovika-token@ccb2430234df9b28188d35c218c9ca0692b5d7e8": "2026-12-22T03:26:16.744133+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@6db163ab475b93f69c99f9adc0a6f24ca1d4b0a7": "2026-12-24T22:40:39.661255+00:00",
     "qsdm-tech/QSDM@a61d587895ee10f352f2338989b169b9e05e0a48": "2026-12-24T22:55:31.954611+00:00",
     "bolyra/bolyra@67974a67c53db701fcc99b3d0aca2c309b4aa071": "2026-12-24T23:01:04.651264+00:00",
-    "corsur/swarm-tips@41678ca2b7174a9738e6a5184ca3839fc78a97fb": "2026-12-24T23:15:40.354890+00:00"
+    "corsur/swarm-tips@41678ca2b7174a9738e6a5184ca3839fc78a97fb": "2026-12-24T23:15:40.354890+00:00",
+    "qwid-org/qwid-node@c533e94e998b7dc790091bbcc41dca12283a2d13": "2026-12-24T23:45:39.424845+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6137,7 +6137,7 @@
       "lang": "go",
       "stars": 3,
       "created_at": "2026-01-24T16:01:49Z",
-      "last_sha": "68e448d8b9e12fa9ddc6a14329c11a91cf0c4ea8"
+      "last_sha": "c533e94e998b7dc790091bbcc41dca12283a2d13"
     },
     "bcnmy/nexus": {
       "branch": "main",
@@ -6647,7 +6647,8 @@
     "JupiterMetaLabs/jmdn": "2026-12-24T04:50:49.750700+00:00",
     "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00",
     "qsdm-tech/QSDM": "2026-12-24T22:55:31.954611+00:00",
-    "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00"
+    "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00",
+    "qwid-org/qwid-node": "2026-12-24T23:45:39.424845+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -6824,7 +6825,7 @@
     },
     "qwid-org/qwid-node": {
       "open": false,
-      "exp": "2026-12-23T19:42:45.094947+00:00"
+      "exp": "2026-12-26T23:45:41.177907+00:00"
     },
     "openbook-dex/openbook-v2": {
       "open": false,
@@ -7849,18 +7850,18 @@
       "hash": "a8b927f0945e3028f23ecf1f",
       "info": {
         "channels": [
-          "Site/Form: https://qwid.org/bounty"
+          "Site/Form: https://qwid.org/bug-bounty"
         ],
         "pvr": false,
         "has_email": false,
         "has_form": true,
         "has_security_md": false,
         "has_money": false,
-        "policy_url": "https://qwid.org/bounty",
+        "policy_url": "https://qwid.org/bug-bounty",
         "homepage": "https://qwid.org",
         "reward_snippet": "a qualifying attestation, the attesting account earns a share of the reward based on its matured stake. Stake Locking A staking deposit can include a lock with a set release"
       },
-      "exp": "2026-12-22T19:42:42.962584+00:00"
+      "exp": "2026-12-26T11:45:39.665203+00:00"
     },
     "bcnmy/nexus": {
       "ok": true,
@@ -42972,6 +42973,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T23:41:37.830912+00:00"
+    },
+    "alzhencs225/koda": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84c4ecf28f63348039872d2e",
+      "exp": "2026-12-27T23:46:35.462113+00:00"
+    },
+    "Ghostiemoh/launchpad-graveyard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5c379f59ef619d8e797aa74e",
+      "exp": "2026-12-27T23:46:35.471228+00:00"
+    },
+    "bamoffthelip/solana-candy-machine-ui-": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ad5ed7442128431d4573dc8b",
+      "exp": "2026-12-27T23:46:35.471891+00:00"
+    },
+    "notdashot22/solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:46:35.460941+00:00"
+    },
+    "calonrajaofficial/superteam-long-tail": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:46:35.469864+00:00"
+    },
+    "mukesh-Guntumadugu/family-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "aa9ab4c81deea650827afc82",
+      "exp": "2026-12-27T23:46:35.500346+00:00"
+    },
+    "Illuminfti/desk-amm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:46:35.461168+00:00"
     }
   },
   "etags": {
@@ -43339,7 +43382,7 @@
     "commit:hemant2ai/blindfold:main": "\"1c2f3fb252c7ce68ea3bf03a5d19384ee480d0578067ee6a57703c36b081189b\"",
     "commit:gochain/gochain:master": "\"7cd708d17396ca684b169e5757176ac694e8f50e8a95c0ce43fafb2fcc870156\"",
     "commit:blinklabs-io/plutigo:main": "\"929ce80d95e2677969f1251d288fe7137ca1cfd41a0e17c473c190fb97e9bc5a\"",
-    "commit:qwid-org/qwid-node:main": "\"07b8b854ecde41e9a93eac27ed84bac4045bd95f9b54b23a5fa0490c3a2c0808\"",
+    "commit:qwid-org/qwid-node:main": "\"af9bdad27ad4bb6c078f9bb9e0fa4457b08676c4cc02bb6f84a635b0e6453c44\"",
     "commit:JelinJohns/FinClarity:main": "\"ba4663e98fd2df009eacfc195d2b475c02861539ccf6e3cf9ef1afa7c6e50e3d\"",
     "commit:Rupesh0002/AndX:main": "\"74dd0be0dc989a52b35a505b8e872e204701dfc5003c30dc57902b439ba812df\"",
     "commit:Oto199/BinaKey:main": "\"cabb07b08dd885bed1be46344744c42e0b1a98a2764cd0e40dd554c898322f25\"",
@@ -46006,7 +46049,7 @@
     "rel:SaabFi/small-loans-v2": "\"ba3a3d930105fd5ea1fe31258f70d0f696a1839821a8595f1f895c393a731d73\"",
     "commit:Elmirataghinasab/BestDexSwap:main": "\"3a1ac5070815fd2f39bff995250c1abffc0b33dfd87334922b05f4a563fd7f73\"",
     "rel:corsur/swarm-tips": "\"96110b9c3d1da98b6646c56ba79649008662c1f33d3ceb848a6e1bd79d846f52\"",
-    "rel:qwid-org/qwid-node": "\"1fd81e9fc5dc62fdc23db794bdecb0ea54bbb9223eb53d0ba8adef815ad32e9e\"",
+    "rel:qwid-org/qwid-node": "\"71007a564d5158af5686c29c5083f63c550a3f1f790f6f7d1fe7a88872ab4a30\"",
     "commit:arcadexyz/arcade-lending-bot:main": "\"5f71fec95a8f69a9946ca64a39a37a6337fda5edb0fb7437aa5a805d5fa59d42\"",
     "commit:arcadexyz/dao-contracts:main": "\"287be049a7e4ef23d3ad9d88b79b76a463bcf2919f02acab5488a71fb8af4c12\"",
     "commit:arcadexyz/arcade-protocol:main": "\"bd797518674f47534b48f18cff9e59a5e725873719ff3286ca2a9d61241a2762\"",
@@ -72482,9 +72525,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 381,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1736
+  "query_cursor": 14,
+  "cycle": 1737
 }
