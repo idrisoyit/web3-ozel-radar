@@ -39990,6 +39990,48 @@
       "reason": "no_reward_signal",
       "hash": "5e23432fcd628f0534c7c0d1",
       "exp": "2026-12-27T12:36:35.602704+00:00"
+    },
+    "codiiman/Solana-Defi-Insurance-Protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:41:46.416487+00:00"
+    },
+    "alexvxonchain/called-it": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3dcb8fb0b923798e5cb73893",
+      "exp": "2026-12-27T12:41:46.432557+00:00"
+    },
+    "jlam000/solana-multi-lst-microstructure": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:41:46.416990+00:00"
+    },
+    "raj-1106/SealedSeason": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:41:46.433732+00:00"
+    },
+    "twolockskeys/twolocks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2542df1f1ad4aa19552db7d6",
+      "exp": "2026-12-27T12:41:46.435391+00:00"
+    },
+    "SAP/ui5-task-adaptation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1d988c53ef98d666e9b4a9fe",
+      "exp": "2026-12-27T12:41:46.459895+00:00"
+    },
+    "yieldnest/vault-math": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8ee7cd9a797b5973e568434e",
+      "exp": "2026-12-27T12:41:46.411662+00:00"
     }
   },
   "etags": {
@@ -47706,16 +47748,16 @@
     "Tokemak": "2026-12-24T12:35:34.477373+00:00",
     "GoldFingerRWA": "2026-12-24T12:35:34.477373+00:00",
     "piku-co": "2026-12-24T12:35:34.477373+00:00",
-    "40-Acres": "2026-12-24T00:35:33.003685+00:00",
-    "b2network": "2026-12-24T00:35:33.003685+00:00",
-    "DawnLabsTech": "2026-12-24T00:35:33.003685+00:00",
-    "dolomite-exchange": "2026-12-24T00:35:33.003685+00:00",
-    "yieldnest": "2026-12-24T00:35:33.003685+00:00",
-    "neutral-trade": "2026-12-24T00:35:33.003685+00:00",
-    "paltalabs": "2026-12-24T00:35:33.003685+00:00",
-    "galacticcouncil": "2026-12-24T00:35:33.003685+00:00",
-    "kinetic-market": "2026-12-24T00:35:33.003685+00:00",
-    "pumpbtc": "2026-12-24T00:35:33.003685+00:00",
+    "40-Acres": "2026-12-24T12:40:43.547178+00:00",
+    "b2network": "2026-12-24T12:40:43.547178+00:00",
+    "DawnLabsTech": "2026-12-24T12:40:43.547178+00:00",
+    "dolomite-exchange": "2026-12-24T12:40:43.547178+00:00",
+    "yieldnest": "2026-12-24T12:40:43.547178+00:00",
+    "neutral-trade": "2026-12-24T12:40:43.547178+00:00",
+    "paltalabs": "2026-12-24T12:40:43.547178+00:00",
+    "galacticcouncil": "2026-12-24T12:40:43.547178+00:00",
+    "kinetic-market": "2026-12-24T12:40:43.547178+00:00",
+    "pumpbtc": "2026-12-24T12:40:43.547178+00:00",
     "DAMM-Cap": "2026-12-24T12:15:45.426976+00:00",
     "Paimon-R-D": "2026-12-24T12:15:45.426976+00:00",
     "Gearbox-protocol": "2026-12-24T12:15:45.426976+00:00",
@@ -47783,11 +47825,11 @@
     "api3dao": "2026-12-24T11:55:34.120080+00:00",
     "hakkafinance": "2026-12-24T11:55:34.120080+00:00",
     "Stakingverse": "2026-12-24T11:55:34.120080+00:00",
-    "trovesfi": "2026-12-24T00:40:42.129204+00:00",
-    "multiversx": "2026-12-24T00:40:42.129204+00:00",
-    "stafiprotocol": "2026-12-24T00:40:42.129204+00:00",
-    "youves-com": "2026-12-24T00:40:42.129204+00:00",
-    "PancakeBunny-finance": "2026-12-24T00:40:42.129204+00:00",
+    "trovesfi": "2026-12-24T12:40:43.547178+00:00",
+    "multiversx": "2026-12-24T12:40:43.547178+00:00",
+    "stafiprotocol": "2026-12-24T12:40:43.547178+00:00",
+    "youves-com": "2026-12-24T12:40:43.547178+00:00",
+    "PancakeBunny-finance": "2026-12-24T12:40:43.547178+00:00",
     "hop-protocol": "2026-12-24T00:40:42.129204+00:00",
     "SplashingStaking": "2026-12-24T00:40:42.129204+00:00",
     "layerbank": "2026-12-24T00:40:42.129204+00:00",
@@ -69484,9 +69526,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 110,
+  "defillama_offset": 190,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1601
+  "query_cursor": 12,
+  "cycle": 1602
 }
