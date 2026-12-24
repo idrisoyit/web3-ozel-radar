@@ -41695,6 +41695,24 @@
       "reason": "no_reward_signal",
       "hash": "897bd89651e3bb56c2659b81",
       "exp": "2026-12-27T18:11:31.759008+00:00"
+    },
+    "edumar111/pok-presale-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "14fb2ed44365f99890ca1a3a",
+      "exp": "2026-12-27T18:16:31.892324+00:00"
+    },
+    "WillInvest/DSC-News-Sentiment-Archive": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:16:31.894801+00:00"
+    },
+    "haybinalim/avimsin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:16:31.892913+00:00"
     }
   },
   "etags": {
@@ -71190,9 +71208,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 90,
+  "defillama_offset": 170,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1669
+  "query_cursor": 4,
+  "cycle": 1670
 }
