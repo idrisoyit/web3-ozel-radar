@@ -38119,6 +38119,36 @@
       "reason": "no_reward_signal",
       "hash": "010e00a264f730201fb766f5",
       "exp": "2026-12-27T06:21:25.183431+00:00"
+    },
+    "pplmx/aurora": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "26d043a732a1343ac920c89f",
+      "exp": "2026-12-27T06:26:20.523584+00:00"
+    },
+    "shincanx/solana-hourly-annealed-ledger-q7x2m9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T06:26:20.547882+00:00"
+    },
+    "kyleooi443/Anchor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:26:20.514828+00:00"
+    },
+    "UltravioletaDAO/uvd-x402-sdk-typescript": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:26:20.548264+00:00"
+    },
+    "Srj0210/inti-brain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:26:20.545175+00:00"
     }
   },
   "etags": {
@@ -67583,9 +67613,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 314,
+  "defillama_offset": 7,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1526
+  "query_cursor": 2,
+  "cycle": 1527
 }
