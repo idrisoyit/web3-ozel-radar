@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@ceb857e284a8ecd12a8f1109d3f046443d42349c": "2026-12-22T03:20:51.276085+00:00",
-    "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@154f13f7eba34f2436e7f2c30fb8240ffedffbe7": "2026-12-22T03:20:51.277153+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@142293892217d167a63dcdd85b07b5c6b31188f7": "2026-12-22T03:20:51.328676+00:00",
     "johnfacer-glitch/sol-arb-exec@2b0436c18c288f2dc05c277720f17f134ba32526": "2026-12-22T03:20:55.101390+00:00",
     "SuperCoin-SUPER/solana-sdk@7f1c6b55082e77ab72022b6b8cdac18359be7c74": "2026-12-22T03:20:55.117946+00:00",
@@ -6001,7 +5999,9 @@
     "armanalabsai/arlcoin.io@9eae3b6944b9601000fb60a8314499666bd32506": "2026-12-24T05:40:38.277286+00:00",
     "armanalabsai/arlcoin.io@de89c2de6fe525b9be107ef1487769d996478dca": "2026-12-24T05:55:31.364911+00:00",
     "armanalabsai/arlcoin.io@5dde3906af9123107e7b302b92b4e99ef6544820": "2026-12-24T06:10:40.225238+00:00",
-    "qsdm-tech/QSDM@7edb6af6a21e3b337be2c7efc63266d73b44bacf": "2026-12-24T06:20:39.206980+00:00"
+    "qsdm-tech/QSDM@7edb6af6a21e3b337be2c7efc63266d73b44bacf": "2026-12-24T06:20:39.206980+00:00",
+    "corsur/swarm-tips@95bcfe8b2cee00a2a6d7246f7f751cc0d7a7b001": "2026-12-24T06:35:32.741705+00:00",
+    "vectorialdata/terminal-mcp@76c2b6d4959c5f7d078ea0c3b50bc083b1637e81": "2026-12-24T06:36:34.103441+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "a4e55adba29c9e9a3f6172815589ecf7fdc52455"
+      "last_sha": "95bcfe8b2cee00a2a6d7246f7f751cc0d7a7b001"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -38149,6 +38149,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T06:26:20.545175+00:00"
+    },
+    "shincanx/solana-hourly-annealed-ledger-t3n7b4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T06:36:34.094484+00:00"
+    },
+    "kongfuchongerhao/entry-solana215-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T06:36:34.095070+00:00"
+    },
+    "Liamabukcubung22/bryanphan-solana-fa2d5333-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:36:34.102788+00:00"
+    },
+    "duwiayuningtiyas572-gif/makefun-clean-hourly-solana-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T06:36:34.103095+00:00"
+    },
+    "Liamabukcubung22/luna-solana-06360413-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:36:34.094692+00:00"
+    },
+    "rue19/portfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d7ea3d9d94274ea9cbceb865",
+      "exp": "2026-12-27T06:36:34.120321+00:00"
     }
   },
   "etags": {
@@ -38744,7 +38780,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"527310158890710897c72854e73ff23e67624fef8055f91f096eb0276b2d40b7\"",
+    "commit:corsur/swarm-tips:main": "\"ca83254a0b9fec3bd2ca78a25fda3bc419b7d970650e4cff167fc6ef870edec8\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -45846,7 +45882,7 @@
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
-    "commit:vectorialdata/terminal-mcp:main": "\"93d4d1de07c23f6e936bf373e7c4f0812baa189c2c9e155b5e4f01280435c29a\"",
+    "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
@@ -67613,9 +67649,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 87,
+  "defillama_offset": 167,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1528
+  "query_cursor": 14,
+  "cycle": 1529
 }
