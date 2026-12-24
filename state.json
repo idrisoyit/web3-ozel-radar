@@ -36538,6 +36538,78 @@
       "reason": "no_reward_signal",
       "hash": "65f3cf44a6fb6c9c010d49a1",
       "exp": "2026-12-27T01:51:22.600725+00:00"
+    },
+    "qorechain/qore-evm-tooling": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fdfc751d089d874d0386d73c",
+      "exp": "2026-12-27T01:56:39.026508+00:00"
+    },
+    "yihow1337/mf-sol-1h-bar-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T01:56:39.026425+00:00"
+    },
+    "jp979690/clean-solana-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:56:39.026041+00:00"
+    },
+    "forcescreenconceal83/sagdqx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T01:56:39.026181+00:00"
+    },
+    "mellow-otter-7319/clean-hourly-solana-bot-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T01:56:39.030977+00:00"
+    },
+    "masboyalexandria/agent-skills-by-masboy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "911dccf555984568ac49727a",
+      "exp": "2026-12-27T01:56:39.036144+00:00"
+    },
+    "yihow1337/mf-sol-hourly-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T01:56:39.029209+00:00"
+    },
+    "OH1o1o/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:56:39.034194+00:00"
+    },
+    "sarivenia84-netizen/solpaper2-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T01:56:39.032201+00:00"
+    },
+    "domixayo-gif/solana-meme-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:56:39.046700+00:00"
+    },
+    "qorechain/create-qore-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9bb73adb8a39f076996db3e1",
+      "exp": "2026-12-27T01:56:39.032015+00:00"
+    },
+    "MikeyPetrillo/Agent402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6246a054f69dac5a58764d2c",
+      "exp": "2026-12-27T01:56:39.034107+00:00"
     }
   },
   "etags": {
@@ -65999,9 +66071,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 251,
+  "defillama_offset": 331,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1472
+  "query_cursor": 14,
+  "cycle": 1473
 }
