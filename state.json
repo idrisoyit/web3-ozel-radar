@@ -36532,6 +36532,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T01:46:27.089593+00:00"
+    },
+    "forcescreenconceal83/omclbo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "65f3cf44a6fb6c9c010d49a1",
+      "exp": "2026-12-27T01:51:22.600725+00:00"
     }
   },
   "etags": {
@@ -65993,9 +65999,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 171,
+  "defillama_offset": 251,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1471
+  "query_cursor": 0,
+  "cycle": 1472
 }
