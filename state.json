@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "yosh1o0/hourly-solana-bot-dec22@23fb248baa10d99573fea6b265ca0b13e31dec6b": "2026-12-22T03:26:13.212962+00:00",
     "yosh1o0/solana-1h-bar-paper-dec21@c3f4e5503bf5f9ab73858e7d233c9dbc911d8dcb": "2026-12-22T03:26:13.316534+00:00",
     "meimght-cmyk/mei-vault@dcd5a2e425a90ba9683a895c7937fde561ac5050": "2026-12-22T03:26:13.385144+00:00",
     "Twigpine/openlaunch@9b9551f6e8fabf2fe0c66469a159879812700fab": "2026-12-22T03:26:14.073322+00:00",
@@ -6001,7 +6000,8 @@
     "Trust-Lesson/Trust-Lesson@81b1a9a4359494f1113a8248a7096df67565f5db": "2026-12-24T19:55:53.411719+00:00",
     "Trust-Lesson/Trust-Lesson@ad16ed0e2f1ed00f5ba0fcb6b881fe5cbe2f19f4": "2026-12-24T20:01:04.922642+00:00",
     "qsdm-tech/QSDM@14e08f8efb6bb0789539b5be1fba9fc79d7dcd8e": "2026-12-24T21:01:01.314741+00:00",
-    "corsur/swarm-tips@ee235340a1aca67280a1058ff234f2113cb61663": "2026-12-24T21:35:30.301097+00:00"
+    "corsur/swarm-tips@ee235340a1aca67280a1058ff234f2113cb61663": "2026-12-24T21:35:30.301097+00:00",
+    "qsdm-tech/QSDM@c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135": "2026-12-24T21:50:41.187121+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "14e08f8efb6bb0789539b5be1fba9fc79d7dcd8e"
+      "last_sha": "c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135"
     },
     "otter-sec/anchor": {
       "branch": "master",
@@ -42588,6 +42588,54 @@
       "reason": "no_reward_signal",
       "hash": "b006280521623bd22c2c76d7",
       "exp": "2026-12-27T21:46:41.527668+00:00"
+    },
+    "frankiev22/crypto-intel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2907c70004b742c1ed35ce23",
+      "exp": "2026-12-27T21:51:29.086848+00:00"
+    },
+    "mnemonicnetwork/mnemonic-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f7e8cc73653bd44168c3d3a7",
+      "exp": "2026-12-27T21:51:29.067920+00:00"
+    },
+    "hypek0/pump-fun-6h-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c82300f21eca85ff15d81401",
+      "exp": "2026-12-27T21:51:29.069130+00:00"
+    },
+    "0xCazador/defi-simulator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:51:29.080029+00:00"
+    },
+    "jnad95/careervault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:51:29.115319+00:00"
+    },
+    "profitpirate/Gambit-Jr": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:51:29.068528+00:00"
+    },
+    "MaxOnOffer/chainalmanac-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "60ce8042ee9d33b5249b2465",
+      "exp": "2026-12-27T21:51:29.081365+00:00"
+    },
+    "dreamstarter/wow-forever-character-journey": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fbcf0c0a14a857eda205b664",
+      "exp": "2026-12-27T21:51:29.117445+00:00"
     }
   },
   "etags": {
@@ -50287,7 +50335,7 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"b17a11469e914fa1944e5a8aa1cf61ae9b75f72c825f3891439f5e3c95da444e\"",
-    "commit:qsdm-tech/QSDM:main": "\"4923048e20bfc56526bdc3ae2d18d6470659f93be0e1e759d3c93334898bd2fc\"",
+    "commit:qsdm-tech/QSDM:main": "\"d910eba52e368b93d1aa385307b3e92a5f7f31bda38d0c7e208075e4b7b9c1a9\"",
     "rel:qsdm-tech/QSDM": "\"fcf46081d9af6cba5e7f0de20e03443ecd67b634999b5420545a91bf78851c2f\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
@@ -72084,9 +72132,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 100,
+  "defillama_offset": 180,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1713
+  "query_cursor": 12,
+  "cycle": 1714
 }
