@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics@647a3d171a8ddfce3057b238e93b10137b5db9c8": "2026-12-22T03:20:50.610398+00:00",
     "gatuhe968731/how-to-build-ethereum-arbitrage-bot-wallet-setup@0330cbd1797d8212c19334a1cea906b03233c2aa": "2026-12-22T03:20:50.633176+00:00",
     "keenpuma9i6rda/how-to-configure-aave-arbitrage-bot-loan-execution@12b6d1f180d53c65d5207c193eb06e9eb7025449": "2026-12-22T03:20:50.659183+00:00",
     "solarbadgerhove6952/defi-arbitrage-bot-development-basics@67bb4344284d20a98eee741a513b908f01f36fc2": "2026-12-22T03:20:50.698987+00:00",
@@ -6001,7 +6000,8 @@
     "SaabFi/token@9f9fafcbd2484974912fda7ff951293a495c1608": "2026-12-23T21:05:33.415261+00:00",
     "provenance-io/provenance@9d26aab3a2df43f13586c70f4af66af09a87c3ac": "2026-12-23T21:30:56.890434+00:00",
     "vectorialdata/terminal-mcp@3d46f8bd3291c47c208141d66f77d2d0c3181628": "2026-12-23T22:21:29.773671+00:00",
-    "HipoFinance/website@9c4ae80832983d15f885f18e9889333ecdf560c7": "2026-12-23T23:52:13.077545+00:00"
+    "HipoFinance/website@9c4ae80832983d15f885f18e9889333ecdf560c7": "2026-12-23T23:52:13.077545+00:00",
+    "corsur/swarm-tips@63a5f90f103ef671458e36885c71f3ab81394c85": "2026-12-24T00:46:00.615978+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "e37c5791e640e646a91e4de553a950c40c2f7972"
+      "last_sha": "63a5f90f103ef671458e36885c71f3ab81394c85"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6622,7 +6622,7 @@
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
-    "corsur/swarm-tips": "2026-12-23T02:45:43.943353+00:00",
+    "corsur/swarm-tips": "2026-12-24T00:46:00.615978+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
@@ -7305,6 +7305,10 @@
     "Gloriachinedu/lumenflow-contracts": {
       "open": false,
       "exp": "2026-12-25T18:51:45.345231+00:00"
+    },
+    "swarmproof/cairn-protocol": {
+      "open": false,
+      "exp": "2026-12-26T00:46:49.536160+00:00"
     }
   },
   "policy_cache": {
@@ -36210,6 +36214,18 @@
       "reason": "platform",
       "hash": "a8ca0d63be8fcf1cd3231d91",
       "exp": "2026-12-31T00:41:49.916599+00:00"
+    },
+    "swarmproof/cairn-protocol": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "e88ea3dd4e277f547c8eba11",
+      "exp": "2026-12-29T00:46:49.423477+00:00"
+    },
+    "mohamad824/u-anhtan7d123-hourly-solana-trading-3554cf3e-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T00:46:49.423355+00:00"
     }
   },
   "etags": {
@@ -36805,7 +36821,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"080d7b1ad266fd17d3701bd55a72ac0a8e797f9f108a7150cfa54aaa9b1d4a89\"",
+    "commit:corsur/swarm-tips:main": "\"fc18b540d4441adea47ef406dd13f713312027c18d759585455d5e9a0730b137\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -65671,9 +65687,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1457
+  "query_cursor": 12,
+  "cycle": 1458
 }
