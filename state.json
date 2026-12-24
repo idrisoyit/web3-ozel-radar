@@ -38906,6 +38906,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T09:02:09.233308+00:00"
+    },
+    "faultline-sec/faultline": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "93fcf78bd6d082f3c21b68c8",
+      "exp": "2026-12-27T09:06:26.152233+00:00"
+    },
+    "penguinpecker/propstrade": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "bf30e4e45edca2af23c31fd7",
+      "exp": "2026-12-31T09:06:26.151441+00:00"
     }
   },
   "etags": {
@@ -68370,9 +68382,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 165,
+  "defillama_offset": 245,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1558
+  "query_cursor": 2,
+  "cycle": 1559
 }
