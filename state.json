@@ -37307,6 +37307,36 @@
       "reason": "no_reward_signal",
       "hash": "5a8de8c609c9118936cd4105",
       "exp": "2026-12-27T03:36:22.910317+00:00"
+    },
+    "nadirblazesoar/njjtfk": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "b89fb3b6e2309e631f950f52",
+      "exp": "2026-12-31T03:41:26.945584+00:00"
+    },
+    "Trackergroknit/uxfxbw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T03:41:26.945690+00:00"
+    },
+    "BackerVacuum/wmcsya": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T03:41:26.942753+00:00"
+    },
+    "ButterflyDive/cywbjx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7f54758722759bb7bd00c9e6",
+      "exp": "2026-12-27T03:41:26.939798+00:00"
+    },
+    "SeniorOvercome/nanrkw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a823ee8719fc1b2afd170eb",
+      "exp": "2026-12-27T03:41:26.948344+00:00"
     }
   },
   "etags": {
@@ -66770,9 +66800,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 383,
+  "defillama_offset": 76,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1493
+  "query_cursor": 4,
+  "cycle": 1494
 }
