@@ -39152,6 +39152,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T09:41:30.742610+00:00"
+    },
+    "xxinzian-ship-too/makefun-u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T09:46:32.216976+00:00"
+    },
+    "chaincooks/bloodsol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "192c6b1c9c34b567cc13a322",
+      "exp": "2026-12-27T09:46:32.216409+00:00"
+    },
+    "xxinzian-ship-too/makefun-u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T09:46:32.217586+00:00"
+    },
+    "ArcherStride/jporit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92996fbff76648fd9b7c14dd",
+      "exp": "2026-12-27T09:46:32.219253+00:00"
     }
   },
   "etags": {
@@ -68616,9 +68640,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 31,
+  "defillama_offset": 111,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1566
+  "query_cursor": 2,
+  "cycle": 1567
 }
