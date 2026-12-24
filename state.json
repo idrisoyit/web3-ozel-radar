@@ -36970,6 +36970,42 @@
       "reason": "platform",
       "hash": "b95152eeef4e17a21c5e5e5e",
       "exp": "2026-12-31T02:51:29.039983+00:00"
+    },
+    "InfoScout-X/solana-trendvol-bot-1224": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "ff61bb87a6568e59ffc63f0a",
+      "exp": "2026-12-31T02:56:24.754967+00:00"
+    },
+    "htyo00/solana-hourly-relative-strength-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:56:24.755935+00:00"
+    },
+    "PhucPM89/quantummux": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e5238deae61bbb17841340fe",
+      "exp": "2026-12-27T02:56:24.740276+00:00"
+    },
+    "Lugi-Geek/Obsidian-Flow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:56:24.740072+00:00"
+    },
+    "markchristianlacap/ZkTeco.Net": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:56:24.755711+00:00"
+    },
+    "Cling-1019/sol-hourly-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:56:24.755456+00:00"
     }
   },
   "etags": {
@@ -66431,9 +66467,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 50,
+  "defillama_offset": 130,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1484
+  "query_cursor": 6,
+  "cycle": 1485
 }
