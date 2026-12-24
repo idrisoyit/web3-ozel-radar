@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "kyrvear/vault@fe957675bb3b3e03888740c72ff52efdd8f5cec3": "2026-12-22T03:26:09.080932+00:00",
-    "DynexusLabs/dynexus-forge@27f21a78e5846485590782a10bb2bde1f363b819": "2026-12-22T03:26:09.775243+00:00",
     "waz5211/u-luna-dev-clean-hourly-solana-7ff27998@fa59bd1c485fd553a69880ed906ca9fe51a58a03": "2026-12-22T03:26:10.628226+00:00",
     "alina-dev626/sol-hourly-anhtan@364d4185c56cd7c77aa3cec75ce3dbd481020032": "2026-12-22T03:26:10.736265+00:00",
     "hill010/solana-bars-paper-sprint@41b0c165f366a04d933e7a1b717ec26a29deea40": "2026-12-22T03:26:10.742364+00:00",
@@ -6001,7 +5999,9 @@
     "corsur/swarm-tips@b400d5106417b9d978f876ffc10169ae64d9135a": "2026-12-24T08:50:40.741145+00:00",
     "corsur/swarm-tips@b45322c2e7e5d70a67fa24387149a9ce6eb3baa5": "2026-12-24T09:01:17.028639+00:00",
     "UnrigProtocol/unrig-contracts@3008c3cc25f72e506463279a8b4d34c5b94cf722": "2026-12-24T09:50:41.169575+00:00",
-    "corsur/swarm-tips@cb3005daf1f2c6f6efc97077b869df17999a1cfc": "2026-12-24T10:01:18.184530+00:00"
+    "corsur/swarm-tips@cb3005daf1f2c6f6efc97077b869df17999a1cfc": "2026-12-24T10:01:18.184530+00:00",
+    "corsur/swarm-tips@53ff974b4d6479951e50538b87aabbeaeab607d4": "2026-12-24T10:10:42.353865+00:00",
+    "UnrigProtocol/unrig-contracts@56fc314551c4e21a5af96349f170dc0dd111e528": "2026-12-24T10:10:43.138855+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "cb3005daf1f2c6f6efc97077b869df17999a1cfc"
+      "last_sha": "53ff974b4d6479951e50538b87aabbeaeab607d4"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6596,7 +6596,7 @@
       "lang": "solidity",
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
-      "last_sha": "3008c3cc25f72e506463279a8b4d34c5b94cf722"
+      "last_sha": "56fc314551c4e21a5af96349f170dc0dd111e528"
     },
     "JupiterMetaLabs/jmdn": {
       "branch": "main",
@@ -39248,6 +39248,18 @@
       "reason": "no_reward_signal",
       "hash": "1df740af22e6925e9351d2ae",
       "exp": "2026-12-27T10:06:46.178253+00:00"
+    },
+    "AbdulAhad5138/studentmanagement": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:11:37.536298+00:00"
+    },
+    "hyeriiii/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:11:37.530098+00:00"
     }
   },
   "etags": {
@@ -39488,7 +39500,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"3a03d07c4bb8d76b4d346c74f45a56c181ef1b56dd4ffca9138a5ccfe24178d3\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"45d8fc7c576ad1f5e0c236805b2d401226c7209e3c000eb73454cc6199d73804\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -39843,7 +39855,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"a54d8ac088276b6671e8789f3ed7aa2b5cdc1244338e34abc6898e80cd4778c7\"",
+    "commit:corsur/swarm-tips:main": "\"9db16da4a270ec2d4538b60ca2092cf2417b007dd735a01bf7576736b86b302b\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -68712,9 +68724,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 44,
+  "defillama_offset": 124,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1571
+  "query_cursor": 8,
+  "cycle": 1572
 }
