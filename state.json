@@ -38185,6 +38185,42 @@
       "reason": "no_reward_signal",
       "hash": "d7ea3d9d94274ea9cbceb865",
       "exp": "2026-12-27T06:36:34.120321+00:00"
+    },
+    "Saadat555/alpha-hub-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6d2f37d38eba906503893939",
+      "exp": "2026-12-27T06:41:27.721799+00:00"
+    },
+    "Liamabukcubung22/anhtan-solana-3554cf3e-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:41:27.722356+00:00"
+    },
+    "zhengwei0409/PasarPixel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:41:27.726591+00:00"
+    },
+    "carbium-sh/carbium-rs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "673eb76dbf93db3b494cc953",
+      "exp": "2026-12-27T06:41:27.721701+00:00"
+    },
+    "carbium-sh/carbium-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "08553794f39710e27645e4d6",
+      "exp": "2026-12-27T06:41:27.722116+00:00"
+    },
+    "carbium-sh/carbium-py": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "536fa5070474be01b2751048",
+      "exp": "2026-12-27T06:41:27.724157+00:00"
     }
   },
   "etags": {
@@ -67649,9 +67685,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 167,
+  "defillama_offset": 247,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1529
+  "query_cursor": 12,
+  "cycle": 1530
 }
