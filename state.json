@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@4f9806338e1900505003f016361ca87c86e2c034": "2026-12-22T03:20:50.889800+00:00",
     "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness@b4dbe930396f0e4e5d7660d729d137aa6a2a60ab": "2026-12-22T03:20:51.052040+00:00",
     "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@968999d7457eec0e518b4ad6e942e9667c9f434b": "2026-12-22T03:20:51.144341+00:00",
     "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans@03da212468af8d436222e39d0c83ffd01a22abc4": "2026-12-22T03:20:51.154851+00:00",
@@ -6001,7 +6000,8 @@
     "vectorialdata/terminal-mcp@a14f89521275365ad65a6648cdda25b939e934a1": "2026-12-24T03:56:27.879955+00:00",
     "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00",
     "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00",
-    "JupiterMetaLabs/jmdn@940ef10826032af9ce82962571452a11d529c62d": "2026-12-24T04:50:49.750700+00:00"
+    "JupiterMetaLabs/jmdn@940ef10826032af9ce82962571452a11d529c62d": "2026-12-24T04:50:49.750700+00:00",
+    "armanalabsai/arlcoin.io@0271f92f4fb12dd539556c14d4c3bf51e5260380": "2026-12-24T05:01:16.286369+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "b2d10c00235b25f0481f6bec659b8bee4f6527e7"
+      "last_sha": "0271f92f4fb12dd539556c14d4c3bf51e5260380"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -37727,6 +37727,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T04:56:26.406531+00:00"
+    },
+    "shangenb666/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T05:02:03.960699+00:00"
+    },
+    "dimasbagas/makefun-solana-sprint-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T05:02:03.956603+00:00"
+    },
+    "shangenb666/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T05:02:03.956950+00:00"
+    },
+    "dimasbagas/makefun-solana-sprint-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T05:02:03.957444+00:00"
+    },
+    "arisanari/collectibles-ar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "836126f8e2728de7c0f8e470",
+      "exp": "2026-12-27T05:02:03.964799+00:00"
+    },
+    "acchu99/obsidian-cortex-brain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:02:03.952441+00:00"
+    },
+    "shangenb666/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T05:02:03.959614+00:00"
     }
   },
   "etags": {
@@ -39787,7 +39829,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"ba3d9b545982bfd386bc005c91edd53a0059bc5e3eae2643f8efb47b36145970\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"2322a7e2ff97dc6163bac136e7559a2327a05cafa08876968423adf0a757412b\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -67190,9 +67232,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 115,
+  "defillama_offset": 195,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1509
+  "query_cursor": 4,
+  "cycle": 1510
 }
