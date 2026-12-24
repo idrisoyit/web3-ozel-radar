@@ -39176,6 +39176,42 @@
       "reason": "no_reward_signal",
       "hash": "92996fbff76648fd9b7c14dd",
       "exp": "2026-12-27T09:46:32.219253+00:00"
+    },
+    "1226jiwon-ops/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:56:30.038003+00:00"
+    },
+    "SolderingArmor/sapysol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:56:30.039111+00:00"
+    },
+    "rimiik/solidity-learning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:56:30.038406+00:00"
+    },
+    "gifarz/gifarz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "078f4ec9773722c47edd6d31",
+      "exp": "2026-12-27T09:56:30.055833+00:00"
+    },
+    "Nattyboy-fx/radar-open": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:56:30.038139+00:00"
+    },
+    "imal1ice/admin-feed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a99e3573270e0be12677afb0",
+      "exp": "2026-12-27T09:56:30.056002+00:00"
     }
   },
   "etags": {
@@ -68640,9 +68676,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 191,
+  "defillama_offset": 271,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1568
+  "query_cursor": 14,
+  "cycle": 1569
 }
