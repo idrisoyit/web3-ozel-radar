@@ -37066,6 +37066,60 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-27T03:11:23.821272+00:00"
+    },
+    "maxxexee/maxxexee.github.io": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:16:44.200633+00:00"
+    },
+    "yangzihao-makefun/sol-hourly-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-27T03:16:44.198326+00:00"
+    },
+    "hypek0/solana-fri-momentum-vol-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T03:16:44.198851+00:00"
+    },
+    "ArcherStride/byhrxv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T03:16:44.201796+00:00"
+    },
+    "hypek0/solana-fri-ema-trend-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T03:16:44.203655+00:00"
+    },
+    "hypek0/solana-fri-range-bounce-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T03:16:44.199047+00:00"
+    },
+    "yosh1o0/hourly-solana-trading-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T03:16:44.206771+00:00"
+    },
+    "yyyu07/makefun-solana-hourly-1224c": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T03:16:44.198681+00:00"
+    },
+    "hernanmd/hernanmd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:16:44.199263+00:00"
     }
   },
   "etags": {
@@ -66527,9 +66581,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 370,
+  "defillama_offset": 63,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1488
+  "query_cursor": 14,
+  "cycle": 1489
 }
