@@ -40152,6 +40152,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T13:06:39.233826+00:00"
+    },
+    "identity-md-launches/launch-3868-launch-token-do-imd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3bd4765d1a06c06f7e20c8da",
+      "exp": "2026-12-27T13:11:31.220079+00:00"
     }
   },
   "etags": {
@@ -69646,9 +69652,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 200,
+  "defillama_offset": 280,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1607
+  "query_cursor": 0,
+  "cycle": 1608
 }
