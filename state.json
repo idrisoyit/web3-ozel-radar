@@ -40098,6 +40098,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T12:56:41.639234+00:00"
+    },
+    "Developer101x/opal-desk": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "7bfac8d16d958eda65a1d5bf",
+      "exp": "2026-12-31T13:01:51.175505+00:00"
+    },
+    "rishiragavendra/Beesure": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "400be9d2f97369efae7c4821",
+      "exp": "2026-12-27T13:01:51.178284+00:00"
+    },
+    "fortalbrz/crypto_quant": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:01:51.183470+00:00"
+    },
+    "bobolaakin345-source/MyRaffleDraw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:01:51.176229+00:00"
     }
   },
   "etags": {
@@ -69592,9 +69616,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 40,
+  "defillama_offset": 120,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1605
+  "query_cursor": 4,
+  "cycle": 1606
 }
