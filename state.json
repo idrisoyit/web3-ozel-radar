@@ -36658,6 +36658,78 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-27T02:06:22.028895+00:00"
+    },
+    "XOXNO/rs-lending-xlm": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "39296783e7e18ec0cf065a24",
+      "exp": "2026-12-31T02:11:25.506282+00:00"
+    },
+    "achields/clean-hourly-solana-bot-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:11:25.495078+00:00"
+    },
+    "faisalnugroho/zaf-intel": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:11:25.490628+00:00"
+    },
+    "achields/solana-1h-bar-bot-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:11:25.495203+00:00"
+    },
+    "ssjeje998-afk/sol-1h-bar-paper-dec24b": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:11:25.490978+00:00"
+    },
+    "achields/hourly-solana-bot-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:11:25.491150+00:00"
+    },
+    "ssjeje998-afk/clean-hourly-solana-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:11:25.490813+00:00"
+    },
+    "hioraeriska/solana-anneal-ledger-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4fbb55cef17c572e0a605c1a",
+      "exp": "2026-12-27T02:11:25.490357+00:00"
+    },
+    "ssjeje998-afk/sol-1h-bar-paper-dec24a": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T02:11:25.491336+00:00"
+    },
+    "maxlongartist/liquidity-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:11:25.506610+00:00"
+    },
+    "Eyob49/release-registry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:11:25.506957+00:00"
+    },
+    "Bailiff-arch/MUJAA-AI-BOT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:11:25.505367+00:00"
     }
   },
   "etags": {
@@ -66119,9 +66191,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 104,
+  "defillama_offset": 184,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1475
+  "query_cursor": 8,
+  "cycle": 1476
 }
