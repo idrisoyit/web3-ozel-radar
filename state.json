@@ -39846,6 +39846,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T12:06:45.941250+00:00"
+    },
+    "MuhammadHashimKhatri/ERC20-Token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:11:24.368508+00:00"
     }
   },
   "etags": {
@@ -69340,9 +69346,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1595
+  "query_cursor": 8,
+  "cycle": 1596
 }
