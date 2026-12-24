@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Prashant-thakur77/sealed-call@46af702dd730f5752d55b2b918dadf732c136504": "2026-12-22T03:26:11.489510+00:00",
     "aangerk/solana-clean-20261222@65ee4fb5d1359291ab3cc2f0fbf5d2ff11a12b0e": "2026-12-22T03:26:11.586270+00:00",
     "kaivornxbt/afterlaunch@dcaa0a7fe4ca38fe0b527d45e4943e72ca9083cd": "2026-12-22T03:26:11.657973+00:00",
     "nuluviumhq/nuluvium@35cfecb68659a6045869aa81dd285b871f4e8b2b": "2026-12-22T03:26:11.660288+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@1b7fe257b9d84bc7b26aa71c255e00b658946240": "2026-12-24T15:10:38.916723+00:00",
     "Gloriachinedu/lumenflow-contracts@f11e1abdfdc0a95073841fbc14316c58c53b12b5": "2026-12-24T15:55:33.226860+00:00",
     "Gloriachinedu/lumenflow-contracts@0aff83d2a8ae484fa38e699d2f7cf78e5f854d37": "2026-12-24T16:01:08.034669+00:00",
-    "osmosis-labs/osmosis@f67883243da8ba603076073db36d58f63d25daab": "2026-12-24T16:05:45.381264+00:00"
+    "osmosis-labs/osmosis@f67883243da8ba603076073db36d58f63d25daab": "2026-12-24T16:05:45.381264+00:00",
+    "bolyra/bolyra@d7eb12e5d1a920b4b47edd8aa44e51ec04ec210b": "2026-12-24T16:25:49.301518+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "00746d93211e325baa48d38c9f52f20b1f5e53f2"
+      "last_sha": "d7eb12e5d1a920b4b47edd8aa44e51ec04ec210b"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -6975,7 +6975,7 @@
     },
     "bolyra/bolyra": {
       "open": false,
-      "exp": "2026-12-24T06:21:22.032626+00:00"
+      "exp": "2026-12-26T16:25:49.817052+00:00"
     },
     "solana-program/stake": {
       "open": false,
@@ -8219,7 +8219,7 @@
         "homepage": "https://bolyra.ai",
         "reward_snippet": "ory and the project changelog. We do not currently operate a paid bug-bounty program.  ## Known accepted residual Dependabot alerts  We track every Dependabot alert on the de"
       },
-      "exp": "2026-12-23T06:21:21.933822+00:00"
+      "exp": "2026-12-26T04:25:49.660221+00:00"
     },
     "solana-program/stake": {
       "ok": true,
@@ -41251,6 +41251,18 @@
       "reason": "no_reward_signal",
       "hash": "bc2e8b09d28b5d7ac95c49b0",
       "exp": "2026-12-27T16:21:34.552162+00:00"
+    },
+    "Jorgecullar22/ctf-openzeppelin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:26:37.854899+00:00"
+    },
+    "zied21/blockchain_project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3bb1cfa54fc7ca67728cbb97",
+      "exp": "2026-12-27T16:26:37.854810+00:00"
     }
   },
   "etags": {
@@ -46395,9 +46407,9 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"c7894d662763b0c8d362e9fb1f445e2bc5d5a42715a92f667c4fb88b34fc1bb9\"",
+    "commit:bolyra/bolyra:main": "\"d5eaa3646edafce328b8326f4b584af9c449ac470f4a5782842632b95852bfd4\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
-    "rel:bolyra/bolyra": "\"41575ea87a53c3161d79dcbe7d632d9bb2d173a52bffbbcb1a758723e84d975d\"",
+    "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
     "commit:polarispolestar/food-security-dapp:main": "\"9dcd46f91a4347113f720ee5a99a59f17def4edb095ed0d7ed25fecf3972d0e5\"",
     "commit:qhuanwrites/solana-authority-history:main": "\"8922859104d5cd8a7297ee55731d90b8c0dbc572c0ca48090bbbd7117947d3ed\"",
@@ -70746,9 +70758,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1647
+  "query_cursor": 0,
+  "cycle": 1648
 }
