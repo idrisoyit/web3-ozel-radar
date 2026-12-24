@@ -38438,6 +38438,24 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-27T07:26:28.138353+00:00"
+    },
+    "vergeseniorshack/yhmebs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T07:36:20.061406+00:00"
+    },
+    "cad0p/pi-tree-navigator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b2af2686678c41a12b74cc9",
+      "exp": "2026-12-27T07:36:20.042501+00:00"
+    },
+    "ganjathang/perpup-labs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "660d6acf48f7c22e4c58798c",
+      "exp": "2026-12-27T07:36:20.062712+00:00"
     }
   },
   "etags": {
@@ -67902,9 +67920,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 273,
+  "defillama_offset": 353,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1540
+  "query_cursor": 6,
+  "cycle": 1541
 }
