@@ -37818,6 +37818,24 @@
       "reason": "platform",
       "hash": "938321e22dc706713fa78b2d",
       "exp": "2026-12-31T05:06:25.981668+00:00"
+    },
+    "sadrulemail/payvoy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "04b7854f08f15642b54616c5",
+      "exp": "2026-12-27T05:11:22.677589+00:00"
+    },
+    "Tonto417/vektor-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T05:11:22.692883+00:00"
+    },
+    "sharath-444/stampcraft": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a12b5b7bff8b064e75ee6484",
+      "exp": "2026-12-27T05:11:22.693468+00:00"
     }
   },
   "etags": {
@@ -67282,9 +67300,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 275,
+  "defillama_offset": 355,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1511
+  "query_cursor": 0,
+  "cycle": 1512
 }
