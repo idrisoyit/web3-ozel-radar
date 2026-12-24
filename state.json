@@ -39368,6 +39368,18 @@
       "reason": "no_reward_signal",
       "hash": "5f1a90176c6a9f7d16c5e341",
       "exp": "2026-12-27T10:41:31.336874+00:00"
+    },
+    "mdaninas/patungan-dapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a6882e900606f0d5ec0c66ad",
+      "exp": "2026-12-27T10:46:54.163173+00:00"
+    },
+    "zkproofport/proofport-app": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:46:54.165632+00:00"
     }
   },
   "etags": {
@@ -68832,9 +68844,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 217,
+  "defillama_offset": 297,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1578
+  "query_cursor": 10,
+  "cycle": 1579
 }
