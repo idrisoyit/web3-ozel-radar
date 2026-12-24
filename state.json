@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "hill010/solana-bars-paper-sprint@41b0c165f366a04d933e7a1b717ec26a29deea40": "2026-12-22T03:26:10.742364+00:00",
     "JulianRodriguezETH/SeventySeven@4b6063c3162785ebef98c4ba400a465ca92fac53": "2026-12-22T03:26:10.744000+00:00",
     "aangerk/solana-dec22-20261222@6517a83e94803f9e3e6531ad17a46c40e1a4594f": "2026-12-22T03:26:10.779942+00:00",
     "vedreal/solana-bar-dec22-01@5861e7564a2dfdb589341ed5aa2d82c6f4c50984": "2026-12-22T03:26:10.808299+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@53ff974b4d6479951e50538b87aabbeaeab607d4": "2026-12-24T10:10:42.353865+00:00",
     "UnrigProtocol/unrig-contracts@56fc314551c4e21a5af96349f170dc0dd111e528": "2026-12-24T10:10:43.138855+00:00",
     "UnrigProtocol/unrig-contracts@6063ad9ba537f560f35b4266de604cd591c3d256": "2026-12-24T10:35:40.658790+00:00",
-    "HipoFinance/website@49d429cd903212428896e1038acb12fcbe43c867": "2026-12-24T12:16:50.028613+00:00"
+    "HipoFinance/website@49d429cd903212428896e1038acb12fcbe43c867": "2026-12-24T12:16:50.028613+00:00",
+    "koative/hyperliquid-go@075f230095c068cf2105645d34b8ea832e05f48d": "2026-12-24T13:27:02.703511+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -7341,6 +7341,10 @@
     "cryptuon/sarpoy": {
       "open": false,
       "exp": "2026-12-26T10:56:21.154327+00:00"
+    },
+    "koative/hyperliquid-go": {
+      "open": false,
+      "exp": "2026-12-26T13:27:02.913503+00:00"
     }
   },
   "policy_cache": {
@@ -40248,6 +40252,60 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T13:21:31.335741+00:00"
+    },
+    "devtechedge/pulsar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3cb64c63a493d1554abc9c8f",
+      "exp": "2026-12-27T13:27:02.702293+00:00"
+    },
+    "koative/hyperliquid-go": {
+      "ok": true,
+      "hash": "7010399cb1d235f2a9743f4e",
+      "info": {
+        "channels": [
+          "Site/Form: https://hyperliquid.gitbook.io/hyperliquid-docs/bug-bounty-program"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://github.com/koative/hyperliquid-go/blob/main/SECURITY.md",
+        "homepage": "https://hyperliquid-go.koative.com/",
+        "reward_snippet": "quid exchange, API or protocol itself. Report those to Hyperliquid's [bug bounty program](https://hyperliquid.gitbook.io/hyperliquid-docs/bug-bounty-program)."
+      },
+      "exp": "2026-12-26T01:27:02.703512+00:00"
+    },
+    "kaylum54/lean-directory": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "382fe5f9802d19a745eab88b",
+      "exp": "2026-12-27T13:27:02.693451+00:00"
+    },
+    "BackerVacuum/nwsjrg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T13:27:02.691276+00:00"
+    },
+    "vitikoherrero/metricas-web": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:27:02.706193+00:00"
+    },
+    "Hanzo-Hasashi/ucs-knowledge-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:27:02.727381+00:00"
+    },
+    "hanaich/makefun-solana-1h-paper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:27:02.691165+00:00"
     }
   },
   "etags": {
@@ -47949,7 +48007,8 @@
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"27216e656f90cf02cb70bdddc2399c4dd6a5b481df8d84aa3767006dfe741a3e\"",
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
-    "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\""
+    "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
+    "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T12:35:34.477373+00:00",
@@ -48285,57 +48344,57 @@
     "tidewellfi": "2026-12-24T01:20:57.482700+00:00",
     "norceagent": "2026-12-24T01:20:57.482700+00:00",
     "Anton-Manuilov": "2026-12-24T01:20:57.482700+00:00",
-    "Hadron-Fi": "2026-12-24T01:20:57.482700+00:00",
-    "IDX-SOL": "2026-12-24T01:20:57.482700+00:00",
-    "TesselDev": "2026-12-24T01:20:57.482700+00:00",
-    "achswap": "2026-12-24T01:20:57.482700+00:00",
-    "zeustrade": "2026-12-24T01:20:57.482700+00:00",
-    "succinctlabs": "2026-12-24T01:20:57.482700+00:00",
-    "stoxesfun": "2026-12-24T01:20:57.482700+00:00",
-    "own-protocol": "2026-12-24T01:20:57.482700+00:00",
-    "privoexchange": "2026-12-24T01:20:57.482700+00:00",
-    "madeinzp": "2026-12-24T01:20:57.482700+00:00",
-    "guanacofi": "2026-12-24T01:20:57.482700+00:00",
-    "qhooks": "2026-12-24T01:20:57.482700+00:00",
-    "Xyper-market": "2026-12-24T01:20:57.482700+00:00",
-    "get-bust": "2026-12-24T01:20:57.482700+00:00",
+    "Hadron-Fi": "2026-12-24T13:25:33.808749+00:00",
+    "IDX-SOL": "2026-12-24T13:25:33.808749+00:00",
+    "TesselDev": "2026-12-24T13:25:33.808749+00:00",
+    "achswap": "2026-12-24T13:25:33.808749+00:00",
+    "zeustrade": "2026-12-24T13:25:33.808749+00:00",
+    "succinctlabs": "2026-12-24T13:25:33.808749+00:00",
+    "stoxesfun": "2026-12-24T13:25:33.808749+00:00",
+    "own-protocol": "2026-12-24T13:25:33.808749+00:00",
+    "privoexchange": "2026-12-24T13:25:33.808749+00:00",
+    "madeinzp": "2026-12-24T13:25:33.808749+00:00",
+    "guanacofi": "2026-12-24T13:25:33.808749+00:00",
+    "qhooks": "2026-12-24T13:25:33.808749+00:00",
+    "Xyper-market": "2026-12-24T13:25:33.808749+00:00",
+    "get-bust": "2026-12-24T13:25:33.808749+00:00",
     "Aurove": "2026-12-24T01:20:57.482700+00:00",
     "nounyagent": "2026-12-23T13:20:41.809368+00:00",
     "OwlSwapDEX": "2026-12-22T12:39:15.738577+00:00",
-    "WrappedBTC": "2026-12-24T01:20:57.482700+00:00",
-    "Layr-Labs": "2026-12-24T01:20:57.482700+00:00",
-    "Veda-Labs": "2026-12-24T01:20:57.482700+00:00",
-    "wormhole-foundation": "2026-12-24T01:20:57.482700+00:00",
-    "rocket-pool": "2026-12-24T01:20:57.482700+00:00",
-    "00labs": "2026-12-24T01:20:57.482700+00:00",
-    "tornadocash": "2026-12-24T01:20:57.482700+00:00",
-    "convex-eth": "2026-12-24T01:20:57.482700+00:00",
-    "fbtc-xyz": "2026-12-24T01:20:57.482700+00:00",
-    "karpatkey": "2026-12-24T01:20:57.482700+00:00",
-    "symbioticfi": "2026-12-24T01:20:57.482700+00:00",
-    "hopperlabsxyz": "2026-12-24T01:20:57.482700+00:00",
-    "curvance": "2026-12-24T01:20:57.482700+00:00",
-    "cap-labs-dev": "2026-12-24T01:20:57.482700+00:00",
-    "stacks-network": "2026-12-24T01:20:57.482700+00:00",
-    "Railgun-Privacy": "2026-12-24T01:25:33.189231+00:00",
-    "Railgun-Community": "2026-12-24T01:25:33.189231+00:00",
-    "b14glabs": "2026-12-24T01:25:33.189231+00:00",
-    "zama-ai": "2026-12-24T01:25:33.189231+00:00",
-    "stader-labs": "2026-12-24T01:25:33.189231+00:00",
-    "Renzo-Protocol": "2026-12-24T01:25:33.189231+00:00",
-    "beefyfinance": "2026-12-24T01:25:33.189231+00:00",
-    "3FLabs": "2026-12-24T01:25:33.189231+00:00",
-    "InfiniFi-Labs": "2026-12-24T01:25:33.189231+00:00",
-    "Frankencoin-ZCHF": "2026-12-24T01:25:33.189231+00:00",
-    "AINNLayer2": "2026-12-24T01:25:33.189231+00:00",
-    "StackingDAO": "2026-12-24T01:25:33.189231+00:00",
-    "current-finance": "2026-12-24T01:25:33.189231+00:00",
-    "wise-foundation": "2026-12-24T01:25:33.189231+00:00",
-    "enzymefinance": "2026-12-24T01:25:33.189231+00:00",
-    "firelight-protocol": "2026-12-24T01:25:33.189231+00:00",
-    "team-finance": "2026-12-24T01:25:33.189231+00:00",
-    "reserve-protocol": "2026-12-24T01:25:33.189231+00:00",
-    "MakinaHQ": "2026-12-24T01:25:33.189231+00:00",
+    "WrappedBTC": "2026-12-24T13:25:33.808749+00:00",
+    "Layr-Labs": "2026-12-24T13:25:33.808749+00:00",
+    "Veda-Labs": "2026-12-24T13:25:33.808749+00:00",
+    "wormhole-foundation": "2026-12-24T13:25:33.808749+00:00",
+    "rocket-pool": "2026-12-24T13:25:33.808749+00:00",
+    "00labs": "2026-12-24T13:25:33.808749+00:00",
+    "tornadocash": "2026-12-24T13:25:33.808749+00:00",
+    "convex-eth": "2026-12-24T13:25:33.808749+00:00",
+    "fbtc-xyz": "2026-12-24T13:25:33.808749+00:00",
+    "karpatkey": "2026-12-24T13:25:33.808749+00:00",
+    "symbioticfi": "2026-12-24T13:25:33.808749+00:00",
+    "hopperlabsxyz": "2026-12-24T13:25:33.808749+00:00",
+    "curvance": "2026-12-24T13:25:33.808749+00:00",
+    "cap-labs-dev": "2026-12-24T13:25:33.808749+00:00",
+    "stacks-network": "2026-12-24T13:25:33.808749+00:00",
+    "Railgun-Privacy": "2026-12-24T13:25:33.808749+00:00",
+    "Railgun-Community": "2026-12-24T13:25:33.808749+00:00",
+    "b14glabs": "2026-12-24T13:25:33.808749+00:00",
+    "zama-ai": "2026-12-24T13:25:33.808749+00:00",
+    "stader-labs": "2026-12-24T13:25:33.808749+00:00",
+    "Renzo-Protocol": "2026-12-24T13:25:33.808749+00:00",
+    "beefyfinance": "2026-12-24T13:25:33.808749+00:00",
+    "3FLabs": "2026-12-24T13:25:33.808749+00:00",
+    "InfiniFi-Labs": "2026-12-24T13:25:33.808749+00:00",
+    "Frankencoin-ZCHF": "2026-12-24T13:25:33.808749+00:00",
+    "AINNLayer2": "2026-12-24T13:25:33.808749+00:00",
+    "StackingDAO": "2026-12-24T13:25:33.808749+00:00",
+    "current-finance": "2026-12-24T13:25:33.808749+00:00",
+    "wise-foundation": "2026-12-24T13:25:33.808749+00:00",
+    "enzymefinance": "2026-12-24T13:25:33.808749+00:00",
+    "firelight-protocol": "2026-12-24T13:25:33.808749+00:00",
+    "team-finance": "2026-12-24T13:25:33.808749+00:00",
+    "reserve-protocol": "2026-12-24T13:25:33.808749+00:00",
+    "MakinaHQ": "2026-12-24T13:25:33.808749+00:00",
     "Rig-Labs": "2026-12-24T12:05:50.857810+00:00",
     "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
     "iclighthouse": "2026-12-24T11:15:39.264093+00:00",
@@ -69742,9 +69801,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 50,
+  "defillama_offset": 130,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1610
+  "query_cursor": 10,
+  "cycle": 1611
 }
