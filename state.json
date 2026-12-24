@@ -42078,6 +42078,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T19:21:35.548999+00:00"
+    },
+    "getoptimum/optimum-gateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "68caf140733bcb983a339c61",
+      "exp": "2026-12-27T19:26:16.099627+00:00"
+    },
+    "bunnyyxtan/MIDNAT-backup": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c8b38c6554709ee610ed0aaf",
+      "exp": "2026-12-27T19:26:16.080652+00:00"
+    },
+    "neel43patel/solnexus-devnet-token-verifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:26:16.078434+00:00"
     }
   },
   "etags": {
@@ -71574,9 +71592,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 40,
+  "defillama_offset": 120,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1683
+  "query_cursor": 8,
+  "cycle": 1684
 }
