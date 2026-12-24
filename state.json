@@ -41407,6 +41407,30 @@
       "reason": "no_reward_signal",
       "hash": "052ea846614d8837e5e211d7",
       "exp": "2026-12-27T16:56:24.269676+00:00"
+    },
+    "derouterapp/derouterapp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ff34e1af6566724e5e3e645e",
+      "exp": "2026-12-27T17:02:04.094171+00:00"
+    },
+    "SolderingArmor/suncoil": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:02:04.073214+00:00"
+    },
+    "aave-dao/aave-risk-agents": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:02:04.070862+00:00"
+    },
+    "tetsuo-ai/agenc-moderation-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b31486be90c6136284df9f48",
+      "exp": "2026-12-27T17:02:04.094517+00:00"
     }
   },
   "etags": {
@@ -70902,9 +70926,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 60,
+  "defillama_offset": 140,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1654
+  "query_cursor": 2,
+  "cycle": 1655
 }
