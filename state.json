@@ -38504,6 +38504,42 @@
       "reason": "no_reward_signal",
       "hash": "ee93bec01d58523f3bd4fa9c",
       "exp": "2026-12-27T07:51:23.452390+00:00"
+    },
+    "horae-trade/horae.trade": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd47de85be24f054469bf531",
+      "exp": "2026-12-27T07:55:37.258300+00:00"
+    },
+    "Veylot/contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f573a74ee3ceccfe497f4f00",
+      "exp": "2026-12-27T07:55:37.274507+00:00"
+    },
+    "bunana-can/clean-solana-dec23-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T07:55:37.257504+00:00"
+    },
+    "bunana-can/solana-paper-dec22-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T07:55:37.258163+00:00"
+    },
+    "bunana-can/solana-paper-dec23-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T07:55:37.257596+00:00"
+    },
+    "ConcealNetwork/conceal-desktop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6d5f11f728ff625644a315ec",
+      "exp": "2026-12-27T07:55:37.274207+00:00"
     }
   },
   "etags": {
@@ -67968,9 +68004,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 206,
+  "defillama_offset": 286,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1544
+  "query_cursor": 14,
+  "cycle": 1545
 }
