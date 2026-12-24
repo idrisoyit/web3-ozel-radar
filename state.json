@@ -42150,6 +42150,42 @@
       "reason": "no_reward_signal",
       "hash": "e870f5ab13f79a53f80bd901",
       "exp": "2026-12-27T19:36:21.825853+00:00"
+    },
+    "AereNetwork2800/aere-contracts": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "30424a3fa62cefc9c2a748b1",
+      "exp": "2026-12-31T19:41:45.112098+00:00"
+    },
+    "futureman19/dogfood-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "542b1eba62db41a4fa61e097",
+      "exp": "2026-12-27T19:41:45.110876+00:00"
+    },
+    "cxylaze/cxylaze": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:41:45.103274+00:00"
+    },
+    "hohocity/hohocity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "097c747114834bb890ce723d",
+      "exp": "2026-12-27T19:41:45.100929+00:00"
+    },
+    "QUBNET/qubnet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:41:45.107393+00:00"
+    },
+    "ilainy/remix-misc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:41:45.111279+00:00"
     }
   },
   "etags": {
@@ -71646,9 +71682,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1686
+  "query_cursor": 2,
+  "cycle": 1687
 }
