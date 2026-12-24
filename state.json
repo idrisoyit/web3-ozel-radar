@@ -37042,6 +37042,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T03:01:53.876756+00:00"
+    },
+    "pjrpjr/tradingview-hyperliquid-webhook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0f4e2fd904dff38a1319d45f",
+      "exp": "2026-12-27T03:06:26.264335+00:00"
+    },
+    "pjrpjr/afterbell-hip3-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "627071a3f428b68ffe5fa1ba",
+      "exp": "2026-12-27T03:06:26.259178+00:00"
+    },
+    "superskiller/skillpass-space": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4f7324dec2e3dbde83e09e81",
+      "exp": "2026-12-27T03:06:26.250617+00:00"
     }
   },
   "etags": {
@@ -66503,9 +66521,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 210,
+  "defillama_offset": 290,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1486
+  "query_cursor": 2,
+  "cycle": 1487
 }
