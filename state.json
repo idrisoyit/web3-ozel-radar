@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "blinklabs-io/cardano-compose-stacks@0db58d1a055f185f64721078621f5ff85888e5aa": "2026-12-22T03:20:57.213673+00:00",
     "blinklabs-io/gouroboros@7616f106539cfc819c1f1c6eb25b7682ac7aeda5": "2026-12-22T03:20:57.830736+00:00",
     "Magma-Devs/smart-router@d4dbe933fd69671f775ccadcd7df519426c0fe10": "2026-12-22T03:20:58.521439+00:00",
     "cosmos-talon-spruce/cosmos-talon-spruce-notes@1e0c56ef22607668f34382e7c66eac2557e97e1c": "2026-12-22T03:20:58.538189+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@08a2885e0d28a4d635e183872ef5ff4ca6bc3021": "2026-12-24T06:50:50.010570+00:00",
     "Gloriachinedu/lumenflow-contracts@d43b00f11f64fe0c34972722ff0432559ea44e52": "2026-12-24T07:01:14.142831+00:00",
     "armanalabsai/arlcoin.io@87c3b9f4864eedaacb0072196ba11f1fdc974a29": "2026-12-24T07:01:14.183652+00:00",
-    "corsur/swarm-tips@f99a810acc3b089b0b9e9bb82a97d237621ab6cc": "2026-12-24T07:01:14.185980+00:00"
+    "corsur/swarm-tips@f99a810acc3b089b0b9e9bb82a97d237621ab6cc": "2026-12-24T07:01:14.185980+00:00",
+    "Gloriachinedu/lumenflow-contracts@91f8224bfac0b1670059f447fa71cd5ed771f1ed": "2026-12-24T07:05:47.659030+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "rust",
       "stars": 4,
       "created_at": "2026-05-17T16:54:14Z",
-      "last_sha": "d43b00f11f64fe0c34972722ff0432559ea44e52"
+      "last_sha": "91f8224bfac0b1670059f447fa71cd5ed771f1ed"
     },
     "qsdm-tech/QSDM": {
       "branch": "main",
@@ -38324,6 +38324,18 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-27T07:02:05.377545+00:00"
+    },
+    "BhariGowda/summitfund.eth": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "ab955a3d4cea6c3c2caa416a",
+      "exp": "2026-12-31T07:06:38.839632+00:00"
+    },
+    "TingFengxiang/makefun-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T07:06:38.837632+00:00"
     }
   },
   "etags": {
@@ -46022,7 +46034,7 @@
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
-    "commit:Gloriachinedu/lumenflow-contracts:main": "\"5b054cfdb3c88c9bbb87efe9c6c03c6c9e69567209517d5baeaf263932b9a005\"",
+    "commit:Gloriachinedu/lumenflow-contracts:main": "\"92e409b918bba48a62a79b6fadebfd00c0c827c28083426dda81872a2630d852\"",
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\""
@@ -67788,9 +67800,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 180,
+  "defillama_offset": 260,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1534
+  "query_cursor": 2,
+  "cycle": 1535
 }
