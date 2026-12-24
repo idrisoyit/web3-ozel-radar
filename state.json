@@ -67016,9 +67016,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 169,
+  "defillama_offset": 249,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1500
+  "query_cursor": 6,
+  "cycle": 1501
 }
