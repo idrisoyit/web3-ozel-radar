@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Baron0224/makefun-anhtan-solana-1222@53f84eac5f6338b9bc3fc59b18df088f1cce9aab": "2026-12-22T03:26:11.758529+00:00",
     "Sentinel-Bluebuilder/snm-solana-live-checks@f9940c59edfff3a402243c5fc555dc1b0c3f741e": "2026-12-22T03:26:12.235373+00:00",
     "damir1233212/dlmm-pro-wallets@a4b91419440958ed7103f7f51ae55f7aa76c33df": "2026-12-22T03:26:12.624015+00:00",
     "gyfps/plimsol@9e857fe25650b165355a587a55d3765af8844312": "2026-12-22T03:26:12.636039+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@c281bdcf6a8dc62667832c92434b8913f1eb85ac": "2026-12-24T16:35:33.461891+00:00",
     "bolyra/bolyra@0496a41463d2f637951e839eff5d8bd92761f01b": "2026-12-24T16:51:00.302438+00:00",
     "bolyra/bolyra@c2f83084f51838557f0f645de442e122d90659c8": "2026-12-24T17:10:40.831623+00:00",
-    "HipoFinance/contract@222c63559716c3aab87d51f82b97bea6a3afd308": "2026-12-24T17:40:39.445242+00:00"
+    "HipoFinance/contract@222c63559716c3aab87d51f82b97bea6a3afd308": "2026-12-24T17:40:39.445242+00:00",
+    "corsur/swarm-tips@6e160f5a95b1e0344e3903bca8cecd5b7b481efe": "2026-12-24T18:50:43.966661+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "53ff974b4d6479951e50538b87aabbeaeab607d4"
+      "last_sha": "6e160f5a95b1e0344e3903bca8cecd5b7b481efe"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6631,7 +6631,7 @@
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
     "HipoFinance/contract": "2026-12-24T17:40:39.445242+00:00",
-    "corsur/swarm-tips": "2026-12-24T08:50:40.741145+00:00",
+    "corsur/swarm-tips": "2026-12-24T18:50:43.966661+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
@@ -41873,6 +41873,30 @@
       "reason": "no_reward_signal",
       "hash": "b16f7dfba20725559bf71241",
       "exp": "2026-12-27T18:46:28.682150+00:00"
+    },
+    "edycutjong/semalam": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a7e42e01be682ff4797adf8d",
+      "exp": "2026-12-27T18:51:36.170548+00:00"
+    },
+    "Noahlp125/vpass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b7f928089edf1dbc66a58853",
+      "exp": "2026-12-27T18:51:36.171287+00:00"
+    },
+    "duborui117-jpg/tidewater-guard-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T18:51:36.166497+00:00"
+    },
+    "duborui117-jpg/solana-breakout-atr-guard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T18:51:36.165899+00:00"
     }
   },
   "etags": {
@@ -42468,7 +42492,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"9db16da4a270ec2d4538b60ca2092cf2417b007dd735a01bf7576736b86b302b\"",
+    "commit:corsur/swarm-tips:main": "\"49c4635cbd5a4a72cd7ff2849fad3c9ef053aa944ce15d418d18d35ca63609b1\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -71368,9 +71392,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 260,
+  "defillama_offset": 340,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1676
+  "query_cursor": 6,
+  "cycle": 1677
 }
