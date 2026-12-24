@@ -36526,6 +36526,12 @@
       "reason": "no_reward_signal",
       "hash": "d3c908b41ef6b59443669167",
       "exp": "2026-12-27T01:44:57.209896+00:00"
+    },
+    "Hasanrdp/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:46:27.089593+00:00"
     }
   },
   "etags": {
@@ -65987,9 +65993,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 91,
+  "defillama_offset": 171,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1470
+  "query_cursor": 2,
+  "cycle": 1471
 }
