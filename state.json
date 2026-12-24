@@ -37181,6 +37181,84 @@
       "reason": "no_reward_signal",
       "hash": "f90180164ad0279116ce00af",
       "exp": "2026-12-27T03:26:36.449269+00:00"
+    },
+    "alt-research/leanVM-rattle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ad443f65349874dc66c0e460",
+      "exp": "2026-12-27T03:31:37.891696+00:00"
+    },
+    "Cling-1019/sol-paper-dec23-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T03:31:37.879623+00:00"
+    },
+    "ChieftainDisconnect/urcvia": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d1ba2a06612ab82b21b6ff01",
+      "exp": "2026-12-27T03:31:37.879225+00:00"
+    },
+    "rabuawad/erc-6909-vyper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:31:37.876081+00:00"
+    },
+    "agungvg/agent-ioid-poc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:31:37.888665+00:00"
+    },
+    "jeidbugs404/cif-receipt-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d55d1085130f06a321ecc131",
+      "exp": "2026-12-27T03:31:37.887618+00:00"
+    },
+    "Kafiirr/temp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:31:37.888868+00:00"
+    },
+    "jeidbugs404/cif-exact-inference": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d55d1085130f06a321ecc131",
+      "exp": "2026-12-27T03:31:37.887949+00:00"
+    },
+    "inspi-writer001/puckets_SN": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:31:37.875339+00:00"
+    },
+    "nadirblazesoar/gpptqz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3c088407869657d09a696e1d",
+      "exp": "2026-12-27T03:31:37.888797+00:00"
+    },
+    "Fiendglerejuvenate/afiljq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "77f8405c81fa60518c2eede8",
+      "exp": "2026-12-27T03:31:37.879373+00:00"
+    },
+    "cristhian-leonel/crowdfunding-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:31:37.879161+00:00"
+    },
+    "Randec123/smart-money-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cf0fa7e36293f4886165d26e",
+      "exp": "2026-12-27T03:31:37.880249+00:00"
     }
   },
   "etags": {
@@ -66644,9 +66722,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 223,
+  "defillama_offset": 303,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1491
+  "query_cursor": 8,
+  "cycle": 1492
 }
