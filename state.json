@@ -36358,6 +36358,36 @@
       "reason": "no_reward_signal",
       "hash": "ce0bf6a86afd364bee5807bc",
       "exp": "2026-12-27T01:06:22.951504+00:00"
+    },
+    "kerry2803/solana-1h-drawdown-ladder-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T01:11:27.448273+00:00"
+    },
+    "kailog-dev/stockguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:11:27.452777+00:00"
+    },
+    "foraiag/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:11:27.444924+00:00"
+    },
+    "cloud1map/qtrade-agent-services": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:11:27.445928+00:00"
+    },
+    "foraiag/solana-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:11:27.445582+00:00"
     }
   },
   "etags": {
@@ -65819,9 +65849,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 225,
+  "defillama_offset": 305,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1462
+  "query_cursor": 2,
+  "cycle": 1463
 }
