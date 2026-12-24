@@ -41749,6 +41749,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T18:26:25.646344+00:00"
+    },
+    "Stellar-Pathfinder/stellar-pathfinder": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "f09a7e823014371eda07123c",
+      "exp": "2026-12-31T18:32:02.658278+00:00"
+    },
+    "hassankhalid7/student": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:32:02.642264+00:00"
+    },
+    "simon4040/tailfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5d2ab1364b9d38814d1e891c",
+      "exp": "2026-12-27T18:32:02.625729+00:00"
+    },
+    "nearhell/solidity-vault-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:32:02.650753+00:00"
+    },
+    "cryoras/makefun-solana-anhtan-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T18:32:02.623028+00:00"
+    },
+    "rida-inam/Student-Information-Management-Smart-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:32:02.640777+00:00"
+    },
+    "Ryanmitchell-web3/smart-contract-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T18:32:02.623413+00:00"
     }
   },
   "etags": {
@@ -71244,9 +71286,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 330,
+  "defillama_offset": 20,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1672
+  "query_cursor": 14,
+  "cycle": 1673
 }
