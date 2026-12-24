@@ -42036,6 +42036,48 @@
       "reason": "no_reward_signal",
       "hash": "84580663e0ecbbc3f30750f8",
       "exp": "2026-12-27T19:16:32.205064+00:00"
+    },
+    "luciusverus-cyber/ReceiptGuard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "27a06b5f73163ca71d9ff735",
+      "exp": "2026-12-27T19:21:35.554593+00:00"
+    },
+    "aurorabini/HarvestRoute": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "3806baa964a74748c6b650a4",
+      "exp": "2026-12-31T19:21:35.573810+00:00"
+    },
+    "grahamaine/Solana-Devnet-December": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "922500b8969050e98a7771f1",
+      "exp": "2026-12-27T19:21:35.549515+00:00"
+    },
+    "mikwansa/CanvasVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:21:35.570239+00:00"
+    },
+    "nzmpi/BTConEVM": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:21:35.537345+00:00"
+    },
+    "spasojewagner/crypto-platform-typescript": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "76b83a160fd8dcc0dc1167d2",
+      "exp": "2026-12-27T19:21:35.537555+00:00"
+    },
+    "Dinma179/RwaVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:21:35.548999+00:00"
     }
   },
   "etags": {
@@ -71532,9 +71574,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 350,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1682
+  "query_cursor": 10,
+  "cycle": 1683
 }
