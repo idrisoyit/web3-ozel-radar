@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "hzpwe/selene-observer@c3bb4881013bcadb92f45e84662cd72b4eb91293": "2026-12-22T03:26:10.873504+00:00",
     "clarkai966/Awesome-Telegram-Crypto-AI-Tech-Channels@abab5a4ad513169befa5e6fa1f144da3a11d221a": "2026-12-22T03:26:10.900554+00:00",
     "Prashant-thakur77/sealed-call@46af702dd730f5752d55b2b918dadf732c136504": "2026-12-22T03:26:11.489510+00:00",
     "aangerk/solana-clean-20261222@65ee4fb5d1359291ab3cc2f0fbf5d2ff11a12b0e": "2026-12-22T03:26:11.586270+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@d466d90379a91cd00a1e42d5aa30e6135eab35e1": "2026-12-24T14:40:40.494933+00:00",
     "armanalabsai/arlcoin.io@f8c24f8c854818310972443757772a48431d0a36": "2026-12-24T14:55:31.045456+00:00",
     "armanalabsai/arlcoin.io@1b7fe257b9d84bc7b26aa71c255e00b658946240": "2026-12-24T15:10:38.916723+00:00",
-    "Gloriachinedu/lumenflow-contracts@f11e1abdfdc0a95073841fbc14316c58c53b12b5": "2026-12-24T15:55:33.226860+00:00"
+    "Gloriachinedu/lumenflow-contracts@f11e1abdfdc0a95073841fbc14316c58c53b12b5": "2026-12-24T15:55:33.226860+00:00",
+    "Gloriachinedu/lumenflow-contracts@0aff83d2a8ae484fa38e699d2f7cf78e5f854d37": "2026-12-24T16:01:08.034669+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6606,15 +6606,6 @@
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
       "last_sha": "940ef10826032af9ce82962571452a11d529c62d"
-    },
-    "Gloriachinedu/lumenflow-contracts": {
-      "branch": "main",
-      "size": 6959,
-      "homepage": "",
-      "lang": "rust",
-      "stars": 4,
-      "created_at": "2026-05-17T16:54:14Z",
-      "last_sha": "f11e1abdfdc0a95073841fbc14316c58c53b12b5"
     },
     "qsdm-tech/QSDM": {
       "branch": "main",
@@ -34422,22 +34413,10 @@
       "exp": "2026-12-26T18:47:14.361346+00:00"
     },
     "Gloriachinedu/lumenflow-contracts": {
-      "ok": true,
-      "hash": "9d2858fcaa2a95ccbe13b38d",
-      "info": {
-        "channels": [
-          "E-posta: security@lumenflow.dev"
-        ],
-        "pvr": false,
-        "has_email": true,
-        "has_form": false,
-        "has_security_md": true,
-        "has_money": false,
-        "policy_url": "https://github.com/Gloriachinedu/lumenflow-contracts/blob/main/SECURITY.md",
-        "homepage": "",
-        "reward_snippet": "not reproducible, we will explain our reasoning to the reporter.  ## Bug Bounty  We maintain a bug bounty program for eligible reports. Rewards are offered at our discre"
-      },
-      "exp": "2026-12-25T06:51:45.160822+00:00"
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ac72d534fe59d2afb114b9ce",
+      "exp": "2026-12-27T16:01:08.405123+00:00"
     },
     "Shah-Limon/elysium-hypershield-vault": {
       "ok": false,
@@ -41182,6 +41161,24 @@
       "reason": "no_reward_signal",
       "hash": "2776d7a16e0a2c4bbce12a0f",
       "exp": "2026-12-27T15:56:32.420573+00:00"
+    },
+    "nobosslab/mailslot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1bf07613f44984149bf1d80a",
+      "exp": "2026-12-27T16:02:20.636155+00:00"
+    },
+    "helius-labs/core-ai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:02:20.629550+00:00"
+    },
+    "qqeopp/obsidian-save-external-file": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T16:02:20.650729+00:00"
     }
   },
   "etags": {
@@ -48880,7 +48877,7 @@
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
-    "commit:Gloriachinedu/lumenflow-contracts:main": "\"ad012c6da352fea2eb21780189ef66e5245c41bc85ba4b34e0f848edeb6c5827\"",
+    "commit:Gloriachinedu/lumenflow-contracts:main": "\"b17a11469e914fa1944e5a8aa1cf61ae9b75f72c825f3891439f5e3c95da444e\"",
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
@@ -70677,9 +70674,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 270,
+  "defillama_offset": 350,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1642
+  "query_cursor": 10,
+  "cycle": 1643
 }
