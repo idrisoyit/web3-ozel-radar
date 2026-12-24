@@ -42474,6 +42474,24 @@
       "reason": "no_reward_signal",
       "hash": "f1125a1b4b2ea0c4e15bf487",
       "exp": "2026-12-27T21:11:39.166783+00:00"
+    },
+    "valorblackapp-maker/cryptoswarm-sentry-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:16:36.012226+00:00"
+    },
+    "cristal225/bouncer-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:16:36.024424+00:00"
+    },
+    "0xares0/flash-loans": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T21:16:36.023962+00:00"
     }
   },
   "etags": {
@@ -71970,9 +71988,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 10,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1706
+  "query_cursor": 10,
+  "cycle": 1707
 }
