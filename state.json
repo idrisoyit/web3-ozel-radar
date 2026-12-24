@@ -36340,6 +36340,24 @@
       "reason": "no_reward_signal",
       "hash": "1370c8068ec18dcbd678e9fb",
       "exp": "2026-12-27T01:01:51.792067+00:00"
+    },
+    "SyncCode2017/syncedge-aave-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef827ac5dd344fc77d9bb432",
+      "exp": "2026-12-27T01:06:22.978572+00:00"
+    },
+    "sidifos/runners_trackers2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:06:22.984792+00:00"
+    },
+    "FloFi-xyz/FloFi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce0bf6a86afd364bee5807bc",
+      "exp": "2026-12-27T01:06:22.951504+00:00"
     }
   },
   "etags": {
@@ -65801,9 +65819,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 145,
+  "defillama_offset": 225,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1461
+  "query_cursor": 4,
+  "cycle": 1462
 }
