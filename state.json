@@ -38936,6 +38936,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T09:11:33.938189+00:00"
+    },
+    "defi0x1/riffle": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "db3197e6c83352ea1f398801",
+      "exp": "2026-12-31T09:16:32.679735+00:00"
+    },
+    "Hashual/Extranalyzer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:16:32.680232+00:00"
+    },
+    "tcj3187-star/makefun-solana-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:16:32.679838+00:00"
+    },
+    "AdnanBoot/clean-hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T09:16:32.680517+00:00"
+    },
+    "ekas-7/EthMem": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "31b1ea3472277fc4fe412d2e",
+      "exp": "2026-12-27T09:16:32.684959+00:00"
     }
   },
   "etags": {
@@ -68400,9 +68430,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 325,
+  "defillama_offset": 18,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1560
+  "query_cursor": 14,
+  "cycle": 1561
 }
