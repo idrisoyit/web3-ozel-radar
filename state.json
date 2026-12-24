@@ -41050,6 +41050,54 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T15:36:24.326419+00:00"
+    },
+    "bigmaster959-new/sol-1h-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T15:41:35.796754+00:00"
+    },
+    "manuelaramaico/HARCORE-DRUM-IN-THE-POCKET": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:41:35.797146+00:00"
+    },
+    "bigmaster959-new/sol-clean-1223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T15:41:35.793782+00:00"
+    },
+    "aliradvin1395ali2634-cell/Solana-meme-token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:41:35.797577+00:00"
+    },
+    "Stya13-cpu/transparanPro-V2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:41:35.799681+00:00"
+    },
+    "jianalmeida6055/glyphs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cefc8ae4c3af630486da2780",
+      "exp": "2026-12-27T15:41:35.770077+00:00"
+    },
+    "phylaxsystems/credible-layer-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:41:35.761395+00:00"
+    },
+    "Git2TheChoppa/public-data-desk-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0ab4cfc98eda08c8948d4427",
+      "exp": "2026-12-27T15:41:35.784902+00:00"
     }
   },
   "etags": {
@@ -70545,9 +70593,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 340,
+  "defillama_offset": 30,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1638
+  "query_cursor": 2,
+  "cycle": 1639
 }
