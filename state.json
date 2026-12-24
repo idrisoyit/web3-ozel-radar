@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup@a6adf6cb5b4e200fae943cfa24903296bafd0719": "2026-12-22T03:20:50.721256+00:00",
     "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness@199656bc5fe7d83834264ed75c5bccd81e09e38d": "2026-12-22T03:20:50.794052+00:00",
     "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@4f9806338e1900505003f016361ca87c86e2c034": "2026-12-22T03:20:50.889800+00:00",
     "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness@b4dbe930396f0e4e5d7660d729d137aa6a2a60ab": "2026-12-22T03:20:51.052040+00:00",
@@ -6001,7 +6000,8 @@
     "maikershq/maikers-mainframe@810e84a1fa83c312a92988dd9833d333eafce22d": "2026-12-24T02:45:44.755143+00:00",
     "qsdm-tech/QSDM@bdf4784ea9314d492197281b7ec8b37ad0be0369": "2026-12-24T03:26:36.465546+00:00",
     "vectorialdata/terminal-mcp@a14f89521275365ad65a6648cdda25b939e934a1": "2026-12-24T03:56:27.879955+00:00",
-    "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00"
+    "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00",
+    "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6623,7 +6623,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "bdf4784ea9314d492197281b7ec8b37ad0be0369"
+      "last_sha": "e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006"
     }
   },
   "pending_reverify": {},
@@ -37625,6 +37625,30 @@
       "reason": "no_reward_signal",
       "hash": "70b422fcf8e93450611a8266",
       "exp": "2026-12-27T04:31:39.907015+00:00"
+    },
+    "ftw-ag/fair-trade-window-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bc3ba8a87082323c99f766d4",
+      "exp": "2026-12-27T04:36:37.740764+00:00"
+    },
+    "shsobuz00/Tranzactra": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:36:37.753372+00:00"
+    },
+    "tokenjet-io/dsh-plugin-tokenjet-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e7e30de351146b7fd69a61cf",
+      "exp": "2026-12-27T04:36:37.740265+00:00"
+    },
+    "foraiag/hourly-solana-trading-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:36:37.740455+00:00"
     }
   },
   "etags": {
@@ -45324,7 +45348,7 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"c9aa4023ae23be35dd29532ac604f190dfb9ae12678f06900174db4337c0a0d9\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"12a86d331616137ff2a627d3586787779090ee6a5e40f6d2b3db972942d0fa05\"",
-    "commit:qsdm-tech/QSDM:main": "\"e7cfba3efa1c11903fcf307ad7a130aba0970e50c3a845e25a0a7448a8fb9e04\"",
+    "commit:qsdm-tech/QSDM:main": "\"96aad0e8c672ee8edb1956a9f972ca4d393eba56b70a5be199cf11b21ec6a151\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\""
   },
   "org_checked": {
@@ -67088,9 +67112,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 102,
+  "defillama_offset": 182,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1504
+  "query_cursor": 14,
+  "cycle": 1505
 }
