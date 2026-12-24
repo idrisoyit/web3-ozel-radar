@@ -38990,6 +38990,54 @@
       "reason": "no_reward_signal",
       "hash": "36ed2887bca0fe07f7bc21a6",
       "exp": "2026-12-27T09:21:37.022770+00:00"
+    },
+    "dfeen87/AILEE-Runtime-Protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2d1f76a6696842dd37f55771",
+      "exp": "2026-12-27T09:26:28.390562+00:00"
+    },
+    "nhantct-lumin/obsidian-lumin-review": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "13ecb45da16e96326f0474f5",
+      "exp": "2026-12-27T09:26:28.446282+00:00"
+    },
+    "vaibhav0xq/lumenmarc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7733c57a0db0905ff5fb87c9",
+      "exp": "2026-12-27T09:26:28.390056+00:00"
+    },
+    "groundmasterwhisper/vkendf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8320ee4bd8664f0e9d5e9c36",
+      "exp": "2026-12-27T09:26:28.391460+00:00"
+    },
+    "MiftzAphonk/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:26:28.392067+00:00"
+    },
+    "MiftzAphonk/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:26:28.397531+00:00"
+    },
+    "AbdurRehman212/student-management-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:26:28.413873+00:00"
+    },
+    "MiftzAphonk/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:26:28.397987+00:00"
     }
   },
   "etags": {
@@ -68454,9 +68502,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 98,
+  "defillama_offset": 178,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1562
+  "query_cursor": 10,
+  "cycle": 1563
 }
