@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "blinklabs-io/gouroboros@7616f106539cfc819c1f1c6eb25b7682ac7aeda5": "2026-12-22T03:20:57.830736+00:00",
-    "Magma-Devs/smart-router@d4dbe933fd69671f775ccadcd7df519426c0fe10": "2026-12-22T03:20:58.521439+00:00",
     "cosmos-talon-spruce/cosmos-talon-spruce-notes@1e0c56ef22607668f34382e7c66eac2557e97e1c": "2026-12-22T03:20:58.538189+00:00",
     "innomon/git-notary@160dd35884fb74907d1307f93456e6ea5ce4e2c5": "2026-12-22T03:20:58.556754+00:00",
     "kerne-protocol/contracts-public@faadeb446b97d42c92c0924757fb4ab859c29a1f": "2026-12-22T03:25:32.313527+00:00",
@@ -6001,7 +5999,9 @@
     "Gloriachinedu/lumenflow-contracts@d43b00f11f64fe0c34972722ff0432559ea44e52": "2026-12-24T07:01:14.142831+00:00",
     "armanalabsai/arlcoin.io@87c3b9f4864eedaacb0072196ba11f1fdc974a29": "2026-12-24T07:01:14.183652+00:00",
     "corsur/swarm-tips@f99a810acc3b089b0b9e9bb82a97d237621ab6cc": "2026-12-24T07:01:14.185980+00:00",
-    "Gloriachinedu/lumenflow-contracts@91f8224bfac0b1670059f447fa71cd5ed771f1ed": "2026-12-24T07:05:47.659030+00:00"
+    "Gloriachinedu/lumenflow-contracts@91f8224bfac0b1670059f447fa71cd5ed771f1ed": "2026-12-24T07:05:47.659030+00:00",
+    "Gloriachinedu/lumenflow-contracts@a088c0f219f648b688e7a22ada2abb66cf83fcf5": "2026-12-24T07:10:42.637688+00:00",
+    "xnotok-ops/bounty-radar@d7316efbe805d12c2d42ec56ba2cf7b17cd7efc7": "2026-12-24T07:11:30.365555+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "rust",
       "stars": 4,
       "created_at": "2026-05-17T16:54:14Z",
-      "last_sha": "91f8224bfac0b1670059f447fa71cd5ed771f1ed"
+      "last_sha": "a088c0f219f648b688e7a22ada2abb66cf83fcf5"
     },
     "qsdm-tech/QSDM": {
       "branch": "main",
@@ -38336,6 +38336,12 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-27T07:06:38.837632+00:00"
+    },
+    "verified-kernels/eth-nibbles-swar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T07:11:30.374927+00:00"
     }
   },
   "etags": {
@@ -40335,7 +40341,7 @@
     "commit:shinthink/blitzstrike:main": "\"545deeedde1ef4d279b1b22094d9c95ff5f14997319d2d2a01f023b227c77263\"",
     "commit:turfin-logic/bounty-finder-bot:master": "\"869b1a04142d67ac34e597a1e2b7da303bd373983397ef180cdd999e6e8ee04f\"",
     "commit:rjrajput-web3/defi-bug-patterns:main": "\"b36d8b371bf28a1dee9d3ec4f876bf5437749fae265da264aa5e0a5c574a53a6\"",
-    "commit:xnotok-ops/bounty-radar:main": "\"21397ee8a684f353409f9e60a2917865f9f00a55afa413b40d9886f6f8d90dbe\"",
+    "commit:xnotok-ops/bounty-radar:main": "\"c34c2aa816016bc9f3484dcd4808766aa1d429887deb9d8900d2b43230dfea17\"",
     "commit:damnz-dev/scope-radar:main": "\"d9a09d8cf84c3bc5504eeba721a776459c991ece9b26c1adbc1680974ab64b5a\"",
     "commit:ryder777777/darwin-omega-wealth-swarm:main": "\"384bbe7ccd40a45d8fe27fe407991eff264662b6920536799bf8e0685bc9b505\"",
     "commit:ofirbaranesad-agent/bounty-radar:master": "\"f2f65e6b51902d3c4ffd0451c41c188925841c3b067c8532fc2de87bf499ea0c\"",
@@ -46034,7 +46040,7 @@
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
-    "commit:Gloriachinedu/lumenflow-contracts:main": "\"92e409b918bba48a62a79b6fadebfd00c0c827c28083426dda81872a2630d852\"",
+    "commit:Gloriachinedu/lumenflow-contracts:main": "\"27216e656f90cf02cb70bdddc2399c4dd6a5b481df8d84aa3767006dfe741a3e\"",
     "commit:qsdm-tech/QSDM:main": "\"227644569c339bc4d4c57b1f3a6e7460e65cc709893d392009e670f91c1c047b\"",
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\""
@@ -67800,9 +67806,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 260,
+  "defillama_offset": 340,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1535
+  "query_cursor": 0,
+  "cycle": 1536
 }
