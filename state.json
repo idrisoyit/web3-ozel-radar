@@ -39080,6 +39080,60 @@
       "reason": "no_reward_signal",
       "hash": "722be53dc51abfd29d9d976d",
       "exp": "2026-12-27T09:31:43.526933+00:00"
+    },
+    "WaterRainCat/sol-1h-paper-1223b-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T09:36:23.456392+00:00"
+    },
+    "WaterRainCat/sol-clean-hourly-1223b-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T09:36:23.456284+00:00"
+    },
+    "htyo00/solana-hourly-top4-momentum-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T09:36:23.457724+00:00"
+    },
+    "Dinesh8778/vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c5adac4ff0376b457bc16976",
+      "exp": "2026-12-27T09:36:23.436195+00:00"
+    },
+    "86898901/solana-hourly-paper-bot": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "4e14cebae8a3dfec330477d2",
+      "exp": "2026-12-31T09:36:23.449737+00:00"
+    },
+    "86898901/solana-1h-paper-dec22": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "72aeb1db73130cc853275d49",
+      "exp": "2026-12-31T09:36:23.448158+00:00"
+    },
+    "86898901/solana-1h-paper-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "2b594655a7d59c4220e0f58e",
+      "exp": "2026-12-31T09:36:23.447554+00:00"
+    },
+    "pumagin/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:36:23.448394+00:00"
+    },
+    "therealWiliiam/Account-Abstraction-Project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T09:36:23.452803+00:00"
     }
   },
   "etags": {
@@ -68544,9 +68598,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 258,
+  "defillama_offset": 338,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1564
+  "query_cursor": 6,
+  "cycle": 1565
 }
