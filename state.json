@@ -41491,6 +41491,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T17:26:17.836893+00:00"
+    },
+    "ronadoai/trading-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:31:42.916252+00:00"
+    },
+    "ronadoai/solana-trading-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:31:42.914732+00:00"
+    },
+    "xiaolikt/opencode-ai-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "44b555fb5100815c914d486f",
+      "exp": "2026-12-27T17:31:42.899397+00:00"
+    },
+    "aws-samples/sample-offchain-to-onchain-settlement": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d05bfd777274d199439cc99",
+      "exp": "2026-12-27T17:31:42.916429+00:00"
     }
   },
   "etags": {
@@ -70986,9 +71010,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 150,
+  "defillama_offset": 230,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1660
+  "query_cursor": 6,
+  "cycle": 1661
 }
