@@ -39332,6 +39332,42 @@
       "reason": "no_reward_signal",
       "hash": "ff4c00072c6b7b9fc61e9ab2",
       "exp": "2026-12-27T10:36:36.462534+00:00"
+    },
+    "Escelit/astrolabe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d8c02c9f083c1bb70bb4e1aa",
+      "exp": "2026-12-27T10:41:31.312108+00:00"
+    },
+    "Blockchains/solana-superstack": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d6dc63bd4af0a985925d07b2",
+      "exp": "2026-12-27T10:41:31.326805+00:00"
+    },
+    "mrkanchwala/roof_multichain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4a3777757ac4be88c2d235a7",
+      "exp": "2026-12-27T10:41:31.311705+00:00"
+    },
+    "mrkanchwala/roof_solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4a3777757ac4be88c2d235a7",
+      "exp": "2026-12-27T10:41:31.311630+00:00"
+    },
+    "mrkanchwala/roof_solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:41:31.311906+00:00"
+    },
+    "madfam-org/solarpunk-foundry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f1a90176c6a9f7d16c5e341",
+      "exp": "2026-12-27T10:41:31.336874+00:00"
     }
   },
   "etags": {
@@ -68796,9 +68832,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 137,
+  "defillama_offset": 217,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1577
+  "query_cursor": 12,
+  "cycle": 1578
 }
