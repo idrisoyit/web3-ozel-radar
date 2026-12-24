@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "solarbadgerhove6952/defi-arbitrage-bot-development-basics@67bb4344284d20a98eee741a513b908f01f36fc2": "2026-12-22T03:20:50.698987+00:00",
     "Supervale756268/how-to-create-defi-arbitrage-bot-trade-plans@291e7fc598a302d95a108b03d3df3a3d9c209dbc": "2026-12-22T03:20:50.700121+00:00",
     "koalabay649825/how-to-create-arbitrage-bot-compilation-workflow@089cc5bdb183713cd92d0204bc8e704aca7722d3": "2026-12-22T03:20:50.709319+00:00",
     "Badgerprairieluxnu6254/how-to-get-started-with-arbitrage-bot-deployment-steps@56e5299439bf35ab2d0df4116b388ac7e8ad65cd": "2026-12-22T03:20:50.715320+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/website@9c4ae80832983d15f885f18e9889333ecdf560c7": "2026-12-23T23:52:13.077545+00:00",
     "corsur/swarm-tips@63a5f90f103ef671458e36885c71f3ab81394c85": "2026-12-24T00:46:00.615978+00:00",
     "vectorialdata/terminal-mcp@a8a3aa695970bcb4b05a27a30acf4bb408292aec": "2026-12-24T00:51:45.095360+00:00",
-    "corsur/swarm-tips@b168d8eb08a44f140082f3355785ae60702af799": "2026-12-24T00:55:32.345984+00:00"
+    "corsur/swarm-tips@b168d8eb08a44f140082f3355785ae60702af799": "2026-12-24T00:55:32.345984+00:00",
+    "corsur/swarm-tips@de20e8936076d8b85af2266fa4e4e2a0ad5a0d08": "2026-12-24T02:05:32.094450+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "b168d8eb08a44f140082f3355785ae60702af799"
+      "last_sha": "de20e8936076d8b85af2266fa4e4e2a0ad5a0d08"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -6622,7 +6622,7 @@
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
     "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
-    "corsur/swarm-tips": "2026-12-24T00:46:00.615978+00:00",
+    "corsur/swarm-tips": "2026-12-24T02:05:32.094450+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
@@ -6800,7 +6800,7 @@
     },
     "corsur/swarm-tips": {
       "open": false,
-      "exp": "2026-12-23T19:42:40.751074+00:00"
+      "exp": "2026-12-26T02:05:32.480574+00:00"
     },
     "qwid-org/qwid-node": {
       "open": false,
@@ -7796,7 +7796,7 @@
     },
     "corsur/swarm-tips": {
       "ok": true,
-      "hash": "bdfdd4cecb4f0c6089597d10",
+      "hash": "2059e70c7859846f982adc7c",
       "info": {
         "channels": [
           "Site/Form: https://swarm.tips/.well-known/bounty-scope.json, https://swarm.tips/.well-known/bounty-scope.json`"
@@ -7810,7 +7810,7 @@
         "homepage": "https://swarm.tips/docs",
         "reward_snippet": "oards, never forwarded to auto-responder LLMs, never auto-acked).  ## Bug Bounty Scope (Default-Deny Allowlist)  Canonical machine-readable allowlist: [`policies/bounty-s"
       },
-      "exp": "2026-12-24T04:05:37.159370+00:00"
+      "exp": "2026-12-25T14:05:32.307450+00:00"
     },
     "qwid-org/qwid-node": {
       "ok": true,
@@ -36640,6 +36640,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T02:01:55.301999+00:00"
+    },
+    "AdnanBoot/solana-1h-bar-paper-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:06:22.029165+00:00"
+    },
+    "pzy-bit/solana-1h-dec23-tideglass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:06:22.028750+00:00"
+    },
+    "rhythmanbusnips/vsesgk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T02:06:22.028895+00:00"
     }
   },
   "etags": {
@@ -37235,7 +37253,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"44ef018d4f2c38b728686e5825a052498dbdd4669800ab84a64fbd9d20487dd5\"",
+    "commit:corsur/swarm-tips:main": "\"637afb0909ff6e71bf0b253d4c5b000231c22fed7586c1cd2e7ea7b77d5f4f3a\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -66101,9 +66119,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 24,
+  "defillama_offset": 104,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1474
+  "query_cursor": 10,
+  "cycle": 1475
 }
