@@ -42330,6 +42330,12 @@
       "reason": "copied_upstream",
       "hash": "7180c0ebdd6a5ff5fb7779f3",
       "exp": "2026-12-31T20:21:44.398826+00:00"
+    },
+    "sarahtalayad1/warranty-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:26:23.677848+00:00"
     }
   },
   "etags": {
@@ -71826,9 +71832,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 220,
+  "defillama_offset": 300,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1695
+  "query_cursor": 0,
+  "cycle": 1696
 }
