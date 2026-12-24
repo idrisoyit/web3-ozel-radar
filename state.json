@@ -42432,6 +42432,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T20:56:24.573957+00:00"
+    },
+    "kern-tech/techkern": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "052d4bb8ad33f9aa4480de1f",
+      "exp": "2026-12-27T21:06:42.851665+00:00"
+    },
+    "mohamad824/u-anhtan7d123-hourly-solana-trading-3554cf3e-v2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T21:06:42.835047+00:00"
+    },
+    "aaditya3301/basic-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8130678d187d5970ebe159c0",
+      "exp": "2026-12-27T21:06:42.834893+00:00"
+    },
+    "aaditya3301/Momentum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2b7d5ac9bc158f88660be6f6",
+      "exp": "2026-12-27T21:06:42.836572+00:00"
+    },
+    "aaditya3301/bin-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "97c17d318fb41e6246e354f9",
+      "exp": "2026-12-27T21:06:42.834520+00:00"
+    },
+    "aaditya3301/cast-colony": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a18ff4415c04379baebea5c4",
+      "exp": "2026-12-27T21:06:42.835556+00:00"
+    },
+    "aaditya3301/NFTOPIA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "410844be06678723b852e2c1",
+      "exp": "2026-12-27T21:06:42.834139+00:00"
     }
   },
   "etags": {
@@ -71928,9 +71970,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 160,
+  "defillama_offset": 240,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1704
+  "query_cursor": 14,
+  "cycle": 1705
 }
