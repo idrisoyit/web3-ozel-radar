@@ -40158,6 +40158,72 @@
       "reason": "no_reward_signal",
       "hash": "3bd4765d1a06c06f7e20c8da",
       "exp": "2026-12-27T13:11:31.220079+00:00"
+    },
+    "mkzung/morpho-vault-counterfactuals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "13536a3143aa92ec643ddde5",
+      "exp": "2026-12-27T13:16:38.723506+00:00"
+    },
+    "devtechedge/blockchain_expert": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1d82f80b44d97d61c0594452",
+      "exp": "2026-12-27T13:16:38.731963+00:00"
+    },
+    "ruri08219/solana1h-20261224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T13:16:38.724612+00:00"
+    },
+    "mkzung/solana-vault-thresholds": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:16:38.723294+00:00"
+    },
+    "hopmesh-xyz/hopmesh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c32eb7d9954ce07c2cf6c07b",
+      "exp": "2026-12-27T13:16:38.723594+00:00"
+    },
+    "nandorp28/u-luna-dev-clean-hourly-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T13:16:38.727871+00:00"
+    },
+    "duayahya11/DeFiGuard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:16:38.742784+00:00"
+    },
+    "Laimon99/stablecoin-yield-visualization": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d49150e41c792af0c0621d5b",
+      "exp": "2026-12-27T13:16:38.740273+00:00"
+    },
+    "jeremyessien/solana-momentum-sniper": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:16:38.740493+00:00"
+    },
+    "ansyahh/clean-solana-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T13:16:38.725712+00:00"
+    },
+    "15315980484c-lgtm/solana-bars-bot-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T13:16:38.723225+00:00"
     }
   },
   "etags": {
@@ -69652,9 +69718,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1608
+  "query_cursor": 14,
+  "cycle": 1609
 }
