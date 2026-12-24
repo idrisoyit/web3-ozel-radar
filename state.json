@@ -37120,6 +37120,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T03:16:44.199263+00:00"
+    },
+    "Chatgpt009/qmoosa-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T03:21:29.427204+00:00"
+    },
+    "bmbngn/solana-momentum-rip-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T03:21:29.427033+00:00"
     }
   },
   "etags": {
@@ -66581,9 +66593,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 63,
+  "defillama_offset": 143,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1489
+  "query_cursor": 12,
+  "cycle": 1490
 }
