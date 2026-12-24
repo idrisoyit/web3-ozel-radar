@@ -38420,6 +38420,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T07:21:37.924944+00:00"
+    },
+    "akoita/lendprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fc9cfb400a41c79c2ed3c2b1",
+      "exp": "2026-12-27T07:26:28.138044+00:00"
+    },
+    "mhrmsg/b2b-intel-hub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e26bebdd1cd4330b3558377d",
+      "exp": "2026-12-27T07:26:28.138115+00:00"
+    },
+    "Charlotte-973/risk-adjusted-rotation-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T07:26:28.138353+00:00"
     }
   },
   "etags": {
@@ -67884,9 +67902,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 113,
+  "defillama_offset": 193,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1538
+  "query_cursor": 10,
+  "cycle": 1539
 }
