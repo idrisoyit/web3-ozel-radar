@@ -39260,6 +39260,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T10:11:37.530098+00:00"
+    },
+    "shishka-wtf/solana-rpc-router": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:16:28.908602+00:00"
+    },
+    "Ololadestephen/payfold": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4216df46d02ad07f2d0477db",
+      "exp": "2026-12-27T10:16:28.902985+00:00"
+    },
+    "orbitsplit-labs/orbitsplit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02e38ec25aa65eb13b32729f",
+      "exp": "2026-12-27T10:16:28.903174+00:00"
     }
   },
   "etags": {
@@ -68724,9 +68742,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 124,
+  "defillama_offset": 204,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1572
+  "query_cursor": 6,
+  "cycle": 1573
 }
