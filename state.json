@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "gyfps/plimsol@9e857fe25650b165355a587a55d3765af8844312": "2026-12-22T03:26:12.636039+00:00",
     "Nkai2024/memebot-cloud@ae5e75a4bc48ca5542f5d223a9a28f3691d92751": "2026-12-22T03:26:12.932190+00:00",
     "PyreCoin/PyreCoin@6f2f05b75e649276a37490a7ad598889ba39f6ec": "2026-12-22T03:26:13.045728+00:00",
     "yosh1o0/solana-1h-bar-paper-dec22@5dbc7953602e284946f1f6d7e1a1c73306650ffa": "2026-12-22T03:26:13.123161+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/contract@222c63559716c3aab87d51f82b97bea6a3afd308": "2026-12-24T17:40:39.445242+00:00",
     "corsur/swarm-tips@6e160f5a95b1e0344e3903bca8cecd5b7b481efe": "2026-12-24T18:50:43.966661+00:00",
     "corsur/swarm-tips@c52597041c1dee6de6a5deec5612f2434fb321aa": "2026-12-24T19:01:13.524461+00:00",
-    "Trust-Lesson/Trust-Lesson@073bbacd95d18cc7b484e5abbb526b143a299eb9": "2026-12-24T19:11:36.032235+00:00"
+    "Trust-Lesson/Trust-Lesson@073bbacd95d18cc7b484e5abbb526b143a299eb9": "2026-12-24T19:11:36.032235+00:00",
+    "Trust-Lesson/Trust-Lesson@a1ae73f3e0f6429c75c20c1d9f334064d637e56e": "2026-12-24T19:50:40.928238+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6632,7 +6632,7 @@
       "lang": "javascript",
       "stars": 1,
       "created_at": "2026-09-20T18:05:10Z",
-      "last_sha": "073bbacd95d18cc7b484e5abbb526b143a299eb9"
+      "last_sha": "a1ae73f3e0f6429c75c20c1d9f334064d637e56e"
     }
   },
   "pending_reverify": {},
@@ -42192,6 +42192,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T19:46:42.827975+00:00"
+    },
+    "Immcmuffin/shrink-wrapped-ink": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0bb4ce49b4ac83c8f5693cb2",
+      "exp": "2026-12-27T19:51:37.198730+00:00"
+    },
+    "andrean9/solana-dd-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "43abb6f89e96f9b10516e787",
+      "exp": "2026-12-27T19:51:37.191308+00:00"
+    },
+    "LeTweaker/solana-ecosystem-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e062e7d724547b6f049a2508",
+      "exp": "2026-12-27T19:51:37.191103+00:00"
     }
   },
   "etags": {
@@ -49895,7 +49913,7 @@
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
-    "commit:Trust-Lesson/Trust-Lesson:main": "\"8bdfef109ca7618dd2ea68d46601bb088a4e1b8c12bd1a72cd29a4ebe9a25039\""
+    "commit:Trust-Lesson/Trust-Lesson:main": "\"f0424b201fd56d6162f218e568d9b326dc9c612e442fa266edc9dfcf5fbb7c03\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T12:35:34.477373+00:00",
@@ -71688,9 +71706,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 50,
+  "defillama_offset": 130,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1688
+  "query_cursor": 14,
+  "cycle": 1689
 }
