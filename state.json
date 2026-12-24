@@ -40990,6 +40990,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T15:18:13.699302+00:00"
+    },
+    "beratvarlik/beratvarlik": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:21:42.945931+00:00"
+    },
+    "yutthaphon/BunkaiHLS": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "034f97837b2e9ed9ddce0754",
+      "exp": "2026-12-27T15:21:42.962906+00:00"
+    },
+    "Perfect-Abstractions/Compose": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbf5a7a67226b1f73f62c7f6",
+      "exp": "2026-12-27T15:21:42.953974+00:00"
     }
   },
   "etags": {
@@ -70485,9 +70503,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1634
+  "query_cursor": 10,
+  "cycle": 1635
 }
