@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness@199656bc5fe7d83834264ed75c5bccd81e09e38d": "2026-12-22T03:20:50.794052+00:00",
     "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@4f9806338e1900505003f016361ca87c86e2c034": "2026-12-22T03:20:50.889800+00:00",
     "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness@b4dbe930396f0e4e5d7660d729d137aa6a2a60ab": "2026-12-22T03:20:51.052040+00:00",
     "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@968999d7457eec0e518b4ad6e942e9667c9f434b": "2026-12-22T03:20:51.144341+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@bdf4784ea9314d492197281b7ec8b37ad0be0369": "2026-12-24T03:26:36.465546+00:00",
     "vectorialdata/terminal-mcp@a14f89521275365ad65a6648cdda25b939e934a1": "2026-12-24T03:56:27.879955+00:00",
     "corsur/swarm-tips@33fa05f115ed0507576d47155e28ed122d885341": "2026-12-24T04:01:05.605105+00:00",
-    "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00"
+    "qsdm-tech/QSDM@e5ce3cc8588d9ed1b9af2b3e646f37ea46cc5006": "2026-12-24T04:35:43.826909+00:00",
+    "JupiterMetaLabs/jmdn@940ef10826032af9ce82962571452a11d529c62d": "2026-12-24T04:50:49.750700+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6605,7 +6605,7 @@
       "lang": "go",
       "stars": 246,
       "created_at": "2026-02-24T12:29:33Z",
-      "last_sha": "25405445f0365bc1f36fa6eadf12ac9a9014f5b5"
+      "last_sha": "940ef10826032af9ce82962571452a11d529c62d"
     },
     "Gloriachinedu/lumenflow-contracts": {
       "branch": "main",
@@ -6635,7 +6635,7 @@
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
-    "JupiterMetaLabs/jmdn": "2026-12-23T08:05:32.967220+00:00",
+    "JupiterMetaLabs/jmdn": "2026-12-24T04:50:49.750700+00:00",
     "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00"
   },
   "pvr_cache": {
@@ -37667,6 +37667,30 @@
       "reason": "no_reward_signal",
       "hash": "cdc0df0b284d99d7ae715be2",
       "exp": "2026-12-27T04:46:31.046522+00:00"
+    },
+    "provatidis/overwatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6d0500b37fa9ccf557bb2f85",
+      "exp": "2026-12-27T04:51:33.945930+00:00"
+    },
+    "suuugeee/solana-basket-crash-shield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T04:51:33.936643+00:00"
+    },
+    "eucli-projects/eucli-doc-manager": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:51:33.948658+00:00"
+    },
+    "InfoScout-X/solana-ema-rotation-1224": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "50e62b65ac32e291cc32bebd",
+      "exp": "2026-12-31T04:51:33.936845+00:00"
     }
   },
   "etags": {
@@ -45360,7 +45384,7 @@
     "commit:ExitEvidenceLayer/exit-protocol-public:main": "\"1cffedee64f6afdb64013cce58fb992512589a3af556bc44ad79b71c0972b77a\"",
     "commit:ConcatenaLabs/pignus:main": "\"159af6903c9dfb8c822fa28ae801952599e13a2ae8798575b56b8531accb4feb\"",
     "commit:JanoTheDev/paylix:master": "\"089e818e20a344100cb69dce7225ae52ed6c8eda2d8b52b8eeb3cbe45a9a6175\"",
-    "commit:JupiterMetaLabs/jmdn:main": "\"0c709e79031ff1796cc9d185bdfbf00ca7dbd2d1d306d0c995d93580763d0d00\"",
+    "commit:JupiterMetaLabs/jmdn:main": "\"db929b81ee13cbc75eb2544fb2e966275551fb08158582df1cc29d1341c1c517\"",
     "rel:JupiterMetaLabs/jmdn": "\"6c33f2356439d84b9bedf326f0aaf777aaa681d450f31468a43575599f22d715\"",
     "commit:oceanprotocol/ocean.js:main": "\"9094a8c35f5987ad17effbd2b2ceca9cfed10baa4ad21b639190a832f82bfc6b\"",
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
@@ -67130,9 +67154,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 342,
+  "defillama_offset": 35,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1507
+  "query_cursor": 8,
+  "cycle": 1508
 }
