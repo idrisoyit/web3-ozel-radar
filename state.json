@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Nkai2024/memebot-cloud@ae5e75a4bc48ca5542f5d223a9a28f3691d92751": "2026-12-22T03:26:12.932190+00:00",
     "PyreCoin/PyreCoin@6f2f05b75e649276a37490a7ad598889ba39f6ec": "2026-12-22T03:26:13.045728+00:00",
     "yosh1o0/solana-1h-bar-paper-dec22@5dbc7953602e284946f1f6d7e1a1c73306650ffa": "2026-12-22T03:26:13.123161+00:00",
     "yosh1o0/clean-hourly-solana-dec22@c9afc277722117aecea7dbfec51838ac790e55f7": "2026-12-22T03:26:13.138649+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@6e160f5a95b1e0344e3903bca8cecd5b7b481efe": "2026-12-24T18:50:43.966661+00:00",
     "corsur/swarm-tips@c52597041c1dee6de6a5deec5612f2434fb321aa": "2026-12-24T19:01:13.524461+00:00",
     "Trust-Lesson/Trust-Lesson@073bbacd95d18cc7b484e5abbb526b143a299eb9": "2026-12-24T19:11:36.032235+00:00",
-    "Trust-Lesson/Trust-Lesson@a1ae73f3e0f6429c75c20c1d9f334064d637e56e": "2026-12-24T19:50:40.928238+00:00"
+    "Trust-Lesson/Trust-Lesson@a1ae73f3e0f6429c75c20c1d9f334064d637e56e": "2026-12-24T19:50:40.928238+00:00",
+    "Trust-Lesson/Trust-Lesson@81b1a9a4359494f1113a8248a7096df67565f5db": "2026-12-24T19:55:53.411719+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6632,7 +6632,7 @@
       "lang": "javascript",
       "stars": 1,
       "created_at": "2026-09-20T18:05:10Z",
-      "last_sha": "a1ae73f3e0f6429c75c20c1d9f334064d637e56e"
+      "last_sha": "81b1a9a4359494f1113a8248a7096df67565f5db"
     }
   },
   "pending_reverify": {},
@@ -42210,6 +42210,54 @@
       "reason": "no_reward_signal",
       "hash": "e062e7d724547b6f049a2508",
       "exp": "2026-12-27T19:51:37.191103+00:00"
+    },
+    "dassmod/smart-repetition-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ec1ba69363a31926204de935",
+      "exp": "2026-12-27T19:56:44.119479+00:00"
+    },
+    "moe402com/plugin-moe402-verdict": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "180dc15255e6c13baf4d2137",
+      "exp": "2026-12-27T19:56:44.119312+00:00"
+    },
+    "mythdao-gh/eth-utils": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.135103+00:00"
+    },
+    "mythdao-gh/messaging": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.132209+00:00"
+    },
+    "mythdao-gh/sc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.132961+00:00"
+    },
+    "mythdao-gh/autolift": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.132676+00:00"
+    },
+    "phli3415/DeFi-Smart-Contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.118969+00:00"
+    },
+    "mythdao-gh/markets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T19:56:44.132518+00:00"
     }
   },
   "etags": {
@@ -49913,7 +49961,7 @@
     "rel:qsdm-tech/QSDM": "\"c66dc5a6f31038eb0d05ca5fca8ae504bce653eb27c1935ccb56584e688736e3\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
-    "commit:Trust-Lesson/Trust-Lesson:main": "\"f0424b201fd56d6162f218e568d9b326dc9c612e442fa266edc9dfcf5fbb7c03\""
+    "commit:Trust-Lesson/Trust-Lesson:main": "\"e1cea8b0e5d9c8628042c64e770aa09c744ef3467ba26fa7120a6c2ce6ccd856\""
   },
   "org_checked": {
     "AquaToken": "2026-12-24T12:35:34.477373+00:00",
@@ -71706,9 +71754,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 130,
+  "defillama_offset": 210,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1689
+  "query_cursor": 12,
+  "cycle": 1690
 }
