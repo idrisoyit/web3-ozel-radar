@@ -36472,6 +36472,24 @@
       "reason": "no_reward_signal",
       "hash": "1df51e41d1404dc58ac4b4b8",
       "exp": "2026-12-27T01:22:04.623027+00:00"
+    },
+    "escapehub-ai/escapehub-solana-programs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "892ba4d0999a895f2fabfaaa",
+      "exp": "2026-12-27T01:32:04.360249+00:00"
+    },
+    "shanlanc/solana-dec24-solbounce3-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:32:04.361089+00:00"
+    },
+    "8fn6fzkk87-crypto/solana-paper-bot2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T01:32:04.367882+00:00"
     }
   },
   "etags": {
@@ -65933,9 +65951,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 158,
+  "defillama_offset": 238,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1466
+  "query_cursor": 10,
+  "cycle": 1467
 }
