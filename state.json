@@ -39528,6 +39528,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T11:06:24.901202+00:00"
+    },
+    "illiasmirnov/Lab002_-mberdao-ML2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b9fa34778c24e1a8973e34b2",
+      "exp": "2026-12-27T11:11:39.341319+00:00"
+    },
+    "paulusesthis/lexeme": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c9ef9cce7f402629d7c593a",
+      "exp": "2026-12-27T11:11:39.364977+00:00"
+    },
+    "wasfa20/Assignment-4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T11:11:39.341457+00:00"
     }
   },
   "etags": {
@@ -68992,9 +69010,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 230,
+  "defillama_offset": 310,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1583
+  "query_cursor": 0,
+  "cycle": 1584
 }
