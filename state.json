@@ -36952,6 +36952,24 @@
       "reason": "platform",
       "hash": "fbb02fee149ea7bc77e04f8c",
       "exp": "2026-12-31T02:46:40.097353+00:00"
+    },
+    "Hoodk123/solana-counter-rust": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:51:29.039799+00:00"
+    },
+    "Hasanrdp/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:51:29.039616+00:00"
+    },
+    "febi118/solana-paper-dec22-entry": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b95152eeef4e17a21c5e5e5e",
+      "exp": "2026-12-31T02:51:29.039983+00:00"
     }
   },
   "etags": {
@@ -66413,9 +66431,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 357,
+  "defillama_offset": 50,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1483
+  "query_cursor": 8,
+  "cycle": 1484
 }
