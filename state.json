@@ -39380,6 +39380,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T10:46:54.165632+00:00"
+    },
+    "gokhanatar/plumbline": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea6460b1bf0a6011b391f77a",
+      "exp": "2026-12-27T10:51:46.466452+00:00"
+    },
+    "FeeeeelixWong/mandatefi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c77d5dc894cc27ef346056d1",
+      "exp": "2026-12-27T10:51:46.476889+00:00"
+    },
+    "DexploitV1/Dexploit-MCP": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:51:46.466645+00:00"
+    },
+    "txwhoyy/solana-bar-424": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T10:51:46.466379+00:00"
     }
   },
   "etags": {
@@ -68844,9 +68868,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 297,
+  "defillama_offset": 377,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1579
+  "query_cursor": 8,
+  "cycle": 1580
 }
