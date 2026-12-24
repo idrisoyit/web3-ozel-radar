@@ -6675,7 +6675,7 @@
     },
     "xnotok-ops/bounty-radar": {
       "open": false,
-      "exp": "2026-12-23T18:25:52.858573+00:00"
+      "exp": "2026-12-26T06:31:51.780375+00:00"
     },
     "ofirbaranesad-agent/bounty-radar": {
       "open": false,
@@ -7361,7 +7361,7 @@
         "homepage": "https://xnotok-ops.github.io/bounty-radar/",
         "reward_snippet": "ightgreen)](https://xnotok-ops.github.io/bounty-radar)  **Interactive bug bounty research dashboard** — CVE hunting, DeFi exploits, audit findings, and vulnerability patt"
       },
-      "exp": "2026-12-24T06:26:39.377108+00:00"
+      "exp": "2026-12-25T18:31:51.344036+00:00"
     },
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
       "ok": true,
@@ -67613,9 +67613,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 7,
+  "defillama_offset": 87,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1527
+  "query_cursor": 0,
+  "cycle": 1528
 }
