@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Supervale756268/how-to-create-defi-arbitrage-bot-trade-plans@291e7fc598a302d95a108b03d3df3a3d9c209dbc": "2026-12-22T03:20:50.700121+00:00",
     "koalabay649825/how-to-create-arbitrage-bot-compilation-workflow@089cc5bdb183713cd92d0204bc8e704aca7722d3": "2026-12-22T03:20:50.709319+00:00",
     "Badgerprairieluxnu6254/how-to-get-started-with-arbitrage-bot-deployment-steps@56e5299439bf35ab2d0df4116b388ac7e8ad65cd": "2026-12-22T03:20:50.715320+00:00",
     "green-cometri9163/how-to-start-solidity-arbitrage-bot@738145a4e133059793b58c3dd980cdbea9b9d567": "2026-12-22T03:20:50.716553+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@63a5f90f103ef671458e36885c71f3ab81394c85": "2026-12-24T00:46:00.615978+00:00",
     "vectorialdata/terminal-mcp@a8a3aa695970bcb4b05a27a30acf4bb408292aec": "2026-12-24T00:51:45.095360+00:00",
     "corsur/swarm-tips@b168d8eb08a44f140082f3355785ae60702af799": "2026-12-24T00:55:32.345984+00:00",
-    "corsur/swarm-tips@de20e8936076d8b85af2266fa4e4e2a0ad5a0d08": "2026-12-24T02:05:32.094450+00:00"
+    "corsur/swarm-tips@de20e8936076d8b85af2266fa4e4e2a0ad5a0d08": "2026-12-24T02:05:32.094450+00:00",
+    "maikershq/maikers-mainframe@810e84a1fa83c312a92988dd9833d333eafce22d": "2026-12-24T02:45:44.755143+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6254,7 +6254,7 @@
       "lang": "typescript",
       "stars": 6,
       "created_at": "2025-10-17T14:08:49Z",
-      "last_sha": "19e11df48d30a1fd5952598f3ee12558ca2249fa"
+      "last_sha": "810e84a1fa83c312a92988dd9833d333eafce22d"
     },
     "bolyra/bolyra": {
       "branch": "main",
@@ -6952,7 +6952,7 @@
     },
     "maikershq/maikers-mainframe": {
       "open": false,
-      "exp": "2026-12-24T01:56:10.469004+00:00"
+      "exp": "2026-12-26T02:45:45.250744+00:00"
     },
     "maikershq/x402-referral": {
       "open": false,
@@ -8156,7 +8156,7 @@
         "homepage": "https://mainframe.maikers.com",
         "reward_snippet": "### Rewards and Recognition  While we don't currently offer a formal bug bounty program, we deeply appreciate security researchers who help us maintain a secure protocol:  - **R"
       },
-      "exp": "2026-12-23T01:56:10.372619+00:00"
+      "exp": "2026-12-25T14:45:45.088016+00:00"
     },
     "maikershq/x402-referral": {
       "ok": true,
@@ -36940,6 +36940,18 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-27T02:41:33.784511+00:00"
+    },
+    "rhythmanbusnips/tylhmg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T02:46:40.097215+00:00"
+    },
+    "febi118/solana-paper-dec23-entry": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "fbb02fee149ea7bc77e04f8c",
+      "exp": "2026-12-31T02:46:40.097353+00:00"
     }
   },
   "etags": {
@@ -41809,7 +41821,7 @@
     "commit:Fengsy2007/obsidian-diary-anchor:main": "\"5942149ae5a9560996ac3a79970baf40d244818d2d2bc9b4f51bb014dd92e926\"",
     "commit:Yatharth369/uec-foundry:main": "\"a970c994eab44d2df6b4db5f266e6b1250c9f0b20f94c712f6fc67c584ba7f8e\"",
     "commit:maikershq/maikers-mainframe-sdk:main": "\"61a8d9aa2356302b135cb267918f8b0dcdbeefad8ad87e0a2f1f3b24eb060eb6\"",
-    "commit:maikershq/maikers-mainframe:main": "\"8df696a1ae06723f8e97103141dc929c5038c29989065f0783ddf8c0f79baff4\"",
+    "commit:maikershq/maikers-mainframe:main": "\"147c38c0be212fa02cd80178729d216e738496ff5a157508471ba785fccbf521\"",
     "commit:daiv05/foundry-scan:master": "\"0aeef4a6d16afd2ce440d505677fa785679e784d6d67f351ce155d92928f25ed\"",
     "commit:DimiMili/stonkpile:main": "\"88bde5b2e5552bca76bfa9d21bafbc468906182106d607db6c85398bc05e2619\"",
     "commit:LarynaB/arcanumfleet-mcp-server:main": "\"0df85cbd3911afcae593c95051777e9084290d1297ccff56f271729fcb9953fa\"",
@@ -66401,9 +66413,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 277,
+  "defillama_offset": 357,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1482
+  "query_cursor": 10,
+  "cycle": 1483
 }
