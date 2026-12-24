@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "AlexCaen/Alexs-Protector@a0267e97db4c0ae451c3be525d65812fec81dc9038bb1ddf60d4ed2597510dbd": "2026-12-22T03:26:09.066881+00:00",
     "TheHydratedPelicanCoder/orbit-pay@63d633556e1c30818828068d7ee0b18cd9e9c25c": "2026-12-22T03:26:09.076906+00:00",
     "kyrvear/vault@fe957675bb3b3e03888740c72ff52efdd8f5cec3": "2026-12-22T03:26:09.080932+00:00",
     "DynexusLabs/dynexus-forge@27f21a78e5846485590782a10bb2bde1f363b819": "2026-12-22T03:26:09.775243+00:00",
@@ -6001,7 +6000,8 @@
     "armanalabsai/arlcoin.io@298e333961b19833886112bbd0dbd8d2118ce1bd": "2026-12-24T08:40:39.737579+00:00",
     "UnrigProtocol/unrig-contracts@b8fe7a3d3fcb6b6ab303584b486bbf608b816be8": "2026-12-24T08:40:40.316703+00:00",
     "corsur/swarm-tips@b400d5106417b9d978f876ffc10169ae64d9135a": "2026-12-24T08:50:40.741145+00:00",
-    "corsur/swarm-tips@b45322c2e7e5d70a67fa24387149a9ce6eb3baa5": "2026-12-24T09:01:17.028639+00:00"
+    "corsur/swarm-tips@b45322c2e7e5d70a67fa24387149a9ce6eb3baa5": "2026-12-24T09:01:17.028639+00:00",
+    "UnrigProtocol/unrig-contracts@3008c3cc25f72e506463279a8b4d34c5b94cf722": "2026-12-24T09:50:41.169575+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6596,7 +6596,7 @@
       "lang": "solidity",
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
-      "last_sha": "b8fe7a3d3fcb6b6ab303584b486bbf608b816be8"
+      "last_sha": "3008c3cc25f72e506463279a8b4d34c5b94cf722"
     },
     "JupiterMetaLabs/jmdn": {
       "branch": "main",
@@ -39416,7 +39416,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"8c959e92b5504ddcf9f4fdff2cf71c489c4ed67bf4f42ea778b0e1579658ad5e\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"3a03d07c4bb8d76b4d346c74f45a56c181ef1b56dd4ffca9138a5ccfe24178d3\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -68640,9 +68640,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 111,
+  "defillama_offset": 191,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1567
+  "query_cursor": 0,
+  "cycle": 1568
 }
