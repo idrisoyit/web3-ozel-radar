@@ -42864,6 +42864,72 @@
       "reason": "no_reward_signal",
       "hash": "cf02d170b34ed2813721dbd3",
       "exp": "2026-12-27T23:16:40.367714+00:00"
+    },
+    "JupiterMetaLabs/JMDN-FastSync": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8122631d67c0eecc88e48f60",
+      "exp": "2026-12-27T23:21:23.463035+00:00"
+    },
+    "AgateOnChain/agate": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c974f5999f57624827d1d2c",
+      "exp": "2026-12-27T23:21:23.485551+00:00"
+    },
+    "JupiterMetaLabs/duckdb-logstore": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e99151b9a77c6f3c632d79d9",
+      "exp": "2026-12-27T23:21:23.463627+00:00"
+    },
+    "cyb3r4rmy-droid/dig-one-solana-terminal-v2.0.0": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:21:23.479062+00:00"
+    },
+    "identity-md-launches/launch-3878-build-shrinks-group-therapy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:21:23.490702+00:00"
+    },
+    "glitchful-dev/solana-deactivate-delinquent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:21:23.489207+00:00"
+    },
+    "metaplex-foundation/digital-asset-standard-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2fb60ef73c13fcf2223932db",
+      "exp": "2026-12-27T23:21:23.479573+00:00"
+    },
+    "numofx/exchange": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:21:23.468339+00:00"
+    },
+    "JupiterMetaLabs/ion": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "024106a8857e7eb09ca49d54",
+      "exp": "2026-12-27T23:21:23.462750+00:00"
+    },
+    "JupiterMetaLabs/JMDN_Merkletree": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T23:21:23.463298+00:00"
+    },
+    "JupiterMetaLabs/Face-Auth-SDK": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1499d6b5ed1f9fced5213430",
+      "exp": "2026-12-27T23:21:23.466444+00:00"
     }
   },
   "etags": {
@@ -50956,14 +51022,17 @@
     "MakinaHQ": "2026-12-24T13:25:33.808749+00:00",
     "Rig-Labs": "2026-12-24T12:05:50.857810+00:00",
     "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
-    "iclighthouse": "2026-12-24T11:15:39.264093+00:00",
+    "iclighthouse": "2026-12-24T23:20:40.837709+00:00",
     "Snowball-Finance": "2026-12-24T12:05:50.857810+00:00",
     "CardBoxIO": "2026-12-24T12:05:50.857810+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-24T11:40:40.361380+00:00",
-    "UserVau1t": "2026-12-24T11:20:40.026582+00:00",
-    "signoswap": "2026-12-24T11:20:40.026582+00:00",
-    "Yutoritrade": "2026-12-24T11:20:40.026582+00:00"
+    "UserVau1t": "2026-12-24T23:20:40.837709+00:00",
+    "signoswap": "2026-12-24T23:20:40.837709+00:00",
+    "Yutoritrade": "2026-12-24T23:20:40.837709+00:00",
+    "JupiterMetaLabs": "2026-12-24T23:20:40.837709+00:00",
+    "numofx": "2026-12-24T23:20:40.837709+00:00",
+    "rebasedag": "2026-12-24T23:20:40.837709+00:00"
   },
   "defillama_orgs": [
     "JupiterMetaLabs",
@@ -72371,9 +72440,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 370,
+  "defillama_offset": 61,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1731
+  "query_cursor": 8,
+  "cycle": 1732
 }
