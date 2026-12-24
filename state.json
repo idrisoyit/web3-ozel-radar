@@ -41122,6 +41122,30 @@
       "reason": "no_reward_signal",
       "hash": "15a2b6ede57cf07fa4cb3f6a",
       "exp": "2026-12-27T15:46:27.765353+00:00"
+    },
+    "Lucid-Computing/sekisho": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "868b4510d582b812f6eb5cfb",
+      "exp": "2026-12-27T15:51:49.778048+00:00"
+    },
+    "amaduesCS/base-erc8021-agent-receipts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6f2752d51303bd5098a0e1e8",
+      "exp": "2026-12-27T15:51:49.765139+00:00"
+    },
+    "victor-yakson/ricomatrix-francise-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:51:49.769454+00:00"
+    },
+    "Bigbrotha12/Contract_Portfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T15:51:49.760213+00:00"
     }
   },
   "etags": {
@@ -70617,9 +70641,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 110,
+  "defillama_offset": 190,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1640
+  "query_cursor": 14,
+  "cycle": 1641
 }
