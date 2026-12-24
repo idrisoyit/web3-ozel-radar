@@ -41515,6 +41515,30 @@
       "reason": "no_reward_signal",
       "hash": "7d05bfd777274d199439cc99",
       "exp": "2026-12-27T17:31:42.916429+00:00"
+    },
+    "andrej-kolic/seance": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02527635618055001e384862",
+      "exp": "2026-12-27T17:36:23.038512+00:00"
+    },
+    "thegoodolbois/rug-proof-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:36:23.037126+00:00"
+    },
+    "dv8tion2u/waypoint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d7284e7845cf46df12a12d28",
+      "exp": "2026-12-27T17:36:23.036029+00:00"
+    },
+    "igor-holt/mcp-servers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f7dedad1e17dfb03ca735456",
+      "exp": "2026-12-27T17:36:23.039147+00:00"
     }
   },
   "etags": {
@@ -71010,9 +71034,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 230,
+  "defillama_offset": 310,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1661
+  "query_cursor": 4,
+  "cycle": 1662
 }
