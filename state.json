@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "RunTimeAdmin/fatemap@440c0b142c27d40f07b5f1074730386dbc08e54d": "2026-12-22T03:26:10.844195+00:00",
     "pixel-web-solutions/polymarket-clone-script@196e007061bac364abc5c186366bc7e0dad823a7": "2026-12-22T03:26:10.845543+00:00",
     "Masque999/u-bryanphan-solana-1h-bar-paper-1071b92d@0bec5c150a9c9509020f42397b6ec84875fccbd2": "2026-12-22T03:26:10.870951+00:00",
     "hzpwe/selene-observer@c3bb4881013bcadb92f45e84662cd72b4eb91293": "2026-12-22T03:26:10.873504+00:00",
@@ -6001,7 +6000,8 @@
     "UnrigProtocol/unrig-contracts@9aff19257b269656b1501f7944c1d3ef0ced12ae": "2026-12-24T14:05:36.684981+00:00",
     "armanalabsai/arlcoin.io@a97afb00530d9c7ed228c14fb3846ad2d3518ff5": "2026-12-24T14:10:44.261825+00:00",
     "armanalabsai/arlcoin.io@c50949ab8bdb287890e19cf6f339d60c1503a06d": "2026-12-24T14:20:39.141490+00:00",
-    "armanalabsai/arlcoin.io@d466d90379a91cd00a1e42d5aa30e6135eab35e1": "2026-12-24T14:40:40.494933+00:00"
+    "armanalabsai/arlcoin.io@d466d90379a91cd00a1e42d5aa30e6135eab35e1": "2026-12-24T14:40:40.494933+00:00",
+    "armanalabsai/arlcoin.io@f8c24f8c854818310972443757772a48431d0a36": "2026-12-24T14:55:31.045456+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "d466d90379a91cd00a1e42d5aa30e6135eab35e1"
+      "last_sha": "f8c24f8c854818310972443757772a48431d0a36"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -40816,6 +40816,30 @@
       "reason": "no_reward_signal",
       "hash": "9ff92cfd9997339114dbbf16",
       "exp": "2026-12-27T14:51:30.408832+00:00"
+    },
+    "Farasat-Ali-77/Blockchain-Based-Humanitarian-Aid-Distribution": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T14:56:24.279492+00:00"
+    },
+    "bennekrouf/spreadradar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2a739e5b30d75843f343e58",
+      "exp": "2026-12-27T14:56:24.288109+00:00"
+    },
+    "MythicCaretakerTally/jkcnjx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T14:56:24.278848+00:00"
+    },
+    "YazdaniHussain/ShopSeal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5f94ffdeec7a3fb6ae6e0f21",
+      "exp": "2026-12-27T14:56:24.286899+00:00"
     }
   },
   "etags": {
@@ -42876,7 +42900,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"47b0e617eb7db4f2df3d9a0791cde06144d87625a1aaf0805a123c45409d62af\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"e9be69fa67a57b30ae2c59a696b0d104f01c285a0cfeadd2c0dca7ac1c3995b6\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -70311,9 +70335,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 10,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1628
+  "query_cursor": 6,
+  "cycle": 1629
 }
