@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "gyfps/backed@544cc52d938335541d9fef73f1478a7868a46e46": "2026-12-22T03:26:11.669519+00:00",
     "Baron0224/makefun-anhtan-solana-1222@53f84eac5f6338b9bc3fc59b18df088f1cce9aab": "2026-12-22T03:26:11.758529+00:00",
     "Sentinel-Bluebuilder/snm-solana-live-checks@f9940c59edfff3a402243c5fc555dc1b0c3f741e": "2026-12-22T03:26:12.235373+00:00",
     "damir1233212/dlmm-pro-wallets@a4b91419440958ed7103f7f51ae55f7aa76c33df": "2026-12-22T03:26:12.624015+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@d7eb12e5d1a920b4b47edd8aa44e51ec04ec210b": "2026-12-24T16:25:49.301518+00:00",
     "bolyra/bolyra@c281bdcf6a8dc62667832c92434b8913f1eb85ac": "2026-12-24T16:35:33.461891+00:00",
     "bolyra/bolyra@0496a41463d2f637951e839eff5d8bd92761f01b": "2026-12-24T16:51:00.302438+00:00",
-    "bolyra/bolyra@c2f83084f51838557f0f645de442e122d90659c8": "2026-12-24T17:10:40.831623+00:00"
+    "bolyra/bolyra@c2f83084f51838557f0f645de442e122d90659c8": "2026-12-24T17:10:40.831623+00:00",
+    "HipoFinance/contract@222c63559716c3aab87d51f82b97bea6a3afd308": "2026-12-24T17:40:39.445242+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6101,7 +6101,7 @@
       "lang": "typescript",
       "stars": 306,
       "created_at": "2023-03-04T04:56:42Z",
-      "last_sha": "6f3fbe0dde5534963258b654fcf9f101debe734a"
+      "last_sha": "222c63559716c3aab87d51f82b97bea6a3afd308"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -6630,7 +6630,7 @@
   "repo_last_alert": {
     "lifinance/contracts": "2026-12-22T13:05:53.611564+00:00",
     "Luxor-Foundation/luxor-protocol": "2026-12-22T13:20:40.282920+00:00",
-    "HipoFinance/contract": "2026-12-22T16:01:08.103576+00:00",
+    "HipoFinance/contract": "2026-12-24T17:40:39.445242+00:00",
     "corsur/swarm-tips": "2026-12-24T08:50:40.741145+00:00",
     "LFDT-Lineth/lineth-monorepo": "2026-12-22T16:10:42.367796+00:00",
     "osmosis-labs/osmosis": "2026-12-22T17:45:38.162004+00:00",
@@ -6787,7 +6787,7 @@
     },
     "HipoFinance/contract": {
       "open": false,
-      "exp": "2026-12-23T19:32:34.017437+00:00"
+      "exp": "2026-12-26T17:40:40.762493+00:00"
     },
     "nolus-protocol/.github": {
       "open": false,
@@ -7726,7 +7726,7 @@
         "homepage": "https://hipo.finance",
         "reward_snippet": "announces it. Hipo pays security researchers who find and privately report bugs in its liquid staking contracts on TON. A critical bug can earn up to $100,000 , paid in HPO. Severity Reward Critical 10% of the funds at risk, at least $10,000 and up to $100,000"
       },
-      "exp": "2026-12-24T10:45:54.021033+00:00"
+      "exp": "2026-12-26T05:40:39.773274+00:00"
     },
     "nolus-protocol/.github": {
       "ok": true,
@@ -41539,6 +41539,30 @@
       "reason": "no_reward_signal",
       "hash": "f7dedad1e17dfb03ca735456",
       "exp": "2026-12-27T17:36:23.039147+00:00"
+    },
+    "afman42/solana-1h-bar-dec23-pi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T17:41:32.311260+00:00"
+    },
+    "ddsopian018-hue/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T17:41:32.309098+00:00"
+    },
+    "BeSnipeZ/hanime-kitty": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T17:41:32.312667+00:00"
+    },
+    "awdemos/zerochain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "052ea846614d8837e5e211d7",
+      "exp": "2026-12-27T17:41:32.290293+00:00"
     }
   },
   "etags": {
@@ -44323,7 +44347,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"aca8f3ee29e55ff5eeda0a8d32dc8d9f5c14999c3db344220b5ce6640f18a5a1\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
-    "commit:HipoFinance/contract:main": "\"600807c6c2f3378ed32855a58478eb8b0e1624bb27b82702171ceddcfbcbe399\"",
+    "commit:HipoFinance/contract:main": "\"c623399faca7bf88d310064debbc6ff831690444e760a43a015becc5afa49b49\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -71034,9 +71058,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 310,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1662
+  "query_cursor": 2,
+  "cycle": 1663
 }
