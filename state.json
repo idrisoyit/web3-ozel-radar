@@ -40224,6 +40224,30 @@
       "reason": "no_reward_signal",
       "hash": "346c3892a4083117b8764c95",
       "exp": "2026-12-27T13:16:38.723225+00:00"
+    },
+    "DASO-dev/vaultwerk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "71001ed3f91d42383d9193c0",
+      "exp": "2026-12-27T13:21:31.366563+00:00"
+    },
+    "MiftzAphonk/u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:21:31.335884+00:00"
+    },
+    "ddsopian018-hue/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T13:21:31.336495+00:00"
+    },
+    "txwhoyy/clean-solana-458": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:21:31.335741+00:00"
     }
   },
   "etags": {
@@ -69718,9 +69742,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 360,
+  "defillama_offset": 50,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1609
+  "query_cursor": 12,
+  "cycle": 1610
 }
