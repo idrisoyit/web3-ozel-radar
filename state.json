@@ -36502,6 +36502,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T01:36:25.299779+00:00"
+    },
+    "Hasanrdp/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T01:41:34.823780+00:00"
     }
   },
   "etags": {
@@ -65963,9 +65969,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 318,
+  "defillama_offset": 11,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1468
+  "query_cursor": 6,
+  "cycle": 1469
 }
