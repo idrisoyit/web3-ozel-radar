@@ -37691,6 +37691,42 @@
       "reason": "platform",
       "hash": "50e62b65ac32e291cc32bebd",
       "exp": "2026-12-31T04:51:33.936845+00:00"
+    },
+    "WGlynn/VibeSwap": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "1995fe1380f4061dc43a0487",
+      "exp": "2026-12-31T04:56:26.409692+00:00"
+    },
+    "ikhsan0x/kuncira": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87c941bacfe28f5ea89a74ca",
+      "exp": "2026-12-27T04:56:26.409349+00:00"
+    },
+    "HirthikBalaji/personal-notes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:56:26.389875+00:00"
+    },
+    "nlnhatran02/proofmarket": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:56:26.414387+00:00"
+    },
+    "zhiqiu66/makefun-solana-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:56:26.406080+00:00"
+    },
+    "jlam000/solana-validator-economics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:56:26.406531+00:00"
     }
   },
   "etags": {
@@ -67154,9 +67190,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 35,
+  "defillama_offset": 115,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1508
+  "query_cursor": 6,
+  "cycle": 1509
 }
