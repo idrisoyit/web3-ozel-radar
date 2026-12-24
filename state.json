@@ -6691,7 +6691,7 @@
     },
     "zcash/lightwalletd": {
       "open": false,
-      "exp": "2026-12-23T18:36:10.562874+00:00"
+      "exp": "2026-12-26T06:46:38.990540+00:00"
     },
     "ProYield-fi/pro-yield-audit": {
       "open": false,
@@ -7415,7 +7415,7 @@
         "homepage": "",
         "reward_snippet": "needs to be fixed; it's not a metric to be gamed for payouts from any bounty program.  ### Critical  * Violations of the monetary base * Violations of consensus rules that re"
       },
-      "exp": "2026-12-24T06:41:41.732255+00:00"
+      "exp": "2026-12-25T18:46:37.828574+00:00"
     },
     "ProYield-fi/pro-yield-audit": {
       "ok": true,
@@ -38221,6 +38221,54 @@
       "reason": "no_reward_signal",
       "hash": "536fa5070474be01b2751048",
       "exp": "2026-12-27T06:41:27.724157+00:00"
+    },
+    "zhiqiu66/makefun-solana-paper-bot-dec22": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T06:46:37.801916+00:00"
+    },
+    "twahadayo88-cloud/student-management-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:46:37.820918+00:00"
+    },
+    "zhiqiu66/makefun-clean-hourly-solana-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T06:46:37.801797+00:00"
+    },
+    "liure12345678/makefun-solana-meanrev": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T06:46:37.802018+00:00"
+    },
+    "Turjo101365/AgentWallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ccb72d627e8079fd1e19f2ad",
+      "exp": "2026-12-27T06:46:37.802111+00:00"
+    },
+    "DexploitV1/dexploit-trading-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f1d5819fdf62f6fcb371620a",
+      "exp": "2026-12-27T06:46:37.810571+00:00"
+    },
+    "Bishopukpai/Paynexa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d71c2d89ca53f07fdd1354cf",
+      "exp": "2026-12-27T06:46:37.820587+00:00"
+    },
+    "DexploitV1/dexploit-alerts-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f1d5819fdf62f6fcb371620a",
+      "exp": "2026-12-27T06:46:37.810662+00:00"
     }
   },
   "etags": {
@@ -67685,9 +67733,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 247,
+  "defillama_offset": 327,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1530
+  "query_cursor": 10,
+  "cycle": 1531
 }
