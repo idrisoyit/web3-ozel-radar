@@ -37553,6 +37553,54 @@
       "reason": "no_reward_signal",
       "hash": "69184022effe6f18b7b72a3d",
       "exp": "2026-12-27T04:11:22.323089+00:00"
+    },
+    "hioraeriska/clean-tide-anneal-dec23-v6": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2614074800cc0cd71757c20",
+      "exp": "2026-12-27T04:21:30.916748+00:00"
+    },
+    "muhammadaldy198/residual-ember-4827": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T04:21:30.916996+00:00"
+    },
+    "TonyWanders/solana-1h-paper-20261222": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T04:21:30.920721+00:00"
+    },
+    "critorino/critorino": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b2c6569b6a1bc0a1214bab56",
+      "exp": "2026-12-27T04:21:30.917667+00:00"
+    },
+    "Fiendglerejuvenate/aczupz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T04:21:30.920927+00:00"
+    },
+    "Shah-Limon/celo-celoguard-8004": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "200f7aacbe7c202bd52c556c",
+      "exp": "2026-12-27T04:21:30.927122+00:00"
+    },
+    "TonyWanders/solana-1h-paper-20261223": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T04:21:30.916458+00:00"
+    },
+    "ravendummy002/solana-paper-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T04:21:30.921088+00:00"
     }
   },
   "etags": {
@@ -67016,9 +67064,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 249,
+  "defillama_offset": 329,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1501
+  "query_cursor": 4,
+  "cycle": 1502
 }
