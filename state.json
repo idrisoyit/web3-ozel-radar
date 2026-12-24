@@ -40306,6 +40306,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T13:27:02.691165+00:00"
+    },
+    "otassh/p2p": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "20ec5bb0d3589c8299aca410",
+      "exp": "2026-12-27T13:31:47.109806+00:00"
+    },
+    "Ethippie/hippie-recovery-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T13:31:47.111543+00:00"
+    },
+    "nadirblazesoar/xlsodx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-27T13:31:47.110848+00:00"
+    },
+    "mbordash/solana-ping-pong-mm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "123783d39664bd05eb9c2d49",
+      "exp": "2026-12-27T13:31:47.111046+00:00"
     }
   },
   "etags": {
@@ -69801,9 +69825,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 130,
+  "defillama_offset": 210,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1611
+  "query_cursor": 8,
+  "cycle": 1612
 }
