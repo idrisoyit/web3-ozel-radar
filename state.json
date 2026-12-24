@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "keenpuma9i6rda/how-to-configure-aave-arbitrage-bot-loan-execution@12b6d1f180d53c65d5207c193eb06e9eb7025449": "2026-12-22T03:20:50.659183+00:00",
     "solarbadgerhove6952/defi-arbitrage-bot-development-basics@67bb4344284d20a98eee741a513b908f01f36fc2": "2026-12-22T03:20:50.698987+00:00",
     "Supervale756268/how-to-create-defi-arbitrage-bot-trade-plans@291e7fc598a302d95a108b03d3df3a3d9c209dbc": "2026-12-22T03:20:50.700121+00:00",
     "koalabay649825/how-to-create-arbitrage-bot-compilation-workflow@089cc5bdb183713cd92d0204bc8e704aca7722d3": "2026-12-22T03:20:50.709319+00:00",
@@ -6001,7 +6000,8 @@
     "vectorialdata/terminal-mcp@3d46f8bd3291c47c208141d66f77d2d0c3181628": "2026-12-23T22:21:29.773671+00:00",
     "HipoFinance/website@9c4ae80832983d15f885f18e9889333ecdf560c7": "2026-12-23T23:52:13.077545+00:00",
     "corsur/swarm-tips@63a5f90f103ef671458e36885c71f3ab81394c85": "2026-12-24T00:46:00.615978+00:00",
-    "vectorialdata/terminal-mcp@a8a3aa695970bcb4b05a27a30acf4bb408292aec": "2026-12-24T00:51:45.095360+00:00"
+    "vectorialdata/terminal-mcp@a8a3aa695970bcb4b05a27a30acf4bb408292aec": "2026-12-24T00:51:45.095360+00:00",
+    "corsur/swarm-tips@b168d8eb08a44f140082f3355785ae60702af799": "2026-12-24T00:55:32.345984+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "63a5f90f103ef671458e36885c71f3ab81394c85"
+      "last_sha": "b168d8eb08a44f140082f3355785ae60702af799"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -36244,6 +36244,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T00:51:45.109131+00:00"
+    },
+    "renprayoga/u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T00:56:17.900727+00:00"
+    },
+    "mikeytenji/u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346c3892a4083117b8764c95",
+      "exp": "2026-12-27T00:56:17.900886+00:00"
+    },
+    "0xNyk/ledger-pq-sram-bench": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T00:56:17.914369+00:00"
+    },
+    "0xNyk/solana-pq-benchmarks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T00:56:17.914802+00:00"
     }
   },
   "etags": {
@@ -36839,7 +36863,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"fc18b540d4441adea47ef406dd13f713312027c18d759585455d5e9a0730b137\"",
+    "commit:corsur/swarm-tips:main": "\"44ef018d4f2c38b728686e5825a052498dbdd4669800ab84a64fbd9d20487dd5\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -44239,32 +44263,32 @@
     "SaabFi": "2026-12-24T00:30:58.008701+00:00",
     "taoshidev": "2026-12-24T00:30:58.008701+00:00",
     "jpretak": "2026-12-24T00:30:58.008701+00:00",
-    "erdemsaikhan-718": "2026-12-23T12:31:09.769798+00:00",
-    "madebyshun": "2026-12-23T12:31:09.769798+00:00",
-    "Supro-Finance": "2026-12-23T12:31:09.769798+00:00",
-    "apexl4": "2026-12-23T12:31:09.769798+00:00",
-    "starkware-libs": "2026-12-23T12:31:09.769798+00:00",
-    "SpinOnRH": "2026-12-23T12:31:09.769798+00:00",
-    "Plether-Fi": "2026-12-23T12:31:09.769798+00:00",
-    "hermes-xyz": "2026-12-23T12:31:09.769798+00:00",
-    "mintterminal": "2026-12-23T12:31:09.769798+00:00",
-    "MeritSwap": "2026-12-23T12:31:09.769798+00:00",
-    "Goton-Labs": "2026-12-23T12:31:09.769798+00:00",
-    "retain-count": "2026-12-23T12:31:09.769798+00:00",
-    "bower-stake": "2026-12-23T12:31:09.769798+00:00",
-    "prigo1977": "2026-12-23T12:31:09.769798+00:00",
-    "BulmoLabs": "2026-12-23T12:31:09.769798+00:00",
-    "Onrail": "2026-12-23T12:31:09.769798+00:00",
-    "lockoutgate": "2026-12-23T12:31:09.769798+00:00",
-    "fobodotfun": "2026-12-23T12:31:09.769798+00:00",
-    "0xheiy": "2026-12-23T12:31:09.769798+00:00",
-    "bagwatcherxrpl": "2026-12-23T12:31:09.769798+00:00",
-    "pathdecay": "2026-12-23T12:31:09.769798+00:00",
-    "L2PASS": "2026-12-23T12:31:09.769798+00:00",
-    "looputo-finance": "2026-12-23T12:31:09.769798+00:00",
-    "fomotsar-commits": "2026-12-23T12:31:09.769798+00:00",
-    "mriusd": "2026-12-23T12:31:09.769798+00:00",
-    "StableTechnologies": "2026-12-23T12:31:09.769798+00:00",
+    "erdemsaikhan-718": "2026-12-24T00:55:33.290656+00:00",
+    "madebyshun": "2026-12-24T00:55:33.290656+00:00",
+    "Supro-Finance": "2026-12-24T00:55:33.290656+00:00",
+    "apexl4": "2026-12-24T00:55:33.290656+00:00",
+    "starkware-libs": "2026-12-24T00:55:33.290656+00:00",
+    "SpinOnRH": "2026-12-24T00:55:33.290656+00:00",
+    "Plether-Fi": "2026-12-24T00:55:33.290656+00:00",
+    "hermes-xyz": "2026-12-24T00:55:33.290656+00:00",
+    "mintterminal": "2026-12-24T00:55:33.290656+00:00",
+    "MeritSwap": "2026-12-24T00:55:33.290656+00:00",
+    "Goton-Labs": "2026-12-24T00:55:33.290656+00:00",
+    "retain-count": "2026-12-24T00:55:33.290656+00:00",
+    "bower-stake": "2026-12-24T00:55:33.290656+00:00",
+    "prigo1977": "2026-12-24T00:55:33.290656+00:00",
+    "BulmoLabs": "2026-12-24T00:55:33.290656+00:00",
+    "Onrail": "2026-12-24T00:55:33.290656+00:00",
+    "lockoutgate": "2026-12-24T00:55:33.290656+00:00",
+    "fobodotfun": "2026-12-24T00:55:33.290656+00:00",
+    "0xheiy": "2026-12-24T00:55:33.290656+00:00",
+    "bagwatcherxrpl": "2026-12-24T00:55:33.290656+00:00",
+    "pathdecay": "2026-12-24T00:55:33.290656+00:00",
+    "L2PASS": "2026-12-24T00:55:33.290656+00:00",
+    "looputo-finance": "2026-12-24T00:55:33.290656+00:00",
+    "fomotsar-commits": "2026-12-24T00:55:33.290656+00:00",
+    "mriusd": "2026-12-24T00:55:33.290656+00:00",
+    "StableTechnologies": "2026-12-24T00:55:33.290656+00:00",
     "asentz-org": "2026-12-23T12:55:37.262295+00:00",
     "Sayed01740": "2026-12-23T12:55:37.262295+00:00",
     "regents-ai": "2026-12-23T12:55:37.262295+00:00",
@@ -65705,9 +65729,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 372,
+  "defillama_offset": 65,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1459
+  "query_cursor": 8,
+  "cycle": 1460
 }
