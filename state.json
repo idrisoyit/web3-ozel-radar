@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "alina-dev626/sol-hourly-anhtan@364d4185c56cd7c77aa3cec75ce3dbd481020032": "2026-12-22T03:26:10.736265+00:00",
     "hill010/solana-bars-paper-sprint@41b0c165f366a04d933e7a1b717ec26a29deea40": "2026-12-22T03:26:10.742364+00:00",
     "JulianRodriguezETH/SeventySeven@4b6063c3162785ebef98c4ba400a465ca92fac53": "2026-12-22T03:26:10.744000+00:00",
     "aangerk/solana-dec22-20261222@6517a83e94803f9e3e6531ad17a46c40e1a4594f": "2026-12-22T03:26:10.779942+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@cb3005daf1f2c6f6efc97077b869df17999a1cfc": "2026-12-24T10:01:18.184530+00:00",
     "corsur/swarm-tips@53ff974b4d6479951e50538b87aabbeaeab607d4": "2026-12-24T10:10:42.353865+00:00",
     "UnrigProtocol/unrig-contracts@56fc314551c4e21a5af96349f170dc0dd111e528": "2026-12-24T10:10:43.138855+00:00",
-    "UnrigProtocol/unrig-contracts@6063ad9ba537f560f35b4266de604cd591c3d256": "2026-12-24T10:35:40.658790+00:00"
+    "UnrigProtocol/unrig-contracts@6063ad9ba537f560f35b4266de604cd591c3d256": "2026-12-24T10:35:40.658790+00:00",
+    "HipoFinance/website@49d429cd903212428896e1038acb12fcbe43c867": "2026-12-24T12:16:50.028613+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6788,11 +6788,11 @@
     },
     "HipoFinance/website": {
       "open": false,
-      "exp": "2026-12-23T19:32:34.073889+00:00"
+      "exp": "2026-12-26T12:16:51.894956+00:00"
     },
     "HipoFinance/borrower": {
       "open": false,
-      "exp": "2026-12-23T19:32:34.069977+00:00"
+      "exp": "2026-12-26T12:16:51.901071+00:00"
     },
     "HipoFinance/contract": {
       "open": false,
@@ -7693,7 +7693,7 @@
         "homepage": "https://hipo.finance/",
         "reward_snippet": "announces it. Hipo pays security researchers who find and privately report bugs in its liquid staking contracts on TON. A critical bug can earn up to $100,000 , paid in HPO. Severity Reward Critical 10% of the funds at risk, at least $10,000 and up to $100,000"
       },
-      "exp": "2026-12-24T11:52:03.080471+00:00"
+      "exp": "2026-12-26T00:16:50.028617+00:00"
     },
     "HipoFinance/borrower": {
       "ok": true,
@@ -7712,7 +7712,7 @@
         "homepage": "https://hipo.finance",
         "reward_snippet": "announces it. Hipo pays security researchers who find and privately report bugs in its liquid staking contracts on TON. A critical bug can earn up to $100,000 , paid in HPO. Severity Reward Critical 10% of the funds at risk, at least $10,000 and up to $100,000"
       },
-      "exp": "2026-12-24T11:52:02.797467+00:00"
+      "exp": "2026-12-26T00:16:50.030843+00:00"
     },
     "HipoFinance/contract": {
       "ok": true,
@@ -23942,7 +23942,7 @@
         "homepage": "https://hipo.finance",
         "reward_snippet": "announces it. Hipo pays security researchers who find and privately report bugs in its liquid staking contracts on TON. A critical bug can earn up to $100,000 , paid in HPO. Severity Reward Critical 10% of the funds at risk, at least $10,000 and up to $100,000"
       },
-      "exp": "2026-12-24T11:52:03.330232+00:00"
+      "exp": "2026-12-26T00:16:50.032575+00:00"
     },
     "aurafinance/aura-challenges": {
       "ok": false,
@@ -23996,7 +23996,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.571529+00:00"
+      "exp": "2026-12-26T00:16:50.024761+00:00"
     },
     "0xTwyne/twyne-liquidation-bot": {
       "ok": true,
@@ -24014,7 +24014,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.458864+00:00"
+      "exp": "2026-12-26T00:16:50.019556+00:00"
     },
     "0xTwyne/twyne-shield": {
       "ok": true,
@@ -24032,7 +24032,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.515153+00:00"
+      "exp": "2026-12-26T00:16:50.020039+00:00"
     },
     "0xTwyne/twyne-dune-indexer": {
       "ok": true,
@@ -24050,7 +24050,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.570875+00:00"
+      "exp": "2026-12-26T00:16:50.022683+00:00"
     },
     "0xTwyne/aave-v3-aToken-wrapper": {
       "ok": true,
@@ -24068,7 +24068,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.569791+00:00"
+      "exp": "2026-12-26T00:16:50.021531+00:00"
     },
     "0xTwyne/twyne-contracts-v1": {
       "ok": true,
@@ -24086,7 +24086,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.468255+00:00"
+      "exp": "2026-12-26T00:16:50.019836+00:00"
     },
     "across-protocol/skills": {
       "ok": false,
@@ -24110,7 +24110,7 @@
         "homepage": "https://twyne.xyz/",
         "reward_snippet": "View Security Docs Best Practices Regular third-party security audits Bug bounty programs Continuous monitoring and alerting Report a Vulnerability If you have discovered"
       },
-      "exp": "2026-12-24T11:52:02.436295+00:00"
+      "exp": "2026-12-26T00:16:50.019431+00:00"
     },
     "Fluxion-Exchange/v3-core": {
       "ok": false,
@@ -39852,6 +39852,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T12:11:24.368508+00:00"
+    },
+    "DrFreeman001/vault-hud": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:16:50.058035+00:00"
+    },
+    "dwijendrapydimarri-collab/FixHua": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "241899c1ec996a8a06587d5e",
+      "exp": "2026-12-27T12:16:50.057935+00:00"
+    },
+    "kilomene/meme-project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3aadc925201db2b0869f36b1",
+      "exp": "2026-12-27T12:16:51.382713+00:00"
+    },
+    "anchoys1337/sol-monik": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T12:16:51.328560+00:00"
     }
   },
   "etags": {
@@ -42634,7 +42658,7 @@
     "commit:paranoiadelirante/poolguard:main": "\"f610558c0d7ae3c198b9c96b9283766543399751b4b66843987d01342419c1b4\"",
     "commit:solpulsedata/solpulsedata-mcp:main": "\"dfe150e719fe896be09b3322b8ce9a36651850f5d42298649f49fc15303e9602\"",
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
-    "commit:HipoFinance/website:main": "\"d447e657de47faa6ffec175156252e5f5bddf29b1431ae2907be990ca8aea71d\"",
+    "commit:HipoFinance/website:main": "\"aca8f3ee29e55ff5eeda0a8d32dc8d9f5c14999c3db344220b5ce6640f18a5a1\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
     "commit:HipoFinance/contract:main": "\"600807c6c2f3378ed32855a58478eb8b0e1624bb27b82702171ceddcfbcbe399\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
@@ -47578,59 +47602,59 @@
     "galacticcouncil": "2026-12-24T00:35:33.003685+00:00",
     "kinetic-market": "2026-12-24T00:35:33.003685+00:00",
     "pumpbtc": "2026-12-24T00:35:33.003685+00:00",
-    "DAMM-Cap": "2026-12-24T00:15:44.327962+00:00",
-    "Paimon-R-D": "2026-12-24T00:15:44.327962+00:00",
-    "Gearbox-protocol": "2026-12-24T00:15:44.327962+00:00",
-    "project-serum": "2026-12-24T00:15:44.327962+00:00",
-    "SerumTaxTime": "2026-12-24T00:15:44.327962+00:00",
-    "Ankr-network": "2026-12-24T00:15:44.327962+00:00",
-    "flexmeow": "2026-12-24T00:15:44.327962+00:00",
-    "GooseFarmLabs": "2026-12-24T00:15:44.327962+00:00",
-    "vesuxyz": "2026-12-24T00:15:44.327962+00:00",
-    "glifio": "2026-12-24T00:15:44.327962+00:00",
-    "Proxy-Protocol": "2026-12-24T00:15:44.327962+00:00",
-    "money-on-chain": "2026-12-24T00:15:44.327962+00:00",
-    "FstSwapDex": "2026-12-24T00:15:44.327962+00:00",
-    "t3tris-finance": "2026-12-24T00:15:44.327962+00:00",
-    "harvest-finance": "2026-12-24T00:15:44.327962+00:00",
-    "harvestfi": "2026-12-24T00:15:44.327962+00:00",
-    "YieldFiLabs": "2026-12-24T00:15:44.327962+00:00",
-    "superform-xyz": "2026-12-24T00:15:44.327962+00:00",
-    "AcronymFoundation": "2026-12-24T00:15:44.327962+00:00",
-    "SolomonLabs": "2026-12-24T00:15:44.327962+00:00",
-    "celer-network": "2026-12-24T00:15:44.327962+00:00",
-    "noble-assets": "2026-12-24T00:15:44.327962+00:00",
-    "exactly": "2026-12-24T00:15:44.327962+00:00",
-    "Avantis-Labs": "2026-12-24T00:15:44.327962+00:00",
-    "MonolithMarket": "2026-12-23T23:51:01.899281+00:00",
-    "0xTwyne": "2026-12-23T23:51:01.899281+00:00",
-    "streamflow-finance": "2026-12-24T00:15:44.327962+00:00",
-    "Growi-DeFi": "2026-12-23T23:51:01.899281+00:00",
-    "SetProtocol": "2026-12-23T23:51:01.899281+00:00",
-    "HipoFinance": "2026-12-23T23:51:01.899281+00:00",
-    "aurafinance": "2026-12-23T23:51:01.899281+00:00",
-    "across-protocol": "2026-12-23T23:51:01.899281+00:00",
-    "symbiosis-finance": "2026-12-23T23:51:01.899281+00:00",
-    "anthias-labs": "2026-12-23T23:51:01.899281+00:00",
-    "infrared-dao": "2026-12-23T23:51:01.899281+00:00",
+    "DAMM-Cap": "2026-12-24T12:15:45.426976+00:00",
+    "Paimon-R-D": "2026-12-24T12:15:45.426976+00:00",
+    "Gearbox-protocol": "2026-12-24T12:15:45.426976+00:00",
+    "project-serum": "2026-12-24T12:15:45.426976+00:00",
+    "SerumTaxTime": "2026-12-24T12:15:45.426976+00:00",
+    "Ankr-network": "2026-12-24T12:15:45.426976+00:00",
+    "flexmeow": "2026-12-24T12:15:45.426976+00:00",
+    "GooseFarmLabs": "2026-12-24T12:15:45.426976+00:00",
+    "vesuxyz": "2026-12-24T12:15:45.426976+00:00",
+    "glifio": "2026-12-24T12:15:45.426976+00:00",
+    "Proxy-Protocol": "2026-12-24T12:15:45.426976+00:00",
+    "money-on-chain": "2026-12-24T12:15:45.426976+00:00",
+    "FstSwapDex": "2026-12-24T12:15:45.426976+00:00",
+    "t3tris-finance": "2026-12-24T12:15:45.426976+00:00",
+    "harvest-finance": "2026-12-24T12:15:45.426976+00:00",
+    "harvestfi": "2026-12-24T12:15:45.426976+00:00",
+    "YieldFiLabs": "2026-12-24T12:15:45.426976+00:00",
+    "superform-xyz": "2026-12-24T12:15:45.426976+00:00",
+    "AcronymFoundation": "2026-12-24T12:15:45.426976+00:00",
+    "SolomonLabs": "2026-12-24T12:15:45.426976+00:00",
+    "celer-network": "2026-12-24T12:15:45.426976+00:00",
+    "noble-assets": "2026-12-24T12:15:45.426976+00:00",
+    "exactly": "2026-12-24T12:15:45.426976+00:00",
+    "Avantis-Labs": "2026-12-24T12:15:45.426976+00:00",
+    "MonolithMarket": "2026-12-24T12:15:45.426976+00:00",
+    "0xTwyne": "2026-12-24T12:15:45.426976+00:00",
+    "streamflow-finance": "2026-12-24T12:15:45.426976+00:00",
+    "Growi-DeFi": "2026-12-24T12:15:45.426976+00:00",
+    "SetProtocol": "2026-12-24T12:15:45.426976+00:00",
+    "HipoFinance": "2026-12-24T12:15:45.426976+00:00",
+    "aurafinance": "2026-12-24T12:15:45.426976+00:00",
+    "across-protocol": "2026-12-24T12:15:45.426976+00:00",
+    "symbiosis-finance": "2026-12-24T12:15:45.426976+00:00",
+    "anthias-labs": "2026-12-24T12:15:45.426976+00:00",
+    "infrared-dao": "2026-12-24T12:15:45.426976+00:00",
     "Badger-Finance": "2026-12-24T00:20:45.834869+00:00",
-    "Fluxion-Exchange": "2026-12-23T23:51:01.899281+00:00",
-    "wildcat-finance": "2026-12-23T23:51:01.899281+00:00",
-    "MorpheusAIs": "2026-12-23T23:51:01.899281+00:00",
-    "GainsNetwork": "2026-12-23T23:51:01.899281+00:00",
-    "eqbtech": "2026-12-23T23:51:01.899281+00:00",
-    "tinymanorg": "2026-12-23T23:51:01.899281+00:00",
-    "orbit-chain": "2026-12-23T23:51:01.899281+00:00",
-    "bifrost-platform": "2026-12-23T23:51:01.899281+00:00",
-    "osmosis-labs": "2026-12-23T23:51:01.899281+00:00",
-    "KTON-IO": "2026-12-23T23:51:01.899281+00:00",
-    "BeltFi": "2026-12-23T23:51:01.899281+00:00",
+    "Fluxion-Exchange": "2026-12-24T12:15:45.426976+00:00",
+    "wildcat-finance": "2026-12-24T12:15:45.426976+00:00",
+    "MorpheusAIs": "2026-12-24T12:15:45.426976+00:00",
+    "GainsNetwork": "2026-12-24T12:15:45.426976+00:00",
+    "eqbtech": "2026-12-24T12:15:45.426976+00:00",
+    "tinymanorg": "2026-12-24T12:15:45.426976+00:00",
+    "orbit-chain": "2026-12-24T12:15:45.426976+00:00",
+    "bifrost-platform": "2026-12-24T12:15:45.426976+00:00",
+    "osmosis-labs": "2026-12-24T12:15:45.426976+00:00",
+    "KTON-IO": "2026-12-24T12:15:45.426976+00:00",
+    "BeltFi": "2026-12-24T12:15:45.426976+00:00",
     "superfluid-finance": "2026-12-24T11:55:34.120080+00:00",
-    "thesis": "2026-12-23T23:51:01.899281+00:00",
+    "thesis": "2026-12-24T12:15:45.426976+00:00",
     "harmonixfi": "2026-12-24T11:55:34.120080+00:00",
-    "AlphaX-Protocol": "2026-12-23T23:51:01.899281+00:00",
-    "autofarmnetwork": "2026-12-23T23:51:01.899281+00:00",
-    "viresfinance": "2026-12-23T23:51:01.899281+00:00",
+    "AlphaX-Protocol": "2026-12-24T12:15:45.426976+00:00",
+    "autofarmnetwork": "2026-12-24T12:15:45.426976+00:00",
+    "viresfinance": "2026-12-24T12:15:45.426976+00:00",
     "Gravity-Bridge": "2026-12-24T11:55:34.120080+00:00",
     "Mole-Fi": "2026-12-24T11:55:34.120080+00:00",
     "NawaTeam": "2026-12-24T11:55:34.120080+00:00",
@@ -69346,9 +69370,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 100,
+  "defillama_offset": 180,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1596
+  "query_cursor": 6,
+  "cycle": 1597
 }
