@@ -42300,6 +42300,24 @@
       "reason": "no_reward_signal",
       "hash": "33685c1ffb3aa00947eef8ea",
       "exp": "2026-12-27T20:11:33.607808+00:00"
+    },
+    "jettoptx/poa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8245399cd6c2b14635d8369f",
+      "exp": "2026-12-27T20:16:33.843030+00:00"
+    },
+    "Ute187/Kaiser.charon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3af9b82ba94395e8bed83b30",
+      "exp": "2026-12-27T20:16:33.849393+00:00"
+    },
+    "lampd-main/solana-narrative-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T20:16:33.849697+00:00"
     }
   },
   "etags": {
@@ -71796,9 +71814,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 60,
+  "defillama_offset": 140,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1693
+  "query_cursor": 4,
+  "cycle": 1694
 }
