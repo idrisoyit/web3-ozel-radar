@@ -36832,6 +36832,90 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-27T02:31:55.200955+00:00"
+    },
+    "kampungamanah/hourly-sol-b32": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:36:26.141610+00:00"
+    },
+    "hxf0618/mf-sol-dec23-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:36:26.146564+00:00"
+    },
+    "hxf0618/mf-sol-clean-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:36:26.142050+00:00"
+    },
+    "hxf0618/mf-sol-hourly-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:36:26.141960+00:00"
+    },
+    "hioraeriska/soldec22-fine-anneal-v4": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cb83825c36c37634d9296617",
+      "exp": "2026-12-27T02:36:26.141685+00:00"
+    },
+    "valdodamanik12-blip/clean-hourly-solana-dec24": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:36:26.159636+00:00"
+    },
+    "valdodamanik12-blip/solana-1h-bar-paper-sprint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:36:26.147521+00:00"
+    },
+    "Chenxuan-Xie/makefun-solana-06360413": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cdc0df0b284d99d7ae715be2",
+      "exp": "2026-12-27T02:36:26.152832+00:00"
+    },
+    "Chenxuan-Xie/makefun-solana-fa2d5333": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:36:26.158396+00:00"
+    },
+    "jesuisjony/ichiro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T02:36:26.159818+00:00"
+    },
+    "Vickilo01/ctmart-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f9ce65d10c5575966b4bf963",
+      "exp": "2026-12-27T02:36:26.173195+00:00"
+    },
+    "mellow-otter-7319/solana-dip-reserve-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-27T02:36:26.158739+00:00"
+    },
+    "KyoruuR/solana-1h-dec23-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "69184022effe6f18b7b72a3d",
+      "exp": "2026-12-27T02:36:26.147030+00:00"
+    },
+    "happybigmtn/coremine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "815153cea3445b4d5857db1a",
+      "exp": "2026-12-27T02:36:26.141391+00:00"
     }
   },
   "etags": {
@@ -66293,9 +66377,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 117,
+  "defillama_offset": 197,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1480
+  "query_cursor": 14,
+  "cycle": 1481
 }
