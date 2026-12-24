@@ -38822,6 +38822,18 @@
       "reason": "no_reward_signal",
       "hash": "451a44489f521b20be155280",
       "exp": "2026-12-27T08:41:35.271039+00:00"
+    },
+    "UEddy/Postern": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5ad859c3a7251ebd2d612ba7",
+      "exp": "2026-12-27T08:46:34.113696+00:00"
+    },
+    "shreya9876-ambi/trustverse_2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-27T08:46:34.109154+00:00"
     }
   },
   "etags": {
@@ -68286,9 +68298,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 232,
+  "defillama_offset": 312,
   "last_defillama_sync": "2026-12-23T23:10:56.043681+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1554
+  "query_cursor": 10,
+  "cycle": 1555
 }
