@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Twigpine/openlaunch@9b9551f6e8fabf2fe0c66469a159879812700fab": "2026-12-22T03:26:14.073322+00:00",
     "MrDraxxen/memecoin-scanner@97ed7d1372214aa3336ef7b4331231923bd38d43": "2026-12-22T03:26:14.175174+00:00",
     "vaipakam/vaipakam@bb7f21ad891c08009d37de49ffe2545d3947bd8b": "2026-12-22T03:26:14.363517+00:00",
     "medellin87/auto-trade-solana@e10ec37dab2c082b6b987cec8a0b4e6cf885e8e8": "2026-12-22T03:26:14.736178+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@ee235340a1aca67280a1058ff234f2113cb61663": "2026-12-24T21:35:30.301097+00:00",
     "qsdm-tech/QSDM@c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135": "2026-12-24T21:50:41.187121+00:00",
     "bolyra/bolyra@5445d054f17fe015e9a0f806dd807933a9035f3d": "2026-12-24T22:20:43.504339+00:00",
-    "bolyra/bolyra@6db163ab475b93f69c99f9adc0a6f24ca1d4b0a7": "2026-12-24T22:40:39.661255+00:00"
+    "bolyra/bolyra@6db163ab475b93f69c99f9adc0a6f24ca1d4b0a7": "2026-12-24T22:40:39.661255+00:00",
+    "qsdm-tech/QSDM@a61d587895ee10f352f2338989b169b9e05e0a48": "2026-12-24T22:55:31.954611+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "c1f55e81d77d87c89c40bb521a9c8d0a1a8c7135"
+      "last_sha": "a61d587895ee10f352f2338989b169b9e05e0a48"
     },
     "otter-sec/anchor": {
       "branch": "master",
@@ -6646,7 +6646,7 @@
     "UnrigProtocol/unrig-contracts": "2026-12-23T06:25:47.220725+00:00",
     "JupiterMetaLabs/jmdn": "2026-12-24T04:50:49.750700+00:00",
     "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00",
-    "qsdm-tech/QSDM": "2026-12-24T21:01:01.314741+00:00",
+    "qsdm-tech/QSDM": "2026-12-24T22:55:31.954611+00:00",
     "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00"
   },
   "pvr_cache": {
@@ -50521,7 +50521,7 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"b17a11469e914fa1944e5a8aa1cf61ae9b75f72c825f3891439f5e3c95da444e\"",
-    "commit:qsdm-tech/QSDM:main": "\"d910eba52e368b93d1aa385307b3e92a5f7f31bda38d0c7e208075e4b7b9c1a9\"",
+    "commit:qsdm-tech/QSDM:main": "\"54489377cb34f22c9757cb47ac1c858d89947d694b3853ce31102d6b20f5dcf4\"",
     "rel:qsdm-tech/QSDM": "\"fcf46081d9af6cba5e7f0de20e03443ecd67b634999b5420545a91bf78851c2f\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
@@ -72318,9 +72318,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 360,
+  "defillama_offset": 50,
   "last_defillama_sync": "2026-12-24T11:15:39.264356+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1726
+  "query_cursor": 2,
+  "cycle": 1727
 }
