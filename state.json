@@ -47059,6 +47059,18 @@
       "reason": "platform",
       "hash": "ce99948aed7db8487967d1ee",
       "exp": "2027-01-01T10:01:59.157152+00:00"
+    },
+    "agungvg/perpshield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e236f7ed30f41a66d2c5c4a7",
+      "exp": "2026-12-28T10:06:36.299912+00:00"
+    },
+    "JaRiex11/Cryptomons": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:06:36.302049+00:00"
     }
   },
   "etags": {
@@ -76569,9 +76581,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 187,
+  "defillama_offset": 267,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1860
+  "query_cursor": 6,
+  "cycle": 1861
 }
