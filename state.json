@@ -11316,7 +11316,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fb2d1308d713930f2ed8514f",
-      "exp": "2026-12-25T11:38:25.457378+00:00"
+      "exp": "2026-12-28T20:31:41.639179+00:00"
     },
     "meimght-cmyk/mei-vault": {
       "ok": false,
@@ -14081,8 +14081,8 @@
     "0xNyk/solana-pq-readiness": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "5152d326256b0e7b4c973fa1",
-      "exp": "2026-12-25T12:35:12.063042+00:00"
+      "hash": "167921548b2913541120741f",
+      "exp": "2026-12-28T20:31:41.639495+00:00"
     },
     "mr-bhuvaneswaran/farmcoin-token-sale": {
       "ok": false,
@@ -49447,6 +49447,12 @@
       "reason": "no_reward_signal",
       "hash": "ed7481ccd47b0bd2f459cfac",
       "exp": "2026-12-28T20:21:29.592078+00:00"
+    },
+    "aoveidt/defi-markets-academy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:31:41.642624+00:00"
     }
   },
   "etags": {
@@ -78957,9 +78963,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 176,
+  "defillama_offset": 256,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1986
+  "query_cursor": 10,
+  "cycle": 1987
 }
