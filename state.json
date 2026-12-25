@@ -46593,6 +46593,24 @@
       "reason": "no_reward_signal",
       "hash": "14d391efa3c86e3592243f00",
       "exp": "2026-12-28T08:06:29.246061+00:00"
+    },
+    "naviprotocol/navi-smart-contracts": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "f132ecc0a5072706a7247351",
+      "exp": "2027-01-01T08:11:18.323736+00:00"
+    },
+    "stackmasteraliza/metamask-wallet-integration": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d6b77e90f391883b8818d1c5",
+      "exp": "2026-12-28T08:11:18.317887+00:00"
+    },
+    "adtpryd/solana-ath-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:11:18.326320+00:00"
     }
   },
   "etags": {
@@ -76103,9 +76121,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 292,
+  "defillama_offset": 372,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1837
+  "query_cursor": 4,
+  "cycle": 1838
 }
