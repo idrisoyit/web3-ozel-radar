@@ -49453,6 +49453,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T20:31:41.642624+00:00"
+    },
+    "3esign/the-forge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c93651a4258bd23b71253cd2",
+      "exp": "2026-12-28T20:41:23.378248+00:00"
+    },
+    "antoharemiz-design/polymarket-oracle-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:41:23.377766+00:00"
+    },
+    "Fahad-Dezloper/overseas": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea79b15b50101d849d573558",
+      "exp": "2026-12-28T20:41:23.363332+00:00"
+    },
+    "0xJ1nn/solana-rpc-resilient": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:41:23.376942+00:00"
+    },
+    "sand-devsol/solana-wallet-widget": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:41:23.372831+00:00"
+    },
+    "0xJ1nn/jupiter-swap-python": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:41:23.373678+00:00"
     }
   },
   "etags": {
@@ -78963,9 +78999,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 336,
+  "defillama_offset": 28,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1988
+  "query_cursor": 6,
+  "cycle": 1989
 }
