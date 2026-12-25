@@ -44069,6 +44069,60 @@
       "reason": "no_reward_signal",
       "hash": "c125f20d2584a70822355b80",
       "exp": "2026-12-28T01:26:12.220280+00:00"
+    },
+    "evanmedi91/solana-bar-wave2-trend-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:31:34.021912+00:00"
+    },
+    "bede328/solana-1h-anchor-washout-ec0ccdcc": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "a9a7184be684884a16955cc7",
+      "exp": "2027-01-01T01:31:34.021710+00:00"
+    },
+    "Gading123-alt/solana-broad-dip-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:31:34.024700+00:00"
+    },
+    "vivekanope123/crosscurrent-ratio-sol-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:31:34.020387+00:00"
+    },
+    "kushwahaamar-dev/doc-classifier": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "74413c6d7a28d36aff90ce3c",
+      "exp": "2026-12-28T01:31:34.036708+00:00"
+    },
+    "0xCamax/gas_tests": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:31:34.040169+00:00"
+    },
+    "Gading123-alt/washout-dip-sol-hourly-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:31:34.021191+00:00"
+    },
+    "d333ko23/hoproyale": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f28c611fbb9f6f200e61fa82",
+      "exp": "2026-12-28T01:31:34.040971+00:00"
+    },
+    "cl-unrc-lab/Solidity-ModelChecking": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:31:34.032204+00:00"
     }
   },
   "etags": {
@@ -73579,9 +73633,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 116,
+  "defillama_offset": 196,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1757
+  "query_cursor": 4,
+  "cycle": 1758
 }
