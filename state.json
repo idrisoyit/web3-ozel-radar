@@ -19929,7 +19929,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:46:51.326208+00:00"
+      "exp": "2026-12-28T16:26:21.989870+00:00"
     },
     "MintwareDevelopers/Mintware-Beta": {
       "ok": false,
@@ -48657,6 +48657,12 @@
       "reason": "no_reward_signal",
       "hash": "046a261136bac4fc58e72cf7",
       "exp": "2026-12-28T16:21:34.419671+00:00"
+    },
+    "raphaelbgr/solana-token-check": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5e5c7e0ada14714b3a1c5185",
+      "exp": "2026-12-28T16:26:21.990080+00:00"
     }
   },
   "etags": {
@@ -78167,9 +78173,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 136,
+  "defillama_offset": 216,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1937
+  "query_cursor": 12,
+  "cycle": 1938
 }
