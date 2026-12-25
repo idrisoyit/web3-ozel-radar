@@ -43667,6 +43667,42 @@
       "reason": "no_reward_signal",
       "hash": "1e4155caa858bdb5e24cdc20",
       "exp": "2026-12-28T00:46:24.640648+00:00"
+    },
+    "rma-wav/solana-1h-wave2-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:50:14.659464+00:00"
+    },
+    "testheroku000012-hub/solana-washout-ladder-frey": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:50:14.661663+00:00"
+    },
+    "rma-wav/hourly-sol-dec25-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T00:50:14.659275+00:00"
+    },
+    "piratedyan-02/makefun-solana-hourly-luna-dec25": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "b38f31a64a897a33b9097314",
+      "exp": "2027-01-01T00:50:14.658986+00:00"
+    },
+    "adzinsyariif/sol1h-1225-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:50:14.658290+00:00"
+    },
+    "darkrenaissance/darkfi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5986e23adc29d450693a7fd5",
+      "exp": "2026-12-28T00:50:14.642238+00:00"
     }
   },
   "etags": {
@@ -51527,14 +51563,14 @@
     "LiskHQ": "2026-12-24T12:45:44.260238+00:00",
     "DeFiGeek-Community": "2026-12-24T12:45:44.260238+00:00",
     "AugurProject": "2026-12-24T12:45:44.260238+00:00",
-    "tradecraft-fi": "2026-12-24T12:45:44.260238+00:00",
+    "tradecraft-fi": "2026-12-25T00:49:35.662231+00:00",
     "mitosis-org": "2026-12-24T12:45:44.260238+00:00",
-    "ForgeYields": "2026-12-24T12:45:44.260238+00:00",
-    "namifi": "2026-12-24T12:45:44.260238+00:00",
+    "ForgeYields": "2026-12-25T00:49:35.662231+00:00",
+    "namifi": "2026-12-25T00:49:35.662231+00:00",
     "Shui-LST": "2026-12-24T12:45:44.260238+00:00",
-    "ellipsis-finance": "2026-12-24T12:45:44.260238+00:00",
-    "thales-markets": "2026-12-24T12:45:44.260238+00:00",
-    "Rari-Capital": "2026-12-24T12:45:44.260238+00:00",
+    "ellipsis-finance": "2026-12-25T00:49:35.662231+00:00",
+    "thales-markets": "2026-12-25T00:49:35.662231+00:00",
+    "Rari-Capital": "2026-12-25T00:49:35.662231+00:00",
     "kunalabs-io": "2026-12-24T12:30:55.815136+00:00",
     "flexahq": "2026-12-25T00:25:34.371393+00:00",
     "citycoins": "2026-12-25T00:25:34.371393+00:00",
@@ -73177,9 +73213,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 254,
+  "defillama_offset": 334,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1749
+  "query_cursor": 4,
+  "cycle": 1750
 }
