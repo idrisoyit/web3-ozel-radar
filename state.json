@@ -14072,7 +14072,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:35:12.039169+00:00"
+      "exp": "2026-12-28T16:11:22.578902+00:00"
     },
     "0xNyk/solana-pq-readiness": {
       "ok": false,
@@ -16471,8 +16471,8 @@
     "elsoul/erpc-cli": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "12763e2beac222c59108feb2",
-      "exp": "2026-12-25T12:40:40.445510+00:00"
+      "hash": "c138c402d9694c76549b5394",
+      "exp": "2026-12-28T16:11:22.569813+00:00"
     },
     "yieldenjoyoors/podseq": {
       "ok": false,
@@ -17930,7 +17930,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3292c6daa5f2e8ab1ad331f4",
-      "exp": "2026-12-25T12:47:00.212153+00:00"
+      "exp": "2026-12-28T16:11:22.572957+00:00"
     },
     "molinknight/ai-creators-vault": {
       "ok": false,
@@ -48597,6 +48597,30 @@
       "reason": "no_reward_signal",
       "hash": "4a3eeb8724e9e879aba88079",
       "exp": "2026-12-28T16:06:17.591783+00:00"
+    },
+    "danangvivu/solana-1h-washed-out-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T16:11:22.580426+00:00"
+    },
+    "dadiengalfred/rift-relics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "73c3b338d1a39aa8eefb5e57",
+      "exp": "2026-12-28T16:11:22.587372+00:00"
+    },
+    "dadiengalfred/solana-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:11:22.583991+00:00"
+    },
+    "dadiengalfred/solana-explorer-main": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b13cd86b57f5052a3217a6da",
+      "exp": "2026-12-28T16:11:22.584186+00:00"
     }
   },
   "etags": {
@@ -78107,9 +78131,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 284,
+  "defillama_offset": 364,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1934
+  "query_cursor": 2,
+  "cycle": 1935
 }
