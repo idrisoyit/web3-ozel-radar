@@ -48621,6 +48621,42 @@
       "reason": "no_reward_signal",
       "hash": "b13cd86b57f5052a3217a6da",
       "exp": "2026-12-28T16:11:22.584186+00:00"
+    },
+    "AyushX1602/Real-Chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1193d60b949bc0e91f81c1b7",
+      "exp": "2026-12-28T16:21:34.400936+00:00"
+    },
+    "Safin00050/mintward": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5842660ca586d66809aaa218",
+      "exp": "2026-12-28T16:21:34.400469+00:00"
+    },
+    "dadiengalfred/XAIDEN-NFT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b65b9953f79311338a257098",
+      "exp": "2026-12-28T16:21:34.408445+00:00"
+    },
+    "dadiengalfred/verdict": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7794ae51ccad63918f0471fe",
+      "exp": "2026-12-28T16:21:34.409902+00:00"
+    },
+    "Afhannil/PeerLatch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:21:34.400801+00:00"
+    },
+    "akbar9696/sentra": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "046a261136bac4fc58e72cf7",
+      "exp": "2026-12-28T16:21:34.419671+00:00"
     }
   },
   "etags": {
@@ -78131,9 +78167,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 56,
+  "defillama_offset": 136,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1936
+  "query_cursor": 14,
+  "cycle": 1937
 }
