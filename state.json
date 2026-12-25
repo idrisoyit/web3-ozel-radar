@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@a7c5d0aac45377a3bcf2b22896cc025b206f7f79": "2026-12-22T03:26:21.312013+00:00",
     "kudsoleze7544/how-to-configure-web3-arbitrage-bot-offchain-components@187c6c0f6f1b3598a6ee4acd4c991408d8add444": "2026-12-22T03:26:21.354067+00:00",
     "Dujo6p9f7aa4/how-to-launch-arbitrage-bot-execution-parameters@ec1a44e5032930eba4b93e6ed9c4043cfd7ef1bd": "2026-12-22T03:26:21.835989+00:00",
     "Calm-harbor611529/how-to-understand-web3-arbitrage-bot-offchain-components@1234530afc9abd993145b536223c9debc7174fc5": "2026-12-22T03:26:22.013926+00:00",
@@ -6001,7 +6000,8 @@
     "HipoFinance/contract@7749ed4d86b6f8e90bacd0ae1655b64a6b089025": "2026-12-25T07:15:37.801365+00:00",
     "xnotok-ops/bounty-radar@3e53eb418c9c3a063b27a5c333e7f93a17a3f511": "2026-12-25T07:31:35.960758+00:00",
     "UnrigProtocol/unrig-contracts@3b7dddacc2fd70ccf739952d0bc7f5489898a06f": "2026-12-25T07:55:33.082424+00:00",
-    "armanalabsai/arlcoin.io@17378207c2b34945e4355c0aa7a54b0cad4e5cf9": "2026-12-25T08:15:38.105903+00:00"
+    "armanalabsai/arlcoin.io@17378207c2b34945e4355c0aa7a54b0cad4e5cf9": "2026-12-25T08:15:38.105903+00:00",
+    "UnrigProtocol/unrig-contracts@94ad04f35a3d076523acf4ff68eae0d40af2d5be": "2026-12-25T08:25:34.120225+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6596,7 +6596,7 @@
       "lang": "solidity",
       "stars": 0,
       "created_at": "2026-12-16T15:01:05Z",
-      "last_sha": "3b7dddacc2fd70ccf739952d0bc7f5489898a06f"
+      "last_sha": "94ad04f35a3d076523acf4ff68eae0d40af2d5be"
     },
     "JupiterMetaLabs/jmdn": {
       "branch": "main",
@@ -46647,6 +46647,24 @@
       "reason": "no_reward_signal",
       "hash": "1544bf780872e050fa4b6280",
       "exp": "2026-12-28T08:21:22.633881+00:00"
+    },
+    "grov442-cyber/halley": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "abe170698d8e836469b0dd43",
+      "exp": "2026-12-28T08:26:28.376237+00:00"
+    },
+    "truenorth-lj/plugin-sofinance": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2f221f4d026ec905df17d93d",
+      "exp": "2026-12-28T08:26:28.371027+00:00"
+    },
+    "pendle-finance/pendle-core-v2-public": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:26:28.385670+00:00"
     }
   },
   "etags": {
@@ -46887,7 +46905,7 @@
     "commit:OriginProtocol/origin-dollar:master": "\"c67de2148fc566ab65f3fa38317a176bd2a6daa8b645e6a82cb3a46d7d009a9c\"",
     "commit:vetro-protocol/vetro-contracts:main": "\"7493e16ab53e7cfba4d22d629b98a06c28c1f2e481fc25f989f32130b0072e90\"",
     "commit:lukso-network/lsp-smart-contracts:main": "\"36ec0785d67ab34cfee920c7a9005e218825880ab7213e8656fc317bb92421fb\"",
-    "commit:UnrigProtocol/unrig-contracts:main": "\"d748b37765f6264abecc6aadccb4f0fd99f7c259e9b6c94f1f16d155f6b76fe8\"",
+    "commit:UnrigProtocol/unrig-contracts:main": "\"12360e778816536c6cfdae8f5f071c35f0396d7b0981866f192cc2f352c52400\"",
     "commit:chaima982/smart-contract-conformance:main": "\"87244a8a23a2decd7bb3e38013842d8b5a9966c5e4d85c4be5df5e6a9afd4876\"",
     "commit:bluemagic0309/Pegasus-Launchpad:main": "\"aff7274e335345cce41620095166950e404b417677bee46be0764f14cca73e78\"",
     "commit:wwwaang3/veil-treasury:main": "\"7eb48542c6fc687e44079d17557db149236d30d65377121e9ec31204fb07f3af\"",
@@ -76157,9 +76175,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 143,
+  "defillama_offset": 223,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1840
+  "query_cursor": 14,
+  "cycle": 1841
 }
