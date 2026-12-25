@@ -19084,13 +19084,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3fbe02d35d3d63a7a78a9c26",
-      "exp": "2026-12-25T14:11:48.925095+00:00"
+      "exp": "2026-12-28T14:16:24.603179+00:00"
     },
     "forcescreenconceal83/dditji": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "2084998bb2d93a2168005642",
-      "exp": "2026-12-25T14:11:48.895319+00:00"
+      "exp": "2026-12-28T14:16:24.586998+00:00"
     },
     "noirve-labs/noirve-contracts": {
       "ok": false,
@@ -48059,6 +48059,84 @@
       "reason": "no_reward_signal",
       "hash": "b9b699b0479ce619e683a99c",
       "exp": "2026-12-28T14:11:29.156591+00:00"
+    },
+    "Morraban-Grid/crypto-py-grid": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.609576+00:00"
+    },
+    "csndrdre/agent-toolbox-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a7d85c3c18ee0eec32f42593",
+      "exp": "2026-12-28T14:16:24.603807+00:00"
+    },
+    "csndrdre/agent-data-forge-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cfa7c6dc98a2f6ef6505b3a8",
+      "exp": "2026-12-28T14:16:24.607156+00:00"
+    },
+    "clealove4396/makefun-hourly-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T14:16:24.599301+00:00"
+    },
+    "shakhawat-hossain-shoaib/TrustLock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.603446+00:00"
+    },
+    "clealove4396/makefun-solana-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T14:16:24.600124+00:00"
+    },
+    "anontzi/brainblox-lean": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.595082+00:00"
+    },
+    "GreatKinta/sealed-bid-auction": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.599225+00:00"
+    },
+    "ahmedalsharqwi2-gif/longtail-receipts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.604085+00:00"
+    },
+    "nikolan17/pumpfun-call-analyzer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.610975+00:00"
+    },
+    "ming35753-g/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T14:16:24.595171+00:00"
+    },
+    "bautiaraujo/sol-sentiment-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ae31dc655693ffcd437591c4",
+      "exp": "2026-12-28T14:16:24.614188+00:00"
+    },
+    "sanchaymittal/Prescience": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:16:24.611265+00:00"
     }
   },
   "etags": {
@@ -77569,9 +77647,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 304,
+  "defillama_offset": 384,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1910
+  "query_cursor": 2,
+  "cycle": 1911
 }
