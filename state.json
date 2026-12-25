@@ -44243,6 +44243,78 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T01:51:45.039476+00:00"
+    },
+    "fir09/makefun-solana-1h-wave2-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.181024+00:00"
+    },
+    "youan666-lang/frostline-breakout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:01:52.184879+00:00"
+    },
+    "duborui117-jpg/harborlight-rotation-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.179439+00:00"
+    },
+    "Bangzo1708/hourly-sol-0836": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T02:01:52.173160+00:00"
+    },
+    "dankurniaone/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.172009+00:00"
+    },
+    "michealrunninghigh-glitch/solana-1h-dec25-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-28T02:01:52.172240+00:00"
+    },
+    "duborui117-jpg/breakwater-trend-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T02:01:52.174789+00:00"
+    },
+    "yihow1337/mf-sol-1h-bar-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.172523+00:00"
+    },
+    "MiftzAff/hourly-solana-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T02:01:52.171673+00:00"
+    },
+    "ellenhuang-makefun/sol-sprint-dec25-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.184566+00:00"
+    },
+    "WaterRainCat/solbar1225-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.171535+00:00"
+    },
+    "jp979690/solana-1h-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:01:52.172858+00:00"
     }
   },
   "etags": {
@@ -73753,9 +73825,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 207,
+  "defillama_offset": 287,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1763
+  "query_cursor": 8,
+  "cycle": 1764
 }
