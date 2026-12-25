@@ -49763,6 +49763,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T22:06:15.224422+00:00"
+    },
+    "CodeX2124/Raydium-Solana-Sniper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bb5314d975ddda0271e875f0",
+      "exp": "2026-12-28T22:11:43.167026+00:00"
+    },
+    "DanilaGrinRus/GSZKR": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bcde14ee82097be54edd9ec5",
+      "exp": "2026-12-28T22:11:43.165114+00:00"
+    },
+    "APexBlockchainDevelopments/Decentralized-Loan-Market-Place": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:11:43.165494+00:00"
+    },
+    "cavos-labs/kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e3d1ee1961bc3f87bda78450",
+      "exp": "2026-12-28T22:11:43.162049+00:00"
     }
   },
   "etags": {
@@ -79273,9 +79297,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 224,
+  "defillama_offset": 304,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2006
+  "query_cursor": 2,
+  "cycle": 2007
 }
