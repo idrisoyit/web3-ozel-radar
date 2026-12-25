@@ -14726,7 +14726,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "12afbef29420c502f0b615ca",
-      "exp": "2026-12-25T12:40:19.070243+00:00"
+      "exp": "2026-12-28T14:51:22.250918+00:00"
     },
     "deliremzi80/blind-bounty": {
       "ok": false,
@@ -48243,6 +48243,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T14:46:22.570987+00:00"
+    },
+    "aurorabelle788/u-bryanphan-solana-1h-bar-paper-e74995a9-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T14:51:22.250247+00:00"
+    },
+    "pdrucker48-lab/solana-ecosystem-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:51:22.259566+00:00"
+    },
+    "mocharnyk/lighter-rh-hedge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "303c8a61e0da5a75144551d2",
+      "exp": "2026-12-28T14:51:22.253828+00:00"
     }
   },
   "etags": {
@@ -77753,9 +77771,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 168,
+  "defillama_offset": 248,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1918
+  "query_cursor": 2,
+  "cycle": 1919
 }
