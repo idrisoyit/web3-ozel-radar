@@ -23090,7 +23090,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T22:41:33.220405+00:00"
+      "exp": "2026-12-28T23:21:23.604500+00:00"
     },
     "finnxwz/tidylinks": {
       "ok": false,
@@ -49945,6 +49945,24 @@
       "reason": "no_reward_signal",
       "hash": "21bf5eddce0e0112d5e3cb0b",
       "exp": "2026-12-28T23:16:24.449128+00:00"
+    },
+    "RetifyLabs/RetifyOS": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9bc9c32428e5d96fbbcac2b4",
+      "exp": "2026-12-28T23:21:23.604317+00:00"
+    },
+    "dalamaa/Tacenda": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:21:23.604672+00:00"
+    },
+    "r3vn5/game-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:21:23.596232+00:00"
     }
   },
   "etags": {
@@ -79441,9 +79459,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 180,
+  "defillama_offset": 260,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 2020
+  "query_cursor": 6,
+  "cycle": 2021
 }
