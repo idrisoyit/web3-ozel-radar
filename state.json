@@ -7378,6 +7378,10 @@
     "pixel-web-solutions/smart-contract-security-checklist": {
       "open": false,
       "exp": "2026-12-27T08:51:23.040873+00:00"
+    },
+    "Oto199/BinaKey": {
+      "open": false,
+      "exp": "2026-12-27T11:46:46.903506+00:00"
     }
   },
   "policy_cache": {
@@ -9912,7 +9916,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6d691fee0db47a144e7a3519",
-      "exp": "2026-12-25T11:37:48.266035+00:00"
+      "exp": "2026-12-28T11:46:49.273458+00:00"
     },
     "solana-rpc/superbank": {
       "ok": false,
@@ -10752,7 +10756,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "dc00fb6568e022f95cabb710",
-      "exp": "2026-12-25T11:38:10.557831+00:00"
+      "exp": "2026-12-28T11:46:49.208047+00:00"
     },
     "wyy157/pretoken-radar": {
       "ok": false,
@@ -11160,7 +11164,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:22.919856+00:00"
+      "exp": "2026-12-28T11:46:45.812818+00:00"
     },
     "alincode/codemirror-solidity": {
       "ok": false,
@@ -11208,7 +11212,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e9567a332161f159d03e39f1",
-      "exp": "2026-12-25T11:38:23.604287+00:00"
+      "exp": "2026-12-28T11:46:48.096662+00:00"
     },
     "abdyasdev/zkp_smart_contract": {
       "ok": false,
@@ -11220,7 +11224,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:23.947179+00:00"
+      "exp": "2026-12-28T11:46:45.832250+00:00"
     },
     "0xJ1nn/ezchain": {
       "ok": false,
@@ -11256,7 +11260,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:24.551066+00:00"
+      "exp": "2026-12-28T11:46:48.135593+00:00"
     },
     "stratidex/hyperliquid-trader-stats": {
       "ok": false,
@@ -11285,8 +11289,8 @@
     "xanforge/bx-demo-trader": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:25.056383+00:00"
+      "hash": "170c9c6e80132505d8cedfb8",
+      "exp": "2026-12-28T11:46:48.411246+00:00"
     },
     "Jeremiah-D/anchor-escrow-vault": {
       "ok": false,
@@ -11310,7 +11314,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:25.441639+00:00"
+      "exp": "2026-12-28T11:46:48.160517+00:00"
     },
     "onlyrahimsec/soltriage": {
       "ok": false,
@@ -11328,7 +11332,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:25.910331+00:00"
+      "exp": "2026-12-28T11:46:48.075817+00:00"
     },
     "gagbe88/hourly-solana-dec22-bot": {
       "ok": false,
@@ -11364,7 +11368,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6cac04691089378b69ebe633",
-      "exp": "2026-12-25T11:38:26.332159+00:00"
+      "exp": "2026-12-28T11:46:48.688879+00:00"
     },
     "CyberPenguin777/fairtix": {
       "ok": false,
@@ -11388,61 +11392,61 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "8123bb70e5ab6b5ec849738f",
-      "exp": "2026-12-25T11:38:27.160769+00:00"
+      "exp": "2026-12-28T11:46:48.256797+00:00"
     },
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.547218+00:00"
+      "exp": "2026-12-28T11:46:47.179909+00:00"
     },
     "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.519538+00:00"
+      "exp": "2026-12-28T11:46:45.812987+00:00"
     },
     "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.481766+00:00"
+      "exp": "2026-12-28T11:46:45.820287+00:00"
     },
     "Vectorwolframaw72/compile-and-deploy-arbitrage-bot": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.475120+00:00"
+      "exp": "2026-12-28T11:46:46.960806+00:00"
     },
     "ravendaemonzuy556/how-to-build-aave-arbitrage-bot-loan-execution": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.954905+00:00"
+      "exp": "2026-12-28T11:46:47.005339+00:00"
     },
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.891322+00:00"
+      "exp": "2026-12-28T11:46:45.825266+00:00"
     },
     "koalabay649825/how-to-create-arbitrage-bot-compilation-workflow": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.874489+00:00"
+      "exp": "2026-12-28T11:46:46.912393+00:00"
     },
     "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:27.907194+00:00"
+      "exp": "2026-12-28T11:46:46.949509+00:00"
     },
     "reef-ster876935/aave-flash-loan-bot-tutorial": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:28.252092+00:00"
+      "exp": "2026-12-28T11:46:45.819773+00:00"
     },
     "Harbor-ville677323/defi-trade-automation": {
       "ok": false,
@@ -11454,115 +11458,115 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:28.776781+00:00"
+      "exp": "2026-12-28T11:46:49.265639+00:00"
     },
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:28.754346+00:00"
+      "exp": "2026-12-28T11:46:45.821243+00:00"
     },
     "gatuhe968731/how-to-build-ethereum-arbitrage-bot-wallet-setup": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.053602+00:00"
+      "exp": "2026-12-28T11:46:45.815343+00:00"
     },
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.115422+00:00"
+      "exp": "2026-12-28T11:46:45.834241+00:00"
     },
     "meadowfox280382/how-to-build-uniswap-arbitrage-bot-swap-routes": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.163177+00:00"
+      "exp": "2026-12-28T11:46:47.280344+00:00"
     },
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.349680+00:00"
+      "exp": "2026-12-28T11:46:47.037535+00:00"
     },
     "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.521792+00:00"
+      "exp": "2026-12-28T11:46:45.823236+00:00"
     },
     "Karoy4809492/how-to-build-web3-arbitrage-bot-offchain-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.428780+00:00"
+      "exp": "2026-12-28T11:46:47.067363+00:00"
     },
     "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.540117+00:00"
+      "exp": "2026-12-28T11:46:45.819404+00:00"
     },
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.701860+00:00"
+      "exp": "2026-12-28T11:46:46.959772+00:00"
     },
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.789132+00:00"
+      "exp": "2026-12-28T11:46:45.815538+00:00"
     },
     "Calm-harbor611529/how-to-understand-web3-arbitrage-bot-offchain-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:29.933332+00:00"
+      "exp": "2026-12-28T11:46:45.832527+00:00"
     },
     "Badgerprairieluxnu6254/how-to-get-started-with-arbitrage-bot-deployment-steps": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.260447+00:00"
+      "exp": "2026-12-28T11:46:46.973546+00:00"
     },
     "tiger-summitbl8da/how-to-create-ethereum-arbitrage-bot-cost-awareness": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.531607+00:00"
+      "exp": "2026-12-28T11:46:46.990902+00:00"
     },
     "keenpuma9i6rda/how-to-configure-aave-arbitrage-bot-loan-execution": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.527430+00:00"
+      "exp": "2026-12-28T11:46:47.013811+00:00"
     },
     "kudsoleze7544/how-to-configure-web3-arbitrage-bot-offchain-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.596488+00:00"
+      "exp": "2026-12-28T11:46:45.828422+00:00"
     },
     "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.644244+00:00"
+      "exp": "2026-12-28T11:46:47.084513+00:00"
     },
     "quartzsprint0dbm3nh/how-to-create-uniswap-arbitrage-bot-swap-routes": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.915829+00:00"
+      "exp": "2026-12-28T11:46:47.104350+00:00"
     },
     "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:30.930768+00:00"
+      "exp": "2026-12-28T11:46:47.219995+00:00"
     },
     "solarbadgerhove6952/defi-arbitrage-bot-development-basics": {
       "ok": false,
@@ -11574,25 +11578,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:31.075182+00:00"
+      "exp": "2026-12-28T11:46:45.835650+00:00"
     },
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:31.209176+00:00"
+      "exp": "2026-12-28T11:46:46.964973+00:00"
     },
     "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:31.343698+00:00"
+      "exp": "2026-12-28T11:46:46.969079+00:00"
     },
     "Violetse504340/how-to-get-started-with-web3-arbitrage-bot-offchain-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:31.569028+00:00"
+      "exp": "2026-12-28T11:46:45.826011+00:00"
     },
     "Elnaril/python-uniswapx-sdk": {
       "ok": false,
@@ -11604,25 +11608,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4457a400145ae9cd6e4f8bf0",
-      "exp": "2026-12-25T11:38:32.655158+00:00"
+      "exp": "2026-12-28T11:46:48.366757+00:00"
     },
     "tundracruise5rg1xq/how-to-launch-aave-arbitrage-bot-loan-execution": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:31.733779+00:00"
+      "exp": "2026-12-28T11:46:47.026987+00:00"
     },
     "harborravenxo9395/ethereum-arbitrage-bot-setup-guide": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:32.033809+00:00"
+      "exp": "2026-12-28T11:46:47.235017+00:00"
     },
     "Dujo6p9f7aa4/how-to-launch-arbitrage-bot-execution-parameters": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1d9f3ee0cd5ef42e88ed2e5c",
-      "exp": "2026-12-25T11:38:32.047531+00:00"
+      "exp": "2026-12-28T11:46:45.815947+00:00"
     },
     "fere-ai/fere-skills": {
       "ok": false,
@@ -11646,37 +11650,37 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:32.478910+00:00"
+      "exp": "2026-12-28T11:46:48.393227+00:00"
     },
     "torbarron-rgb/pumpbot-tracker": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:32.489858+00:00"
+      "exp": "2026-12-28T11:46:48.156726+00:00"
     },
     "Demarko723/meme-desk": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:32.732432+00:00"
+      "exp": "2026-12-28T11:46:48.187501+00:00"
     },
     "vet402/vet402": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "483847a6b40ab32f43c21b85",
-      "exp": "2026-12-25T11:38:33.328136+00:00"
+      "exp": "2026-12-28T11:46:49.165382+00:00"
     },
     "yangjina-kim/sol-hourly-paper-trader": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:32.877462+00:00"
+      "exp": "2026-12-28T11:46:48.298320+00:00"
     },
     "OFKTR/defi-radar": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:33.141487+00:00"
+      "exp": "2026-12-28T11:46:48.204250+00:00"
     },
     "Chronostar-Protocol/ChronoStar": {
       "ok": false,
@@ -11718,7 +11722,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e8b17366b0ad24fd495a3121",
-      "exp": "2026-12-25T11:38:33.692616+00:00"
+      "exp": "2026-12-28T11:46:48.379132+00:00"
     },
     "trend-scan/trend-scan.github.io": {
       "ok": false,
@@ -11778,7 +11782,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:35.163583+00:00"
+      "exp": "2026-12-28T11:46:48.144751+00:00"
     },
     "layer2ethio/layer2ethereum": {
       "ok": false,
@@ -11790,7 +11794,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:35.179169+00:00"
+      "exp": "2026-12-28T11:46:48.421028+00:00"
     },
     "Markandeshankar1213/Medlocker": {
       "ok": false,
@@ -11826,7 +11830,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:36.134761+00:00"
+      "exp": "2026-12-28T11:46:48.640393+00:00"
     },
     "NoBanks/debate-desk": {
       "ok": false,
@@ -11844,7 +11848,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1172662ececa2da8cad8bb48",
-      "exp": "2026-12-25T11:38:37.074795+00:00"
+      "exp": "2026-12-28T11:46:49.330635+00:00"
     },
     "Research-Publications-and-Data/Routing-the-dollar": {
       "ok": false,
@@ -11856,7 +11860,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f59b02356f7c1fc001f0930d",
-      "exp": "2026-12-25T11:38:37.250060+00:00"
+      "exp": "2026-12-28T11:46:48.131958+00:00"
     },
     "margarinx2000/drainwatch": {
       "ok": false,
@@ -11868,7 +11872,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:37.375350+00:00"
+      "exp": "2026-12-28T11:46:48.194902+00:00"
     },
     "WaterNeuron/WaterNeuron": {
       "ok": false,
@@ -12432,7 +12436,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "06b5ed88ae863c96c44fa424",
-      "exp": "2026-12-25T11:42:10.577737+00:00"
+      "exp": "2026-12-28T11:46:49.352772+00:00"
     },
     "ellipsis-finance/v1-migration-snapshot": {
       "ok": false,
@@ -12444,19 +12448,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9bdece55fe819812d2f3beb8",
-      "exp": "2026-12-25T11:42:10.744833+00:00"
+      "exp": "2026-12-28T11:46:49.502743+00:00"
     },
     "KhomDev/realism-gate": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "6f7f648be811ef6c8e5fa640",
-      "exp": "2026-12-25T11:42:10.830447+00:00"
+      "hash": "def081b642ea56a87e4e813b",
+      "exp": "2026-12-28T11:46:49.337790+00:00"
     },
     "Adicool020/evm-live-proof-tools": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "18633bd5909049f187c7f26c",
-      "exp": "2026-12-25T11:42:10.882092+00:00"
+      "exp": "2026-12-28T11:46:49.504844+00:00"
     },
     "bountyoperator/bounty-operator": {
       "ok": false,
@@ -12468,7 +12472,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:10.513787+00:00"
+      "exp": "2026-12-28T11:46:49.364351+00:00"
     },
     "ellipsis-finance/ellipsis": {
       "ok": false,
@@ -12480,37 +12484,37 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:10.623248+00:00"
+      "exp": "2026-12-28T11:46:49.387076+00:00"
     },
     "maxxwwim/AetherSAST-150-CWE-MCP": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5de16c6f83e9384d9c42a939",
-      "exp": "2026-12-25T11:42:10.653217+00:00"
+      "exp": "2026-12-28T11:46:49.490370+00:00"
     },
     "vinzagent/security-research": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "abe4990b27dbc352a98e3bc8",
-      "exp": "2026-12-25T11:42:10.700573+00:00"
+      "exp": "2026-12-28T11:46:49.491542+00:00"
     },
     "KhomDev/suspect": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:10.924010+00:00"
+      "exp": "2026-12-28T11:46:49.351443+00:00"
     },
     "a37ra/hiruko-bot": {
       "ok": false,
-      "reason": "no_reward_signal",
-      "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:10.975428+00:00"
+      "reason": "platform",
+      "hash": "45602e7f46f35b8b84bd6de4",
+      "exp": "2027-01-01T11:46:45.812698+00:00"
     },
     "isetsec/isetsec": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "304e9558c5497f04a0049966",
-      "exp": "2026-12-25T11:42:11.124474+00:00"
+      "exp": "2026-12-28T11:46:49.556611+00:00"
     },
     "richard7463/seedstake": {
       "ok": false,
@@ -12576,13 +12580,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:11.788896+00:00"
+      "exp": "2026-12-28T11:46:49.702092+00:00"
     },
     "nftpoetrist/quoridge": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "b279b589b85b9195fd130cb3",
-      "exp": "2026-12-25T11:42:12.460650+00:00"
+      "hash": "656461601cbfa04c13698ee0",
+      "exp": "2026-12-28T11:46:49.593856+00:00"
     },
     "Mynter-Labs/eth-usdc-benchmark": {
       "ok": false,
@@ -12606,7 +12610,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:12.328316+00:00"
+      "exp": "2026-12-28T11:46:49.658135+00:00"
     },
     "flagsheikhemporium/ewryil": {
       "ok": false,
@@ -12630,7 +12634,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c6e8909a6fd0ed74c7caa3f9",
-      "exp": "2026-12-25T11:42:13.916429+00:00"
+      "exp": "2026-12-28T11:46:49.627751+00:00"
     },
     "csbrahim/NFT-ether-blade": {
       "ok": false,
@@ -12708,7 +12712,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c713556f5b4d34f0e53be7b0",
-      "exp": "2026-12-25T11:42:23.068940+00:00"
+      "exp": "2026-12-28T11:46:49.742904+00:00"
     },
     "viganogabriele/brain-app": {
       "ok": false,
@@ -47323,6 +47327,72 @@
       "reason": "no_reward_signal",
       "hash": "75651e1ea5b0f525a955a071",
       "exp": "2026-12-28T11:36:35.945849+00:00"
+    },
+    "Oto199/BinaKey": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "60f48d73f6588924a80309f4",
+      "exp": "2026-12-30T11:46:45.816300+00:00"
+    },
+    "poggufanz/vibingfarmer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4974ae3abbb27399a4463e8e",
+      "exp": "2026-12-28T11:46:48.234132+00:00"
+    },
+    "web3wizzz/qanary": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:46:48.069316+00:00"
+    },
+    "dmustapha/terra-firma": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "3fced822d9e7930f8fd25179",
+      "exp": "2027-01-01T11:46:49.245387+00:00"
+    },
+    "palewire/obsidian-scribe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "346ffae652cedccf3753f285",
+      "exp": "2026-12-28T11:46:49.896464+00:00"
+    },
+    "FarseenSh/riskbeat": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ac75ef60df8a331e8a92b385",
+      "exp": "2026-12-28T11:46:49.260392+00:00"
+    },
+    "Blockchains/blockchainlab-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "edc2ac630cb9daa561d2b409",
+      "exp": "2026-12-28T11:46:49.327333+00:00"
+    },
+    "vchrl/susds-indexer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:46:49.336193+00:00"
+    },
+    "papa24-afk/WA-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:46:49.900711+00:00"
+    },
+    "Timigami0/tg-cloud-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:46:50.056213+00:00"
+    },
+    "CentralOperatingNetwork/proof-verify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bf4eebedb12125224f96d408",
+      "exp": "2026-12-28T11:46:49.324790+00:00"
     }
   },
   "etags": {
@@ -76833,9 +76903,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 232,
+  "defillama_offset": 312,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1880
+  "query_cursor": 14,
+  "cycle": 1881
 }
