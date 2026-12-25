@@ -49399,6 +49399,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T19:56:23.013902+00:00"
+    },
+    "haexor/merlin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:01:51.524794+00:00"
+    },
+    "guptashreshtha011/patchUP": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:01:51.524293+00:00"
+    },
+    "YassiZh/SecurePortfolio-BC-Project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:01:51.544719+00:00"
     }
   },
   "etags": {
@@ -78909,9 +78927,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 84,
+  "defillama_offset": 164,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1980
+  "query_cursor": 6,
+  "cycle": 1981
 }
