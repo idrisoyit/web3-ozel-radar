@@ -9058,7 +9058,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "513c2e389c0356413f2d97ae",
-      "exp": "2026-12-25T11:37:26.055065+00:00"
+      "exp": "2026-12-28T12:26:26.449940+00:00"
     },
     "Badger-Finance/remBadgerVault": {
       "ok": false,
@@ -9076,19 +9076,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "43850f0103c0c8e264af1414",
-      "exp": "2026-12-25T11:37:25.750783+00:00"
+      "exp": "2026-12-28T12:26:26.454962+00:00"
     },
     "osmosis-labs/mesh-security": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5bc3de8d6f81e0a4db3b15ca",
-      "exp": "2026-12-25T11:37:25.994708+00:00"
+      "exp": "2026-12-28T12:26:26.455043+00:00"
     },
     "osmosis-labs/spend-limit-authenticator": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "43850f0103c0c8e264af1414",
-      "exp": "2026-12-25T11:37:25.894042+00:00"
+      "exp": "2026-12-28T12:26:26.453208+00:00"
     },
     "bifrost-platform/bifrost-relayer.rs": {
       "ok": false,
@@ -9106,19 +9106,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ac512f9725c54ad8e5cb90d4",
-      "exp": "2026-12-25T11:37:26.367207+00:00"
+      "exp": "2026-12-28T12:26:26.450136+00:00"
     },
     "KTON-IO/KTON-SDK": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "17ac2c767445ddf18f37ce8a",
-      "exp": "2026-12-25T11:37:26.617162+00:00"
+      "exp": "2026-12-28T12:26:26.450354+00:00"
     },
     "AlphaX-Protocol/Safe-Timelock-Tool": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9a03441e5076f0df510ee886",
-      "exp": "2026-12-25T11:37:27.326024+00:00"
+      "exp": "2026-12-28T12:26:26.458538+00:00"
     },
     "pickle-finance/protocol": {
       "ok": false,
@@ -9130,13 +9130,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9a03441e5076f0df510ee886",
-      "exp": "2026-12-25T11:37:27.500957+00:00"
+      "exp": "2026-12-28T12:26:26.459978+00:00"
     },
     "AlphaX-Protocol/AlphaX-Protocol-Contract": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9a03441e5076f0df510ee886",
-      "exp": "2026-12-25T11:37:27.396598+00:00"
+      "exp": "2026-12-28T12:26:26.458719+00:00"
     },
     "harmonixfi/core-smart-contract": {
       "ok": false,
@@ -9148,7 +9148,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "749fdca571b554b0ef461843",
-      "exp": "2026-12-25T11:37:26.738197+00:00"
+      "exp": "2026-12-28T12:26:26.450547+00:00"
     },
     "Maia-DAO/hermes-v2": {
       "ok": false,
@@ -9160,7 +9160,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c72002f6aa037f1b6948e266",
-      "exp": "2026-12-25T11:37:27.705031+00:00"
+      "exp": "2026-12-28T12:26:26.458092+00:00"
     },
     "pickle-finance/pickle-dao": {
       "ok": false,
@@ -47501,6 +47501,12 @@
       "reason": "no_reward_signal",
       "hash": "8048a432165677306f7b36c0",
       "exp": "2026-12-28T12:16:25.522240+00:00"
+    },
+    "liushazyy/solana-ecosystem-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1af882268aadd959d0186352",
+      "exp": "2026-12-28T12:26:26.470679+00:00"
     }
   },
   "etags": {
@@ -55273,15 +55279,15 @@
     "tinymanorg": "2026-12-25T00:40:59.013071+00:00",
     "orbit-chain": "2026-12-25T00:40:59.013071+00:00",
     "bifrost-platform": "2026-12-25T00:40:59.013071+00:00",
-    "osmosis-labs": "2026-12-25T00:20:40.384429+00:00",
-    "KTON-IO": "2026-12-25T00:20:40.384429+00:00",
-    "BeltFi": "2026-12-25T00:20:40.384429+00:00",
+    "osmosis-labs": "2026-12-25T12:25:31.804198+00:00",
+    "KTON-IO": "2026-12-25T12:25:31.804198+00:00",
+    "BeltFi": "2026-12-25T12:25:31.804198+00:00",
     "superfluid-finance": "2026-12-25T12:05:30.105005+00:00",
-    "thesis": "2026-12-25T00:20:40.384429+00:00",
+    "thesis": "2026-12-25T12:25:31.804198+00:00",
     "harmonixfi": "2026-12-25T12:05:30.105005+00:00",
-    "AlphaX-Protocol": "2026-12-25T00:20:40.384429+00:00",
-    "autofarmnetwork": "2026-12-25T00:20:40.384429+00:00",
-    "viresfinance": "2026-12-25T00:20:40.384429+00:00",
+    "AlphaX-Protocol": "2026-12-25T12:25:31.804198+00:00",
+    "autofarmnetwork": "2026-12-25T12:25:31.804198+00:00",
+    "viresfinance": "2026-12-25T12:25:31.804198+00:00",
     "Gravity-Bridge": "2026-12-25T12:05:30.105005+00:00",
     "Mole-Fi": "2026-12-25T12:05:30.105005+00:00",
     "NawaTeam": "2026-12-25T12:05:30.105005+00:00",
@@ -77011,9 +77017,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1888
+  "query_cursor": 14,
+  "cycle": 1889
 }
