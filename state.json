@@ -49817,6 +49817,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T22:21:46.451756+00:00"
+    },
+    "icedtealemonadev/icedtealemonade": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:31:42.494528+00:00"
+    },
+    "JCGuest/wave-portal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "19677dc53b5e9b649b8a86e5",
+      "exp": "2026-12-28T22:31:42.494638+00:00"
     }
   },
   "etags": {
@@ -79327,9 +79339,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 156,
+  "defillama_offset": 236,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 2010
+  "query_cursor": 10,
+  "cycle": 2011
 }
