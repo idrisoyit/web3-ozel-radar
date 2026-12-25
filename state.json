@@ -9142,7 +9142,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "40e6d94c0e18728656c93fad",
-      "exp": "2026-12-25T11:37:27.221398+00:00"
+      "exp": "2026-12-28T12:06:21.264936+00:00"
     },
     "BeltFi/belt-contract": {
       "ok": false,
@@ -9166,31 +9166,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:37:28.802624+00:00"
+      "exp": "2026-12-28T12:06:21.265728+00:00"
     },
     "pickle-finance/saviour-scripts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:37:28.997086+00:00"
+      "exp": "2026-12-28T12:06:21.266535+00:00"
     },
     "pickle-finance/utility-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:37:28.880090+00:00"
+      "exp": "2026-12-28T12:06:21.265871+00:00"
     },
     "pickle-finance/dill-dao": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:37:28.992115+00:00"
+      "exp": "2026-12-28T12:06:21.266126+00:00"
     },
     "pickle-finance/pickle-ui": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "566c683047104fe5db1905a7",
-      "exp": "2026-12-25T11:37:28.621205+00:00"
+      "exp": "2026-12-28T12:06:21.265641+00:00"
     },
     "StabilityNexus/Karma-EVM-Contracts": {
       "ok": false,
@@ -11878,7 +11878,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f4e3a606923627a511a76683",
-      "exp": "2026-12-25T11:41:58.011954+00:00"
+      "exp": "2026-12-28T12:06:21.277714+00:00"
     },
     "hakkafinance/BugBounty": {
       "ok": false,
@@ -11890,31 +11890,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a57b3e7d6bfd75104a16f742",
-      "exp": "2026-12-25T11:41:58.085517+00:00"
+      "exp": "2026-12-28T12:06:21.277850+00:00"
     },
     "evaafi/dao-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "41c995ca6e6b2d1a1ecdaf9d",
-      "exp": "2026-12-25T11:41:58.008228+00:00"
+      "exp": "2026-12-28T12:06:21.268685+00:00"
     },
     "api3dao/ois": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "081a81e668c87ee3c1fdadd5",
-      "exp": "2026-12-25T11:41:58.053901+00:00"
+      "exp": "2026-12-28T12:06:21.286671+00:00"
     },
     "Stakingverse/pool-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5f70bae916e2225058678106",
-      "exp": "2026-12-25T11:41:58.052368+00:00"
+      "exp": "2026-12-28T12:06:21.280864+00:00"
     },
     "api3dao/dao-docs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a6d441d2b7c77cc77df21df7",
-      "exp": "2026-12-25T11:41:58.100376+00:00"
+      "exp": "2026-12-28T12:06:21.281684+00:00"
     },
     "trovesfi/ekubo-cl-vaults": {
       "ok": false,
@@ -11944,7 +11944,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a7a53ea065bae18691a73f8c",
-      "exp": "2026-12-25T11:41:58.244737+00:00"
+      "exp": "2026-12-28T12:06:21.281835+00:00"
     },
     "stafiprotocol/evm-staking-contracts": {
       "ok": false,
@@ -47465,6 +47465,18 @@
       "reason": "no_reward_signal",
       "hash": "03f979268b364b5c442bd3a5",
       "exp": "2026-12-28T12:01:50.607723+00:00"
+    },
+    "AkemMensah/DeFi-Transaction-Analytics-Accounting-Engine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T12:06:22.555115+00:00"
+    },
+    "AereNetwork2800/aere-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c32f6b77fdafa77bc9a15d97",
+      "exp": "2026-12-28T12:06:22.460309+00:00"
     }
   },
   "etags": {
@@ -55240,26 +55252,26 @@
     "osmosis-labs": "2026-12-25T00:20:40.384429+00:00",
     "KTON-IO": "2026-12-25T00:20:40.384429+00:00",
     "BeltFi": "2026-12-25T00:20:40.384429+00:00",
-    "superfluid-finance": "2026-12-24T23:55:36.031452+00:00",
+    "superfluid-finance": "2026-12-25T12:05:30.105005+00:00",
     "thesis": "2026-12-25T00:20:40.384429+00:00",
-    "harmonixfi": "2026-12-24T23:55:36.031452+00:00",
+    "harmonixfi": "2026-12-25T12:05:30.105005+00:00",
     "AlphaX-Protocol": "2026-12-25T00:20:40.384429+00:00",
     "autofarmnetwork": "2026-12-25T00:20:40.384429+00:00",
     "viresfinance": "2026-12-25T00:20:40.384429+00:00",
-    "Gravity-Bridge": "2026-12-24T23:55:36.031452+00:00",
-    "Mole-Fi": "2026-12-24T23:55:36.031452+00:00",
-    "NawaTeam": "2026-12-24T23:55:36.031452+00:00",
-    "EaseDeFi": "2026-12-24T23:55:36.031452+00:00",
-    "pickle-finance": "2026-12-24T23:55:36.031452+00:00",
-    "evaafi": "2026-12-24T23:55:36.031452+00:00",
-    "QuarryProtocol": "2026-12-24T23:55:36.031452+00:00",
-    "saberdao": "2026-12-24T23:55:36.031452+00:00",
-    "bumpin-exchange": "2026-12-24T23:55:36.031452+00:00",
-    "WaterNeuron": "2026-12-24T23:55:36.031452+00:00",
-    "ichifarm": "2026-12-24T23:55:36.031452+00:00",
-    "api3dao": "2026-12-24T23:55:36.031452+00:00",
-    "hakkafinance": "2026-12-24T23:55:36.031452+00:00",
-    "Stakingverse": "2026-12-24T23:55:36.031452+00:00",
+    "Gravity-Bridge": "2026-12-25T12:05:30.105005+00:00",
+    "Mole-Fi": "2026-12-25T12:05:30.105005+00:00",
+    "NawaTeam": "2026-12-25T12:05:30.105005+00:00",
+    "EaseDeFi": "2026-12-25T12:05:30.105005+00:00",
+    "pickle-finance": "2026-12-25T12:05:30.105005+00:00",
+    "evaafi": "2026-12-25T12:05:30.105005+00:00",
+    "QuarryProtocol": "2026-12-25T12:05:30.105005+00:00",
+    "saberdao": "2026-12-25T12:05:30.105005+00:00",
+    "bumpin-exchange": "2026-12-25T12:05:30.105005+00:00",
+    "WaterNeuron": "2026-12-25T12:05:30.105005+00:00",
+    "ichifarm": "2026-12-25T12:05:30.105005+00:00",
+    "api3dao": "2026-12-25T12:05:30.105005+00:00",
+    "hakkafinance": "2026-12-25T12:05:30.105005+00:00",
+    "Stakingverse": "2026-12-25T12:05:30.105005+00:00",
     "trovesfi": "2026-12-25T00:45:38.853778+00:00",
     "multiversx": "2026-12-25T00:45:38.853778+00:00",
     "stafiprotocol": "2026-12-25T00:45:38.853778+00:00",
@@ -76975,9 +76987,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 164,
+  "defillama_offset": 244,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1884
+  "query_cursor": 6,
+  "cycle": 1885
 }
