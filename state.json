@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@813b496aab13e88b185f047a311886dd86fd692b": "2026-12-22T03:26:23.271077+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@97b9d7df3ea6f56b177afdabc540a163d99ba444": "2026-12-22T03:26:23.340611+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@0ff127af55b8219b1a94acaef5163ba18c4d0db7": "2026-12-22T03:26:23.349097+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@ed3a8cb16f817084656d3620fb278c5d509cfe46": "2026-12-22T03:26:23.654787+00:00",
@@ -6001,7 +6000,8 @@
     "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00",
     "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00",
     "Veinium/veinium@a6df31a26dbf0b352ab113fd597727f1aa055856": "2026-12-25T18:35:33.213561+00:00",
-    "joaquinbejar/matchbook@282e21e14bf8e3b608ed7f153f894bd8a1e86ffa": "2026-12-25T18:40:40.141418+00:00"
+    "joaquinbejar/matchbook@282e21e14bf8e3b608ed7f153f894bd8a1e86ffa": "2026-12-25T18:40:40.141418+00:00",
+    "joaquinbejar/matchbook@f3b2d1ca17d63291fee4aaacbbe0f5cce9b8f9ec": "2026-12-25T18:50:40.181129+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6407,7 +6407,7 @@
       "lang": "rust",
       "stars": 20,
       "created_at": "2026-01-30T12:11:16Z",
-      "last_sha": "282e21e14bf8e3b608ed7f153f894bd8a1e86ffa"
+      "last_sha": "f3b2d1ca17d63291fee4aaacbbe0f5cce9b8f9ec"
     },
     "Dargon789/coinbase-ethereum-smartcontracts": {
       "branch": "main",
@@ -21482,7 +21482,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "51b75f859f3554a75d8567c1",
-      "exp": "2026-12-25T18:46:49.237041+00:00"
+      "exp": "2026-12-28T18:51:23.916960+00:00"
     },
     "GOD-SP3LL/heavenly-seal": {
       "ok": false,
@@ -49165,6 +49165,48 @@
       "reason": "no_reward_signal",
       "hash": "60086c5ca45450f989c9b105",
       "exp": "2026-12-28T18:46:31.769498+00:00"
+    },
+    "cafor01/solana-1h-bar-paper-dec25": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "d1800db80c01b567cda0c455",
+      "exp": "2027-01-01T18:51:23.909910+00:00"
+    },
+    "leesinho52-spec/multihopper-solana-router": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "cf09f3e02226aa1b9ef0fa3a",
+      "exp": "2027-01-01T18:51:23.921125+00:00"
+    },
+    "adityawirawan002/loopguard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7f48956c92de1e08f783d284",
+      "exp": "2026-12-28T18:51:23.921820+00:00"
+    },
+    "adityawirawan002/funding-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a3352f5e5ebd84fde0e68f5f",
+      "exp": "2026-12-28T18:51:23.925098+00:00"
+    },
+    "adityawirawan002/defi-agent-tools-py": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f22531bce114c29cf52206db",
+      "exp": "2026-12-28T18:51:23.908969+00:00"
+    },
+    "Sohaib-Sarwar/Vornex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c57735103118611920c3a1c",
+      "exp": "2026-12-28T18:51:23.917251+00:00"
+    },
+    "Natnael-Dev/bunapass": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:51:23.931327+00:00"
     }
   },
   "etags": {
@@ -56308,7 +56350,7 @@
     "commit:JenjohnsJohn/awesome-solidity:main": "\"b0fbb72f8262ca45a9307189265d0edbb069d0c4f8b35665cfeecefbc0d1efc2\"",
     "commit:bji/shinobi-immortals:master": "\"fbfcaa0d632076ce6b261f97ce9bdbacc4a7334beb98dc989967c28cc6bdd095\"",
     "commit:cryptuon/nklave:main": "\"5b6d9fbd68fbd11e023ac4b117e29c563bcb9715e10f81ac83335f0abf6ae210\"",
-    "commit:joaquinbejar/matchbook:main": "\"016af25ad74221f93b0466ade09dbdedb317161cef34b38ef2b47707a7abfe3c\"",
+    "commit:joaquinbejar/matchbook:main": "\"badb36c983e4affa42a09320a7264debbd60fe22bd30cdf611bf2db431ba258c\"",
     "commit:33cn/chain33:master": "\"3dd62075fa1827edbb72e475e1a1744c95c0b9682a1f029fc05617dccfcd523f\"",
     "commit:pragmaticcs/blockchain:main": "\"191131aadb8f8c0d2962ab1990ffced60e1735488a2c542d7f8ad56246890fdc\"",
     "commit:Dargon789/coinbase-ethereum-smartcontracts:main": "\"9cb8c6747b5e24bc0f32ad227b2a7dde767788f9054df258af9d98a88a1a8485\"",
@@ -56350,7 +56392,7 @@
     "commit:iqbalrebel27/sol-hourly-1222a:main": "\"55422d1bc0a855a29786f5455d26d7098059efea3af46c593d68e91317cba8e5\"",
     "commit:PaulRBerg/prb-math:main": "\"2ddb523b4a40ec46a5c63178f01bdf7f60f7d7a05bfbde26ebb05f50db7de73e\"",
     "commit:LimeChain/gimlet-kotlin:main": "\"143059ec58b03d2e14a09418364c2cbcd7a6a5b07eaad04cca8bc40ff9dbb9d1\"",
-    "rel:joaquinbejar/matchbook": "\"6e13a3f2c15ae43384401f32b51b0a2cc41dd758599a650e72481d648ffc9e5e\"",
+    "rel:joaquinbejar/matchbook": "\"0b1b16225a9cd91bbbb85b8d31635e19b3724537cfbf0fe40454f0c69e1a3f60\"",
     "commit:prathamesh-71/decentralized-crowdfunding-dapp:main": "\"18ac45897044f2ac490a80180b3bd3e3acb842bc3a76e603ba88d68ca1487700\"",
     "commit:Samriddha-19/Lethe:main": "\"8d358a1655fa64811fd1bcb7f86700cd5927c713ec261c37664072424a3858f4\"",
     "commit:vincenbaj/hushprice:main": "\"108a3c958e285fa346c0cdcf3b2fce20aab36fb6c43c62aac71ee78d4514acc7\"",
@@ -78675,9 +78717,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 128,
+  "defillama_offset": 208,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1966
+  "query_cursor": 2,
+  "cycle": 1967
 }
