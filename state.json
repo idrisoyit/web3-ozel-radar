@@ -44687,6 +44687,42 @@
       "reason": "no_reward_signal",
       "hash": "162130b46424d249261986e4",
       "exp": "2026-12-28T03:16:27.197328+00:00"
+    },
+    "cosante/cosante": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T03:21:18.880202+00:00"
+    },
+    "yosh1o0/solana-1h-wave2-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T03:21:18.874610+00:00"
+    },
+    "gunawanp-ux/solana-bar-sprint-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T03:21:18.874346+00:00"
+    },
+    "aangerk/solana-hourly-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T03:21:18.874698+00:00"
+    },
+    "buibuibui9527/aimiracle": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "58aa6c2213567d0bbd75201e",
+      "exp": "2026-12-28T03:21:18.896004+00:00"
+    },
+    "efrendi111094-crypto/makefun-solana-1h-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T03:21:18.874103+00:00"
     }
   },
   "etags": {
@@ -74197,9 +74233,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 11,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1779
+  "query_cursor": 8,
+  "cycle": 1780
 }
