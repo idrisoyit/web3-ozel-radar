@@ -43027,6 +43027,30 @@
       "reason": "no_reward_signal",
       "hash": "cccf224916d1cea70ad7023c",
       "exp": "2026-12-27T23:51:31.702990+00:00"
+    },
+    "FOBRYN/chainlens-defi-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:01:49.468929+00:00"
+    },
+    "angelraph/apodikt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:01:49.468709+00:00"
+    },
+    "ijgc1020/ultrathink-api-gateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "77f50860e4e1373d043d5603",
+      "exp": "2026-12-28T00:01:49.469058+00:00"
+    },
+    "bykarantelicom/bykaranteli-mcp": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "8fbf3ed5710b5b852394de92",
+      "exp": "2027-01-01T00:01:49.479441+00:00"
     }
   },
   "etags": {
@@ -72537,9 +72561,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 232,
+  "defillama_offset": 312,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1739
+  "query_cursor": 8,
+  "cycle": 1740
 }
