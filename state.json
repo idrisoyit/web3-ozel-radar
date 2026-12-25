@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics@8002de378af31ae5f3d82e35934e918d26f0a602": "2026-12-22T03:26:22.099669+00:00",
     "gatuhe968731/how-to-build-ethereum-arbitrage-bot-wallet-setup@3fba4de2c10ab1915e6df99b00cd659547fa92e2": "2026-12-22T03:26:22.153243+00:00",
     "keenpuma9i6rda/how-to-configure-aave-arbitrage-bot-loan-execution@f037897d412e70db75ad32155001ee90dfba0c41": "2026-12-22T03:26:22.166171+00:00",
     "solarbadgerhove6952/defi-arbitrage-bot-development-basics@8bb1a7c11fe4eadb568e1cf837c8b0bec5efa47e": "2026-12-22T03:26:22.226647+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@6f2371153a3e2d080072f2143ea1a95d6ecd163c": "2026-12-25T09:15:39.331039+00:00",
     "UnrigProtocol/unrig-contracts@81c7b5aacda54657cb50deed847991cb55d10fc9": "2026-12-25T09:35:33.490646+00:00",
     "armanalabsai/arlcoin.io@cc612929dc89f11795c7146950d5eff787828be7": "2026-12-25T10:55:33.588666+00:00",
-    "joaquinbejar/matchbook@df95f6b214b71a5d7a5d97041e3e51a6b2b28983": "2026-12-25T11:30:50.960510+00:00"
+    "joaquinbejar/matchbook@df95f6b214b71a5d7a5d97041e3e51a6b2b28983": "2026-12-25T11:30:50.960510+00:00",
+    "corsur/swarm-tips@c106c4d54ea2c99d957f58ed6e9e0a5423e95bc4": "2026-12-25T12:20:38.514945+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "6f2371153a3e2d080072f2143ea1a95d6ecd163c"
+      "last_sha": "c106c4d54ea2c99d957f58ed6e9e0a5423e95bc4"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -48096,7 +48096,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"1403ab6e52e27b1ee77b921c07809d721b5edde2cf1e6bafc49df83471507d30\"",
+    "commit:corsur/swarm-tips:main": "\"1cc581ab19e5e1d836853b2a0d2fa88039a948ea6c8972f6cac383477a0ebf48\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -77011,9 +77011,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1887
+  "query_cursor": 0,
+  "cycle": 1888
 }
