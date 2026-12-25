@@ -7217,7 +7217,7 @@
     },
     "lifinance/sdk": {
       "open": false,
-      "exp": "2026-12-24T15:26:31.640352+00:00"
+      "exp": "2026-12-27T19:11:31.491095+00:00"
     },
     "provenance-io/provenance": {
       "open": false,
@@ -19789,7 +19789,7 @@
         "homepage": "https://li.fi/sdk",
         "reward_snippet": "ited before every release All smart contracts, upgrades and material changes are audited before production. Every report is public. Reports on GitHub $1M bug bounty Open to security researchers, with rewards up to $1,000,000 for critical findings. Live on Cant"
       },
-      "exp": "2026-12-25T15:26:36.475470+00:00"
+      "exp": "2026-12-27T07:11:29.597031+00:00"
     },
     "Drakkar-Software/OctoBot": {
       "ok": false,
@@ -19813,7 +19813,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:32:17.275717+00:00"
+      "exp": "2026-12-28T19:11:29.571474+00:00"
     },
     "ddt1533/multichain-wallet-inventory": {
       "ok": false,
@@ -49225,6 +49225,60 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T19:01:56.982593+00:00"
+    },
+    "adityawirawan002/solquant-402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9ef37f67fadc7a01f1572f5a",
+      "exp": "2026-12-28T19:11:29.586383+00:00"
+    },
+    "Alvis97/MyWalletDashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e50290ff8f7c1e7d5bd73087",
+      "exp": "2026-12-28T19:11:29.585606+00:00"
+    },
+    "NatwarUpadhyay/crypto-algo-trading-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T19:11:29.570591+00:00"
+    },
+    "adityawirawan002/defi-agent-tools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7027721ff6b31de49793e9d1",
+      "exp": "2026-12-28T19:11:29.570694+00:00"
+    },
+    "archivers-seals/archivers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7a4580445ce04a7214a0d566",
+      "exp": "2026-12-28T19:11:29.571408+00:00"
+    },
+    "vibe-coding-labs/vibe-anchor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "41ccfec6746eac1466b93eb6",
+      "exp": "2026-12-28T19:11:29.590453+00:00"
+    },
+    "erebuskaimoros/boonetools": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4e21a492427855e8ed704ffb",
+      "exp": "2026-12-28T19:11:29.586036+00:00"
+    },
+    "amen9999/blockchain-security-logs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c4c4be425ea71378e9d8e6f9",
+      "exp": "2026-12-28T19:11:29.570987+00:00"
+    },
+    "bsostech/vault-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T19:11:29.594419+00:00"
     }
   },
   "etags": {
@@ -78735,9 +78789,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 60,
+  "defillama_offset": 140,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1970
+  "query_cursor": 10,
+  "cycle": 1971
 }
