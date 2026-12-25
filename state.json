@@ -45429,6 +45429,36 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-28T05:41:19.064720+00:00"
+    },
+    "chaincooks/blood-client": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a8cbe8bda055b10bf774363d",
+      "exp": "2026-12-28T05:46:28.804731+00:00"
+    },
+    "emotionoximagine/wbxqtv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b692b0af0ad7755d62037ed1",
+      "exp": "2026-12-28T05:46:28.800631+00:00"
+    },
+    "BeanstalkFarms/Agronomics-Handbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7f7a74757dfda2a5ec3de530",
+      "exp": "2026-12-28T05:46:28.800284+00:00"
+    },
+    "HALCYON1803/solana-1h-r7-v3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T05:46:28.800062+00:00"
+    },
+    "packsaviorcleanse/dnqnkm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ed6898dfa7be5e56168ca003",
+      "exp": "2026-12-28T05:46:28.806159+00:00"
     }
   },
   "etags": {
@@ -74939,9 +74969,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 306,
+  "defillama_offset": 386,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1808
+  "query_cursor": 14,
+  "cycle": 1809
 }
