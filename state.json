@@ -19342,7 +19342,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T14:41:37.955980+00:00"
+      "exp": "2026-12-28T14:42:52.371559+00:00"
     },
     "cryptuon/solanalm": {
       "ok": false,
@@ -48221,6 +48221,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T14:41:22.060498+00:00"
+    },
+    "ALANDVO/signal-foundry-alan-vo": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "909539709888d86136f4a226",
+      "exp": "2026-12-28T14:42:52.357843+00:00"
     }
   },
   "etags": {
@@ -77731,9 +77737,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 8,
+  "defillama_offset": 88,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1916
+  "query_cursor": 6,
+  "cycle": 1917
 }
