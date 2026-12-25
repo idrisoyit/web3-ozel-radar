@@ -10845,8 +10845,8 @@
     "hlibsuslov/diversify": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "75d05b0163b4ec1d451d9d5f",
-      "exp": "2026-12-25T11:38:14.315299+00:00"
+      "hash": "2656cb00a019d61261a6c270",
+      "exp": "2026-12-28T14:26:19.679447+00:00"
     },
     "aleksandr-bogdanov/imprnt": {
       "ok": false,
@@ -11176,7 +11176,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7341f795a876c39b65584f6c",
-      "exp": "2026-12-25T11:38:22.976540+00:00"
+      "exp": "2026-12-28T14:26:19.679768+00:00"
     },
     "Self-Defi/Self-Defi": {
       "ok": false,
@@ -48149,6 +48149,36 @@
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
       "exp": "2026-12-28T14:21:27.399201+00:00"
+    },
+    "NEITP/DATN-Ecommerce-Blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2dc04bc7df2dc6f524affd37",
+      "exp": "2026-12-28T14:26:19.679523+00:00"
+    },
+    "nickisanders/mirage": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:26:19.692435+00:00"
+    },
+    "harbourlark/hyperliquid-copy-trading-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a37a4232d5e95f1a3656c6ad",
+      "exp": "2026-12-28T14:26:19.698989+00:00"
+    },
+    "imtracehi/solana-ecosystem-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:26:19.692695+00:00"
+    },
+    "identity-md-launches/goal-3891-build-test-sepolia-chainid": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:26:19.679853+00:00"
     }
   },
   "etags": {
@@ -77659,9 +77689,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 76,
+  "defillama_offset": 156,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1912
+  "query_cursor": 14,
+  "cycle": 1913
 }
