@@ -16728,7 +16728,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0278bdc43a98ff73a98379aa",
-      "exp": "2026-12-25T12:40:44.640973+00:00"
+      "exp": "2026-12-28T21:02:02.417232+00:00"
     },
     "BSVanon/Anvil": {
       "ok": false,
@@ -20851,7 +20851,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9b31f973a650ca3638f83108",
-      "exp": "2026-12-25T17:40:13.121942+00:00"
+      "exp": "2026-12-28T21:02:02.407191+00:00"
     },
     "akoshanov/defi-lending-capital-budgeting": {
       "ok": false,
@@ -49519,6 +49519,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T20:56:33.149697+00:00"
+    },
+    "0xNyk/solana-pq-sdk-stack": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:02:02.400405+00:00"
+    },
+    "Smartkamel/solrisk-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:02:02.400588+00:00"
+    },
+    "hasnaints73-png/tailpulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "39b2fb8d637f79367d584575",
+      "exp": "2026-12-28T21:02:02.407302+00:00"
     }
   },
   "etags": {
@@ -79029,9 +79047,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 268,
+  "defillama_offset": 348,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1992
+  "query_cursor": 14,
+  "cycle": 1993
 }
