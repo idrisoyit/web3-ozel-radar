@@ -43075,6 +43075,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T00:06:14.706416+00:00"
+    },
+    "geanlabs/gean": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "7b9365832473f5864a7aa763",
+      "exp": "2027-01-01T00:11:19.549902+00:00"
+    },
+    "piratedyan-02/makefun-solana-1h-paper-dec25-wave2": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "5e4c033265e2eef308e08fd7",
+      "exp": "2027-01-01T00:11:19.563336+00:00"
+    },
+    "Dimah28/makefun-solana-1h-paper-20261225-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:11:19.560439+00:00"
+    },
+    "badboy0771/senja-ledger-sol-hourly-w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:11:19.559689+00:00"
+    },
+    "web3wizzz/Qanary": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:11:19.560236+00:00"
     }
   },
   "etags": {
@@ -51169,7 +51199,7 @@
     "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
     "iclighthouse": "2026-12-24T23:20:40.837709+00:00",
     "Snowball-Finance": "2026-12-24T12:05:50.857810+00:00",
-    "CardBoxIO": "2026-12-24T12:05:50.857810+00:00",
+    "CardBoxIO": "2026-12-25T00:10:40.125788+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-24T23:40:52.293748+00:00",
     "UserVau1t": "2026-12-24T23:20:40.837709+00:00",
@@ -72585,9 +72615,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 3,
+  "defillama_offset": 83,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1741
+  "query_cursor": 4,
+  "cycle": 1742
 }
