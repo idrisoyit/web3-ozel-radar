@@ -15320,7 +15320,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:40:25.240175+00:00"
+      "exp": "2026-12-28T17:26:22.126878+00:00"
     },
     "moonsama/evm-chain-contracts": {
       "ok": false,
@@ -48813,6 +48813,18 @@
       "reason": "no_reward_signal",
       "hash": "c125f20d2584a70822355b80",
       "exp": "2026-12-28T17:21:27.300872+00:00"
+    },
+    "lidofinance/diffyscan": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "796855780c1c9df61d86a8f2",
+      "exp": "2026-12-28T17:26:22.121052+00:00"
+    },
+    "grxkun/getlawb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4794580784616ca84d2a7886",
+      "exp": "2026-12-28T17:26:22.123386+00:00"
     }
   },
   "etags": {
@@ -78323,9 +78335,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 320,
+  "defillama_offset": 12,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1949
+  "query_cursor": 4,
+  "cycle": 1950
 }
