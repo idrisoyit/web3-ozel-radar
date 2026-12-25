@@ -46885,6 +46885,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T09:21:17.800982+00:00"
+    },
+    "Markusdexter/Masterdexter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "19dded5383dbd38f6e4ae2aa",
+      "exp": "2026-12-28T09:26:12.829965+00:00"
+    },
+    "mradjt/web3-security-playbooks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c1b0e57cc6f7a49c43b0066",
+      "exp": "2026-12-28T09:26:12.842879+00:00"
+    },
+    "0xdoublesharp/abi-typegen": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "55b9c1d0d71d2f6bc44a980b",
+      "exp": "2026-12-28T09:26:12.843894+00:00"
     }
   },
   "etags": {
@@ -76395,9 +76413,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 325,
+  "defillama_offset": 16,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1852
+  "query_cursor": 6,
+  "cycle": 1853
 }
