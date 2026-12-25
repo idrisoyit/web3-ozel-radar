@@ -10865,8 +10865,8 @@
     "Beo-Halfhand/halfhand-defi": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "a2b2e22035efde9759b22396",
-      "exp": "2026-12-25T11:38:14.886829+00:00"
+      "hash": "eef80faeb2ca5d2d66d797a1",
+      "exp": "2026-12-28T19:01:56.982911+00:00"
     },
     "bigsander/Lantern": {
       "ok": false,
@@ -20653,7 +20653,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T17:11:52.271076+00:00"
+      "exp": "2026-12-28T19:01:56.990365+00:00"
     },
     "jeffrey-graham/sol-cost-dislocation-c109baf8": {
       "ok": false,
@@ -49213,6 +49213,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T18:56:11.203599+00:00"
+    },
+    "adityawirawan002/solana-rug-shield-extension": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "84062870dd8e12697cb37590",
+      "exp": "2026-12-28T19:01:56.983080+00:00"
+    },
+    "csip3sz/solana-arb-searcher": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T19:01:56.982593+00:00"
     }
   },
   "etags": {
@@ -78723,9 +78735,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 288,
+  "defillama_offset": 368,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1968
+  "query_cursor": 14,
+  "cycle": 1969
 }
