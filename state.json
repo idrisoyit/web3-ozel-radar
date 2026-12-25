@@ -48825,6 +48825,36 @@
       "reason": "no_reward_signal",
       "hash": "4794580784616ca84d2a7886",
       "exp": "2026-12-28T17:26:22.123386+00:00"
+    },
+    "lulaxiao97-create/prediction-arena": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fdf92c62dec74474ea67f44c",
+      "exp": "2026-12-28T17:31:43.949022+00:00"
+    },
+    "adityawirawan002/solana-rug-swap-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c1ed69c9ad4ff98db884894",
+      "exp": "2026-12-28T17:31:43.940948+00:00"
+    },
+    "adityawirawan002/defi-agent-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9143702a1174bacbe899fcfb",
+      "exp": "2026-12-28T17:31:43.947280+00:00"
+    },
+    "AchrefHemissi/diploma-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T17:31:43.944212+00:00"
+    },
+    "openclawcash/agentwalletapi-hermes": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "111cc3c73e244e97841fbf36",
+      "exp": "2026-12-28T17:31:43.949550+00:00"
     }
   },
   "etags": {
@@ -78335,9 +78365,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 12,
+  "defillama_offset": 92,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1950
+  "query_cursor": 2,
+  "cycle": 1951
 }
