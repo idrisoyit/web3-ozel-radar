@@ -49877,6 +49877,12 @@
       "reason": "no_reward_signal",
       "hash": "66de2c1fa7c0988f3d698e40",
       "exp": "2026-12-28T22:51:33.460640+00:00"
+    },
+    "Halemo53/primus-audit-proof": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:56:14.428220+00:00"
     }
   },
   "etags": {
@@ -79387,9 +79393,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 168,
+  "defillama_offset": 248,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 2015
+  "query_cursor": 0,
+  "cycle": 2016
 }
