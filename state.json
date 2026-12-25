@@ -44831,6 +44831,12 @@
       "reason": "no_reward_signal",
       "hash": "1a83786a72d78dcdad588dfc",
       "exp": "2026-12-28T03:46:27.070913+00:00"
+    },
+    "operationgenetics/arbitrum-one-Antartica-ice-glacier-saver": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8ea785f83dbde5c5bf313f3a",
+      "exp": "2026-12-28T03:56:25.279233+00:00"
     }
   },
   "etags": {
@@ -74341,9 +74347,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 102,
+  "defillama_offset": 182,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1786
+  "query_cursor": 10,
+  "cycle": 1787
 }
