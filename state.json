@@ -7366,6 +7366,10 @@
     "Spirittocrack/dgsfyf": {
       "open": false,
       "exp": "2026-12-27T06:01:50.854807+00:00"
+    },
+    "CrossProductionSense/hkpgyq": {
+      "open": false,
+      "exp": "2026-12-27T06:06:15.570220+00:00"
     }
   },
   "policy_cache": {
@@ -45607,6 +45611,72 @@
       "reason": "no_reward_signal",
       "hash": "e4fb86177b14f70e3ac8b8a4",
       "exp": "2026-12-28T06:01:50.733088+00:00"
+    },
+    "emotionoximagine/rusgrp": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "5e916d6cc29aec747a5f0f3c",
+      "exp": "2027-01-01T06:06:15.495510+00:00"
+    },
+    "CrossProductionSense/hkpgyq": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "17d0923755f652434e7ffda7",
+      "exp": "2026-12-30T06:06:15.475314+00:00"
+    },
+    "ArcherStride/xcnibs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:06:15.494143+00:00"
+    },
+    "huntersenseirope/cgxtrt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:06:15.475426+00:00"
+    },
+    "junod1908/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T06:06:15.493492+00:00"
+    },
+    "ConvergeStorekeeper/dbevwy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ea86d5ce713e5bb180016ecd",
+      "exp": "2026-12-28T06:06:15.498525+00:00"
+    },
+    "junod1908/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T06:06:15.493896+00:00"
+    },
+    "LeopardDetonate/gnkouh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:06:15.488856+00:00"
+    },
+    "flagsheikhemporium/yzmenh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:06:15.508508+00:00"
+    },
+    "Spirittocrack/mvpwqk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6c27e2b4d5e3ed015f3927bb",
+      "exp": "2026-12-28T06:06:15.501292+00:00"
+    },
+    "vergeseniorshack/jpevyi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0023d9cd96529620ec3995e0",
+      "exp": "2026-12-28T06:06:15.503701+00:00"
     }
   },
   "etags": {
@@ -75117,9 +75187,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 237,
+  "defillama_offset": 317,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1812
+  "query_cursor": 6,
+  "cycle": 1813
 }
