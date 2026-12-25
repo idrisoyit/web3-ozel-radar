@@ -47023,6 +47023,30 @@
       "reason": "no_bounty",
       "hash": "228dae1354790fa1ff344008",
       "exp": "2027-01-01T09:51:30.611787+00:00"
+    },
+    "kasstra-xyz/kasstra": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "56e7687a91ca0924d43c4a69",
+      "exp": "2027-01-01T09:56:37.126691+00:00"
+    },
+    "lasiimov-app/memecoin-crash-dataset": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:56:37.125396+00:00"
+    },
+    "AEGIS-Native/aegis-paid-missions": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:56:37.135852+00:00"
+    },
+    "unuserv01-lab/plenger": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:56:37.132103+00:00"
     }
   },
   "etags": {
@@ -76533,9 +76557,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 27,
+  "defillama_offset": 107,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1858
+  "query_cursor": 10,
+  "cycle": 1859
 }
