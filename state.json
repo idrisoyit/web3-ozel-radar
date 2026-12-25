@@ -21968,7 +21968,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "305e2914cea536c58822e164",
-      "exp": "2026-12-25T19:51:54.923761+00:00"
+      "exp": "2026-12-28T19:56:23.016341+00:00"
     },
     "huntersenseirope/ixdyrz": {
       "ok": false,
@@ -49393,6 +49393,12 @@
       "reason": "no_reward_signal",
       "hash": "1e4155caa858bdb5e24cdc20",
       "exp": "2026-12-28T19:51:30.168295+00:00"
+    },
+    "hirakmaa/eMediBlock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T19:56:23.013902+00:00"
     }
   },
   "etags": {
@@ -78903,9 +78909,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 4,
+  "defillama_offset": 84,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1979
+  "query_cursor": 8,
+  "cycle": 1980
 }
