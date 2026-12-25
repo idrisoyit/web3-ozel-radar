@@ -44165,6 +44165,48 @@
       "reason": "no_reward_signal",
       "hash": "c9f4ab0cc03b14cd0dcc07bb",
       "exp": "2026-12-28T01:41:18.157579+00:00"
+    },
+    "plm34554a/luna-hourly-sol-paper-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T01:46:29.996774+00:00"
+    },
+    "kertsada-cyber-crime/sol-1h-zwick-dec25w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:46:29.997033+00:00"
+    },
+    "kushwahaamar-dev/awning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a2c985e84ab3979a14b18aee",
+      "exp": "2026-12-28T01:46:30.008846+00:00"
+    },
+    "plm34554a/sol-wave2-volmom-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:46:29.996850+00:00"
+    },
+    "maulanaf85-hub/solana-1h-bar-paper-bot-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:46:30.005758+00:00"
+    },
+    "BeanstalkFarms/Beanstalk-Governance-Proposals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:46:29.999537+00:00"
+    },
+    "shincanx/solbar-wave2-divaa-e2c-w8d5r3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:46:29.997692+00:00"
     }
   },
   "etags": {
@@ -73675,9 +73717,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 356,
+  "defillama_offset": 47,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1760
+  "query_cursor": 14,
+  "cycle": 1761
 }
