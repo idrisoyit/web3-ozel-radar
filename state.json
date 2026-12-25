@@ -46969,6 +46969,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T09:41:21.504171+00:00"
+    },
+    "kushwahaamar-dev/oath": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "beeea87a9c72cf0dba8124c0",
+      "exp": "2026-12-28T09:46:29.213602+00:00"
+    },
+    "kushwahaamar-dev/stipend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6a776a3d50b8a90888535040",
+      "exp": "2026-12-28T09:46:29.224155+00:00"
+    },
+    "kushwahaamar-dev/truth": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6097173bc9d586af5b6aceba",
+      "exp": "2026-12-28T09:46:29.214308+00:00"
+    },
+    "tidestocks/tidestocks-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:46:29.224846+00:00"
+    },
+    "agungvg/tokenpocket-holiday-playbook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "65a6a27a1b72e6d7d27aa299",
+      "exp": "2026-12-28T09:46:29.209511+00:00"
+    },
+    "kushwahaamar-dev/scaffold": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c3e2a56eda189559d80af557",
+      "exp": "2026-12-28T09:46:29.216458+00:00"
+    },
+    "AEGIS-Native/aegis-agop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:46:29.206637+00:00"
     }
   },
   "etags": {
@@ -76479,9 +76521,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 256,
+  "defillama_offset": 336,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1856
+  "query_cursor": 14,
+  "cycle": 1857
 }
