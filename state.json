@@ -46365,6 +46365,30 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-28T07:21:22.722078+00:00"
+    },
+    "StayCurrent/snapvault-backup": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "669c83793b8b3fa4af1cdd5d",
+      "exp": "2026-12-28T07:26:20.316817+00:00"
+    },
+    "homebv0/open-solidity-community": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:26:20.325902+00:00"
+    },
+    "pepegobig/do-it-for-imd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4e7c094d514f98901b48c263",
+      "exp": "2026-12-28T07:26:20.330008+00:00"
+    },
+    "Deevanshu777/NFT-MARKETPLACE": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:26:20.326521+00:00"
     }
   },
   "etags": {
@@ -75875,9 +75899,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 350,
+  "defillama_offset": 41,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1828
+  "query_cursor": 6,
+  "cycle": 1829
 }
