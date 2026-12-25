@@ -46867,6 +46867,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T09:11:22.699380+00:00"
+    },
+    "lifebondlabs/lifebond": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "14cb77c6b7149e59de2c85bc",
+      "exp": "2027-01-01T09:21:17.810601+00:00"
+    },
+    "danganhtu01/solidity-p2p-lending": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:21:17.800753+00:00"
+    },
+    "foraiag/hourly-sol-usdc-paper-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:21:17.800982+00:00"
     }
   },
   "etags": {
@@ -76377,9 +76395,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 245,
+  "defillama_offset": 325,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1851
+  "query_cursor": 8,
+  "cycle": 1852
 }
