@@ -45167,6 +45167,36 @@
       "reason": "no_reward_signal",
       "hash": "70f5ce8cec32853aa258a5d2",
       "exp": "2026-12-28T04:51:27.818334+00:00"
+    },
+    "tama-eacc/tamtry": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "670845a4f9263e64b10ffbed",
+      "exp": "2027-01-01T04:56:16.888255+00:00"
+    },
+    "blixtrade/eth-rug-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ca3f3d7cf870583e959bce2e",
+      "exp": "2026-12-28T04:56:16.901782+00:00"
+    },
+    "benthepythondev00/coingecko-crypto-intelligence-skill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:56:16.896696+00:00"
+    },
+    "blixtrade/memecoin-trending": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T04:56:16.903519+00:00"
+    },
+    "blixtrade/memecoin-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T04:56:16.898873+00:00"
     }
   },
   "etags": {
@@ -74677,9 +74707,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 284,
+  "defillama_offset": 364,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1798
+  "query_cursor": 2,
+  "cycle": 1799
 }
