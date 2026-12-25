@@ -46053,6 +46053,120 @@
       "reason": "no_reward_signal",
       "hash": "acf1481043cc8678db69a527",
       "exp": "2026-12-28T06:26:35.160101+00:00"
+    },
+    "rhythmanbusnips/xfbzbu": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "64c042a30333a95a13208bc2",
+      "exp": "2027-01-01T06:31:38.404860+00:00"
+    },
+    "emotionoximagine/guavwc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:31:38.405087+00:00"
+    },
+    "Rapidshaterminal46/ytwmma": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:31:38.430984+00:00"
+    },
+    "blixtrade/memecoin-holders": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.418588+00:00"
+    },
+    "blixtrade/memecoin-honeypot-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.435690+00:00"
+    },
+    "blixtrade/memecoin-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.414518+00:00"
+    },
+    "blixtrade/pumpfun-new-tokens": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.412632+00:00"
+    },
+    "blixtrade/memecoin-bundle-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.413050+00:00"
+    },
+    "blixtrade/memecoin-wallet-pnl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.436569+00:00"
+    },
+    "blixtrade/pumpfun-stream": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.434244+00:00"
+    },
+    "blixtrade/memecoin-launchpad-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.420641+00:00"
+    },
+    "blixtrade/pumpfun-creator-fees": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.433725+00:00"
+    },
+    "blixtrade/memecoin-mcp-server": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:31:38.424700+00:00"
+    },
+    "blixtrade/solana-whale-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "210b11cb9ff83463b3517a55",
+      "exp": "2026-12-28T06:31:38.408282+00:00"
+    },
+    "blixtrade/solana-memecoin-screener": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7f9f3e18ed276fd512c2af58",
+      "exp": "2026-12-28T06:31:38.407949+00:00"
+    },
+    "blixtrade/solana-rug-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e06637f7fb8bbe9de6063d6e",
+      "exp": "2026-12-28T06:31:38.407831+00:00"
+    },
+    "blixtrade/solana-bubble-map": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7d61b804f42c36343cc8e89a",
+      "exp": "2026-12-28T06:31:38.411474+00:00"
+    },
+    "Forcechelocate/plrbmc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fa1de8593d922fdf6ea7956c",
+      "exp": "2026-12-28T06:31:38.404556+00:00"
+    },
+    "Fiendglerejuvenate/qxxvmq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9e9e88a6bb2606f0fb9cacf6",
+      "exp": "2026-12-28T06:31:38.404451+00:00"
     }
   },
   "etags": {
@@ -75563,9 +75677,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 248,
+  "defillama_offset": 328,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1817
+  "query_cursor": 12,
+  "cycle": 1818
 }
