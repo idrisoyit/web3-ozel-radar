@@ -20167,7 +20167,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T16:11:54.677418+00:00"
+      "exp": "2026-12-28T20:21:29.577175+00:00"
     },
     "mickpister/elysiumx2-android": {
       "ok": false,
@@ -20539,7 +20539,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "01956b8b314201a61580ce46",
-      "exp": "2026-12-25T17:02:28.181194+00:00"
+      "exp": "2026-12-28T20:21:29.576064+00:00"
     },
     "Kingvic300/KLYRO": {
       "ok": false,
@@ -49441,6 +49441,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T20:16:22.663188+00:00"
+    },
+    "enzoonchain/anteater-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ed7481ccd47b0bd2f459cfac",
+      "exp": "2026-12-28T20:21:29.592078+00:00"
     }
   },
   "etags": {
@@ -78951,9 +78957,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1984
+  "query_cursor": 14,
+  "cycle": 1985
 }
