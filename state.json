@@ -14216,7 +14216,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9f110cfcb26f6d6def4b781e",
-      "exp": "2026-12-25T12:35:16.407163+00:00"
+      "exp": "2026-12-28T16:36:11.913315+00:00"
     },
     "farhadfathalian31-cyber/solana-meme-hunter-v2": {
       "ok": false,
@@ -48687,6 +48687,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T16:31:58.195324+00:00"
+    },
+    "claspero/spero-verify": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:36:11.897113+00:00"
+    },
+    "claspero/spero-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:36:11.900430+00:00"
+    },
+    "claspero/spero-spec": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:36:11.896925+00:00"
+    },
+    "fetchanything/fetchanything-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b40ce9cf6122f295e03829ed",
+      "exp": "2026-12-28T16:36:11.896455+00:00"
     }
   },
   "etags": {
@@ -78197,9 +78221,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 296,
+  "defillama_offset": 376,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1939
+  "query_cursor": 8,
+  "cycle": 1940
 }
