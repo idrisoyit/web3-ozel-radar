@@ -47873,6 +47873,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T13:26:38.827709+00:00"
+    },
+    "bsvbox/masecounter-hadrian": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:31:36.274562+00:00"
+    },
+    "jaysperspective/thebuyside-x402-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:31:36.265649+00:00"
+    },
+    "deard0338-cloud/Sameer-Setu-OS": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:31:36.261869+00:00"
     }
   },
   "etags": {
@@ -77383,9 +77401,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 360,
+  "defillama_offset": 52,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1901
+  "query_cursor": 4,
+  "cycle": 1902
 }
