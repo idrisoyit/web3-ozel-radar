@@ -47125,6 +47125,12 @@
       "reason": "no_reward_signal",
       "hash": "e8dc714014d8ccd3bc4231b2",
       "exp": "2026-12-28T10:16:20.701129+00:00"
+    },
+    "docteurgyver-gif/crypteon-brand": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:21:24.290051+00:00"
     }
   },
   "etags": {
@@ -76635,9 +76641,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 38,
+  "defillama_offset": 118,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1863
+  "query_cursor": 0,
+  "cycle": 1864
 }
