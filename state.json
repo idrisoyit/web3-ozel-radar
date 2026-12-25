@@ -7382,6 +7382,10 @@
     "Oto199/BinaKey": {
       "open": false,
       "exp": "2026-12-27T11:46:46.903506+00:00"
+    },
+    "mikeminer/devfridge": {
+      "open": false,
+      "exp": "2026-12-27T14:46:22.711873+00:00"
     }
   },
   "policy_cache": {
@@ -11170,7 +11174,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "60948553311999d52fe04b9b",
-      "exp": "2026-12-25T11:38:23.049183+00:00"
+      "exp": "2026-12-28T14:46:22.572207+00:00"
     },
     "idioma/txguard": {
       "ok": false,
@@ -48227,6 +48231,18 @@
       "reason": "no_reward_signal",
       "hash": "909539709888d86136f4a226",
       "exp": "2026-12-28T14:42:52.357843+00:00"
+    },
+    "mikeminer/devfridge": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "413a87e974f394dde82688d3",
+      "exp": "2026-12-30T14:46:22.577831+00:00"
+    },
+    "devtino2605/hopperpay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:46:22.570987+00:00"
     }
   },
   "etags": {
@@ -77737,9 +77753,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 88,
+  "defillama_offset": 168,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1917
+  "query_cursor": 4,
+  "cycle": 1918
 }
