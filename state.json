@@ -46813,6 +46813,12 @@
       "reason": "no_channel",
       "hash": "23e1bbe00b323bf40c2939d7",
       "exp": "2026-12-30T08:51:22.342113+00:00"
+    },
+    "solana-dad/terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "702f58a35be7feba6519d264",
+      "exp": "2026-12-28T08:56:13.890759+00:00"
     }
   },
   "etags": {
@@ -76323,9 +76329,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 234,
+  "defillama_offset": 314,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1846
+  "query_cursor": 2,
+  "cycle": 1847
 }
