@@ -47149,6 +47149,12 @@
       "reason": "no_reward_signal",
       "hash": "200ba1625aedfaf6a49fcb27",
       "exp": "2026-12-28T10:26:21.187830+00:00"
+    },
+    "robert-schmidt/fuze": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ec679b70cfc6569d1cdc5cbf",
+      "exp": "2026-12-28T10:31:35.542387+00:00"
     }
   },
   "etags": {
@@ -76659,9 +76665,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 198,
+  "defillama_offset": 278,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1865
+  "query_cursor": 12,
+  "cycle": 1866
 }
