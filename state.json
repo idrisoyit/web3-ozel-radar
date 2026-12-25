@@ -44789,6 +44789,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T03:36:15.286728+00:00"
+    },
+    "demeanour47/mphil-darshan-web": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b5c4699c95d85c0b999d7901",
+      "exp": "2026-12-28T03:41:22.817809+00:00"
     }
   },
   "etags": {
@@ -74299,9 +74305,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 251,
+  "defillama_offset": 331,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1783
+  "query_cursor": 0,
+  "cycle": 1784
 }
