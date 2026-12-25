@@ -49017,6 +49017,30 @@
       "reason": "no_reward_signal",
       "hash": "dae6a5ce7b956ba8a773cd7b",
       "exp": "2026-12-28T18:06:30.516473+00:00"
+    },
+    "flunte-solana/flunte": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e32a08b6654409315b422952",
+      "exp": "2026-12-28T18:11:32.421830+00:00"
+    },
+    "TradeSEB/Solana-AI-Algo-Trading-Bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:11:32.435799+00:00"
+    },
+    "staccDOTsol/toro-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:11:32.433189+00:00"
+    },
+    "rink3y/Evmdec": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "464d0a46729b5d6f83f9fb58",
+      "exp": "2026-12-28T18:11:32.439338+00:00"
     }
   },
   "etags": {
@@ -78527,9 +78551,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 264,
+  "defillama_offset": 344,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1958
+  "query_cursor": 2,
+  "cycle": 1959
 }
