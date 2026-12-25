@@ -46245,6 +46245,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T06:51:37.845990+00:00"
+    },
+    "Patriceyoke/nodo-defi-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T06:56:18.371707+00:00"
+    },
+    "BeanstalkFarms/Beanstalk-Landing": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "79d39a84ab556f22f186abff",
+      "exp": "2026-12-28T06:56:18.365254+00:00"
     }
   },
   "etags": {
@@ -75755,9 +75767,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 259,
+  "defillama_offset": 339,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1822
+  "query_cursor": 2,
+  "cycle": 1823
 }
