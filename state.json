@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "meadowfox280382/how-to-build-uniswap-arbitrage-bot-swap-routes@bde54043aee9d6c4a3e6041c8d2fb2e7216a0d6c": "2026-12-22T03:26:22.061441+00:00",
     "Violetse504340/how-to-get-started-with-web3-arbitrage-bot-offchain-components@37f0026c0e621bc0175f2b96c95502058ae1cd3f": "2026-12-22T03:26:22.097162+00:00",
     "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics@8002de378af31ae5f3d82e35934e918d26f0a602": "2026-12-22T03:26:22.099669+00:00",
     "gatuhe968731/how-to-build-ethereum-arbitrage-bot-wallet-setup@3fba4de2c10ab1915e6df99b00cd659547fa92e2": "2026-12-22T03:26:22.153243+00:00",
@@ -6001,7 +6000,8 @@
     "UnrigProtocol/unrig-contracts@94ad04f35a3d076523acf4ff68eae0d40af2d5be": "2026-12-25T08:25:34.120225+00:00",
     "joaquinbejar/matchbook@ecea11e2b4350935d4350b767760420e5378fa1e": "2026-12-25T08:40:38.579098+00:00",
     "corsur/swarm-tips@6f2371153a3e2d080072f2143ea1a95d6ecd163c": "2026-12-25T09:15:39.331039+00:00",
-    "UnrigProtocol/unrig-contracts@81c7b5aacda54657cb50deed847991cb55d10fc9": "2026-12-25T09:35:33.490646+00:00"
+    "UnrigProtocol/unrig-contracts@81c7b5aacda54657cb50deed847991cb55d10fc9": "2026-12-25T09:35:33.490646+00:00",
+    "armanalabsai/arlcoin.io@cc612929dc89f11795c7146950d5eff787828be7": "2026-12-25T10:55:33.588666+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "17378207c2b34945e4355c0aa7a54b0cad4e5cf9"
+      "last_sha": "cc612929dc89f11795c7146950d5eff787828be7"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -47221,6 +47221,24 @@
       "reason": "no_reward_signal",
       "hash": "77eaa798a3a838869944112d",
       "exp": "2026-12-28T10:51:24.134931+00:00"
+    },
+    "hereticstorm/mindit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cb33fa406f41c703936da881",
+      "exp": "2026-12-28T10:56:17.241350+00:00"
+    },
+    "mhmadrfqh-fps/solana-1h-bar-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:56:17.242160+00:00"
+    },
+    "ShashankDava/CertiChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:56:17.248479+00:00"
     }
   },
   "etags": {
@@ -49281,7 +49299,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"59d2c783452ccaec8a8850390f053f3a64d58668205ac486db08d12a978eecf2\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"51a6d655e51063c022e429047e97d9ab66882d69e25693040c859371420e4f71\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -76731,9 +76749,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 209,
+  "defillama_offset": 289,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1870
+  "query_cursor": 2,
+  "cycle": 1871
 }
