@@ -10634,7 +10634,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ad415672bb3f62a00a5c107d",
-      "exp": "2026-12-25T11:38:06.127689+00:00"
+      "exp": "2026-12-28T16:31:58.184423+00:00"
     },
     "aave-dao/aave-address-book": {
       "ok": false,
@@ -19292,7 +19292,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T14:32:12.704393+00:00"
+      "exp": "2026-12-28T16:31:58.195163+00:00"
     },
     "jolizeh/vault-wrapped": {
       "ok": false,
@@ -19736,7 +19736,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "d6d591711cc8a26cce44d258",
-      "exp": "2026-12-25T15:26:30.561484+00:00"
+      "exp": "2026-12-28T16:31:58.202770+00:00"
     },
     "janzeerOrg/janzeer-sdk-go": {
       "ok": false,
@@ -48663,6 +48663,30 @@
       "reason": "no_reward_signal",
       "hash": "5e5c7e0ada14714b3a1c5185",
       "exp": "2026-12-28T16:26:21.990080+00:00"
+    },
+    "broto-chat/broto.chat": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "62f9f12c84a19e443eee9fd6",
+      "exp": "2026-12-28T16:31:58.202862+00:00"
+    },
+    "0xaje/CrossCheck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b905a910416865189317c6a9",
+      "exp": "2026-12-28T16:31:58.184004+00:00"
+    },
+    "Xutep/makefun-u-anhtan7d123-hourly-solana-trading-3554cf3e-r3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T16:31:58.183841+00:00"
+    },
+    "minicarlo/solana-narrative-detector": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:31:58.195324+00:00"
     }
   },
   "etags": {
@@ -78173,9 +78197,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 216,
+  "defillama_offset": 296,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1938
+  "query_cursor": 10,
+  "cycle": 1939
 }
