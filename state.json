@@ -47173,6 +47173,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T10:36:17.348810+00:00"
+    },
+    "safelife4200/sentinel-solana-js-sdk-tests": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:41:28.239478+00:00"
+    },
+    "stAntti/qor-signals": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:41:28.239047+00:00"
     }
   },
   "etags": {
@@ -76683,9 +76695,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 358,
+  "defillama_offset": 49,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1867
+  "query_cursor": 8,
+  "cycle": 1868
 }
