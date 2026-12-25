@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@e586980e6d6b7c8ab8f0f7090f445733fdc49924": "2026-12-22T03:26:21.228519+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@1bcc03920b0317f8d32906f098cca7d23a3fca20": "2026-12-22T03:26:21.245257+00:00",
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@4f03add498cc05862fbaaae2648628d722406820": "2026-12-22T03:26:21.266013+00:00",
     "harborravenxo9395/ethereum-arbitrage-bot-setup-guide@a7c5d0aac45377a3bcf2b22896cc025b206f7f79": "2026-12-22T03:26:21.312013+00:00",
@@ -6001,7 +6000,8 @@
     "qwid-org/qwid-node@0d540ea3c284ce5a0a936ac5e3f96fae8110114c": "2026-12-25T06:15:41.744028+00:00",
     "corsur/swarm-tips@5b567b8b3e09928b14d829c8c69d521191cb90b2": "2026-12-25T06:20:38.294041+00:00",
     "corsur/swarm-tips@2a5e15adbf11e746216b3332a7cdc05c53711c80": "2026-12-25T06:25:43.645716+00:00",
-    "HipoFinance/contract@7749ed4d86b6f8e90bacd0ae1655b64a6b089025": "2026-12-25T07:15:37.801365+00:00"
+    "HipoFinance/contract@7749ed4d86b6f8e90bacd0ae1655b64a6b089025": "2026-12-25T07:15:37.801365+00:00",
+    "xnotok-ops/bounty-radar@3e53eb418c9c3a063b27a5c333e7f93a17a3f511": "2026-12-25T07:31:35.960758+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -46389,6 +46389,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T07:26:20.326521+00:00"
+    },
+    "zqzqzq68/makefun-solana-1h-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T07:31:35.961380+00:00"
+    },
+    "xOneSH/xone-5051-contracts": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "0117034b058ef98d78457f2c",
+      "exp": "2027-01-01T07:31:35.963577+00:00"
+    },
+    "DIALLOUBE-RESEARCH/hypernatt-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "20003abeba006d96084ad1dc",
+      "exp": "2026-12-28T07:31:35.961005+00:00"
     }
   },
   "etags": {
@@ -48388,7 +48406,7 @@
     "commit:shinthink/blitzstrike:main": "\"545deeedde1ef4d279b1b22094d9c95ff5f14997319d2d2a01f023b227c77263\"",
     "commit:turfin-logic/bounty-finder-bot:master": "\"869b1a04142d67ac34e597a1e2b7da303bd373983397ef180cdd999e6e8ee04f\"",
     "commit:rjrajput-web3/defi-bug-patterns:main": "\"b36d8b371bf28a1dee9d3ec4f876bf5437749fae265da264aa5e0a5c574a53a6\"",
-    "commit:xnotok-ops/bounty-radar:main": "\"c34c2aa816016bc9f3484dcd4808766aa1d429887deb9d8900d2b43230dfea17\"",
+    "commit:xnotok-ops/bounty-radar:main": "\"a816355d63156d8f4f9af6ea765fd3ecd96437b6aaa81c1a2d62a8cd7283ebea\"",
     "commit:damnz-dev/scope-radar:main": "\"d9a09d8cf84c3bc5504eeba721a776459c991ece9b26c1adbc1680974ab64b5a\"",
     "commit:ryder777777/darwin-omega-wealth-swarm:main": "\"384bbe7ccd40a45d8fe27fe407991eff264662b6920536799bf8e0685bc9b505\"",
     "commit:ofirbaranesad-agent/bounty-radar:master": "\"f2f65e6b51902d3c4ffd0451c41c188925841c3b067c8532fc2de87bf499ea0c\"",
@@ -75899,9 +75917,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 41,
+  "defillama_offset": 121,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1829
+  "query_cursor": 4,
+  "cycle": 1830
 }
