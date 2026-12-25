@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "pulsight-xyz/pulsight-rust@445ed05af380bcf84a606d165168f00c21e623ff": "2026-12-22T03:31:40.331896+00:00",
     "davidvnvn276/rayls-enygma-dvp-study@b8701bc1600151571ef43b9a4391e3d1994664c7": "2026-12-22T04:16:26.846838+00:00",
     "humanbased-ai/xny-agent-benchmark@273db59107b7a4b234809be60bf36074017f5554": "2026-12-22T04:16:26.851526+00:00",
     "TPPKN2000/eth-speedrun@963eee50707fe42d2ff165bbc7b260440df93725": "2026-12-22T04:16:26.852979+00:00",
@@ -6001,7 +6000,8 @@
     "Veinium/veinium@286f4b7fb7f82b98a64801a6d532d9712df601e9": "2026-12-25T22:20:54.029876+00:00",
     "routerhouse/routerhouse-sdk@1cf201f2b0a9dc1e0c53a02a65068959513a4e83": "2026-12-25T22:51:33.468874+00:00",
     "zouvier/CryptoAllowance@ef88c59a3824a83270f191f84b7ba2ad4ae2b0e3": "2026-12-25T23:01:04.176073+00:00",
-    "qwid-org/qwid-node@4caa068ff00f853848346fd73e7fd867e57de317": "2026-12-25T23:15:42.306351+00:00"
+    "qwid-org/qwid-node@4caa068ff00f853848346fd73e7fd867e57de317": "2026-12-25T23:15:42.306351+00:00",
+    "routerhouse/routerhouse-sdk@94ca5a676a4b2936095178e503b86abd474f40b8": "2026-12-25T23:26:19.812506+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -49963,6 +49963,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T23:21:23.596232+00:00"
+    },
+    "tradersirin-hash/qanary": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "cbb9112f1f7c25b4613d5e0e",
+      "exp": "2027-01-01T23:26:19.807229+00:00"
+    },
+    "PepeGunLab/1Shot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4099d452079310b7cd80f099",
+      "exp": "2026-12-28T23:26:19.818717+00:00"
+    },
+    "obstinix/lp3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "22df7a372ae989b8126b56a8",
+      "exp": "2026-12-28T23:26:19.815571+00:00"
+    },
+    "techsp13/solana-ecosystem-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:26:19.820282+00:00"
+    },
+    "MakeFunWithSuuto/u-bryanphan-solana-1h-bar-paper-e74995a9-202612260825": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:26:19.809497+00:00"
     }
   },
   "etags": {
@@ -53297,7 +53327,7 @@
     "commit:UEPceo/PumpPilot:main": "\"89bbe06adcb58123213fc1a9ed770639d937bda5180ad5e437468aab165a3cbd\"",
     "commit:Bowlana/protocol:main": "\"34fcc6da26b119f852e6fd0de2211d9cb4fd7399741519c52919150d56a6988e\"",
     "commit:basaltum/basaltum.eth:main": "\"74652df22a6f0c522fb5f345a05db3a95146c17eacb596a4d01fc9798c4dc963\"",
-    "commit:routerhouse/routerhouse-sdk:main": "\"2541167afb0e60c41a273d58b28a0a828c9406e183497698f8021f7cf77275f7\"",
+    "commit:routerhouse/routerhouse-sdk:main": "\"590aa7b46236c2514ae05eb00abad6a5f42d71081eb78043c9b6e62851ba439c\"",
     "commit:ConorDwr/al-core-ledger:main": "\"ac7390f5e08571b40dbfb0112a0d1cf81d8afa2517299141c7bde38738ea0e2a\"",
     "commit:tranquilnaturevista-code/hourly-solana:main": "\"8035e44f914a7662c35a175882c6549310173032c6af86efabe3f8f472cc29c7\"",
     "commit:anapests-2panted/Solscan-PC-Explorer-Tools:main": "\"da778267ea844adc8e3fa993ead3a9b546a0c8b13972e91bd134747cf2ec0529\"",
@@ -79459,9 +79489,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 260,
+  "defillama_offset": 340,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 2021
+  "query_cursor": 4,
+  "cycle": 2022
 }
