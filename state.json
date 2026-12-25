@@ -44351,6 +44351,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T02:11:31.500012+00:00"
+    },
+    "mikeytenji/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:16:22.514080+00:00"
+    },
+    "gevakenzie7/solana-crowd-gate-ladder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T02:16:22.511911+00:00"
+    },
+    "jai-pat/institutional-crypto-risk-analysis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:16:22.509256+00:00"
+    },
+    "forcescreenconceal83/ulroue": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T02:16:22.504474+00:00"
+    },
+    "coded1guy/Solidity-Game-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:16:22.519746+00:00"
+    },
+    "achields/solana-1h-bar-bot-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:16:22.512161+00:00"
     }
   },
   "etags": {
@@ -73861,9 +73897,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 58,
+  "defillama_offset": 138,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1766
+  "query_cursor": 2,
+  "cycle": 1767
 }
