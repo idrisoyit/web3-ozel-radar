@@ -46903,6 +46903,42 @@
       "reason": "no_reward_signal",
       "hash": "55b9c1d0d71d2f6bc44a980b",
       "exp": "2026-12-28T09:26:12.843894+00:00"
+    },
+    "mrbuho-O/safe-landing": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:31:39.733568+00:00"
+    },
+    "guowanqin/crypto-hub": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "af4bd28027ef7b1252d9dc6c",
+      "exp": "2026-12-28T09:31:39.742553+00:00"
+    },
+    "dedenabduloh07-ctrl/solana-hourly-rotation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T09:31:39.733139+00:00"
+    },
+    "coderhormaz/chain-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T09:31:39.738729+00:00"
+    },
+    "coderhormaz/avalanche-ai-assistant": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cda726dc6864b4c339ad12e5",
+      "exp": "2026-12-28T09:31:39.735374+00:00"
+    },
+    "coderhormaz/opbnb-ai-assistant": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "87801ff2e0eb086d85f09944",
+      "exp": "2026-12-28T09:31:39.734849+00:00"
     }
   },
   "etags": {
@@ -76413,9 +76449,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 16,
+  "defillama_offset": 96,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1853
+  "query_cursor": 4,
+  "cycle": 1854
 }
