@@ -45291,6 +45291,54 @@
       "reason": "no_reward_signal",
       "hash": "59fe8f48c0e5f3c50c2e8c22",
       "exp": "2026-12-28T05:16:32.001711+00:00"
+    },
+    "trendmasterakademi/solana-rwa-token2022-poc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T05:26:26.028242+00:00"
+    },
+    "DSrijon01/snapdrop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4e68113e5b0b9e64c9e4cab",
+      "exp": "2026-12-28T05:26:26.022067+00:00"
+    },
+    "bmbngn/solana-wave2-paper-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T05:26:26.018784+00:00"
+    },
+    "stitchenvoysack/iyjmke": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fa52776bd5ebaa4f35e1d3c0",
+      "exp": "2026-12-28T05:26:26.032040+00:00"
+    },
+    "HALCYON1803/solana-1h-r7": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T05:26:26.014945+00:00"
+    },
+    "Forcechelocate/xvcjyj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "044f9d10767d69ba612a0076",
+      "exp": "2026-12-28T05:26:26.029667+00:00"
+    },
+    "groundmasterwhisper/pgpikh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8faba38326732339158fdf10",
+      "exp": "2026-12-28T05:26:26.003111+00:00"
+    },
+    "CrossProductionSense/ixlybl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cd9326b7fcda572428dfb2c6",
+      "exp": "2026-12-28T05:26:26.015426+00:00"
     }
   },
   "etags": {
@@ -74801,9 +74849,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 375,
+  "defillama_offset": 66,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1804
+  "query_cursor": 6,
+  "cycle": 1805
 }
