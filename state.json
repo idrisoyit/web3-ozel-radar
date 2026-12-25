@@ -19005,8 +19005,8 @@
     "kestreldeveloper/kestrel": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "0f2c6d90d5ceb221ef5b7e18",
-      "exp": "2026-12-25T14:02:10.293186+00:00"
+      "hash": "c8601c8e5a867212fa27f6e9",
+      "exp": "2026-12-28T14:06:21.976938+00:00"
     },
     "Yun9409/rona-mod-media": {
       "ok": false,
@@ -77563,9 +77563,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1908
+  "query_cursor": 6,
+  "cycle": 1909
 }
