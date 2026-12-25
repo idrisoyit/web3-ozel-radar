@@ -19544,7 +19544,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c6ba652658ca31331001ff33",
-      "exp": "2026-12-25T15:06:50.173593+00:00"
+      "exp": "2026-12-28T15:11:27.295083+00:00"
     },
     "Mayaskara25/linux-computer-use-mcp": {
       "ok": false,
@@ -48309,6 +48309,24 @@
       "reason": "no_reward_signal",
       "hash": "795dd49a01ec297cde4ab07e",
       "exp": "2026-12-28T15:06:26.590208+00:00"
+    },
+    "DanhDoanxxxxx/tactile-style-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:11:27.276534+00:00"
+    },
+    "adityawirawan002/moni-swap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8ce29de511b45e6172bfc0db",
+      "exp": "2026-12-28T15:11:27.288032+00:00"
+    },
+    "yoctotypemask/solana-airdrop-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:11:27.277875+00:00"
     }
   },
   "etags": {
@@ -77819,9 +77837,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 100,
+  "defillama_offset": 180,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1922
+  "query_cursor": 10,
+  "cycle": 1923
 }
