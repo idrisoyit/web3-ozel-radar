@@ -44459,6 +44459,18 @@
       "reason": "no_reward_signal",
       "hash": "2682b341a2238c1d9d61fa3b",
       "exp": "2026-12-28T02:36:18.301201+00:00"
+    },
+    "fir09/makefun-anhtan-hourly-sol-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T02:41:18.594092+00:00"
+    },
+    "onKazuki/solana-washout-rider-e749-v3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:41:18.595563+00:00"
     }
   },
   "etags": {
@@ -73969,9 +73981,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 69,
+  "defillama_offset": 149,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1771
+  "query_cursor": 8,
+  "cycle": 1772
 }
