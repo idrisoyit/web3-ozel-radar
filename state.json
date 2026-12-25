@@ -46719,6 +46719,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T08:41:26.189061+00:00"
+    },
+    "Kikuk00/makefun-u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8a671c16d89002dac4c3088d",
+      "exp": "2026-12-28T08:46:16.733985+00:00"
+    },
+    "nguyenhuuthang1206-byte/solana-depin-pulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b1afe8b38b4b9c1a0a93b4e4",
+      "exp": "2026-12-28T08:46:16.739369+00:00"
+    },
+    "bailoRH/bailo-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "906193f9d0c2e8bf3c28447c",
+      "exp": "2026-12-28T08:46:16.734284+00:00"
+    },
+    "iCapt/solana-mint-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:46:16.738079+00:00"
+    },
+    "ya5ir-dev/signershield": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:46:16.733557+00:00"
     }
   },
   "etags": {
@@ -76229,9 +76259,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 74,
+  "defillama_offset": 154,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1844
+  "query_cursor": 6,
+  "cycle": 1845
 }
