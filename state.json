@@ -49787,6 +49787,12 @@
       "reason": "no_reward_signal",
       "hash": "e3d1ee1961bc3f87bda78450",
       "exp": "2026-12-28T22:11:43.162049+00:00"
+    },
+    "sagteam-dev/xswap": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ae46d4ea09705cc354abd720",
+      "exp": "2026-12-28T22:16:21.530008+00:00"
     }
   },
   "etags": {
@@ -79297,9 +79303,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 304,
+  "defillama_offset": 384,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 2007
+  "query_cursor": 0,
+  "cycle": 2008
 }
