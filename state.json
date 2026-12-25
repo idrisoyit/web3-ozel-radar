@@ -47257,6 +47257,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T11:01:47.530980+00:00"
+    },
+    "StaySafe020/CypherMed": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "88049f4a48503d7ee7ba1467",
+      "exp": "2026-12-28T11:06:25.641622+00:00"
+    },
+    "Ekin-Kahraman/aave-flash-loan": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:06:25.642852+00:00"
+    },
+    "Blockhertz/.github": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:06:25.641743+00:00"
+    },
+    "beautyofhelin/solana-receipts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "558519ec4ad94458848ec005",
+      "exp": "2026-12-28T11:06:25.659909+00:00"
     }
   },
   "etags": {
@@ -76767,9 +76791,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 369,
+  "defillama_offset": 60,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1872
+  "query_cursor": 14,
+  "cycle": 1873
 }
