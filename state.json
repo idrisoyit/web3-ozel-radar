@@ -11282,7 +11282,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:24.816317+00:00"
+      "exp": "2026-12-28T17:01:50.989568+00:00"
     },
     "ava-works/poolscout": {
       "ok": false,
@@ -12650,7 +12650,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:14.339558+00:00"
+      "exp": "2026-12-28T17:01:51.004333+00:00"
     },
     "oursmemeg-dev/ours-contracts": {
       "ok": false,
@@ -14822,7 +14822,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:40:19.635884+00:00"
+      "exp": "2026-12-28T17:01:51.005384+00:00"
     },
     "vandehos/Kopay": {
       "ok": false,
@@ -48741,6 +48741,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T16:51:36.627248+00:00"
+    },
+    "sleet-quest/Sleet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ee46623d22a768c24d0a4e7d",
+      "exp": "2026-12-28T17:01:50.988618+00:00"
+    },
+    "iotexproject/iotex-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9106a8837e92c6bf1cf11aaf",
+      "exp": "2026-12-28T17:01:50.998538+00:00"
+    },
+    "HifiKun/pump-momentum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T17:01:50.989222+00:00"
+    },
+    "zerovexz/zerovexz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T17:01:50.988743+00:00"
+    },
+    "chsidev/token-xray": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f8f70dc48b14f874b9dab228",
+      "exp": "2026-12-28T17:01:50.999193+00:00"
     }
   },
   "etags": {
@@ -78251,9 +78281,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 308,
+  "defillama_offset": 0,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1944
+  "query_cursor": 14,
+  "cycle": 1945
 }
