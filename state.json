@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "davidvnvn276/rayls-enygma-dvp-study@b8701bc1600151571ef43b9a4391e3d1994664c7": "2026-12-22T04:16:26.846838+00:00",
     "humanbased-ai/xny-agent-benchmark@273db59107b7a4b234809be60bf36074017f5554": "2026-12-22T04:16:26.851526+00:00",
     "TPPKN2000/eth-speedrun@963eee50707fe42d2ff165bbc7b260440df93725": "2026-12-22T04:16:26.852979+00:00",
     "ThaiHongHoa/Merrily@4ac8c23df3e741aeba8390d1ecfe1fd2a9ad489a": "2026-12-22T04:16:26.916168+00:00",
@@ -6001,7 +6000,8 @@
     "routerhouse/routerhouse-sdk@1cf201f2b0a9dc1e0c53a02a65068959513a4e83": "2026-12-25T22:51:33.468874+00:00",
     "zouvier/CryptoAllowance@ef88c59a3824a83270f191f84b7ba2ad4ae2b0e3": "2026-12-25T23:01:04.176073+00:00",
     "qwid-org/qwid-node@4caa068ff00f853848346fd73e7fd867e57de317": "2026-12-25T23:15:42.306351+00:00",
-    "routerhouse/routerhouse-sdk@94ca5a676a4b2936095178e503b86abd474f40b8": "2026-12-25T23:26:19.812506+00:00"
+    "routerhouse/routerhouse-sdk@94ca5a676a4b2936095178e503b86abd474f40b8": "2026-12-25T23:26:19.812506+00:00",
+    "routerhouse/routerhouse-sdk@dc1e75a81cc7a39d8523c70499ed7d7d427f8f25": "2026-12-25T23:41:46.360262+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -12743,8 +12743,8 @@
     "viganogabriele/brain-app": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "c6cd9b13d6033dfcc1af17da",
-      "exp": "2026-12-25T11:42:28.507267+00:00"
+      "hash": "73acf6304808e831ceb722b9",
+      "exp": "2026-12-28T23:41:46.385387+00:00"
     },
     "tl-gu/best-escape-room-game-20261221-1600": {
       "ok": false,
@@ -14057,8 +14057,8 @@
     "0xNyk/0xNyk": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "ac541e9b781ddf99e13c373a",
-      "exp": "2026-12-25T12:35:11.265015+00:00"
+      "hash": "ce87491e9677250f20042bd8",
+      "exp": "2026-12-28T23:41:46.352670+00:00"
     },
     "mrglitchbz2/evm-studio": {
       "ok": false,
@@ -23419,8 +23419,8 @@
     "manifest-finance/dalmatian-engine": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "c883fcbc097ab33e53782a17",
-      "exp": "2026-12-25T23:36:37.727100+00:00"
+      "hash": "140150688d5fe38732f0df52",
+      "exp": "2026-12-28T23:41:46.373681+00:00"
     },
     "afterlifepad/solana-launchpad": {
       "ok": false,
@@ -50005,6 +50005,60 @@
       "reason": "no_reward_signal",
       "hash": "1e4155caa858bdb5e24cdc20",
       "exp": "2026-12-28T23:31:47.308033+00:00"
+    },
+    "yukicorpglobal-arch/yuki-pro-terminal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.348793+00:00"
+    },
+    "openclawcash/openclawcash-mcp-server": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3ea92db5a8a786a7db12258d",
+      "exp": "2026-12-28T23:41:46.349124+00:00"
+    },
+    "nottoseethesun/gofurs-del-sol-staking-fun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.355827+00:00"
+    },
+    "xumpfun/xump-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.353663+00:00"
+    },
+    "blueshift-gg/nanobuffer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.363675+00:00"
+    },
+    "blueshift-gg/nanobuffer-frontend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.349393+00:00"
+    },
+    "Njaybby/tvenn-core": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c5c764f55894a4d2bc37c5f",
+      "exp": "2026-12-28T23:41:46.349063+00:00"
+    },
+    "o-k-88/Password-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f09fbab7f17dafc05b2e7a33",
+      "exp": "2026-12-28T23:41:46.379974+00:00"
+    },
+    "metaplex-foundation/actions": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:41:46.353955+00:00"
     }
   },
   "etags": {
@@ -53339,7 +53393,7 @@
     "commit:UEPceo/PumpPilot:main": "\"89bbe06adcb58123213fc1a9ed770639d937bda5180ad5e437468aab165a3cbd\"",
     "commit:Bowlana/protocol:main": "\"34fcc6da26b119f852e6fd0de2211d9cb4fd7399741519c52919150d56a6988e\"",
     "commit:basaltum/basaltum.eth:main": "\"74652df22a6f0c522fb5f345a05db3a95146c17eacb596a4d01fc9798c4dc963\"",
-    "commit:routerhouse/routerhouse-sdk:main": "\"590aa7b46236c2514ae05eb00abad6a5f42d71081eb78043c9b6e62851ba439c\"",
+    "commit:routerhouse/routerhouse-sdk:main": "\"802c2c5abc47e276b4697dd31ce52f8dc4adfa5b84cfbde1e3c29bedec41ca54\"",
     "commit:ConorDwr/al-core-ledger:main": "\"ac7390f5e08571b40dbfb0112a0d1cf81d8afa2517299141c7bde38738ea0e2a\"",
     "commit:tranquilnaturevista-code/hourly-solana:main": "\"8035e44f914a7662c35a175882c6549310173032c6af86efabe3f8f472cc29c7\"",
     "commit:anapests-2panted/Solscan-PC-Explorer-Tools:main": "\"da778267ea844adc8e3fa993ead3a9b546a0c8b13972e91bd134747cf2ec0529\"",
@@ -79501,9 +79555,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 114,
+  "defillama_offset": 194,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 2024
+  "query_cursor": 14,
+  "cycle": 2025
 }
