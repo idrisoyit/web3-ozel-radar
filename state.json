@@ -14349,8 +14349,8 @@
     "audren-xyz/audren": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "28a68a648cea505ea8be2ec4",
-      "exp": "2026-12-25T12:35:28.566647+00:00"
+      "hash": "d5db80c3cf5190d86cd6a1ab",
+      "exp": "2026-12-28T14:41:22.057348+00:00"
     },
     "aimyyeon/umrah-companion": {
       "ok": false,
@@ -48203,6 +48203,24 @@
       "reason": "no_reward_signal",
       "hash": "68c742fbb7d20ec42290dc0f",
       "exp": "2026-12-28T14:36:38.086718+00:00"
+    },
+    "IgorKonovalov/market-analyzer": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b95137c25f0e4b76f3b30d10",
+      "exp": "2026-12-28T14:41:22.056939+00:00"
+    },
+    "Sirovensky/solana-token-flags": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:41:22.069600+00:00"
+    },
+    "alincode/solc-version": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:41:22.060498+00:00"
     }
   },
   "etags": {
@@ -77713,9 +77731,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 316,
+  "defillama_offset": 8,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1915
+  "query_cursor": 8,
+  "cycle": 1916
 }
