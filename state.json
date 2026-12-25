@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "tundraharborup7czmp/how-to-create-arbitrage-bot-deployment-steps@b49fa0cb305c2970fe05f6b73bb5460d7fddf542": "2026-12-22T03:26:23.083160+00:00",
-    "wren-citadelzaj2254/how-to-configure-defi-arbitrage-bot-trade-plans@30b7df79fbd3571fb8d1b1c6bf84fd5890a6d377": "2026-12-22T03:26:23.190598+00:00",
     "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@afcdb268dd85bbb405d8c174c0eb6f6103646871": "2026-12-22T03:26:23.206449+00:00",
     "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@d518bfa840cea3270cc9ad03d3140dc000a14d3b": "2026-12-22T03:26:23.222519+00:00",
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@5666241afffbed23605d112d14ee569f8f51c933": "2026-12-22T03:26:23.227435+00:00",
@@ -6001,7 +5999,9 @@
     "qwid-org/qwid-node@6281379f1b52165785017c18e2ae912f7095638f": "2026-12-25T16:40:41.053464+00:00",
     "Veinium/veinium@2ae3050f145eb842c841a7a7644f5576e9affc76": "2026-12-25T17:10:38.501386+00:00",
     "bolyra/bolyra@d084446ed7ae14b95cdfef1177846a55e8b0b3f1": "2026-12-25T17:15:41.303192+00:00",
-    "joaquinbejar/matchbook@84e8c60e090618d57cf1a48d85c2584e1167b99c": "2026-12-25T17:15:41.490611+00:00"
+    "joaquinbejar/matchbook@84e8c60e090618d57cf1a48d85c2584e1167b99c": "2026-12-25T17:15:41.490611+00:00",
+    "bolyra/bolyra@b1faf9577f7089b76c7278bedaab29be896c8ba9": "2026-12-25T17:50:41.495294+00:00",
+    "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "d084446ed7ae14b95cdfef1177846a55e8b0b3f1"
+      "last_sha": "b1faf9577f7089b76c7278bedaab29be896c8ba9"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -6407,7 +6407,7 @@
       "lang": "rust",
       "stars": 20,
       "created_at": "2026-01-30T12:11:16Z",
-      "last_sha": "84e8c60e090618d57cf1a48d85c2584e1167b99c"
+      "last_sha": "03439946fa79a16016541cb20ed97bbd1868cb9e"
     },
     "Dargon789/coinbase-ethereum-smartcontracts": {
       "branch": "main",
@@ -19549,8 +19549,8 @@
     "Mayaskara25/linux-computer-use-mcp": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "d4313b287ade360ae6e1ad69",
-      "exp": "2026-12-25T15:11:55.303679+00:00"
+      "hash": "7d5eb5d43b39f2af3c52f335",
+      "exp": "2026-12-28T17:51:30.039805+00:00"
     },
     "Unicatsolana/solana-1h-bar-rider90-20261222": {
       "ok": false,
@@ -20931,7 +20931,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T17:46:46.160378+00:00"
+      "exp": "2026-12-28T17:51:30.055233+00:00"
     },
     "HiddenDestroyer/gszmfs": {
       "ok": false,
@@ -20949,7 +20949,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T17:46:46.154501+00:00"
+      "exp": "2026-12-28T17:51:30.055519+00:00"
     },
     "jeffrey-graham/solana-kalman-xsec-residual-bot": {
       "ok": false,
@@ -20967,7 +20967,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e55c39d8aa32d2e5b5899d36",
-      "exp": "2026-12-25T17:46:46.347708+00:00"
+      "exp": "2026-12-28T17:51:30.061031+00:00"
     },
     "ronadoai/workspace-audit": {
       "ok": false,
@@ -48915,6 +48915,30 @@
       "reason": "no_reward_signal",
       "hash": "e975a555ff5ea04c339feae9",
       "exp": "2026-12-28T17:46:28.501874+00:00"
+    },
+    "adityawirawan002/adityawirawan002": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a5e0306686da5654fadad377",
+      "exp": "2026-12-28T17:51:30.040913+00:00"
+    },
+    "Krish-Naidu/naidu-pushpala-heritage-museum": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T17:51:30.065345+00:00"
+    },
+    "Dominion116/pocket": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e89dcfa6776aaaf54ed10254",
+      "exp": "2026-12-28T17:51:30.065843+00:00"
+    },
+    "OrpheusVector26/venice-forensics": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T17:51:30.065701+00:00"
     }
   },
   "etags": {
@@ -54059,7 +54083,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"f624fdaa2dcd2c6c60bcbca5a6d0b809f52c45b6b6b377dbf5adf7b7c693e24f\"",
+    "commit:bolyra/bolyra:main": "\"461ee5795bac70f1807adbb80f4ca0a1ea245720a372701f53887eebedfb0517\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -56058,7 +56082,7 @@
     "commit:JenjohnsJohn/awesome-solidity:main": "\"b0fbb72f8262ca45a9307189265d0edbb069d0c4f8b35665cfeecefbc0d1efc2\"",
     "commit:bji/shinobi-immortals:master": "\"fbfcaa0d632076ce6b261f97ce9bdbacc4a7334beb98dc989967c28cc6bdd095\"",
     "commit:cryptuon/nklave:main": "\"5b6d9fbd68fbd11e023ac4b117e29c563bcb9715e10f81ac83335f0abf6ae210\"",
-    "commit:joaquinbejar/matchbook:main": "\"f194a64f815b5d0e8a67142c9e85347764e53135a524b4c94dda3743cbdb8ab8\"",
+    "commit:joaquinbejar/matchbook:main": "\"8e4a46759592ee595722a415ebdcf37719285011af4975b76c9b4485ab300b92\"",
     "commit:33cn/chain33:master": "\"3dd62075fa1827edbb72e475e1a1744c95c0b9682a1f029fc05617dccfcd523f\"",
     "commit:pragmaticcs/blockchain:main": "\"191131aadb8f8c0d2962ab1990ffced60e1735488a2c542d7f8ad56246890fdc\"",
     "commit:Dargon789/coinbase-ethereum-smartcontracts:main": "\"9cb8c6747b5e24bc0f32ad227b2a7dde767788f9054df258af9d98a88a1a8485\"",
@@ -78425,9 +78449,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 332,
+  "defillama_offset": 24,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1954
+  "query_cursor": 10,
+  "cycle": 1955
 }
