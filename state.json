@@ -18134,7 +18134,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7585d422c8ec41746a91623a",
-      "exp": "2026-12-25T12:47:03.404610+00:00"
+      "exp": "2026-12-28T15:41:36.609838+00:00"
     },
     "cosmicstudentload/mybdjm": {
       "ok": false,
@@ -19833,7 +19833,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:32:17.277897+00:00"
+      "exp": "2026-12-28T15:41:36.587435+00:00"
     },
     "ShinjukuStaition/shinjuku-shield": {
       "ok": false,
@@ -48453,6 +48453,48 @@
       "reason": "no_reward_signal",
       "hash": "4af46d6b820451ed19a77880",
       "exp": "2026-12-28T15:31:41.564285+00:00"
+    },
+    "therealWiliiam/PixelLegends-NFT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:41:36.592522+00:00"
+    },
+    "staccDOTsol/holosol-iaas": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "92de94548e3c05b1b1e6aeb6",
+      "exp": "2026-12-28T15:41:36.585088+00:00"
+    },
+    "MagicTaoT/Daily-News-Brief": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:41:36.610345+00:00"
+    },
+    "jephanz/hourly-solana-dec23-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:41:36.584752+00:00"
+    },
+    "RamyaParryk/RamyaWallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:41:36.594330+00:00"
+    },
+    "pratikshakalbhor/FreelanceChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "67148f98a6005ab48d281617",
+      "exp": "2026-12-28T15:41:36.597724+00:00"
+    },
+    "datdamdavid/b2b-signal-suite": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6f14e0dff235a13166f971",
+      "exp": "2026-12-28T15:41:36.607655+00:00"
     }
   },
   "etags": {
@@ -77963,9 +78005,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 192,
+  "defillama_offset": 272,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1928
+  "query_cursor": 14,
+  "cycle": 1929
 }
