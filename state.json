@@ -21758,7 +21758,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T19:31:58.371190+00:00"
+      "exp": "2026-12-28T19:36:13.648684+00:00"
     },
     "satohubai/onchain-agents": {
       "ok": false,
@@ -49327,6 +49327,12 @@
       "reason": "no_reward_signal",
       "hash": "42bcd2a9c5e9df8f3eb3ee31",
       "exp": "2026-12-28T19:31:46.590366+00:00"
+    },
+    "abdo-rjx/SS-secure-suply": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4402fdebbe6c80d2a61f7318",
+      "exp": "2026-12-28T19:36:13.636300+00:00"
     }
   },
   "etags": {
@@ -78837,9 +78843,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 72,
+  "defillama_offset": 152,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1975
+  "query_cursor": 0,
+  "cycle": 1976
 }
