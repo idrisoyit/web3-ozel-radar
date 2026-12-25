@@ -46677,6 +46677,36 @@
       "reason": "no_reward_signal",
       "hash": "093a6e253087ab2febadf72f",
       "exp": "2026-12-28T08:31:39.514174+00:00"
+    },
+    "twzrd-sol/twzrd-trust": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "77acdb6edf9055173b6b1ea5",
+      "exp": "2027-01-01T08:36:17.816933+00:00"
+    },
+    "xpherechain/stake.x-phere.com": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7a13f3304eec16152bf84e1b",
+      "exp": "2026-12-28T08:36:17.832670+00:00"
+    },
+    "obliq-foundation/obliq-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:36:17.818825+00:00"
+    },
+    "shsobuz00/SLProtocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:36:17.833356+00:00"
+    },
+    "Qasim-Rokeeb/Aurelune": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "24f69ee106a212a0279c8a93",
+      "exp": "2026-12-28T08:36:17.819598+00:00"
     }
   },
   "etags": {
@@ -76187,9 +76217,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 303,
+  "defillama_offset": 383,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1842
+  "query_cursor": 10,
+  "cycle": 1843
 }
