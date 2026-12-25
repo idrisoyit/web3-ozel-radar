@@ -10754,7 +10754,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:09.235870+00:00"
+      "exp": "2026-12-28T18:26:15.107807+00:00"
     },
     "xunruixin/token-launch-radar": {
       "ok": false,
@@ -14240,7 +14240,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:35:17.093629+00:00"
+      "exp": "2026-12-28T18:26:15.106768+00:00"
     },
     "0sumTX/sol-skill-verify": {
       "ok": false,
@@ -21243,7 +21243,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
-      "exp": "2026-12-25T18:16:56.202985+00:00"
+      "exp": "2026-12-28T18:26:15.111899+00:00"
     },
     "0x2kNJ/account-covenants": {
       "ok": false,
@@ -21272,8 +21272,8 @@
     "SHalimoosavi/SAYANJALI-BLOCKCHAIN": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "6e3a253c34d0246c957cff87",
-      "exp": "2026-12-25T18:21:40.681197+00:00"
+      "hash": "cbaf2d0429aeab052a9c4eba",
+      "exp": "2026-12-28T18:26:15.113725+00:00"
     },
     "dunnock/long-tail-solana": {
       "ok": false,
@@ -49047,6 +49047,54 @@
       "reason": "no_reward_signal",
       "hash": "737c5cb56f31efe862a07ca0",
       "exp": "2026-12-28T18:21:35.992566+00:00"
+    },
+    "zyvoraprotocol12/zyvora-protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6e8399b01539cfe5e3733e8c",
+      "exp": "2026-12-28T18:26:15.093434+00:00"
+    },
+    "adityawirawan002/evm-calldata-gas-devkit-vscode": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "91fc9d00abfa058d4cf1f00a",
+      "exp": "2026-12-28T18:26:15.092810+00:00"
+    },
+    "tradingai-pro/trading-agent-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:26:15.093096+00:00"
+    },
+    "tradingai-pro/scalper-guard-skills": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:26:15.093299+00:00"
+    },
+    "Afhannil/LendVouch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "204cdd777d8ff2389d3e2ba0",
+      "exp": "2026-12-28T18:26:15.092730+00:00"
+    },
+    "shafquatuae-lang/Solana-meme-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:26:15.097690+00:00"
+    },
+    "divik973/Student-Management-Smart-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:26:15.108983+00:00"
+    },
+    "wunz-fun/wunz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f13e7db6a86da3a66e5f3b68",
+      "exp": "2026-12-28T18:26:15.092877+00:00"
     }
   },
   "etags": {
@@ -78557,9 +78605,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 116,
+  "defillama_offset": 196,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1961
+  "query_cursor": 12,
+  "cycle": 1962
 }
