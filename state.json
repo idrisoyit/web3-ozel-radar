@@ -12760,25 +12760,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.320676+00:00"
+      "exp": "2026-12-28T13:01:49.314498+00:00"
     },
     "kunalabs-io/sui-smart-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.240250+00:00"
+      "exp": "2026-12-28T13:01:48.567413+00:00"
     },
     "kunalabs-io/kai-financial-health": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.232323+00:00"
+      "exp": "2026-12-28T13:01:49.326679+00:00"
     },
     "kunalabs-io/sui-snap": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.289967+00:00"
+      "exp": "2026-12-28T13:01:48.569994+00:00"
     },
     "thales-markets/solana-contracts": {
       "ok": false,
@@ -12790,13 +12790,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.364660+00:00"
+      "exp": "2026-12-28T13:01:48.567557+00:00"
     },
     "kunalabs-io/sui-client-gen": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:40.265541+00:00"
+      "exp": "2026-12-28T13:01:49.293759+00:00"
     },
     "citycoins/scripts": {
       "ok": false,
@@ -12808,7 +12808,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd87b2a7ec32f27f32e155bc",
-      "exp": "2026-12-25T11:47:41.994754+00:00"
+      "exp": "2026-12-28T13:01:49.341612+00:00"
     },
     "citycoins/protocol": {
       "ok": false,
@@ -13270,13 +13270,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:48:00.081713+00:00"
+      "exp": "2026-12-28T13:01:48.556678+00:00"
     },
     "allstake/audits": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b6be9c6f6dfd03b977cf0de4",
-      "exp": "2026-12-25T11:47:59.944770+00:00"
+      "exp": "2026-12-28T13:01:48.562537+00:00"
     },
     "0xFortiFi/FortiFi-Vaults": {
       "ok": true,
@@ -13324,7 +13324,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0e0b3d6087c4a989d39b1eee",
-      "exp": "2026-12-25T11:48:00.013933+00:00"
+      "exp": "2026-12-28T13:01:48.556548+00:00"
     },
     "nguyenhuong74/u-luna-dev-clean-hourly-solana-7ff27998": {
       "ok": false,
@@ -13408,103 +13408,103 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b38d76b3587ead8aadab8547",
-      "exp": "2026-12-25T11:52:25.624697+00:00"
+      "exp": "2026-12-28T13:01:48.545534+00:00"
     },
     "rainlanguage/rainlang": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "2ab2f6aec0d42fb4d0b1b6ea",
-      "exp": "2026-12-25T11:52:25.743796+00:00"
+      "exp": "2026-12-28T13:01:48.548897+00:00"
     },
     "rainlanguage/raindex.deploy": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1fd6c994be0b8afe04d47628",
-      "exp": "2026-12-25T11:52:25.616744+00:00"
+      "exp": "2026-12-28T13:01:48.542207+00:00"
     },
     "rainlanguage/rain.deploy": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.621291+00:00"
+      "exp": "2026-12-28T13:01:48.542006+00:00"
     },
     "rainlanguage/rain.factory.deploy": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.617642+00:00"
+      "exp": "2026-12-28T13:01:48.542628+00:00"
     },
     "rainlanguage/rain.vats": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.661924+00:00"
+      "exp": "2026-12-28T13:01:48.541813+00:00"
     },
     "rainlanguage/rain.math.float.deploy": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.663211+00:00"
+      "exp": "2026-12-28T13:01:48.549124+00:00"
     },
     "rainlanguage/rain.lib.leakybucket": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cd338ebf96bb39d76e6950ed",
-      "exp": "2026-12-25T11:52:25.675410+00:00"
+      "exp": "2026-12-28T13:01:48.547460+00:00"
     },
     "rainlanguage/rain.math.float": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.607676+00:00"
+      "exp": "2026-12-28T13:01:48.549361+00:00"
     },
     "rainlanguage/rain.string": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.666106+00:00"
+      "exp": "2026-12-28T13:01:48.551442+00:00"
     },
     "rainlanguage/rain.intorastring": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4f80a9bfbe60d9a987fa6e46",
-      "exp": "2026-12-25T11:52:25.694681+00:00"
+      "exp": "2026-12-28T13:01:48.549602+00:00"
     },
     "antefinance/ante-community-tests": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fc241841013bce8649ebc918",
-      "exp": "2026-12-25T11:52:26.110119+00:00"
+      "exp": "2026-12-28T13:01:48.554473+00:00"
     },
     "dfyn/bothathon-samples": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:28.732961+00:00"
+      "exp": "2026-12-28T13:01:49.711428+00:00"
     },
     "dfyn/dual-farm": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:28.814574+00:00"
+      "exp": "2026-12-28T13:01:49.729086+00:00"
     },
     "dfyn/flora-farms": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:28.829047+00:00"
+      "exp": "2026-12-28T13:01:49.755935+00:00"
     },
     "dfyn/dfyn-token": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:28.846237+00:00"
+      "exp": "2026-12-28T13:01:49.762788+00:00"
     },
     "cadabra-finance/cadabra-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:28.698262+00:00"
+      "exp": "2026-12-28T13:01:48.565435+00:00"
     },
     "ponderfinance/usdp": {
       "ok": false,
@@ -13528,7 +13528,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:30.213583+00:00"
+      "exp": "2026-12-28T13:01:49.685507+00:00"
     },
     "tarot-finance/tarot-token": {
       "ok": false,
@@ -13558,7 +13558,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "27eb9bd85b60a8a62601f29e",
-      "exp": "2026-12-25T11:52:27.927905+00:00"
+      "exp": "2026-12-28T13:01:48.563594+00:00"
     },
     "tarot-finance/tarot-price-oracle": {
       "ok": false,
@@ -18334,7 +18334,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "aee17d8bac22d9267ad4248d",
-      "exp": "2026-12-25T12:56:48.392042+00:00"
+      "exp": "2026-12-28T13:01:49.785974+00:00"
     },
     "glaux-eth/pq-stark-prover": {
       "ok": false,
@@ -47681,6 +47681,18 @@
       "reason": "no_reward_signal",
       "hash": "db855c15860adf8f46a81e50",
       "exp": "2026-12-28T12:56:26.167417+00:00"
+    },
+    "anasfarock/blockchain-assignment": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:01:49.770176+00:00"
+    },
+    "martcre/ansible-vault-dotvault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:01:49.833241+00:00"
     }
   },
   "etags": {
@@ -55549,7 +55561,7 @@
     "ellipsis-finance": "2026-12-25T12:55:34.517087+00:00",
     "thales-markets": "2026-12-25T12:55:34.517087+00:00",
     "Rari-Capital": "2026-12-25T12:55:34.517087+00:00",
-    "kunalabs-io": "2026-12-25T00:55:46.730913+00:00",
+    "kunalabs-io": "2026-12-25T13:01:02.860469+00:00",
     "flexahq": "2026-12-25T12:35:31.916969+00:00",
     "citycoins": "2026-12-25T12:35:31.916969+00:00",
     "blazeswap": "2026-12-25T12:35:31.916969+00:00",
@@ -55624,24 +55636,24 @@
     "88mphapp": "2026-12-25T01:15:43.502386+00:00",
     "sofa-org": "2026-12-25T01:15:43.502386+00:00",
     "jpegd": "2026-12-25T01:15:43.502386+00:00",
-    "AggreLend": "2026-12-25T00:55:46.730913+00:00",
-    "allstake": "2026-12-25T00:55:46.730913+00:00",
-    "0xFortiFi": "2026-12-25T00:55:46.730913+00:00",
+    "AggreLend": "2026-12-25T13:01:02.860469+00:00",
+    "allstake": "2026-12-25T13:01:02.860469+00:00",
+    "0xFortiFi": "2026-12-25T13:01:02.860469+00:00",
     "nolus-protocol": "2026-12-25T01:15:43.502386+00:00",
-    "pinkmoonfinance": "2026-12-25T00:55:46.730913+00:00",
-    "xSigmaLabs": "2026-12-25T00:55:46.730913+00:00",
-    "rainlanguage": "2026-12-25T00:55:46.730913+00:00",
-    "antefinance": "2026-12-25T00:55:46.730913+00:00",
-    "Singularity-DAO": "2026-12-25T00:55:46.730913+00:00",
-    "prestolabs": "2026-12-25T00:55:46.730913+00:00",
-    "blockroad-doo": "2026-12-25T00:55:46.730913+00:00",
-    "sirenmarkets": "2026-12-25T00:55:46.730913+00:00",
-    "Geodefi": "2026-12-25T00:55:46.730913+00:00",
-    "cadabra-finance": "2026-12-25T00:55:46.730913+00:00",
+    "pinkmoonfinance": "2026-12-25T13:01:02.860469+00:00",
+    "xSigmaLabs": "2026-12-25T13:01:02.860469+00:00",
+    "rainlanguage": "2026-12-25T13:01:02.860469+00:00",
+    "antefinance": "2026-12-25T13:01:02.860469+00:00",
+    "Singularity-DAO": "2026-12-25T13:01:02.860469+00:00",
+    "prestolabs": "2026-12-25T13:01:02.860469+00:00",
+    "blockroad-doo": "2026-12-25T13:01:02.860469+00:00",
+    "sirenmarkets": "2026-12-25T13:01:02.860469+00:00",
+    "Geodefi": "2026-12-25T13:01:02.860469+00:00",
+    "cadabra-finance": "2026-12-25T13:01:02.860469+00:00",
     "SwerveFinance": "2026-12-25T00:55:46.730913+00:00",
-    "dfyn": "2026-12-25T00:55:46.730913+00:00",
+    "dfyn": "2026-12-25T13:01:02.860469+00:00",
     "ponderfinance": "2026-12-25T00:55:46.730913+00:00",
-    "uniclyNFT": "2026-12-25T00:55:46.730913+00:00",
+    "uniclyNFT": "2026-12-25T13:01:02.860469+00:00",
     "tarot-finance": "2026-12-25T00:55:46.730913+00:00",
     "alanxxzero": "2026-12-25T00:55:46.730913+00:00",
     "sprintertech": "2026-12-25T00:55:46.730913+00:00",
@@ -77191,9 +77203,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 268,
+  "defillama_offset": 348,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1895
+  "query_cursor": 0,
+  "cycle": 1896
 }
