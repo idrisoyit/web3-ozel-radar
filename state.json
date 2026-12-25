@@ -46455,6 +46455,48 @@
       "reason": "no_reward_signal",
       "hash": "886064f2033ea5aa87c886a3",
       "exp": "2026-12-28T07:41:17.336572+00:00"
+    },
+    "pratik-31/multisig-wallet-AA": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:46:27.030711+00:00"
+    },
+    "fatimanaeem-hub/iiot-decentralized-identity-framework": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:46:27.027249+00:00"
+    },
+    "pratik-31/CrowdChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fe5d76029d24b19bda95a6a7",
+      "exp": "2026-12-28T07:46:27.030515+00:00"
+    },
+    "TuriaArt/bb-plugin-github-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:46:27.053301+00:00"
+    },
+    "SUPREME-AKASH-DEVELOPER/Smart-Contract-Management---ETH-AVAX-2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:46:27.027076+00:00"
+    },
+    "pratik-31/VoteETH": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "90ed9067c76e994725fb6c84",
+      "exp": "2026-12-28T07:46:27.030428+00:00"
+    },
+    "tidesift/lightercurl": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:46:27.033577+00:00"
     }
   },
   "etags": {
@@ -75965,9 +76007,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 281,
+  "defillama_offset": 361,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1832
+  "query_cursor": 14,
+  "cycle": 1833
 }
