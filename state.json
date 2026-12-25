@@ -44963,6 +44963,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T04:26:34.170351+00:00"
+    },
+    "trendmasterakademi/evm-jit-liquidity-mev-engine": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.860529+00:00"
+    },
+    "BackerVacuum/ayrjjm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T04:31:36.865404+00:00"
+    },
+    "trendmasterakademi/aave-automated-yield-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.860949+00:00"
+    },
+    "trendmasterakademi/defi-multi-protocol-liquidator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.860074+00:00"
+    },
+    "trendmasterakademi/onchain-mempool-cex-dex-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.859734+00:00"
+    },
+    "suuugeee/solana-er-tsmom-1h": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T04:31:36.866279+00:00"
+    },
+    "jimmyhype/exitshield-agent-guardrails": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8773e06b79a68ce6db6079cc",
+      "exp": "2026-12-28T04:31:36.866611+00:00"
+    },
+    "xbaibear/xcdn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.886416+00:00"
+    },
+    "trendmasterakademi/evm-atomic-triangular-arbitrage": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.859853+00:00"
+    },
+    "trendmasterakademi/uniswap-v4-bracket-order-hook": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:31:36.860410+00:00"
     }
   },
   "etags": {
@@ -74473,9 +74533,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 273,
+  "defillama_offset": 353,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1793
+  "query_cursor": 12,
+  "cycle": 1794
 }
