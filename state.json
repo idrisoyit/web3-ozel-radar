@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "argotorg/fe@8e8413da98cadcf3f8ff889cb403d887b3c4d7eb": "2026-12-22T03:31:40.032862+00:00",
     "taikoxyz/taiko-mono@2acaf9e2eb809a19c422c127137892dcbc1277c9": "2026-12-22T03:31:40.209804+00:00",
     "pulsight-xyz/pulsight-rust@445ed05af380bcf84a606d165168f00c21e623ff": "2026-12-22T03:31:40.331896+00:00",
     "davidvnvn276/rayls-enygma-dvp-study@b8701bc1600151571ef43b9a4391e3d1994664c7": "2026-12-22T04:16:26.846838+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@4deed81d2fe5e004224a7273c008125045019768": "2026-12-25T21:10:42.971743+00:00",
     "Veinium/veinium@a83127a19373043f6ab07aadaf8cc4c331c24c99": "2026-12-25T21:30:52.359114+00:00",
     "Veinium/veinium@286f4b7fb7f82b98a64801a6d532d9712df601e9": "2026-12-25T22:20:54.029876+00:00",
-    "routerhouse/routerhouse-sdk@1cf201f2b0a9dc1e0c53a02a65068959513a4e83": "2026-12-25T22:51:33.468874+00:00"
+    "routerhouse/routerhouse-sdk@1cf201f2b0a9dc1e0c53a02a65068959513a4e83": "2026-12-25T22:51:33.468874+00:00",
+    "zouvier/CryptoAllowance@ef88c59a3824a83270f191f84b7ba2ad4ae2b0e3": "2026-12-25T23:01:04.176073+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6633,6 +6633,15 @@
       "stars": 1,
       "created_at": "2026-09-20T18:05:10Z",
       "last_sha": "ad16ed0e2f1ed00f5ba0fcb6b881fe5cbe2f19f4"
+    },
+    "zouvier/CryptoAllowance": {
+      "branch": "main",
+      "size": 15,
+      "homepage": "",
+      "lang": "solidity",
+      "stars": 6,
+      "created_at": "2021-07-02T06:28:55Z",
+      "last_sha": "ef88c59a3824a83270f191f84b7ba2ad4ae2b0e3"
     }
   },
   "pending_reverify": {},
@@ -6648,7 +6657,8 @@
     "Veinium/veinium": "2026-12-25T17:10:38.501386+00:00",
     "qsdm-tech/QSDM": "2026-12-24T22:55:31.954611+00:00",
     "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00",
-    "qwid-org/qwid-node": "2026-12-25T16:40:41.053464+00:00"
+    "qwid-org/qwid-node": "2026-12-25T16:40:41.053464+00:00",
+    "zouvier/CryptoAllowance": "2026-12-25T23:01:04.176073+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -7394,6 +7404,10 @@
     "AshandEmber-Sol/ashem-demo": {
       "open": false,
       "exp": "2026-12-27T21:11:36.493080+00:00"
+    },
+    "zouvier/CryptoAllowance": {
+      "open": false,
+      "exp": "2026-12-27T23:01:55.920349+00:00"
     }
   },
   "policy_cache": {
@@ -49883,6 +49897,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T22:56:14.428220+00:00"
+    },
+    "Aqta-ai/paybound": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "02848f466159ed58825bc3a6",
+      "exp": "2027-01-01T23:01:55.623472+00:00"
+    },
+    "zouvier/CryptoAllowance": {
+      "ok": true,
+      "hash": "88cc64ced6f3d66e280df23c",
+      "info": {
+        "channels": [
+          "Site/Form: https://docs.soliditylang.org/en/v0.8.39/security-considerations.html"
+        ],
+        "pvr": false,
+        "has_email": false,
+        "has_form": true,
+        "has_security_md": true,
+        "has_money": false,
+        "policy_url": "https://docs.soliditylang.org/en/v0.8.39/security-considerations.html",
+        "homepage": "",
+        "reward_snippet": "of known bugs , which is also machine-readable. Note that there is a Bug Bounty Program that covers the code generator of the Solidity compiler. As always, with open-source docu"
+      },
+      "exp": "2026-12-27T11:01:55.623136+00:00"
     }
   },
   "etags": {
@@ -57586,7 +57624,8 @@
     "rel:qsdm-tech/QSDM": "\"fcf46081d9af6cba5e7f0de20e03443ecd67b634999b5420545a91bf78851c2f\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
-    "commit:Trust-Lesson/Trust-Lesson:main": "\"adcd0c82686c179ee57edcf5bdf115df331eee4db72af99710f39ce2effabb9f\""
+    "commit:Trust-Lesson/Trust-Lesson:main": "\"adcd0c82686c179ee57edcf5bdf115df331eee4db72af99710f39ce2effabb9f\"",
+    "commit:zouvier/CryptoAllowance:main": "\"5bba90c9762e51ce087c9b2bb2e20141f936e0e354ab6ff17cf5ec74931627d9\""
   },
   "org_checked": {
     "AquaToken": "2026-12-25T12:45:40.265722+00:00",
@@ -79393,9 +79432,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 248,
+  "defillama_offset": 328,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 2016
+  "query_cursor": 14,
+  "cycle": 2017
 }
