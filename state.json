@@ -2,8 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "SoneVibe/Lending@3ae9d194a65733623034aeb88f9fd7964e16178f": "2026-12-22T03:26:21.090533+00:00",
-    "quartzsprint0dbm3nh/how-to-create-uniswap-arbitrage-bot-swap-routes@1a58e4bc490de4839267d7dff0dbe83f9b307a5d": "2026-12-22T03:26:21.115353+00:00",
     "tiger-summitbl8da/how-to-create-ethereum-arbitrage-bot-cost-awareness@88268ad63f592d2ec619806747f620fc3f742183": "2026-12-22T03:26:21.127430+00:00",
     "Karoy4809492/how-to-build-web3-arbitrage-bot-offchain-components@04f0f914bf607d671de8f3f9a2f362e3b7a628d6": "2026-12-22T03:26:21.135516+00:00",
     "tundracruise5rg1xq/how-to-launch-aave-arbitrage-bot-loan-execution@266c0146b9507439d61327b0800ccaa3b79c0f7b": "2026-12-22T03:26:21.146320+00:00",
@@ -6001,7 +5999,9 @@
     "bolyra/bolyra@50ad539c732e9c0711005b3391a6d0ec140273f7": "2026-12-25T03:25:31.505544+00:00",
     "bolyra/bolyra@4ff4eada0b6c81ad8b286cee531e306b5dcc1d5b": "2026-12-25T04:05:42.619427+00:00",
     "armanalabsai/arlcoin.io@6f32b07c0229b194a0781c0f7fb2ff40e3d7a0cc": "2026-12-25T04:15:39.962606+00:00",
-    "bitpont/bitpont@50ee4bfbb5d3ae8885bdb56674f09a43eb899887": "2026-12-25T04:46:32.089142+00:00"
+    "bitpont/bitpont@50ee4bfbb5d3ae8885bdb56674f09a43eb899887": "2026-12-25T04:46:32.089142+00:00",
+    "armanalabsai/arlcoin.io@3f92b071054a9df1ebc0441e73f1037baaa4af1d": "2026-12-25T05:01:06.005347+00:00",
+    "bolyra/bolyra@941824c4e1c3e003e176f0729e659f4320d1132f": "2026-12-25T05:01:06.032876+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6020,7 +6020,7 @@
       "lang": "typescript",
       "stars": 9,
       "created_at": "2026-10-06T04:41:12Z",
-      "last_sha": "6f32b07c0229b194a0781c0f7fb2ff40e3d7a0cc"
+      "last_sha": "3f92b071054a9df1ebc0441e73f1037baaa4af1d"
     },
     "ProYield-fi/pro-yield-audit": {
       "branch": "main",
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "4ff4eada0b6c81ad8b286cee531e306b5dcc1d5b"
+      "last_sha": "941824c4e1c3e003e176f0729e659f4320d1132f"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -47257,7 +47257,7 @@
     "commit:imdusd/imdusd-box:main": "\"50d0ceb45910a643fce8aa54c07363c8bf94ffaaeafcfa3a48c170e257a805a3\"",
     "commit:imdusd/imdusd-story:main": "\"f32766cf91ac848fd5c021a3af2abade54eb4f6ede1a9bc7c0092758ae1592f8\"",
     "commit:brouiht-ui/wraith:main": "\"961d6a12026af280e810e4e6839a85c996c2db91f25c4bda13fab4a7fcb3555d\"",
-    "commit:armanalabsai/arlcoin.io:main": "\"acaa5ffe37e4882ad79bbb2ee45aeebb79ec00cba9696a8f53ddeb2a8b4d28d9\"",
+    "commit:armanalabsai/arlcoin.io:main": "\"545546bd0f13533e6fe0261248a75c54fac837eb3413bb2cb7c519f6ddc592de\"",
     "commit:ansh7048-pixel/blockchain-voting-system:main": "\"6cb2656abcb038e90d933bc05d21d40af8592c5612f618e85609756eb8ae5ff3\"",
     "commit:imokokok/hip3-oracle-guard:main": "\"640b10944101db973bb4c5c1a4bce37ce8de228157c3554ef690ad1ee3cefa82\"",
     "commit:cryptuon/switchboard:main": "\"3add9b8eef5af38de729e25238716f3ad1f91f5103f2c33aeedf080741234d68\"",
@@ -50341,7 +50341,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"0f40bbead29309f707d57625a3df1ead5a75bb7ca843c8f6efcb4beb40ac543b\"",
+    "commit:bolyra/bolyra:main": "\"1223802bbdf61965d9bb87f32ca2a82727a331bf95b068709437e915132f302f\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -74707,9 +74707,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 364,
+  "defillama_offset": 55,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1799
+  "query_cursor": 0,
+  "cycle": 1800
 }
