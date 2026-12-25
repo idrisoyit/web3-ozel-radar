@@ -44837,6 +44837,30 @@
       "reason": "no_reward_signal",
       "hash": "8ea785f83dbde5c5bf313f3a",
       "exp": "2026-12-28T03:56:25.279233+00:00"
+    },
+    "mkini5700-lang/hourly-sol-multi-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T04:01:50.148577+00:00"
+    },
+    "3pigeons/crypto-portfolio-tui": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0238be5bb3b33d351e655729",
+      "exp": "2026-12-28T04:01:50.149051+00:00"
+    },
+    "HiddenDestroyer/sroyix": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T04:01:50.148892+00:00"
+    },
+    "beagenciadigital-ux/lightdefi-dex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T04:01:50.148760+00:00"
     }
   },
   "etags": {
@@ -74347,9 +74371,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 182,
+  "defillama_offset": 262,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1787
+  "query_cursor": 8,
+  "cycle": 1788
 }
