@@ -43211,6 +43211,240 @@
       "reason": "platform",
       "hash": "1149d66cce4b12393f29563d",
       "exp": "2027-01-01T00:26:38.238758+00:00"
+    },
+    "muse-raymond-2/solana-1h-bar-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.532091+00:00"
+    },
+    "xavier015869/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.531995+00:00"
+    },
+    "AndryXSad/solana-1h-dip-rotation-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.547153+00:00"
+    },
+    "MiftzAphonk/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:31:40.531654+00:00"
+    },
+    "Kikuk00/makefun-u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:31:40.531277+00:00"
+    },
+    "danielhutapea36/solana-1h-bar-paper-sprint-w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.550140+00:00"
+    },
+    "wenwijaya/makefun-solana-1h-reversal-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.555905+00:00"
+    },
+    "Bangzo1708/solana-0716": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.556611+00:00"
+    },
+    "shinobu00013/solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.545814+00:00"
+    },
+    "yappp4/solana-wave2-trend-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.552137+00:00"
+    },
+    "Alim-14-code/u-bryanphan-solana-1h-bar-paper-e74995a9-r1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.558020+00:00"
+    },
+    "moraclem/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.555598+00:00"
+    },
+    "xoman222-max/solana-1h-regime-rotation-dec25-wave2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.531556+00:00"
+    },
+    "Joppy26/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:31:40.539559+00:00"
+    },
+    "Bradestudio/solana-weakest-two-reversal-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.535591+00:00"
+    },
+    "dagol04/solana-1h-bar-paper-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:31:40.534706+00:00"
+    },
+    "oyenn86/hourly-sol-usdc-paper-ec0ccdcc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T00:31:40.534819+00:00"
+    },
+    "Xutep/makefun-u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:40.537829+00:00"
+    },
+    "dian566/hourly-sol-usdc-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T00:31:40.574535+00:00"
+    },
+    "jinan86/solana-1h-wave2-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:31:41.622888+00:00"
+    },
+    "Zikri167/makefun-solana-1h-bar-paper-e74995a9-v1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.661430+00:00"
+    },
+    "vjmunggahari-ui/solana-1h-bar-paper-ono10": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.614888+00:00"
+    },
+    "Rapidshaterminal46/hwklit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T00:31:41.656199+00:00"
+    },
+    "zws0a929/solana-1h-paper-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.693229+00:00"
+    },
+    "Fawulana/u-bryanphan-solana-1h-bar-paper-e74995a9-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:31:41.768922+00:00"
+    },
+    "alpha-hit/solana-1h-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.636276+00:00"
+    },
+    "muhammadaldy198/reclaim-harbor-7251": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.597188+00:00"
+    },
+    "ovokai/solana-bar2-20261225": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "912d2495808b22a73623ca1b",
+      "exp": "2027-01-01T00:31:41.756907+00:00"
+    },
+    "muskabc/solana-1h-bar-paper-dec25w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.793049+00:00"
+    },
+    "Minergold121/solana-wave2-20261225-w1": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-28T00:31:41.777086+00:00"
+    },
+    "lings-andreycho/solana-dec25-wave2-makefun": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-28T00:31:41.799923+00:00"
+    },
+    "chipgaodn/solanawave2-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.858312+00:00"
+    },
+    "Flowjack94/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.778329+00:00"
+    },
+    "alamin975/solana-1h-bar-dec25w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:31:41.698312+00:00"
+    },
+    "Richat1801/u-bryanphan-solana-1h-bar-paper-e74995a9-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.665669+00:00"
+    },
+    "oyenn86/solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.812549+00:00"
+    },
+    "anggaazisirawan/solana-harbour-rotation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:31:41.811074+00:00"
+    },
+    "vensemble/latch": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "07dd4337d34c6dc379799f50",
+      "exp": "2026-12-28T00:31:42.695791+00:00"
+    },
+    "fanhuihong64-tech/CodexVault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:31:42.682650+00:00"
     }
   },
   "etags": {
@@ -51301,10 +51535,10 @@
     "team-finance": "2026-12-24T13:25:33.808749+00:00",
     "reserve-protocol": "2026-12-24T13:25:33.808749+00:00",
     "MakinaHQ": "2026-12-24T13:25:33.808749+00:00",
-    "Rig-Labs": "2026-12-24T12:05:50.857810+00:00",
+    "Rig-Labs": "2026-12-25T00:30:55.808659+00:00",
     "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
     "iclighthouse": "2026-12-24T23:20:40.837709+00:00",
-    "Snowball-Finance": "2026-12-24T12:05:50.857810+00:00",
+    "Snowball-Finance": "2026-12-25T00:30:55.808659+00:00",
     "CardBoxIO": "2026-12-25T00:10:40.125788+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-24T23:40:52.293748+00:00",
@@ -72721,9 +72955,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 323,
+  "defillama_offset": 14,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1745
+  "query_cursor": 12,
+  "cycle": 1746
 }
