@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "esshka/anchor-mcp@5700d133aaee4ef54f7700d2b34824c64b05d841": "2026-12-22T03:31:37.913141+00:00",
     "argotorg/fe@8e8413da98cadcf3f8ff889cb403d887b3c4d7eb": "2026-12-22T03:31:40.032862+00:00",
     "taikoxyz/taiko-mono@2acaf9e2eb809a19c422c127137892dcbc1277c9": "2026-12-22T03:31:40.209804+00:00",
     "pulsight-xyz/pulsight-rust@445ed05af380bcf84a606d165168f00c21e623ff": "2026-12-22T03:31:40.331896+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@96783689a61f774d04fd8801327c98d3bc0c0525": "2026-12-25T20:55:50.922320+00:00",
     "qsdm-tech/QSDM@4deed81d2fe5e004224a7273c008125045019768": "2026-12-25T21:10:42.971743+00:00",
     "Veinium/veinium@a83127a19373043f6ab07aadaf8cc4c331c24c99": "2026-12-25T21:30:52.359114+00:00",
-    "Veinium/veinium@286f4b7fb7f82b98a64801a6d532d9712df601e9": "2026-12-25T22:20:54.029876+00:00"
+    "Veinium/veinium@286f4b7fb7f82b98a64801a6d532d9712df601e9": "2026-12-25T22:20:54.029876+00:00",
+    "routerhouse/routerhouse-sdk@1cf201f2b0a9dc1e0c53a02a65068959513a4e83": "2026-12-25T22:51:33.468874+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6841,7 +6841,7 @@
     },
     "routerhouse/routerhouse-sdk": {
       "open": false,
-      "exp": "2026-12-23T20:41:27.424290+00:00"
+      "exp": "2026-12-27T22:51:36.767181+00:00"
     },
     "hifriendbot/agentwallet-mcp": {
       "open": false,
@@ -7938,7 +7938,7 @@
         "homepage": "https://docs.routerhouse.xyz",
         "reward_snippet": ". Rewards for reports are decided case by case; there is no published bounty table. The machine-readable contact is at /.well-known/security.txt . Next: Streams On this pag"
       },
-      "exp": "2026-12-22T20:41:24.813047+00:00"
+      "exp": "2026-12-27T10:51:33.468887+00:00"
     },
     "hifriendbot/agentwallet-mcp": {
       "ok": true,
@@ -19072,7 +19072,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5d9865040861864054e6e8ca",
-      "exp": "2026-12-25T14:06:53.565633+00:00"
+      "exp": "2026-12-28T22:51:33.465243+00:00"
     },
     "Ennyw/compact-lab-mcp": {
       "ok": false,
@@ -23100,7 +23100,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "03e980824e04154618b881b8",
-      "exp": "2026-12-25T22:46:49.358108+00:00"
+      "exp": "2026-12-28T22:51:33.450532+00:00"
     },
     "RahilBhavan/spine": {
       "ok": false,
@@ -23112,13 +23112,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f03fbb693977ac1da3d32e50",
-      "exp": "2026-12-25T22:46:49.379717+00:00"
+      "exp": "2026-12-28T22:51:33.473861+00:00"
     },
     "MaksimGalatin/longtail-trust-index": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b744b944cfc528646a34958c",
-      "exp": "2026-12-25T22:46:49.384077+00:00"
+      "exp": "2026-12-28T22:51:33.478561+00:00"
     },
     "3omrosama/sub-vault": {
       "ok": false,
@@ -49835,6 +49835,48 @@
       "reason": "no_reward_signal",
       "hash": "ab2f05b20a94cb6f14661187",
       "exp": "2026-12-28T22:46:29.847927+00:00"
+    },
+    "obstinix/ostrakon": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6565ac259f8c765db35eef30",
+      "exp": "2026-12-28T22:51:33.458620+00:00"
+    },
+    "mariohsieh/to-do-list-smart-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:51:33.479442+00:00"
+    },
+    "anjayammar74-ship-it/makefun-sol1h-201": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T22:51:33.466842+00:00"
+    },
+    "anjayammar74-ship-it/makefun-pump6h-201": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8a671c16d89002dac4c3088d",
+      "exp": "2026-12-28T22:51:33.471799+00:00"
+    },
+    "anjayammar74-ship-it/makefun-hourlysol-201": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T22:51:33.471195+00:00"
+    },
+    "Ibrahimsterlingjomany/sterling-bot-sdk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "51943e8bb46c22fc72834012",
+      "exp": "2026-12-28T22:51:33.469110+00:00"
+    },
+    "SweetbayCreations/oneclick-baas-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "66de2c1fa7c0988f3d698e40",
+      "exp": "2026-12-28T22:51:33.460640+00:00"
     }
   },
   "etags": {
@@ -53169,7 +53211,7 @@
     "commit:UEPceo/PumpPilot:main": "\"89bbe06adcb58123213fc1a9ed770639d937bda5180ad5e437468aab165a3cbd\"",
     "commit:Bowlana/protocol:main": "\"34fcc6da26b119f852e6fd0de2211d9cb4fd7399741519c52919150d56a6988e\"",
     "commit:basaltum/basaltum.eth:main": "\"74652df22a6f0c522fb5f345a05db3a95146c17eacb596a4d01fc9798c4dc963\"",
-    "commit:routerhouse/routerhouse-sdk:main": "\"2582243c1891e5cc99cd63ff9cfeef995a6fc2eab67987adba36fa1dda54b596\"",
+    "commit:routerhouse/routerhouse-sdk:main": "\"2541167afb0e60c41a273d58b28a0a828c9406e183497698f8021f7cf77275f7\"",
     "commit:ConorDwr/al-core-ledger:main": "\"ac7390f5e08571b40dbfb0112a0d1cf81d8afa2517299141c7bde38738ea0e2a\"",
     "commit:tranquilnaturevista-code/hourly-solana:main": "\"8035e44f914a7662c35a175882c6549310173032c6af86efabe3f8f472cc29c7\"",
     "commit:anapests-2panted/Solscan-PC-Explorer-Tools:main": "\"da778267ea844adc8e3fa993ead3a9b546a0c8b13972e91bd134747cf2ec0529\"",
@@ -79345,9 +79387,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 88,
+  "defillama_offset": 168,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2014
+  "query_cursor": 2,
+  "cycle": 2015
 }
