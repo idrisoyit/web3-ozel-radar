@@ -43997,6 +43997,78 @@
       "reason": "platform",
       "hash": "d5e8f1dd8714bbbed4302601",
       "exp": "2027-01-01T01:21:26.013518+00:00"
+    },
+    "htyo00/solana-1h-oversold-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:26:12.232473+00:00"
+    },
+    "arshamax16/solana-1h-paper-sprint-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:26:12.223141+00:00"
+    },
+    "FOX0740/makefun-hourly-solana-dec23-1225": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "3f2fa2daf8924c9207e4c579",
+      "exp": "2027-01-01T01:26:12.220195+00:00"
+    },
+    "Idnafaa/harbor-tide-rotation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T01:26:12.218912+00:00"
+    },
+    "FOX0740/makefun-solana-wave2-1225": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "5947432dac57da7b2c49664f",
+      "exp": "2027-01-01T01:26:12.219097+00:00"
+    },
+    "ansyahh/solana-wave2-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:26:12.230003+00:00"
+    },
+    "AschXue/solana-hourly-multi-01": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:26:12.225430+00:00"
+    },
+    "RECTOR-LABS/tracewhy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "db887d4d999dcee9f5a687b1",
+      "exp": "2026-12-28T01:26:12.234463+00:00"
+    },
+    "MiftzAff/sol1h-wave2-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T01:26:12.223979+00:00"
+    },
+    "socialitehermit/planck": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T01:26:12.227933+00:00"
+    },
+    "RECTOR-LABS/belay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9aa207ec598b2757c699f208",
+      "exp": "2026-12-28T01:26:12.233913+00:00"
+    },
+    "upayy9234-art/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T01:26:12.220280+00:00"
     }
   },
   "etags": {
@@ -73507,9 +73579,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 36,
+  "defillama_offset": 116,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1756
+  "query_cursor": 6,
+  "cycle": 1757
 }
