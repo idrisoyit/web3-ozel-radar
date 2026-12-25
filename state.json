@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Ibnu3456787/agentdrop@3ebe3739098b03aa3959a058ee4292d8272ec2cb": "2026-12-22T03:26:24.723942+00:00",
     "esshka/anchor-mcp@5700d133aaee4ef54f7700d2b34824c64b05d841": "2026-12-22T03:31:37.913141+00:00",
     "argotorg/fe@8e8413da98cadcf3f8ff889cb403d887b3c4d7eb": "2026-12-22T03:31:40.032862+00:00",
     "taikoxyz/taiko-mono@2acaf9e2eb809a19c422c127137892dcbc1277c9": "2026-12-22T03:31:40.209804+00:00",
@@ -6001,7 +6000,8 @@
     "qsdm-tech/QSDM@959a340192263781f13c9beed8f1ed62834def78": "2026-12-25T20:25:31.962460+00:00",
     "qsdm-tech/QSDM@96783689a61f774d04fd8801327c98d3bc0c0525": "2026-12-25T20:55:50.922320+00:00",
     "qsdm-tech/QSDM@4deed81d2fe5e004224a7273c008125045019768": "2026-12-25T21:10:42.971743+00:00",
-    "Veinium/veinium@a83127a19373043f6ab07aadaf8cc4c331c24c99": "2026-12-25T21:30:52.359114+00:00"
+    "Veinium/veinium@a83127a19373043f6ab07aadaf8cc4c331c24c99": "2026-12-25T21:30:52.359114+00:00",
+    "Veinium/veinium@286f4b7fb7f82b98a64801a6d532d9712df601e9": "2026-12-25T22:20:54.029876+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6047,7 +6047,7 @@
       "lang": "go",
       "stars": 0,
       "created_at": "2026-12-17T00:13:40Z",
-      "last_sha": "a83127a19373043f6ab07aadaf8cc4c331c24c99"
+      "last_sha": "286f4b7fb7f82b98a64801a6d532d9712df601e9"
     },
     "LFDT-Lineth/lineth-monorepo": {
       "branch": "main",
@@ -21173,7 +21173,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "88959ef7c2b1edb33371cc09",
-      "exp": "2026-12-25T18:06:54.586710+00:00"
+      "exp": "2026-12-28T22:21:46.451648+00:00"
     },
     "raidingrain6/Meddii-backend": {
       "ok": false,
@@ -22956,7 +22956,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T22:16:45.513309+00:00"
+      "exp": "2026-12-28T22:21:46.456102+00:00"
     },
     "emunkh302/horizon-vault": {
       "ok": false,
@@ -22980,7 +22980,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0c4a18649dcdc4eade928971",
-      "exp": "2026-12-25T22:21:39.990797+00:00"
+      "exp": "2026-12-28T22:21:46.468395+00:00"
     },
     "packsaviorcleanse/vmvxrt": {
       "ok": false,
@@ -22991,8 +22991,8 @@
     "tienmanh28/GovVote": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "2a0a3a694a113a3912fa5cd1",
-      "exp": "2026-12-25T22:21:39.994474+00:00"
+      "hash": "7347f2f09c93a5ea673422f0",
+      "exp": "2026-12-28T22:21:46.453037+00:00"
     },
     "Ermias2606/Smart-": {
       "ok": false,
@@ -49793,6 +49793,30 @@
       "reason": "no_reward_signal",
       "hash": "ae46d4ea09705cc354abd720",
       "exp": "2026-12-28T22:16:21.530008+00:00"
+    },
+    "zqzqzq68/breadth-gated-solana-hourly-3554cf3e": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T22:21:46.451185+00:00"
+    },
+    "AEARedGEM/LuxuryX-Token-Factory-V2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7631bf8365eb4760cbcc2f84",
+      "exp": "2026-12-28T22:21:46.465582+00:00"
+    },
+    "CodeX2124/Solana-Meme-Coin-Mint-and-buy-sell-using-multi-wallet": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:21:46.465053+00:00"
+    },
+    "therealWiliiam/Cross-Chain-Rebase-Token": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:21:46.451756+00:00"
     }
   },
   "etags": {
@@ -50441,7 +50465,7 @@
     "commit:mini4141/go-evm-consensus-lab:main": "\"02eb9a9e1da2043efac438dd8bfe3bcc94ca97083dd088a696faff2cc30ffe56\"",
     "commit:zer0blockchain1/zer0-chain:main": "\"1ba965455a3f34c1253d5777cfd68dd7a65e5011d485cdc9e4cb27f02a9d06b3\"",
     "commit:autopus-ai/autopus-adk:main": "\"40263fcc9a3d9ddd3c20d5f235a0ced0272c12ceb4619a3c26614e0379de6e9e\"",
-    "commit:Veinium/veinium:main": "\"134965da3f30b14f4bb10f0490764e7678dfb15b03457f5300c4ed5180973973\"",
+    "commit:Veinium/veinium:main": "\"27f474d9b8bda801aea4ce3126ce563d3b5df8cf3eb7c16f74052e0f6e17a5d0\"",
     "commit:botreevo/event-log:main": "\"a5d3f9efe3d9b4c8c724aac7a4868cf49d65fbbd31aeb3523d07e6f6d2717426\"",
     "commit:Hermes8905/evm-go:master": "\"e7580b4eab2d7b57dc8067e9437458eb3e360e68753b5cd3f098fa81c78df97b\"",
     "commit:naonao7k7k-cloud/multichain-memo-address-validator-go:main": "\"fad30f0958b59c2b3d967ca4040f121c0af0a2e6ff4b90bea414854ed568c66d\"",
@@ -79303,9 +79327,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 384,
+  "defillama_offset": 76,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 2008
+  "query_cursor": 14,
+  "cycle": 2009
 }
