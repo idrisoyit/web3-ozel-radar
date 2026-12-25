@@ -49537,6 +49537,42 @@
       "reason": "no_reward_signal",
       "hash": "39b2fb8d637f79367d584575",
       "exp": "2026-12-28T21:02:02.407302+00:00"
+    },
+    "adityawirawan002/solana-token-rug-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0540991a8be93dd245f4dd4d",
+      "exp": "2026-12-28T21:06:14.824152+00:00"
+    },
+    "adityawirawan002/polymarket-clob-v2-starter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "39c53c91b74ac7d9d5ea50ca",
+      "exp": "2026-12-28T21:06:14.826074+00:00"
+    },
+    "gorillachimps/gorilla-counter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "665de90e45e7722c0ac27ebf",
+      "exp": "2026-12-28T21:06:14.838872+00:00"
+    },
+    "gorillachimps/capybara-petter": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7cc37ea204aa78875d311799",
+      "exp": "2026-12-28T21:06:14.838676+00:00"
+    },
+    "evmts/compiler": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bd213dcc3a4ac0fae59c17fb",
+      "exp": "2026-12-28T21:06:14.824026+00:00"
+    },
+    "alperenkra/zkp-schnorr-snark": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:06:14.828183+00:00"
     }
   },
   "etags": {
@@ -79047,9 +79083,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 348,
+  "defillama_offset": 40,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1993
+  "query_cursor": 12,
+  "cycle": 1994
 }
