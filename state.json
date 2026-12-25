@@ -14488,7 +14488,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "98215894d3666da9d9eaa570",
-      "exp": "2026-12-25T12:40:16.313770+00:00"
+      "exp": "2026-12-28T12:46:34.954152+00:00"
     },
     "regents-ai/keyfleet": {
       "ok": false,
@@ -14805,8 +14805,8 @@
     "myhubstat/evm-bounty-guard": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "3daa9c8fa67ed86bd434d5ec",
-      "exp": "2026-12-25T12:40:19.849155+00:00"
+      "hash": "249c7fa12ce8ff48271bcf5d",
+      "exp": "2026-12-28T12:46:36.926065+00:00"
     },
     "isetsec/web3-security-audits": {
       "ok": false,
@@ -15868,7 +15868,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "687810232f08583e17e3a177",
-      "exp": "2026-12-25T12:40:32.843616+00:00"
+      "exp": "2026-12-28T12:46:39.600086+00:00"
     },
     "forcescreenconceal83/eseuci": {
       "ok": false,
@@ -15916,7 +15916,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ecb1ac9466ee36e4c0c6222c",
-      "exp": "2026-12-25T12:40:32.572817+00:00"
+      "exp": "2026-12-28T12:46:39.595607+00:00"
     },
     "0xNyk/simd-0772-verifier": {
       "ok": false,
@@ -16066,7 +16066,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "04e3d56dcf9baaaed014f456",
-      "exp": "2026-12-25T12:40:35.499483+00:00"
+      "exp": "2026-12-28T12:46:40.692188+00:00"
     },
     "3xKuan/sui-arbitrage-engine": {
       "ok": false,
@@ -16108,7 +16108,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fdf5756eb506a708c6e1d970",
-      "exp": "2026-12-25T12:40:36.016434+00:00"
+      "exp": "2026-12-28T12:46:40.865936+00:00"
     },
     "0xNyk/solana-pq-recovery-vault": {
       "ok": false,
@@ -47567,6 +47567,12 @@
       "reason": "no_reward_signal",
       "hash": "f6c51301f96dde39035524f4",
       "exp": "2026-12-28T12:36:26.074428+00:00"
+    },
+    "s6050105/HacdsDeFi": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "4c56366095f37e9dc8029df9",
+      "exp": "2027-01-01T12:46:36.829354+00:00"
     }
   },
   "etags": {
@@ -55273,19 +55279,19 @@
     "commit:Trust-Lesson/Trust-Lesson:main": "\"adcd0c82686c179ee57edcf5bdf115df331eee4db72af99710f39ce2effabb9f\""
   },
   "org_checked": {
-    "AquaToken": "2026-12-25T00:40:59.013071+00:00",
-    "communityV3": "2026-12-25T00:40:59.013071+00:00",
-    "SOL-Strategies": "2026-12-25T00:40:59.013071+00:00",
-    "anyswap": "2026-12-25T00:40:59.013071+00:00",
-    "resupplyfi": "2026-12-25T00:40:59.013071+00:00",
-    "AladdinDAO": "2026-12-25T00:40:59.013071+00:00",
-    "linear-protocol": "2026-12-25T00:40:59.013071+00:00",
-    "yoprotocol": "2026-12-25T00:40:59.013071+00:00",
-    "bitwaylabs": "2026-12-25T00:40:59.013071+00:00",
-    "Tokemak": "2026-12-25T00:40:59.013071+00:00",
-    "GoldFingerRWA": "2026-12-25T00:40:59.013071+00:00",
+    "AquaToken": "2026-12-25T12:45:40.265722+00:00",
+    "communityV3": "2026-12-25T12:45:40.265722+00:00",
+    "SOL-Strategies": "2026-12-25T12:45:40.265722+00:00",
+    "anyswap": "2026-12-25T12:45:40.265722+00:00",
+    "resupplyfi": "2026-12-25T12:45:40.265722+00:00",
+    "AladdinDAO": "2026-12-25T12:45:40.265722+00:00",
+    "linear-protocol": "2026-12-25T12:45:40.265722+00:00",
+    "yoprotocol": "2026-12-25T12:45:40.265722+00:00",
+    "bitwaylabs": "2026-12-25T12:45:40.265722+00:00",
+    "Tokemak": "2026-12-25T12:45:40.265722+00:00",
+    "GoldFingerRWA": "2026-12-25T12:45:40.265722+00:00",
     "piku-co": "2026-12-25T00:40:59.013071+00:00",
-    "40-Acres": "2026-12-25T00:40:59.013071+00:00",
+    "40-Acres": "2026-12-25T12:45:40.265722+00:00",
     "b2network": "2026-12-25T00:40:59.013071+00:00",
     "DawnLabsTech": "2026-12-25T00:40:59.013071+00:00",
     "dolomite-exchange": "2026-12-25T00:40:59.013071+00:00",
@@ -77077,9 +77083,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 28,
+  "defillama_offset": 108,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1892
+  "query_cursor": 6,
+  "cycle": 1893
 }
