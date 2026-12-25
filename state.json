@@ -19324,7 +19324,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T14:36:25.235477+00:00"
+      "exp": "2026-12-28T14:36:38.099410+00:00"
     },
     "stawuah/maxcth": {
       "ok": false,
@@ -48191,6 +48191,18 @@
       "reason": "no_reward_signal",
       "hash": "01ffa6c3841963cd10c99282",
       "exp": "2026-12-28T14:31:42.587913+00:00"
+    },
+    "code0xff/1gateway-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "04d82c6f2643a05288f98cce",
+      "exp": "2026-12-28T14:36:38.086572+00:00"
+    },
+    "ryntra-io/ryntra-solana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "68c742fbb7d20ec42290dc0f",
+      "exp": "2026-12-28T14:36:38.086718+00:00"
     }
   },
   "etags": {
@@ -77701,9 +77713,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 236,
+  "defillama_offset": 316,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1914
+  "query_cursor": 10,
+  "cycle": 1915
 }
