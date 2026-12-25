@@ -23042,7 +23042,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T22:31:59.127232+00:00"
+      "exp": "2026-12-28T23:06:19.780386+00:00"
     },
     "mortiseagentvault/mortise": {
       "ok": false,
@@ -23210,7 +23210,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6374f8b355903ed97064bee1",
-      "exp": "2026-12-25T23:02:09.829846+00:00"
+      "exp": "2026-12-28T23:06:19.788211+00:00"
     },
     "bcp-markets/tgbp-devkit": {
       "ok": false,
@@ -49921,6 +49921,12 @@
         "reward_snippet": "of known bugs , which is also machine-readable. Note that there is a Bug Bounty Program that covers the code generator of the Solidity compiler. As always, with open-source docu"
       },
       "exp": "2026-12-27T11:01:55.623136+00:00"
+    },
+    "stunlist1/rugradar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:06:19.772781+00:00"
     }
   },
   "etags": {
@@ -79432,9 +79438,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 328,
+  "defillama_offset": 20,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 2017
+  "query_cursor": 12,
+  "cycle": 2018
 }
