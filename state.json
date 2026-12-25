@@ -46197,6 +46197,36 @@
       "reason": "no_reward_signal",
       "hash": "103315a79292a3345624147e",
       "exp": "2026-12-28T06:36:22.852000+00:00"
+    },
+    "stitchenvoysack/qryeey": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "fb25f6bc646863a2bc54ff5e",
+      "exp": "2027-01-01T06:41:18.234694+00:00"
+    },
+    "Fiendglerejuvenate/ntrbik": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5dd0845add3a759d285b53e4",
+      "exp": "2026-12-28T06:41:18.235241+00:00"
+    },
+    "Forcechelocate/lfpnku": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:41:18.252154+00:00"
+    },
+    "speedalchemistremain/esxblq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:41:18.234820+00:00"
+    },
+    "blixvip/blixvip": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "63234426b726dbabb3b9a4c9",
+      "exp": "2026-12-28T06:41:18.233866+00:00"
     }
   },
   "etags": {
@@ -75707,9 +75737,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 19,
+  "defillama_offset": 99,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1819
+  "query_cursor": 8,
+  "cycle": 1820
 }
