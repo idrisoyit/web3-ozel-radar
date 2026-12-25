@@ -13912,7 +13912,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:52:49.064789+00:00"
+      "exp": "2026-12-28T11:56:22.329419+00:00"
     },
     "safelife4200-ship-it/snm-solana-live-checks": {
       "ok": false,
@@ -13942,7 +13942,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "64196e16d990ab99eabc08f7",
-      "exp": "2026-12-25T11:53:17.934248+00:00"
+      "exp": "2026-12-28T11:56:22.357161+00:00"
     },
     "Dede-Qorqud/BeTrueCore": {
       "ok": false,
@@ -47405,6 +47405,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T11:51:28.423652+00:00"
+    },
+    "SwagasaurusFLEX/ooze-fair-block-builder": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:56:22.334599+00:00"
+    },
+    "Akashneelesh/defillama-protocol-scanner": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:56:22.335609+00:00"
     }
   },
   "etags": {
@@ -76915,9 +76927,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 4,
+  "defillama_offset": 84,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1882
+  "query_cursor": 10,
+  "cycle": 1883
 }
