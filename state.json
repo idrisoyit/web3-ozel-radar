@@ -17788,7 +17788,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "18642b0ef8156cfa8bca512a",
-      "exp": "2026-12-25T12:46:59.073055+00:00"
+      "exp": "2026-12-28T14:31:42.588273+00:00"
     },
     "zamarwint/WardPass-Public": {
       "ok": false,
@@ -48179,6 +48179,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T14:26:19.679853+00:00"
+    },
+    "jschulman/stablecoin-signal": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "885208ecba60a46f5df437f9",
+      "exp": "2026-12-28T14:31:42.587709+00:00"
+    },
+    "uniswap-python/uniswap-python": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "01ffa6c3841963cd10c99282",
+      "exp": "2026-12-28T14:31:42.587913+00:00"
     }
   },
   "etags": {
@@ -77689,9 +77701,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 156,
+  "defillama_offset": 236,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1913
+  "query_cursor": 12,
+  "cycle": 1914
 }
