@@ -19178,7 +19178,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4e6adcf027387b8cc1ea1f17",
-      "exp": "2026-12-25T14:22:00.777264+00:00"
+      "exp": "2026-12-28T15:51:31.884020+00:00"
     },
     "dangermouse77/wGRC-bridge": {
       "ok": false,
@@ -19923,7 +19923,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "19a7fb4811276f7976261113",
-      "exp": "2026-12-25T15:41:49.215319+00:00"
+      "exp": "2026-12-28T15:51:31.880326+00:00"
     },
     "ferdiannsy33-pixel/crypto-market-news": {
       "ok": false,
@@ -19959,7 +19959,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "dfbcba1f0ce095217bcf4f91",
-      "exp": "2026-12-25T15:46:51.326088+00:00"
+      "exp": "2026-12-28T15:51:31.889843+00:00"
     },
     "figaro-protocol/Figaro": {
       "ok": false,
@@ -48513,6 +48513,42 @@
       "reason": "no_reward_signal",
       "hash": "cf04905d21025a18e4b29b29",
       "exp": "2026-12-28T15:46:29.456948+00:00"
+    },
+    "marc-aurele-besner/mymultisig-contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:51:31.884353+00:00"
+    },
+    "bamiebot-maker/pyrax-p2p-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c526b65eee553d5672c3ff67",
+      "exp": "2026-12-28T15:51:31.885146+00:00"
+    },
+    "smaksutaaaaaaaa-maker/solpulse": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:51:31.894847+00:00"
+    },
+    "quetzalforge/solstice-solana-observatory": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:51:31.894594+00:00"
+    },
+    "waydef/slurp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:51:31.880074+00:00"
+    },
+    "homebv0/open-solidity": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:51:31.884246+00:00"
     }
   },
   "etags": {
@@ -78023,9 +78059,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 352,
+  "defillama_offset": 44,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1930
+  "query_cursor": 10,
+  "cycle": 1931
 }
