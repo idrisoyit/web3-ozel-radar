@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "ravendaemonzuy556/how-to-build-aave-arbitrage-bot-loan-execution@6f343c25c005f7c92b459b38a837c1c68cd1b7a8": "2026-12-22T03:26:21.148684+00:00",
     "Vectorwolframaw72/compile-and-deploy-arbitrage-bot@c13b29faf24876612851a7842532304334cbddc0": "2026-12-22T03:26:21.213449+00:00",
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@e586980e6d6b7c8ab8f0f7090f445733fdc49924": "2026-12-22T03:26:21.228519+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@1bcc03920b0317f8d32906f098cca7d23a3fca20": "2026-12-22T03:26:21.245257+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@941824c4e1c3e003e176f0729e659f4320d1132f": "2026-12-25T05:01:06.032876+00:00",
     "bolyra/bolyra@c4dd705a6e3239fb35883eb1b066026062f97db6": "2026-12-25T05:50:51.790715+00:00",
     "qwid-org/qwid-node@0d540ea3c284ce5a0a936ac5e3f96fae8110114c": "2026-12-25T06:15:41.744028+00:00",
-    "corsur/swarm-tips@5b567b8b3e09928b14d829c8c69d521191cb90b2": "2026-12-25T06:20:38.294041+00:00"
+    "corsur/swarm-tips@5b567b8b3e09928b14d829c8c69d521191cb90b2": "2026-12-25T06:20:38.294041+00:00",
+    "corsur/swarm-tips@2a5e15adbf11e746216b3332a7cdc05c53711c80": "2026-12-25T06:25:43.645716+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6128,7 +6128,7 @@
       "lang": "rust",
       "stars": 1,
       "created_at": "2026-04-02T07:36:31Z",
-      "last_sha": "5b567b8b3e09928b14d829c8c69d521191cb90b2"
+      "last_sha": "2a5e15adbf11e746216b3332a7cdc05c53711c80"
     },
     "qwid-org/qwid-node": {
       "branch": "main",
@@ -7370,6 +7370,10 @@
     "CrossProductionSense/hkpgyq": {
       "open": false,
       "exp": "2026-12-27T06:06:15.570220+00:00"
+    },
+    "ButterflyDive/akweqc": {
+      "open": false,
+      "exp": "2026-12-27T06:26:35.397616+00:00"
     }
   },
   "policy_cache": {
@@ -45887,6 +45891,168 @@
       "reason": "no_reward_signal",
       "hash": "9bc6af10d042d86373ae2151",
       "exp": "2026-12-28T06:21:15.802853+00:00"
+    },
+    "speedalchemistremain/ywyjju": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6493770a4520e349182d3bc6",
+      "exp": "2026-12-28T06:26:33.798164+00:00"
+    },
+    "Fiendglerejuvenate/hxfvwt": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:26:33.801043+00:00"
+    },
+    "UltraNecromancer/xpacko": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:26:33.805019+00:00"
+    },
+    "blixtrade/memecoin-portfolio-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.797255+00:00"
+    },
+    "blixtrade/pumpfun-sniper-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789402+00:00"
+    },
+    "blixtrade/memecoin-copycat-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.797702+00:00"
+    },
+    "blixtrade/memecoin-price": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789091+00:00"
+    },
+    "blixtrade/memecoin-telegram-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.790247+00:00"
+    },
+    "blixtrade/pumpfun-sniper-alerts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789484+00:00"
+    },
+    "blixtrade/pumpfun-bonding-curve": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789908+00:00"
+    },
+    "blixtrade/pumpfun-api": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.810090+00:00"
+    },
+    "blixtrade/memecoin-safety-score": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.790598+00:00"
+    },
+    "blixtrade/smart-money-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789291+00:00"
+    },
+    "blixtrade/pumpfun-discord-alerts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "95a9cecb7e20e371b4f74bc4",
+      "exp": "2026-12-28T06:26:33.789729+00:00"
+    },
+    "blixtrade/memecoin-alert-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "62acb4112f477f836a8693b2",
+      "exp": "2026-12-28T06:26:33.814180+00:00"
+    },
+    "blixtrade/pump-fun-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7ced90eb841850da3ae90823",
+      "exp": "2026-12-28T06:26:33.813478+00:00"
+    },
+    "blixtrade/pump-fun-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "83c524df9a0ec309e61f9326",
+      "exp": "2026-12-28T06:26:33.804760+00:00"
+    },
+    "blixtrade/solana-wallet-tracker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "189bc15c69eba1e4bf473b67",
+      "exp": "2026-12-28T06:26:33.804208+00:00"
+    },
+    "fomotsar-commits/memetics-finance": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "989ba1960361785bb5d27c95",
+      "exp": "2027-01-01T06:26:35.253748+00:00"
+    },
+    "ButterflyDive/akweqc": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "3651d491936c290e5d27a2c1",
+      "exp": "2026-12-30T06:26:35.263997+00:00"
+    },
+    "rhythmanbusnips/eheqkv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "46ef9dc0eed32039961da621",
+      "exp": "2026-12-28T06:26:33.810716+00:00"
+    },
+    "blixtrade/memecoin-paper-trading": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "7c8ca143fba11029f533e1a9",
+      "exp": "2026-12-28T06:26:34.914556+00:00"
+    },
+    "saitamabaldsensei/lending-borowoing-apps-with-stock-usa-market-as-collateral-at-solana-chain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T06:26:34.953934+00:00"
+    },
+    "mid2Tech/secure-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T06:26:35.263128+00:00"
+    },
+    "flagsheikhemporium/gurlyf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:26:35.265911+00:00"
+    },
+    "huntersenseirope/kltiik": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "acf8fd0653a9c40278ef7d40",
+      "exp": "2026-12-28T06:26:34.948678+00:00"
+    },
+    "rhythmanbusnips/uffecm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "acf1481043cc8678db69a527",
+      "exp": "2026-12-28T06:26:35.160101+00:00"
     }
   },
   "etags": {
@@ -46482,7 +46648,7 @@
     "commit:rolldown/rolldown:main": "\"d7f1b8da1ff792d45e7dc722da13bf918fc57c7b23e3ab8946a429dc815bfeb6\"",
     "commit:kdf-reloaded/kdf:dev": "\"d30d7e2c987f04bd8986b89b90e71ec5b0a461f1a16af265f42e3c2c78713521\"",
     "commit:sicotjeanvivien/yog-sothoth:main": "\"0d709c8c7b27f1f3b2441cf3c9176f3a8055665a1f43e74ec099b3bb5fca75eb\"",
-    "commit:corsur/swarm-tips:main": "\"9c7998eaaa0d281874eb3ec3939f2f8102746cebad5f14134cc2176aa6ee7d85\"",
+    "commit:corsur/swarm-tips:main": "\"659b57a331bfa17e4fcd83fcd0c6235ab9489ebf6f887c697ffef5b630a4402a\"",
     "commit:MD-Mushfiqur123/BioZK-Vault:main": "\"6dafa007c8b486a23f3dd1477e632ca53cd333270f5bf1e64f346b45013e5a1f\"",
     "commit:postcryptum-research/agent-keys:master": "\"46c1c784e88d0d64142bba633e9ac60f384d597318b97f851f20d4c4153b1c51\"",
     "commit:glaux-eth/pq-stark-prover:main": "\"dcfe70678d2866af4b8f57357f1b330761af73792ad37288cd0e76644795ca77\"",
@@ -75397,9 +75563,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 168,
+  "defillama_offset": 248,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1816
+  "query_cursor": 14,
+  "cycle": 1817
 }
