@@ -48369,6 +48369,42 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-28T15:16:32.400728+00:00"
+    },
+    "walnuthq/soldb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ef1838d7523b8f708371bcd9",
+      "exp": "2026-12-28T15:21:24.684820+00:00"
+    },
+    "mahofmahof/web3-security-reviews": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "75d94e4131d8ef1fc05571bf",
+      "exp": "2027-01-01T15:21:24.680889+00:00"
+    },
+    "nmdevteam/nm-ui-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4b392c0406b35f2784426297",
+      "exp": "2026-12-28T15:21:24.672472+00:00"
+    },
+    "KhandarePiyush11/Campus-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:21:24.671778+00:00"
+    },
+    "apeirs/tripwire": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f18816aa2c13d6e3ee28e185",
+      "exp": "2026-12-28T15:21:24.680448+00:00"
+    },
+    "nooduxyz/noodu": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "a7667e957532df5aaeb11413",
+      "exp": "2027-01-01T15:21:24.679648+00:00"
     }
   },
   "etags": {
@@ -77879,9 +77915,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 260,
+  "defillama_offset": 340,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1924
+  "query_cursor": 6,
+  "cycle": 1925
 }
