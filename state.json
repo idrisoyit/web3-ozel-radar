@@ -49153,6 +49153,18 @@
       "reason": "no_reward_signal",
       "hash": "3653dc1386c5f729a960e677",
       "exp": "2026-12-28T18:41:25.879107+00:00"
+    },
+    "torch0x/exitdrill": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:46:31.770755+00:00"
+    },
+    "sepioraxyz/sepiora": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "60086c5ca45450f989c9b105",
+      "exp": "2026-12-28T18:46:31.769498+00:00"
     }
   },
   "etags": {
@@ -78663,9 +78675,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 48,
+  "defillama_offset": 128,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1965
+  "query_cursor": 4,
+  "cycle": 1966
 }
