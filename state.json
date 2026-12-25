@@ -14692,7 +14692,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:40:18.489935+00:00"
+      "exp": "2026-12-28T22:06:15.217639+00:00"
     },
     "0xward/CultOS-V2": {
       "ok": false,
@@ -49739,6 +49739,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T22:01:48.355762+00:00"
+    },
+    "web3-frozen/onchain-monitor": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0cc36645eb6092ba5f2c5654",
+      "exp": "2026-12-28T22:06:15.230072+00:00"
+    },
+    "lovgolf/lovgolf": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:06:15.219194+00:00"
+    },
+    "mendelabramzon/cochain-examples": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2be29ea6181530cad1125334",
+      "exp": "2026-12-28T22:06:15.222537+00:00"
+    },
+    "ms835857/my-portfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T22:06:15.224422+00:00"
     }
   },
   "etags": {
@@ -79249,9 +79273,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 144,
+  "defillama_offset": 224,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 2005
+  "query_cursor": 4,
+  "cycle": 2006
 }
