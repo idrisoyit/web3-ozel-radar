@@ -43445,6 +43445,72 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T00:31:42.682650+00:00"
+    },
+    "johnson007385/sol-1h-paper-dec25w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.608267+00:00"
+    },
+    "Charlotte-973/breadth-gated-breakout-rotation-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.609229+00:00"
+    },
+    "jakivvv12-ui/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.614086+00:00"
+    },
+    "boboiday/solana-1h-dip-rider-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.608622+00:00"
+    },
+    "serauis/solana-1h-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:36:36.608737+00:00"
+    },
+    "gemarizkyu/u-bryanphan-solana-1h-bar-paper-e74995a9-entry": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.611461+00:00"
+    },
+    "rismzz/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T00:36:36.614443+00:00"
+    },
+    "Siriusbounty/solana-wave2-sirius-20261225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T00:36:36.608376+00:00"
+    },
+    "ijgc1020/ultrathink-decision-desk": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "77f50860e4e1373d043d5603",
+      "exp": "2026-12-28T00:36:36.627455+00:00"
+    },
+    "rubirosa584/pwchanger": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:36:36.636366+00:00"
+    },
+    "tronolllanj-creator/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T00:36:36.612277+00:00"
     }
   },
   "etags": {
@@ -72955,9 +73021,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 14,
+  "defillama_offset": 94,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1746
+  "query_cursor": 10,
+  "cycle": 1747
 }
