@@ -19651,8 +19651,8 @@
     "PerryLink/dsh-pkm": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "951ec0d9cc1bbd1dfff7e79a",
-      "exp": "2026-12-25T15:21:51.005736+00:00"
+      "hash": "b70ea6d823e12c3a8ec4b919",
+      "exp": "2026-12-28T15:26:12.657356+00:00"
     },
     "QuarksBlueFoot/Selenus-Artemis-Solana-SDK-": {
       "ok": false,
@@ -48405,6 +48405,18 @@
       "reason": "no_bounty",
       "hash": "a7667e957532df5aaeb11413",
       "exp": "2027-01-01T15:21:24.679648+00:00"
+    },
+    "therealWiliiam/PixelLegends-NFT-Project-2026": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:26:12.663459+00:00"
+    },
+    "seraphimtaba7878-netizen/seraphim-backend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:26:12.660251+00:00"
     }
   },
   "etags": {
@@ -77915,9 +77927,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 340,
+  "defillama_offset": 32,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1925
+  "query_cursor": 4,
+  "cycle": 1926
 }
