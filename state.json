@@ -10388,7 +10388,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "d457212ca93be82ff15a50a2",
-      "exp": "2026-12-25T11:38:01.400704+00:00"
+      "exp": "2026-12-28T16:16:25.792330+00:00"
     },
     "ttswap/ttswap-frontend": {
       "ok": false,
@@ -19100,7 +19100,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbb1cf1a04351818fa7d5d3a",
-      "exp": "2026-12-25T14:16:42.574201+00:00"
+      "exp": "2026-12-28T16:16:25.776399+00:00"
     },
     "audren-xyz/gateway": {
       "ok": false,
@@ -78131,9 +78131,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 364,
+  "defillama_offset": 56,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1935
+  "query_cursor": 0,
+  "cycle": 1936
 }
