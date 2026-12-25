@@ -47131,6 +47131,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T10:21:24.290051+00:00"
+    },
+    "yovmiar19/hourly-solana-dec23-trend-book": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9bfe9e1b547c818d799c00a1",
+      "exp": "2026-12-28T10:26:21.165180+00:00"
+    },
+    "Man-Jain/derive-vault-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:26:21.187552+00:00"
+    },
+    "sahilranaheree/the-mega-vault-travel-guide": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "200ba1625aedfaf6a49fcb27",
+      "exp": "2026-12-28T10:26:21.187830+00:00"
     }
   },
   "etags": {
@@ -76641,9 +76659,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 118,
+  "defillama_offset": 198,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1864
+  "query_cursor": 14,
+  "cycle": 1865
 }
