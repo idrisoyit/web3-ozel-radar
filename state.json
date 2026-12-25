@@ -14792,7 +14792,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ab59ee24c64d553de7217182",
-      "exp": "2026-12-25T12:40:19.334602+00:00"
+      "exp": "2026-12-28T15:06:26.562858+00:00"
     },
     "turfin-logic/bounty-finder-bot": {
       "ok": false,
@@ -18746,7 +18746,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6e18a41c51df0b96ba65bdc2",
-      "exp": "2026-12-25T13:32:07.129764+00:00"
+      "exp": "2026-12-28T15:06:26.588878+00:00"
     },
     "nitpatty/solana-mixer-guide": {
       "ok": false,
@@ -19484,13 +19484,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:02:27.308487+00:00"
+      "exp": "2026-12-28T15:06:26.563804+00:00"
     },
     "jimbo530/mft-bnkr-sync": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:02:27.313441+00:00"
+      "exp": "2026-12-28T15:06:26.589327+00:00"
     },
     "Freebielife/ton-defi-believers": {
       "ok": false,
@@ -48261,6 +48261,54 @@
       "reason": "no_reward_signal",
       "hash": "303c8a61e0da5a75144551d2",
       "exp": "2026-12-28T14:51:22.253828+00:00"
+    },
+    "ikun52521-max/solana-wave2-dec25": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T15:06:26.569172+00:00"
+    },
+    "deepakvanka562-debug/decentralized-healthcare-blockchain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:06:26.562360+00:00"
+    },
+    "luhowhow/defi-amm-final": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:06:26.565962+00:00"
+    },
+    "AkshadGiri/LiiV": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:06:26.615813+00:00"
+    },
+    "jellypay/jellypay": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "585cb34d5008b09f3197c919",
+      "exp": "2026-12-28T15:06:26.570008+00:00"
+    },
+    "GovernorRaid/solana-airdrop-checker": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T15:06:26.562497+00:00"
+    },
+    "MisterG3079/vault-home": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e78d78687441565f08d23af6",
+      "exp": "2026-12-28T15:06:26.618123+00:00"
+    },
+    "adityawirawan002/sharp-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "795dd49a01ec297cde4ab07e",
+      "exp": "2026-12-28T15:06:26.590208+00:00"
     }
   },
   "etags": {
@@ -77771,9 +77819,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 20,
+  "defillama_offset": 100,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1921
+  "query_cursor": 12,
+  "cycle": 1922
 }
