@@ -45677,6 +45677,48 @@
       "reason": "no_reward_signal",
       "hash": "0023d9cd96529620ec3995e0",
       "exp": "2026-12-28T06:06:15.503701+00:00"
+    },
+    "wienerlabs/leviathan": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "eb2ff9999f44bb987b7cab27",
+      "exp": "2026-12-28T06:11:29.560007+00:00"
+    },
+    "HiddenDestroyer/ofknir": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3dc0c2cd3daab45aa1afb7e1",
+      "exp": "2026-12-28T06:11:29.556990+00:00"
+    },
+    "SeniorOvercome/hukqqv": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1f889306ebaa57fd27860f60",
+      "exp": "2026-12-28T06:11:29.554054+00:00"
+    },
+    "emotionoximagine/pdprhw": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c11567384297fd5bef422f40",
+      "exp": "2026-12-28T06:11:29.548969+00:00"
+    },
+    "UltraNecromancer/jnudvg": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "19658e06e30cf3bc789e1367",
+      "exp": "2026-12-28T06:11:29.565781+00:00"
+    },
+    "vergeseniorshack/ipnaqm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:11:29.548628+00:00"
+    },
+    "wienerlabs/leviathan-net": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "31ab53e7c0c3cc51b1f5b429",
+      "exp": "2026-12-28T06:11:29.533988+00:00"
     }
   },
   "etags": {
@@ -75187,9 +75229,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 317,
+  "defillama_offset": 8,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1813
+  "query_cursor": 4,
+  "cycle": 1814
 }
