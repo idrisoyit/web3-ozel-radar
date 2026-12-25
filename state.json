@@ -11752,7 +11752,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "56c30968f24ad75dfbd520e2",
-      "exp": "2026-12-25T11:38:34.631075+00:00"
+      "exp": "2026-12-28T11:51:28.402624+00:00"
     },
     "AngelGuga-web/Web3-Research": {
       "ok": false,
@@ -13360,19 +13360,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "50aba744f4eb2b0201b320a6",
-      "exp": "2026-12-25T11:48:02.297615+00:00"
+      "exp": "2026-12-28T11:51:28.396442+00:00"
     },
     "gyfps/allot": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "68ba6f9fdcede7f7600a58a4",
-      "exp": "2026-12-25T11:48:03.171398+00:00"
+      "exp": "2026-12-28T11:51:28.406230+00:00"
     },
     "MrDraxxen/memecoin-scanner": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:48:03.712042+00:00"
+      "exp": "2026-12-28T11:51:28.395709+00:00"
     },
     "azkaanugrah30-debug/long-tail-daily": {
       "ok": false,
@@ -13384,19 +13384,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:48:13.821060+00:00"
+      "exp": "2026-12-28T11:51:28.414026+00:00"
     },
     "a37ra/solana-lending-risk": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5fe10526c34548475d86db5d",
-      "exp": "2026-12-25T11:48:23.905701+00:00"
+      "exp": "2026-12-28T11:51:28.414534+00:00"
     },
     "offsetsecurity/offset-anchor": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "43e124def70758621000615d",
-      "exp": "2026-12-25T11:48:32.959947+00:00"
+      "exp": "2026-12-28T11:51:28.427437+00:00"
     },
     "upowerman/tiny2FA": {
       "ok": false,
@@ -47393,6 +47393,18 @@
       "reason": "no_reward_signal",
       "hash": "bf4eebedb12125224f96d408",
       "exp": "2026-12-28T11:46:49.324790+00:00"
+    },
+    "KaranSinghBisht/VoxSol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e64cac0b8bc8af025f15db99",
+      "exp": "2026-12-28T11:51:28.395092+00:00"
+    },
+    "cp0x-org/pi-morpho-interface": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:51:28.423652+00:00"
     }
   },
   "etags": {
@@ -55489,7 +55501,7 @@
     "Snowball-Finance": "2026-12-25T00:30:55.808659+00:00",
     "CardBoxIO": "2026-12-25T00:10:40.125788+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
-    "bounce-tech": "2026-12-24T23:40:52.293748+00:00",
+    "bounce-tech": "2026-12-25T11:50:40.348389+00:00",
     "UserVau1t": "2026-12-25T11:30:51.746571+00:00",
     "signoswap": "2026-12-25T11:30:51.746571+00:00",
     "Yutoritrade": "2026-12-25T11:30:51.746571+00:00",
@@ -76903,9 +76915,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 4,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1881
+  "query_cursor": 12,
+  "cycle": 1882
 }
