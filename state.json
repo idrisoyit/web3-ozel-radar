@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup@e1b82064964312f11f1026e26aab34d4a72a2e27": "2026-12-22T03:26:22.723250+00:00",
     "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness@2d3286db8bcf3f520bbd744ae3b46c5a826b4133": "2026-12-22T03:26:22.930419+00:00",
     "Echowillow855091/how-to-build-defi-arbitrage-bot-trade-plans@8ba7e507721e6c11ad79d4a6906b535ce338c114": "2026-12-22T03:26:23.035059+00:00",
     "Calm-wren93598/how-to-prepare-ethereum-arbitrage-bot-cost-awareness@fe36ffd260817c068bc30e14352378fc0493cc5b": "2026-12-22T03:26:23.043973+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@e1eccf0824f98edd0adfa3fe59286a740a118732": "2026-12-25T15:30:52.254288+00:00",
     "bolyra/bolyra@fad8d14bdbdc1a6be37b2ec5560a59d4a3e9935c": "2026-12-25T15:45:39.447493+00:00",
     "bolyra/bolyra@69ac4bba27d05e15695f99468ef27ad3ff350b27": "2026-12-25T16:01:13.228407+00:00",
-    "bolyra/bolyra@ad79561ca38b034bfeb9d2bee96efe950a8a18d2": "2026-12-25T16:05:30.391061+00:00"
+    "bolyra/bolyra@ad79561ca38b034bfeb9d2bee96efe950a8a18d2": "2026-12-25T16:05:30.391061+00:00",
+    "qwid-org/qwid-node@6281379f1b52165785017c18e2ae912f7095638f": "2026-12-25T16:40:41.053464+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6137,7 +6137,7 @@
       "lang": "go",
       "stars": 3,
       "created_at": "2026-01-24T16:01:49Z",
-      "last_sha": "0d540ea3c284ce5a0a936ac5e3f96fae8110114c"
+      "last_sha": "6281379f1b52165785017c18e2ae912f7095638f"
     },
     "bcnmy/nexus": {
       "branch": "main",
@@ -6648,7 +6648,7 @@
     "Veinium/veinium": "2026-12-23T19:35:34.087887+00:00",
     "qsdm-tech/QSDM": "2026-12-24T22:55:31.954611+00:00",
     "Gloriachinedu/lumenflow-contracts": "2026-12-24T15:55:33.226860+00:00",
-    "qwid-org/qwid-node": "2026-12-24T23:45:39.424845+00:00"
+    "qwid-org/qwid-node": "2026-12-25T16:40:41.053464+00:00"
   },
   "pvr_cache": {
     "RajdeepToor/rocket-league-anchor": {
@@ -19911,7 +19911,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:41:48.935066+00:00"
+      "exp": "2026-12-28T16:41:25.318620+00:00"
     },
     "MakeFunWithSuuto/u-bryanphan-solana-1h-bar-paper-1071b92d-202612212054": {
       "ok": false,
@@ -20319,7 +20319,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T16:32:19.707793+00:00"
+      "exp": "2026-12-28T16:41:25.312509+00:00"
     },
     "Crisyehetharia/litstreak-vault": {
       "ok": false,
@@ -48711,6 +48711,18 @@
       "reason": "no_reward_signal",
       "hash": "b40ce9cf6122f295e03829ed",
       "exp": "2026-12-28T16:36:11.896455+00:00"
+    },
+    "n9896027/token-shield-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c0503723a01196752825ac2",
+      "exp": "2026-12-28T16:41:25.315953+00:00"
+    },
+    "Failureguy94/VeriBounty": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cf234fe3744714097f6142b2",
+      "exp": "2026-12-28T16:41:25.315159+00:00"
     }
   },
   "etags": {
@@ -49078,7 +49090,7 @@
     "commit:hemant2ai/blindfold:main": "\"1c2f3fb252c7ce68ea3bf03a5d19384ee480d0578067ee6a57703c36b081189b\"",
     "commit:gochain/gochain:master": "\"7cd708d17396ca684b169e5757176ac694e8f50e8a95c0ce43fafb2fcc870156\"",
     "commit:blinklabs-io/plutigo:main": "\"929ce80d95e2677969f1251d288fe7137ca1cfd41a0e17c473c190fb97e9bc5a\"",
-    "commit:qwid-org/qwid-node:main": "\"b16c9b8478a2021c17e038f78e095134b845bdde1098a5ce070e7ead1eda5d17\"",
+    "commit:qwid-org/qwid-node:main": "\"54dcfb15abf10f1c9d6c37af35c740f4f18a7e133fde07fbaee1a64b9a0a3fbd\"",
     "commit:JelinJohns/FinClarity:main": "\"ba4663e98fd2df009eacfc195d2b475c02861539ccf6e3cf9ef1afa7c6e50e3d\"",
     "commit:Rupesh0002/AndX:main": "\"74dd0be0dc989a52b35a505b8e872e204701dfc5003c30dc57902b439ba812df\"",
     "commit:Oto199/BinaKey:main": "\"cabb07b08dd885bed1be46344744c42e0b1a98a2764cd0e40dd554c898322f25\"",
@@ -78221,9 +78233,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 376,
+  "defillama_offset": 68,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1940
+  "query_cursor": 6,
+  "cycle": 1941
 }
