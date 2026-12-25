@@ -43051,6 +43051,30 @@
       "reason": "no_bounty",
       "hash": "8fbf3ed5710b5b852394de92",
       "exp": "2027-01-01T00:01:49.479441+00:00"
+    },
+    "fir09/makefun-sharpe-climb-1224": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "43555f83604961e1009571bf",
+      "exp": "2026-12-28T00:06:14.704863+00:00"
+    },
+    "ChieftainDisconnect/sxtyvq": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T00:06:14.705096+00:00"
+    },
+    "flagsheikhemporium/vpgvbm": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02438cb240489adc1ac8aabf",
+      "exp": "2026-12-28T00:06:14.694261+00:00"
+    },
+    "maximog/token-flow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T00:06:14.706416+00:00"
     }
   },
   "etags": {
@@ -72561,9 +72585,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 312,
+  "defillama_offset": 3,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1740
+  "query_cursor": 6,
+  "cycle": 1741
 }
