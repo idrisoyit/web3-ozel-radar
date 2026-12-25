@@ -18302,7 +18302,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "427f9c6e020ce5768d599a91",
-      "exp": "2026-12-25T12:51:38.038339+00:00"
+      "exp": "2026-12-28T18:01:46.559614+00:00"
     },
     "pactolusfi-Ely/pactolus": {
       "ok": false,
@@ -48969,6 +48969,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T17:56:19.858459+00:00"
+    },
+    "Majikah/majik-key": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "12559665952ef9fe8a118171",
+      "exp": "2027-01-01T18:01:46.554664+00:00"
+    },
+    "benthepythondev00/defillama-chains-scraper-n8n-workflow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3bf54a54b33d78c3497e92aa",
+      "exp": "2026-12-28T18:01:46.555090+00:00"
+    },
+    "bolgac/defi-tvl-growth-archive": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4ca4dfdf81ab651c7389e7c7",
+      "exp": "2026-12-28T18:01:46.559019+00:00"
     }
   },
   "etags": {
@@ -78479,9 +78497,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 104,
+  "defillama_offset": 184,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1956
+  "query_cursor": 6,
+  "cycle": 1957
 }
