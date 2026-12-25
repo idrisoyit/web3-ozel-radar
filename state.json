@@ -12666,7 +12666,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:15.037245+00:00"
+      "exp": "2026-12-28T19:31:46.592950+00:00"
     },
     "arrheniusquark-sudo/foundry-vault-practice": {
       "ok": false,
@@ -21716,7 +21716,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ff8df79c2242bb926ba99d80",
-      "exp": "2026-12-25T19:26:34.349245+00:00"
+      "exp": "2026-12-28T19:31:46.580757+00:00"
     },
     "NikhilJogesh/Blockchain-Voting-System": {
       "ok": false,
@@ -21740,7 +21740,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "47e5b155388242f7c2effcc2",
-      "exp": "2026-12-25T19:26:34.350431+00:00"
+      "exp": "2026-12-28T19:31:46.581546+00:00"
     },
     "timka88/docvault": {
       "ok": false,
@@ -49315,6 +49315,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T19:26:12.377226+00:00"
+    },
+    "DevLabs99/MKI.AnTT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "35ec4256c21eca18993a450c",
+      "exp": "2026-12-28T19:31:46.591230+00:00"
+    },
+    "cantorfi/cantorfi-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "42bcd2a9c5e9df8f3eb3ee31",
+      "exp": "2026-12-28T19:31:46.590366+00:00"
     }
   },
   "etags": {
@@ -78825,9 +78837,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 1974
+  "query_cursor": 2,
+  "cycle": 1975
 }
