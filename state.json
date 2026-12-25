@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Vectorwolframaw72/compile-and-deploy-arbitrage-bot@c13b29faf24876612851a7842532304334cbddc0": "2026-12-22T03:26:21.213449+00:00",
     "vastcoral237329/how-to-launch-web3-arbitrage-bot-offchain-components@e586980e6d6b7c8ab8f0f7090f445733fdc49924": "2026-12-22T03:26:21.228519+00:00",
     "quietmimobo3583/how-to-build-arbitrage-bot-deployment-steps@1bcc03920b0317f8d32906f098cca7d23a3fca20": "2026-12-22T03:26:21.245257+00:00",
     "wrenhead55qoj/how-to-launch-solidity-arbitrage-bot-contract-basics@4f03add498cc05862fbaaae2648628d722406820": "2026-12-22T03:26:21.266013+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@c4dd705a6e3239fb35883eb1b066026062f97db6": "2026-12-25T05:50:51.790715+00:00",
     "qwid-org/qwid-node@0d540ea3c284ce5a0a936ac5e3f96fae8110114c": "2026-12-25T06:15:41.744028+00:00",
     "corsur/swarm-tips@5b567b8b3e09928b14d829c8c69d521191cb90b2": "2026-12-25T06:20:38.294041+00:00",
-    "corsur/swarm-tips@2a5e15adbf11e746216b3332a7cdc05c53711c80": "2026-12-25T06:25:43.645716+00:00"
+    "corsur/swarm-tips@2a5e15adbf11e746216b3332a7cdc05c53711c80": "2026-12-25T06:25:43.645716+00:00",
+    "HipoFinance/contract@7749ed4d86b6f8e90bacd0ae1655b64a6b089025": "2026-12-25T07:15:37.801365+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6101,7 +6101,7 @@
       "lang": "typescript",
       "stars": 306,
       "created_at": "2023-03-04T04:56:42Z",
-      "last_sha": "222c63559716c3aab87d51f82b97bea6a3afd308"
+      "last_sha": "7749ed4d86b6f8e90bacd0ae1655b64a6b089025"
     },
     "abex-finance/sui": {
       "branch": "main",
@@ -46317,6 +46317,30 @@
       "reason": "no_reward_signal",
       "hash": "c125f20d2584a70822355b80",
       "exp": "2026-12-28T07:11:35.958275+00:00"
+    },
+    "crypto1Million/Sentinel_ai": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:16:29.345542+00:00"
+    },
+    "pamahorl99/makefun-solbryan25-20261225-morning": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T07:16:29.345373+00:00"
+    },
+    "mudimurtala/verirx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02de2944ec81ae802e6a7848",
+      "exp": "2026-12-28T07:16:29.345996+00:00"
+    },
+    "timbagame/protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e41ed2b4c864f115df2d07e6",
+      "exp": "2026-12-28T07:16:29.345460+00:00"
     }
   },
   "etags": {
@@ -49101,7 +49125,7 @@
     "commit:hasnaints73-png/tailpulse:main": "\"2fc159b4091bc1388fa05e6a47af36d5e8dce2fef59ec2da0221152c2cf19b71\"",
     "commit:HipoFinance/website:main": "\"aca8f3ee29e55ff5eeda0a8d32dc8d9f5c14999c3db344220b5ce6640f18a5a1\"",
     "commit:HipoFinance/borrower:main": "\"dfeb570f8dd17878d07b19202c3b562acb0b51862ed37903cc8ef685546dde01\"",
-    "commit:HipoFinance/contract:main": "\"c623399faca7bf88d310064debbc6ff831690444e760a43a015becc5afa49b49\"",
+    "commit:HipoFinance/contract:main": "\"10df22ea62d8ecb576e243011ba658976d68dabc9c1bd15bb16bf22a6256c45f\"",
     "commit:HipoFinance/jackpot:main": "\"68f443b4566719ff4ff97aed16ebfe5ba03250b329109c48065d2c0e8895bb37\"",
     "commit:Zapper-fi/Zapper-API-Stack:master": "\"53971b6e843f1a15df62260b4259a2c4549bc8e76ac7c6f3ff5d9a27ae317856\"",
     "commit:ChiliSwap/chili-swap-contract:main": "\"98625ca4a8f76c595b76daf079a9bdffaa42ccd13f9c39244231e493a8798d7f\"",
@@ -75827,9 +75851,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 190,
+  "defillama_offset": 270,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1826
+  "query_cursor": 10,
+  "cycle": 1827
 }
