@@ -44423,6 +44423,18 @@
       "reason": "no_reward_signal",
       "hash": "2682b341a2238c1d9d61fa3b",
       "exp": "2026-12-28T02:26:18.958538+00:00"
+    },
+    "mohamedwael201193/pocket-drop": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5494f18a7d7a10a3b979f8f9",
+      "exp": "2026-12-28T02:31:38.603901+00:00"
+    },
+    "tedkmburu/DEFI-Game": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:31:38.598860+00:00"
     }
   },
   "etags": {
@@ -73933,9 +73945,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 298,
+  "defillama_offset": 378,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1769
+  "query_cursor": 12,
+  "cycle": 1770
 }
