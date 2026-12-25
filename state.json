@@ -7362,6 +7362,10 @@
     "groundmasterwhisper/mofxwj": {
       "open": false,
       "exp": "2026-12-27T05:06:18.870884+00:00"
+    },
+    "Spirittocrack/dgsfyf": {
+      "open": false,
+      "exp": "2026-12-27T06:01:50.854807+00:00"
     }
   },
   "policy_cache": {
@@ -45573,6 +45577,36 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-28T05:56:33.594177+00:00"
+    },
+    "Spirittocrack/dgsfyf": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "bae6b47a70441a91c05d2358",
+      "exp": "2026-12-30T06:01:50.745646+00:00"
+    },
+    "demirelo/lending-the-redemption-reserve-artifact": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T06:01:50.729352+00:00"
+    },
+    "speedalchemistremain/smbhcz": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f75d14c61757934d78a9f107",
+      "exp": "2026-12-28T06:01:50.729843+00:00"
+    },
+    "MythicCaretakerTally/ffvawe": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T06:01:50.729662+00:00"
+    },
+    "BeanstalkFarms/Farmers-Almanac": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e4fb86177b14f70e3ac8b8a4",
+      "exp": "2026-12-28T06:01:50.733088+00:00"
     }
   },
   "etags": {
@@ -75083,9 +75117,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 157,
+  "defillama_offset": 237,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1811
+  "query_cursor": 8,
+  "cycle": 1812
 }
