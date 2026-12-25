@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "cobraalliance850678/how-to-configure-arbitrage-bot-compilation-workflow@afcdb268dd85bbb405d8c174c0eb6f6103646871": "2026-12-22T03:26:23.206449+00:00",
     "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@d518bfa840cea3270cc9ad03d3140dc000a14d3b": "2026-12-22T03:26:23.222519+00:00",
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@5666241afffbed23605d112d14ee569f8f51c933": "2026-12-22T03:26:23.227435+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@813b496aab13e88b185f047a311886dd86fd692b": "2026-12-22T03:26:23.271077+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@d084446ed7ae14b95cdfef1177846a55e8b0b3f1": "2026-12-25T17:15:41.303192+00:00",
     "joaquinbejar/matchbook@84e8c60e090618d57cf1a48d85c2584e1167b99c": "2026-12-25T17:15:41.490611+00:00",
     "bolyra/bolyra@b1faf9577f7089b76c7278bedaab29be896c8ba9": "2026-12-25T17:50:41.495294+00:00",
-    "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00"
+    "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00",
+    "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "b1faf9577f7089b76c7278bedaab29be896c8ba9"
+      "last_sha": "80061c41c60be6fac17426b498860671d4bfaa97"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -7386,6 +7386,10 @@
     "mikeminer/devfridge": {
       "open": false,
       "exp": "2026-12-27T14:46:22.711873+00:00"
+    },
+    "parhamf6/sec-playbook": {
+      "open": false,
+      "exp": "2026-12-27T18:31:43.737125+00:00"
     }
   },
   "policy_cache": {
@@ -49095,6 +49099,36 @@
       "reason": "no_reward_signal",
       "hash": "f13e7db6a86da3a66e5f3b68",
       "exp": "2026-12-28T18:26:15.092877+00:00"
+    },
+    "equinight/equinight": {
+      "ok": false,
+      "reason": "no_bounty",
+      "hash": "0f424cb425debca210fd0ad8",
+      "exp": "2027-01-01T18:31:42.685736+00:00"
+    },
+    "gunnnntn/sol-1h-bar-bot2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T18:31:42.685647+00:00"
+    },
+    "sagteam-dev/swapbridge": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ebec504a1069311630bd9b80",
+      "exp": "2026-12-28T18:31:42.685308+00:00"
+    },
+    "parhamf6/sec-playbook": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "c11b984023c79710cd3de999",
+      "exp": "2026-12-30T18:31:42.684877+00:00"
+    },
+    "Meharab/Metaverse-Slayer-Game": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "d3cbba8178d12765771abd95",
+      "exp": "2026-12-28T18:31:42.696324+00:00"
     }
   },
   "etags": {
@@ -54239,7 +54273,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"461ee5795bac70f1807adbb80f4ca0a1ea245720a372701f53887eebedfb0517\"",
+    "commit:bolyra/bolyra:main": "\"4ae7c4d83935ad306515290fc6db5c45edfed46de184a264eca30a4c6b7f01ef\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -78605,9 +78639,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 196,
+  "defillama_offset": 276,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1962
+  "query_cursor": 10,
+  "cycle": 1963
 }
