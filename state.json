@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@5666241afffbed23605d112d14ee569f8f51c933": "2026-12-22T03:26:23.227435+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@813b496aab13e88b185f047a311886dd86fd692b": "2026-12-22T03:26:23.271077+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@97b9d7df3ea6f56b177afdabc540a163d99ba444": "2026-12-22T03:26:23.340611+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@0ff127af55b8219b1a94acaef5163ba18c4d0db7": "2026-12-22T03:26:23.349097+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@b1faf9577f7089b76c7278bedaab29be896c8ba9": "2026-12-25T17:50:41.495294+00:00",
     "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00",
     "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00",
-    "Veinium/veinium@a6df31a26dbf0b352ab113fd597727f1aa055856": "2026-12-25T18:35:33.213561+00:00"
+    "Veinium/veinium@a6df31a26dbf0b352ab113fd597727f1aa055856": "2026-12-25T18:35:33.213561+00:00",
+    "joaquinbejar/matchbook@282e21e14bf8e3b608ed7f153f894bd8a1e86ffa": "2026-12-25T18:40:40.141418+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6407,7 +6407,7 @@
       "lang": "rust",
       "stars": 20,
       "created_at": "2026-01-30T12:11:16Z",
-      "last_sha": "03439946fa79a16016541cb20ed97bbd1868cb9e"
+      "last_sha": "282e21e14bf8e3b608ed7f153f894bd8a1e86ffa"
     },
     "Dargon789/coinbase-ethereum-smartcontracts": {
       "branch": "main",
@@ -13938,7 +13938,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9f06665e8d1d0f2217d802c7",
-      "exp": "2026-12-25T11:52:52.260944+00:00"
+      "exp": "2026-12-28T18:41:25.878178+00:00"
     },
     "RVS-2812/Merkle-Trees": {
       "ok": false,
@@ -17622,7 +17622,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0e5970e1f0f6db9601625eea",
-      "exp": "2026-12-25T12:46:58.001025+00:00"
+      "exp": "2026-12-28T18:41:25.866077+00:00"
     },
     "qquesoyy/perry-agent": {
       "ok": false,
@@ -20688,8 +20688,8 @@
     "KonstantinRogozhkin/hyperliquid-quant-defi": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "95ccac0274283dfed0b25c22",
-      "exp": "2026-12-25T17:11:52.260654+00:00"
+      "hash": "fd6488a8a6b3fd3f8e512b76",
+      "exp": "2026-12-28T18:41:25.884650+00:00"
     },
     "pina-rs/lootbox": {
       "ok": false,
@@ -21439,14 +21439,14 @@
     "myhubstat/myhubstat": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "9e32d6315377be6be43b5438",
-      "exp": "2026-12-25T18:36:31.074475+00:00"
+      "hash": "275592759269fcdf638c9aed",
+      "exp": "2026-12-28T18:41:25.882025+00:00"
     },
     "StabilityNexus/Windmill-EVM-WebUI": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3cec5290250f66475017903f",
-      "exp": "2026-12-25T18:36:31.047255+00:00"
+      "exp": "2026-12-28T18:41:25.862969+00:00"
     },
     "groundmasterwhisper/yaczsc": {
       "ok": false,
@@ -49135,6 +49135,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T18:36:14.859299+00:00"
+    },
+    "adityawirawan002/polymarket-copy-trading-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2e2e9893a6d6e1841f9db9e2",
+      "exp": "2026-12-28T18:41:25.878678+00:00"
+    },
+    "Tgood91/meshuka-ronin-sensei": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:41:25.887200+00:00"
+    },
+    "RWA-ID/cryptofi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "3653dc1386c5f729a960e677",
+      "exp": "2026-12-28T18:41:25.879107+00:00"
     }
   },
   "etags": {
@@ -56278,7 +56296,7 @@
     "commit:JenjohnsJohn/awesome-solidity:main": "\"b0fbb72f8262ca45a9307189265d0edbb069d0c4f8b35665cfeecefbc0d1efc2\"",
     "commit:bji/shinobi-immortals:master": "\"fbfcaa0d632076ce6b261f97ce9bdbacc4a7334beb98dc989967c28cc6bdd095\"",
     "commit:cryptuon/nklave:main": "\"5b6d9fbd68fbd11e023ac4b117e29c563bcb9715e10f81ac83335f0abf6ae210\"",
-    "commit:joaquinbejar/matchbook:main": "\"8e4a46759592ee595722a415ebdcf37719285011af4975b76c9b4485ab300b92\"",
+    "commit:joaquinbejar/matchbook:main": "\"016af25ad74221f93b0466ade09dbdedb317161cef34b38ef2b47707a7abfe3c\"",
     "commit:33cn/chain33:master": "\"3dd62075fa1827edbb72e475e1a1744c95c0b9682a1f029fc05617dccfcd523f\"",
     "commit:pragmaticcs/blockchain:main": "\"191131aadb8f8c0d2962ab1990ffced60e1735488a2c542d7f8ad56246890fdc\"",
     "commit:Dargon789/coinbase-ethereum-smartcontracts:main": "\"9cb8c6747b5e24bc0f32ad227b2a7dde767788f9054df258af9d98a88a1a8485\"",
@@ -78645,9 +78663,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 356,
+  "defillama_offset": 48,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1964
+  "query_cursor": 6,
+  "cycle": 1965
 }
