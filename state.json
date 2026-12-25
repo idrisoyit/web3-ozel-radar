@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "vikingharbordufu4099/how-to-configure-ethereum-arbitrage-bot-cost-awareness@d518bfa840cea3270cc9ad03d3140dc000a14d3b": "2026-12-22T03:26:23.222519+00:00",
     "brook-focus930321/how-to-configure-arbitrage-bot-deployment-steps@5666241afffbed23605d112d14ee569f8f51c933": "2026-12-22T03:26:23.227435+00:00",
     "Sunnyjamihrbh63/how-to-get-started-with-arbitrage-bot-execution-parameters@813b496aab13e88b185f047a311886dd86fd692b": "2026-12-22T03:26:23.271077+00:00",
     "reef-ster876935/aave-flash-loan-bot-tutorial@97b9d7df3ea6f56b177afdabc540a163d99ba444": "2026-12-22T03:26:23.340611+00:00",
@@ -6001,7 +6000,8 @@
     "joaquinbejar/matchbook@84e8c60e090618d57cf1a48d85c2584e1167b99c": "2026-12-25T17:15:41.490611+00:00",
     "bolyra/bolyra@b1faf9577f7089b76c7278bedaab29be896c8ba9": "2026-12-25T17:50:41.495294+00:00",
     "joaquinbejar/matchbook@03439946fa79a16016541cb20ed97bbd1868cb9e": "2026-12-25T17:50:41.676331+00:00",
-    "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00"
+    "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00",
+    "Veinium/veinium@a6df31a26dbf0b352ab113fd597727f1aa055856": "2026-12-25T18:35:33.213561+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6047,7 +6047,7 @@
       "lang": "go",
       "stars": 0,
       "created_at": "2026-12-17T00:13:40Z",
-      "last_sha": "2ae3050f145eb842c841a7a7644f5576e9affc76"
+      "last_sha": "a6df31a26dbf0b352ab113fd597727f1aa055856"
     },
     "LFDT-Lineth/lineth-monorepo": {
       "branch": "main",
@@ -7415,7 +7415,7 @@
         "homepage": "https://xnotok-ops.github.io/bounty-radar/",
         "reward_snippet": "ightgreen)](https://xnotok-ops.github.io/bounty-radar)  **Interactive bug bounty research dashboard** — CVE hunting, DeFi exploits, audit findings, and vulnerability patt"
       },
-      "exp": "2026-12-25T18:31:51.344036+00:00"
+      "exp": "2026-12-27T06:36:14.858963+00:00"
     },
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
       "ok": true,
@@ -21331,7 +21331,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "18545f04d86f78833026c9b8",
-      "exp": "2026-12-25T18:32:04.679702+00:00"
+      "exp": "2026-12-28T18:36:14.868335+00:00"
     },
     "provenance-io/provenance": {
       "ok": true,
@@ -49129,6 +49129,12 @@
       "reason": "no_reward_signal",
       "hash": "d3cbba8178d12765771abd95",
       "exp": "2026-12-28T18:31:42.696324+00:00"
+    },
+    "KunCipher/multi-party-ml-dsa": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:36:14.859299+00:00"
     }
   },
   "etags": {
@@ -49777,7 +49783,7 @@
     "commit:mini4141/go-evm-consensus-lab:main": "\"02eb9a9e1da2043efac438dd8bfe3bcc94ca97083dd088a696faff2cc30ffe56\"",
     "commit:zer0blockchain1/zer0-chain:main": "\"1ba965455a3f34c1253d5777cfd68dd7a65e5011d485cdc9e4cb27f02a9d06b3\"",
     "commit:autopus-ai/autopus-adk:main": "\"40263fcc9a3d9ddd3c20d5f235a0ced0272c12ceb4619a3c26614e0379de6e9e\"",
-    "commit:Veinium/veinium:main": "\"d95a4108ca8fb09c41e4cac7d756d83c2291f0ea8eaa9c89766dc4f75a86283c\"",
+    "commit:Veinium/veinium:main": "\"3d53822ab727976ff311ea481c3551bbc3a9abde7071dd2faec63639abf2e4b9\"",
     "commit:botreevo/event-log:main": "\"a5d3f9efe3d9b4c8c724aac7a4868cf49d65fbbd31aeb3523d07e6f6d2717426\"",
     "commit:Hermes8905/evm-go:master": "\"e7580b4eab2d7b57dc8067e9437458eb3e360e68753b5cd3f098fa81c78df97b\"",
     "commit:naonao7k7k-cloud/multichain-memo-address-validator-go:main": "\"fad30f0958b59c2b3d967ca4040f121c0af0a2e6ff4b90bea414854ed568c66d\"",
@@ -78639,9 +78645,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 276,
+  "defillama_offset": 356,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1963
+  "query_cursor": 8,
+  "cycle": 1964
 }
