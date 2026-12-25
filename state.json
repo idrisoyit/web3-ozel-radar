@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Badgerprairieluxnu6254/how-to-get-started-with-arbitrage-bot-deployment-steps@1cff41accea9f8d36c9a9777b0811e7264f15f7a": "2026-12-22T03:26:22.321142+00:00",
     "green-cometri9163/how-to-start-solidity-arbitrage-bot@044511bf38962d43b88ab3894de553c4843195ed": "2026-12-22T03:26:22.366073+00:00",
     "Nunafe326504/how-to-launch-ethereum-arbitrage-bot-wallet-setup@e1b82064964312f11f1026e26aab34d4a72a2e27": "2026-12-22T03:26:22.723250+00:00",
     "heronzonexo479/how-to-build-ethereum-arbitrage-bot-cost-awareness@2d3286db8bcf3f520bbd744ae3b46c5a826b4133": "2026-12-22T03:26:22.930419+00:00",
@@ -6001,7 +6000,8 @@
     "corsur/swarm-tips@08b31968ea2a1389a7ab9a6c92371b0415dd5365": "2026-12-25T12:55:32.993610+00:00",
     "armanalabsai/arlcoin.io@98bfb88935aaeda125781b4bdec917f033250ec3": "2026-12-25T13:11:00.527331+00:00",
     "bolyra/bolyra@e1eccf0824f98edd0adfa3fe59286a740a118732": "2026-12-25T15:30:52.254288+00:00",
-    "bolyra/bolyra@fad8d14bdbdc1a6be37b2ec5560a59d4a3e9935c": "2026-12-25T15:45:39.447493+00:00"
+    "bolyra/bolyra@fad8d14bdbdc1a6be37b2ec5560a59d4a3e9935c": "2026-12-25T15:45:39.447493+00:00",
+    "bolyra/bolyra@69ac4bba27d05e15695f99468ef27ad3ff350b27": "2026-12-25T16:01:13.228407+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "fad8d14bdbdc1a6be37b2ec5560a59d4a3e9935c"
+      "last_sha": "69ac4bba27d05e15695f99468ef27ad3ff350b27"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -20007,13 +20007,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:51:46.288731+00:00"
+      "exp": "2026-12-28T16:02:00.075576+00:00"
     },
     "ZKNoxHQ/ETHDILITHIUM": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:51:46.312781+00:00"
+      "exp": "2026-12-28T16:02:00.081209+00:00"
     },
     "Prashant-thakur77/almanak-keeperhub": {
       "ok": false,
@@ -20031,7 +20031,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T15:56:45.809828+00:00"
+      "exp": "2026-12-28T16:02:00.065178+00:00"
     },
     "AhindraD/prism-papers-dapp": {
       "ok": false,
@@ -48549,6 +48549,42 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T15:51:31.884246+00:00"
+    },
+    "Vectorized/solady": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "97f04685f62acb7b9c0b41e8",
+      "exp": "2026-12-28T16:02:00.076397+00:00"
+    },
+    "hanifestore/hourly-solana-dec23": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c1baaba01b7f47b6b6d84816",
+      "exp": "2026-12-28T16:02:00.066660+00:00"
+    },
+    "JaMorantGoat/solana-1h-bar-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T16:02:00.070372+00:00"
+    },
+    "ptakkakh/airlock": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1abd44927520db58c31eb634",
+      "exp": "2026-12-28T16:02:00.071356+00:00"
+    },
+    "gsas-bit23/pinout": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2dccc363a45a3496714cc313",
+      "exp": "2026-12-28T16:02:00.067398+00:00"
+    },
+    "MiguelMods/arcade-game-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T16:02:00.059443+00:00"
     }
   },
   "etags": {
@@ -53693,7 +53729,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"ae0ac06f0af21a48c6a1720c86f66c6b8d94c5e5d909175480ec67825b3ef3ae\"",
+    "commit:bolyra/bolyra:main": "\"04d578fa3081a839040826fb6e6dbdf007f329045e7ff4ee0154e8e9651f7033\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -78059,9 +78095,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 124,
+  "defillama_offset": 204,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1932
+  "query_cursor": 6,
+  "cycle": 1933
 }
