@@ -7374,6 +7374,10 @@
     "ButterflyDive/akweqc": {
       "open": false,
       "exp": "2026-12-27T06:26:35.397616+00:00"
+    },
+    "pixel-web-solutions/smart-contract-security-checklist": {
+      "open": false,
+      "exp": "2026-12-27T08:51:23.040873+00:00"
     }
   },
   "policy_cache": {
@@ -46749,6 +46753,66 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T08:46:16.733557+00:00"
+    },
+    "coderhormaz/DECM-Web3-Agentic-Commerce": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.350559+00:00"
+    },
+    "coderhormaz/sepolia-token-nft-creator": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "70f675e3fcb8d230d24e17eb",
+      "exp": "2026-12-28T08:51:22.348166+00:00"
+    },
+    "coderhormaz/ai-trading-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9c87dbd31aa68fc7d8539c47",
+      "exp": "2026-12-28T08:51:22.353431+00:00"
+    },
+    "coderhormaz/anom": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.350714+00:00"
+    },
+    "coderhormaz/SettleKit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.350912+00:00"
+    },
+    "kushwahaamar-dev/Kaelix": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.342665+00:00"
+    },
+    "coderhormaz/unichain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0e214bc718ffb910a903126a",
+      "exp": "2026-12-28T08:51:22.345459+00:00"
+    },
+    "coderhormaz/decentralvote": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.350444+00:00"
+    },
+    "shsobuz00/SLFi": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:51:22.358966+00:00"
+    },
+    "pixel-web-solutions/smart-contract-security-checklist": {
+      "ok": false,
+      "reason": "no_channel",
+      "hash": "23e1bbe00b323bf40c2939d7",
+      "exp": "2026-12-30T08:51:22.342113+00:00"
     }
   },
   "etags": {
@@ -76259,9 +76323,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 154,
+  "defillama_offset": 234,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1845
+  "query_cursor": 4,
+  "cycle": 1846
 }
