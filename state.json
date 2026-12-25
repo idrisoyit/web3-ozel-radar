@@ -47155,6 +47155,24 @@
       "reason": "no_reward_signal",
       "hash": "ec679b70cfc6569d1cdc5cbf",
       "exp": "2026-12-28T10:31:35.542387+00:00"
+    },
+    "openai-lover/paid-by-value": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:36:17.349086+00:00"
+    },
+    "majda-soussia/securechain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:36:17.343049+00:00"
+    },
+    "openai-lover/count-the-backers": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T10:36:17.348810+00:00"
     }
   },
   "etags": {
@@ -76665,9 +76683,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 278,
+  "defillama_offset": 358,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1866
+  "query_cursor": 10,
+  "cycle": 1867
 }
