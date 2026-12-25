@@ -46497,6 +46497,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T07:46:27.033577+00:00"
+    },
+    "ChieftainDisconnect/mufxny": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T07:51:23.726040+00:00"
+    },
+    "nadirblazesoar/qrfpms": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T07:51:23.719453+00:00"
+    },
+    "shariqazeem/nacvik": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "0c4397eb8930cd3d25dfdb40",
+      "exp": "2026-12-28T07:51:23.725761+00:00"
+    },
+    "recx82-ship-it/hourly-solana-trading": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-28T07:51:23.718989+00:00"
+    },
+    "SeniorOvercome/lxxorc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T07:51:23.719358+00:00"
+    },
+    "Anyi-zheng/kite-agent-zk-attestation": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T07:51:23.742223+00:00"
+    },
+    "Supro-Finance/supro-bsc-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c7a8c40abbda5d4417a88a6e",
+      "exp": "2026-12-28T07:51:23.719115+00:00"
     }
   },
   "etags": {
@@ -76007,9 +76049,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 361,
+  "defillama_offset": 52,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1833
+  "query_cursor": 12,
+  "cycle": 1834
 }
