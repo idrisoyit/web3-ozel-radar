@@ -46449,6 +46449,12 @@
       "reason": "no_reward_signal",
       "hash": "c82300f21eca85ff15d81401",
       "exp": "2026-12-28T07:36:16.529021+00:00"
+    },
+    "iam-kathir/Result-Vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "886064f2033ea5aa87c886a3",
+      "exp": "2026-12-28T07:41:17.336572+00:00"
     }
   },
   "etags": {
@@ -75959,9 +75965,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 201,
+  "defillama_offset": 281,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1831
+  "query_cursor": 0,
+  "cycle": 1832
 }
