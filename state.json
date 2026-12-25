@@ -9004,13 +9004,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b34615c40a293cf656c2bb60",
-      "exp": "2026-12-25T11:37:22.078259+00:00"
+      "exp": "2026-12-28T13:16:39.254861+00:00"
     },
     "Badger-Finance/badger-infra": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b34615c40a293cf656c2bb60",
-      "exp": "2026-12-25T11:37:22.317028+00:00"
+      "exp": "2026-12-28T13:16:39.372661+00:00"
     },
     "infrared-dao/yield-farmer": {
       "ok": false,
@@ -9028,7 +9028,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b34615c40a293cf656c2bb60",
-      "exp": "2026-12-25T11:37:23.555222+00:00"
+      "exp": "2026-12-28T13:16:40.063928+00:00"
     },
     "osmosis-labs/docs": {
       "ok": false,
@@ -9064,13 +9064,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b34615c40a293cf656c2bb60",
-      "exp": "2026-12-25T11:37:22.123984+00:00"
+      "exp": "2026-12-28T13:16:39.309851+00:00"
     },
     "Badger-Finance/gnosis-multisig-monitor": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b34615c40a293cf656c2bb60",
-      "exp": "2026-12-25T11:37:22.355703+00:00"
+      "exp": "2026-12-28T13:16:39.321654+00:00"
     },
     "osmosis-labs/fe-content": {
       "ok": false,
@@ -11716,7 +11716,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:38:33.577919+00:00"
+      "exp": "2026-12-28T13:16:40.298345+00:00"
     },
     "blav08/extraliga-onchain-prediction-market": {
       "ok": false,
@@ -11980,13 +11980,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:00.354233+00:00"
+      "exp": "2026-12-28T13:16:37.998365+00:00"
     },
     "hop-protocol/rails": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:00.375173+00:00"
+      "exp": "2026-12-28T13:16:37.998619+00:00"
     },
     "PancakeBunny-finance/Bunny": {
       "ok": false,
@@ -12016,7 +12016,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:00.758333+00:00"
+      "exp": "2026-12-28T13:16:37.998853+00:00"
     },
     "youves-com/youves-smart-contract": {
       "ok": false,
@@ -12046,31 +12046,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:01.249012+00:00"
+      "exp": "2026-12-28T13:16:37.999414+00:00"
     },
     "hop-protocol/fee-refund": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:01.318939+00:00"
+      "exp": "2026-12-28T13:16:38.002993+00:00"
     },
     "hop-protocol/merkle-drop-framework": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:01.473977+00:00"
+      "exp": "2026-12-28T13:16:38.006682+00:00"
     },
     "hop-protocol/arbitrum-refund-merkle-rewards": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:42:01.647535+00:00"
+      "exp": "2026-12-28T13:16:38.008027+00:00"
     },
     "hop-protocol/landing-page": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9edca6fe99a30479aa296bf4",
-      "exp": "2026-12-25T11:42:01.290505+00:00"
+      "exp": "2026-12-28T13:16:38.001110+00:00"
     },
     "youves-com/youves-sdk": {
       "ok": false,
@@ -12082,61 +12082,61 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "353eda5d9aeef53299f1eff2",
-      "exp": "2026-12-25T11:42:01.336652+00:00"
+      "exp": "2026-12-28T13:16:38.006175+00:00"
     },
     "Neverland-Money/neverland-wrapped-tokens": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "767d3ef368c9a572f0d7306b",
-      "exp": "2026-12-25T11:42:01.838923+00:00"
+      "exp": "2026-12-28T13:16:38.012694+00:00"
     },
     "Neverland-Money/neverland-tokenomics": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7160a5104155e55b814cc4a7",
-      "exp": "2026-12-25T11:42:02.210394+00:00"
+      "exp": "2026-12-28T13:16:38.018105+00:00"
     },
     "Neverland-Money/neverland-admin-roles-indexer": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7160a5104155e55b814cc4a7",
-      "exp": "2026-12-25T11:42:02.050071+00:00"
+      "exp": "2026-12-28T13:16:38.015045+00:00"
     },
     "Neverland-Money/neverland-hyperindex": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7160a5104155e55b814cc4a7",
-      "exp": "2026-12-25T11:42:01.766227+00:00"
+      "exp": "2026-12-28T13:16:38.012587+00:00"
     },
     "Neverland-Money/neverland-landing": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ba0e04a93555086a321db26d",
-      "exp": "2026-12-25T11:42:02.065538+00:00"
+      "exp": "2026-12-28T13:16:38.014224+00:00"
     },
     "Neverland-Money/neverland-utilities": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ba0e04a93555086a321db26d",
-      "exp": "2026-12-25T11:42:02.332904+00:00"
+      "exp": "2026-12-28T13:16:38.021044+00:00"
     },
     "Neverland-Money/security-audits": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b7ccaf1713a7b31702fd9ac7",
-      "exp": "2026-12-25T11:42:02.614505+00:00"
+      "exp": "2026-12-28T13:16:38.027885+00:00"
     },
     "Neverland-Money/neverland-lending": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7160a5104155e55b814cc4a7",
-      "exp": "2026-12-25T11:42:02.572696+00:00"
+      "exp": "2026-12-28T13:16:38.023856+00:00"
     },
     "Neverland-Money/.github": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ba0e04a93555086a321db26d",
-      "exp": "2026-12-25T11:42:03.260751+00:00"
+      "exp": "2026-12-28T13:16:38.028339+00:00"
     },
     "BitflowFinance/bitflow": {
       "ok": false,
@@ -12178,19 +12178,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7dc3a773c97734b1dbace910",
-      "exp": "2026-12-25T11:42:01.554416+00:00"
+      "exp": "2026-12-28T13:16:38.006464+00:00"
     },
     "surgecredit/surge-vault-exit-tool": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "d636c2264012bdf91f5a1c92",
-      "exp": "2026-12-25T11:42:03.590290+00:00"
+      "exp": "2026-12-28T13:16:38.029269+00:00"
     },
     "surgecredit/surge-liquidation-engine": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "40c9f5510b63771a7060b07b",
-      "exp": "2026-12-25T11:42:03.720892+00:00"
+      "exp": "2026-12-28T13:16:39.231256+00:00"
     },
     "GammaStrategies/gamma-univ4-limit-order-hook": {
       "ok": false,
@@ -12202,7 +12202,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "62556ad0ad0bd936d87e56f1",
-      "exp": "2026-12-25T11:42:03.628522+00:00"
+      "exp": "2026-12-28T13:16:39.217598+00:00"
     },
     "reflexer-labs/merkle-distributor": {
       "ok": false,
@@ -14356,7 +14356,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "4b1b6c2a466ed94720d0f3fe",
-      "exp": "2026-12-25T12:35:28.714136+00:00"
+      "exp": "2026-12-28T13:16:40.596196+00:00"
     },
     "byteserix/snipstack": {
       "ok": false,
@@ -18454,7 +18454,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T13:12:17.616702+00:00"
+      "exp": "2026-12-28T13:16:40.343913+00:00"
     },
     "CryptoGeadas/defi-yield-scanner": {
       "ok": false,
@@ -47807,6 +47807,36 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T13:11:45.820481+00:00"
+    },
+    "0XFREEAI/qorva": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "da07634bfdca1dd804e918b9",
+      "exp": "2026-12-28T13:16:40.295536+00:00"
+    },
+    "tukangfitnah/tideglass-rotation-hourly": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:16:40.118599+00:00"
+    },
+    "payzillaai/docs": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:16:40.105807+00:00"
+    },
+    "xqft1/bundled-blocks": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:16:40.421167+00:00"
+    },
+    "cutupdev/EVM-Pumpfun-Smart-Contract": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "780ec3e38af99d074d1d6ada",
+      "exp": "2026-12-28T13:16:40.442686+00:00"
     }
   },
   "etags": {
@@ -55570,7 +55600,7 @@
     "symbiosis-finance": "2026-12-25T12:50:49.562995+00:00",
     "anthias-labs": "2026-12-25T12:50:49.562995+00:00",
     "infrared-dao": "2026-12-25T12:50:49.562995+00:00",
-    "Badger-Finance": "2026-12-25T01:10:44.479189+00:00",
+    "Badger-Finance": "2026-12-25T13:15:42.313590+00:00",
     "Fluxion-Exchange": "2026-12-25T12:50:49.562995+00:00",
     "wildcat-finance": "2026-12-25T12:50:49.562995+00:00",
     "MorpheusAIs": "2026-12-25T12:50:49.562995+00:00",
@@ -55607,16 +55637,16 @@
     "stafiprotocol": "2026-12-25T12:55:34.517087+00:00",
     "youves-com": "2026-12-25T12:50:49.562995+00:00",
     "PancakeBunny-finance": "2026-12-25T12:50:49.562995+00:00",
-    "hop-protocol": "2026-12-25T01:10:44.479189+00:00",
-    "SplashingStaking": "2026-12-25T01:10:44.479189+00:00",
-    "layerbank": "2026-12-25T01:10:44.479189+00:00",
-    "IndigoProtocol": "2026-12-25T01:10:44.479189+00:00",
-    "blueshift-fi": "2026-12-25T01:10:44.479189+00:00",
-    "Neverland-Money": "2026-12-25T01:10:44.479189+00:00",
-    "LlamaPay": "2026-12-25T01:10:44.479189+00:00",
-    "FluidTokens": "2026-12-25T01:10:44.479189+00:00",
-    "flow-lending": "2026-12-25T01:10:44.479189+00:00",
-    "surgecredit": "2026-12-25T01:10:44.479189+00:00",
+    "hop-protocol": "2026-12-25T13:15:42.313590+00:00",
+    "SplashingStaking": "2026-12-25T13:15:42.313590+00:00",
+    "layerbank": "2026-12-25T13:15:42.313590+00:00",
+    "IndigoProtocol": "2026-12-25T13:15:42.313590+00:00",
+    "blueshift-fi": "2026-12-25T13:15:42.313590+00:00",
+    "Neverland-Money": "2026-12-25T13:15:42.313590+00:00",
+    "LlamaPay": "2026-12-25T13:15:42.313590+00:00",
+    "FluidTokens": "2026-12-25T13:15:42.313590+00:00",
+    "flow-lending": "2026-12-25T13:15:42.313590+00:00",
+    "surgecredit": "2026-12-25T13:15:42.313590+00:00",
     "iaeroProtocol": "2026-12-25T01:10:44.479189+00:00",
     "sunnyside-io": "2026-12-25T01:10:44.479189+00:00",
     "BTCDLabs": "2026-12-25T01:10:44.479189+00:00",
@@ -77317,9 +77347,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 120,
+  "defillama_offset": 200,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1898
+  "query_cursor": 10,
+  "cycle": 1899
 }
