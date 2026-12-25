@@ -20793,13 +20793,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "65ad416c9df08deb44967f93",
-      "exp": "2026-12-25T17:31:54.639410+00:00"
+      "exp": "2026-12-28T17:36:28.367674+00:00"
     },
     "laurigates/foundryvtt-mcp": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "bd6973c1078348c9283ae726",
-      "exp": "2026-12-25T17:31:54.651433+00:00"
+      "exp": "2026-12-28T17:36:28.370231+00:00"
     },
     "codgers3026scepter/FlashLoan-Advanced-DeFi-Suite": {
       "ok": false,
@@ -20823,7 +20823,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T17:36:28.047382+00:00"
+      "exp": "2026-12-28T17:36:28.371878+00:00"
     },
     "masterputra169/MasterMint": {
       "ok": false,
@@ -78365,9 +78365,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 92,
+  "defillama_offset": 172,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1951
+  "query_cursor": 0,
+  "cycle": 1952
 }
