@@ -46563,6 +46563,36 @@
       "reason": "no_reward_signal",
       "hash": "2876afa6614f1d0908c8f94c",
       "exp": "2026-12-28T08:01:44.538984+00:00"
+    },
+    "tesserarh-max/tessera": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "090984b47c34c505e71b08f8",
+      "exp": "2026-12-28T08:06:29.245972+00:00"
+    },
+    "jackz-jones/blockchain-interactive-service": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T08:06:29.245408+00:00"
+    },
+    "evlfahim/splitnote": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9b1c24e8cfbb735a188256c4",
+      "exp": "2026-12-28T08:06:29.237180+00:00"
+    },
+    "pixel-archives-org/frontend": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "6066899122b6166117cb9f1d",
+      "exp": "2026-12-28T08:06:29.247957+00:00"
+    },
+    "HiddenDestroyer/zhwrod": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "14d391efa3c86e3592243f00",
+      "exp": "2026-12-28T08:06:29.246061+00:00"
     }
   },
   "etags": {
@@ -76073,9 +76103,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1836
+  "query_cursor": 6,
+  "cycle": 1837
 }
