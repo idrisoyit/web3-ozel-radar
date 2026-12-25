@@ -11198,7 +11198,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "2501bd7342ff410dbc18ffbd",
-      "exp": "2026-12-25T11:38:23.253777+00:00"
+      "exp": "2026-12-28T17:46:28.499856+00:00"
     },
     "MyToasterIsCrying/solana-paper-bot": {
       "ok": false,
@@ -48909,6 +48909,12 @@
       "reason": "no_reward_signal",
       "hash": "a5210aedf3ab90829f1fa757",
       "exp": "2026-12-28T17:41:29.736376+00:00"
+    },
+    "BotShelfVampire/swaproute-agent-kit": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "e975a555ff5ea04c339feae9",
+      "exp": "2026-12-28T17:46:28.501874+00:00"
     }
   },
   "etags": {
@@ -78419,9 +78425,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 252,
+  "defillama_offset": 332,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1953
+  "query_cursor": 12,
+  "cycle": 1954
 }
