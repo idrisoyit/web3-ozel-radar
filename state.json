@@ -48723,6 +48723,12 @@
       "reason": "no_reward_signal",
       "hash": "cf234fe3744714097f6142b2",
       "exp": "2026-12-28T16:41:25.315159+00:00"
+    },
+    "apexfaucet-hub/apex-x402": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b9158d76adccefec7204a911",
+      "exp": "2026-12-28T16:46:23.720941+00:00"
     }
   },
   "etags": {
@@ -78233,9 +78239,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 68,
+  "defillama_offset": 148,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1941
+  "query_cursor": 4,
+  "cycle": 1942
 }
