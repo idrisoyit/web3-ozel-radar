@@ -18486,7 +18486,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T13:12:17.624742+00:00"
+      "exp": "2026-12-28T23:31:47.313655+00:00"
     },
     "TranSyThanh/phatluoi": {
       "ok": false,
@@ -20754,8 +20754,8 @@
     "0xAlpErTunga/allotr": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "d1adb6371675badf81b847b9",
-      "exp": "2026-12-25T17:16:40.024429+00:00"
+      "hash": "d36c1853f68c2c5db3a99b4a",
+      "exp": "2026-12-28T23:31:47.309675+00:00"
     },
     "minitoshi/chain_verse": {
       "ok": false,
@@ -23276,19 +23276,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:16:39.090758+00:00"
+      "exp": "2026-12-28T23:31:47.272300+00:00"
     },
     "NodeDAO/NodeDAO-Protocol": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a6e5d93390d25e51081e6759",
-      "exp": "2026-12-25T23:16:39.090320+00:00"
+      "exp": "2026-12-28T23:31:47.271711+00:00"
     },
     "NodeDAO/operator-sdk": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:16:39.090532+00:00"
+      "exp": "2026-12-28T23:31:47.272088+00:00"
     },
     "DatumLabMHQ/rwa-terminal-dashboard": {
       "ok": false,
@@ -23300,7 +23300,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:16:39.093543+00:00"
+      "exp": "2026-12-28T23:31:47.272508+00:00"
     },
     "JanghyukChoi/morpho-risk-monitor": {
       "ok": false,
@@ -23318,7 +23318,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:16:39.090166+00:00"
+      "exp": "2026-12-28T23:31:47.271436+00:00"
     },
     "Rig-Labs/smart-contracts": {
       "ok": false,
@@ -23384,7 +23384,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e5972d8eb30332c8b059c872",
-      "exp": "2026-12-25T23:21:29.202949+00:00"
+      "exp": "2026-12-28T23:31:47.288698+00:00"
     },
     "groundmasterwhisper/jlylhe": {
       "ok": false,
@@ -23408,7 +23408,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "045e63c4a57fa0fa9b02cd8f",
-      "exp": "2026-12-25T23:26:26.221545+00:00"
+      "exp": "2026-12-28T23:31:47.288038+00:00"
     },
     "XFuel-Lab/chit402": {
       "ok": false,
@@ -49993,6 +49993,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T23:26:19.809497+00:00"
+    },
+    "FIRExSIFU/ASSETS-VAULT": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T23:31:47.299147+00:00"
+    },
+    "omelet25/solana-1h-washout-20261226": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T23:31:47.308033+00:00"
     }
   },
   "etags": {
@@ -58085,18 +58097,18 @@
     "reserve-protocol": "2026-12-25T14:01:02.611849+00:00",
     "MakinaHQ": "2026-12-25T14:01:02.611849+00:00",
     "Rig-Labs": "2026-12-25T12:40:46.066485+00:00",
-    "NodeDAO": "2026-12-25T11:30:51.746571+00:00",
-    "iclighthouse": "2026-12-25T11:30:51.746571+00:00",
+    "NodeDAO": "2026-12-25T23:30:58.656469+00:00",
+    "iclighthouse": "2026-12-25T23:30:58.656469+00:00",
     "Snowball-Finance": "2026-12-25T12:40:46.066485+00:00",
     "CardBoxIO": "2026-12-25T12:15:40.684443+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-25T11:50:40.348389+00:00",
-    "UserVau1t": "2026-12-25T11:30:51.746571+00:00",
-    "signoswap": "2026-12-25T11:30:51.746571+00:00",
+    "UserVau1t": "2026-12-25T23:30:58.656469+00:00",
+    "signoswap": "2026-12-25T23:30:58.656469+00:00",
     "Yutoritrade": "2026-12-25T11:30:51.746571+00:00",
-    "JupiterMetaLabs": "2026-12-25T11:30:51.746571+00:00",
-    "numofx": "2026-12-25T11:30:51.746571+00:00",
-    "rebasedag": "2026-12-25T11:30:51.746571+00:00",
+    "JupiterMetaLabs": "2026-12-25T23:30:58.656469+00:00",
+    "numofx": "2026-12-25T23:30:58.656469+00:00",
+    "rebasedag": "2026-12-25T23:30:58.656469+00:00",
     "Pools-Finance": "2026-12-25T11:30:51.746571+00:00"
   },
   "defillama_orgs": [
@@ -79489,9 +79501,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 340,
+  "defillama_offset": 34,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2022
+  "query_cursor": 2,
+  "cycle": 2023
 }
