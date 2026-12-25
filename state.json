@@ -49655,6 +49655,30 @@
       "reason": "no_reward_signal",
       "hash": "76a31cab6db3828b785aca3b",
       "exp": "2026-12-28T21:41:34.075704+00:00"
+    },
+    "kaneliu120/opendata-x402-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c899b6946e7d0aa5eb21692a",
+      "exp": "2026-12-28T21:46:29.152510+00:00"
+    },
+    "jb0xx/eth-button": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:46:29.157412+00:00"
+    },
+    "pawp5/sentinel": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "6f0678df69150155a7d3c59f",
+      "exp": "2027-01-01T21:46:29.150612+00:00"
+    },
+    "HebaAj/Smart-Contract-Security": {
+      "ok": false,
+      "reason": "puzzle_ctf",
+      "hash": "0b757369b7b2debea6c60ed1",
+      "exp": "2027-01-08T21:46:29.151927+00:00"
     }
   },
   "etags": {
@@ -79165,9 +79189,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 2001
+  "query_cursor": 12,
+  "cycle": 2002
 }
