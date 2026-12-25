@@ -49679,6 +49679,12 @@
       "reason": "puzzle_ctf",
       "hash": "0b757369b7b2debea6c60ed1",
       "exp": "2027-01-08T21:46:29.151927+00:00"
+    },
+    "muhammad-a-khan/sqlana": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:51:47.388189+00:00"
     }
   },
   "etags": {
@@ -79189,9 +79195,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 292,
+  "defillama_offset": 372,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 2002
+  "query_cursor": 10,
+  "cycle": 2003
 }
