@@ -22010,7 +22010,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fbd7bee31b1d73102c37f816",
-      "exp": "2026-12-25T20:02:02.089999+00:00"
+      "exp": "2026-12-28T20:06:20.135732+00:00"
     },
     "Pactwright/Pactwright-studio": {
       "ok": false,
@@ -49417,6 +49417,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T20:01:51.544719+00:00"
+    },
+    "TapeMarket/inkognito": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "902cb50f8dd9af3d79f789f7",
+      "exp": "2026-12-28T20:06:20.139668+00:00"
+    },
+    "edtool79-collab/hyperliquid-wallet-report": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T20:06:20.140650+00:00"
     }
   },
   "etags": {
@@ -78927,9 +78939,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 164,
+  "defillama_offset": 244,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1981
+  "query_cursor": 4,
+  "cycle": 1982
 }
