@@ -12934,13 +12934,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:47.384895+00:00"
+      "exp": "2026-12-28T13:26:35.345001+00:00"
     },
     "xtokenmarket/origination-terminal": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:47.418800+00:00"
+      "exp": "2026-12-28T13:26:35.345232+00:00"
     },
     "WingRiders/on-chain-dao-governance": {
       "ok": false,
@@ -12952,133 +12952,133 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3095cc7d1ad0433101b539ae",
-      "exp": "2026-12-25T11:47:48.243684+00:00"
+      "exp": "2026-12-28T13:26:35.345744+00:00"
     },
     "hegic/Hegic-v8888-release-deck": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "89ead9bee0316f429303c799",
-      "exp": "2026-12-25T11:47:48.256814+00:00"
+      "exp": "2026-12-28T13:26:35.345458+00:00"
     },
     "keep-network/website": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0771585e916e1e3efa9b5154",
-      "exp": "2026-12-25T11:47:48.354880+00:00"
+      "exp": "2026-12-28T13:26:35.349053+00:00"
     },
     "keep-network/hardhat-helpers": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e53be45156b24810f2866fa8",
-      "exp": "2026-12-25T11:47:48.563264+00:00"
+      "exp": "2026-12-28T13:26:35.349904+00:00"
     },
     "keep-network/sortition-pools": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e53be45156b24810f2866fa8",
-      "exp": "2026-12-25T11:47:48.569672+00:00"
+      "exp": "2026-12-28T13:26:35.350860+00:00"
     },
     "keep-network/solhint-config-keep": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e53be45156b24810f2866fa8",
-      "exp": "2026-12-25T11:47:48.650441+00:00"
+      "exp": "2026-12-28T13:26:35.351079+00:00"
     },
     "CoverProtocol/cover-docs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:50.378127+00:00"
+      "exp": "2026-12-28T13:26:35.369171+00:00"
     },
     "CoverProtocol/cover-token-mining": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:50.570779+00:00"
+      "exp": "2026-12-28T13:26:36.281001+00:00"
     },
     "CoverProtocol/cover-rewards": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:50.586984+00:00"
+      "exp": "2026-12-28T13:26:35.381718+00:00"
     },
     "CoverProtocol/cover-core-v1": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:50.543717+00:00"
+      "exp": "2026-12-28T13:26:35.370191+00:00"
     },
     "CoverProtocol/protocol-proposals": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:50.651002+00:00"
+      "exp": "2026-12-28T13:26:36.272553+00:00"
     },
     "Kaskad-Lending/kaskad-mcp": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9265434a5633bc0cceb61ba9",
-      "exp": "2026-12-25T11:47:49.526116+00:00"
+      "exp": "2026-12-28T13:26:35.352097+00:00"
     },
     "Kaskad-Lending/kaskad-pontifex-enclave": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9265434a5633bc0cceb61ba9",
-      "exp": "2026-12-25T11:47:49.428126+00:00"
+      "exp": "2026-12-28T13:26:35.357658+00:00"
     },
     "Kaskad-Lending/kaskad-pontifex": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9265434a5633bc0cceb61ba9",
-      "exp": "2026-12-25T11:47:49.576182+00:00"
+      "exp": "2026-12-28T13:26:35.358169+00:00"
     },
     "Kaskad-Lending/kaskad-nuntius-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9265434a5633bc0cceb61ba9",
-      "exp": "2026-12-25T11:47:49.315939+00:00"
+      "exp": "2026-12-28T13:26:35.353850+00:00"
     },
     "Kaskad-Lending/kaskad-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9265434a5633bc0cceb61ba9",
-      "exp": "2026-12-25T11:47:49.546064+00:00"
+      "exp": "2026-12-28T13:26:35.359153+00:00"
     },
     "mithraiclabs/spl-token-staking": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "bd5e5e095829cb760fac97fc",
-      "exp": "2026-12-25T11:47:52.561647+00:00"
+      "exp": "2026-12-28T13:26:36.375923+00:00"
     },
     "Rings-Protocol/rings-wrapper": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "2402f27977d57b5490429c69",
-      "exp": "2026-12-25T11:47:50.798339+00:00"
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:26:35.366533+00:00"
     },
     "mithraiclabs/pyth-min": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:52.465223+00:00"
+      "exp": "2026-12-28T13:26:36.479931+00:00"
     },
     "mithraiclabs/psyoracleutils": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:52.546181+00:00"
+      "exp": "2026-12-28T13:26:36.481259+00:00"
     },
     "King-Protocol/king-vaults": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "74e9fc9f21648b3bdac40381",
-      "exp": "2026-12-25T11:47:51.766010+00:00"
+      "exp": "2026-12-28T13:26:35.367901+00:00"
     },
     "King-Protocol/king-cross-chain": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "74e9fc9f21648b3bdac40381",
-      "exp": "2026-12-25T11:47:52.219616+00:00"
+      "exp": "2026-12-28T13:26:35.368853+00:00"
     },
     "Aurigami-Finance/aurigami-smart-contracts": {
       "ok": false,
@@ -13090,13 +13090,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:53.017466+00:00"
+      "exp": "2026-12-28T13:26:36.640368+00:00"
     },
     "WePiggy/wepiggy-contracts-arbitrum": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9b3fa442ad2d8f853064ee92",
-      "exp": "2026-12-25T11:47:52.920147+00:00"
+      "exp": "2026-12-28T13:26:36.354873+00:00"
     },
     "hemilabs/viem-erc20": {
       "ok": false,
@@ -13120,19 +13120,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9f5fb482df7c2493f255ea43",
-      "exp": "2026-12-25T11:47:52.172993+00:00"
+      "exp": "2026-12-28T13:26:36.486862+00:00"
     },
     "perpetual-protocol/perp-v1-buyback": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:54.313035+00:00"
+      "exp": "2026-12-28T13:26:36.725150+00:00"
     },
     "WePiggy/wepiggy-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9b3fa442ad2d8f853064ee92",
-      "exp": "2026-12-25T11:47:52.547647+00:00"
+      "exp": "2026-12-28T13:26:36.309380+00:00"
     },
     "perpetual-protocol/perp-curie-contract": {
       "ok": false,
@@ -13144,19 +13144,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9b3fa442ad2d8f853064ee92",
-      "exp": "2026-12-25T11:47:52.759800+00:00"
+      "exp": "2026-12-28T13:26:36.310531+00:00"
     },
     "perpetual-protocol/perp-oracle-contract": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3f1554478bf1d3995e46c859",
-      "exp": "2026-12-25T11:47:54.593265+00:00"
+      "exp": "2026-12-28T13:26:36.901084+00:00"
     },
     "radioshackswap/contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "483c7a88855380b7034ee71e",
-      "exp": "2026-12-25T11:47:56.289297+00:00"
+      "exp": "2026-12-28T13:26:37.668800+00:00"
     },
     "yaxis-project/metavault": {
       "ok": false,
@@ -13168,43 +13168,43 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:55.627758+00:00"
+      "exp": "2026-12-28T13:26:37.119070+00:00"
     },
     "perpetual-protocol/perpetual-protocol": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:55.770768+00:00"
+      "exp": "2026-12-28T13:26:37.175542+00:00"
     },
     "radioshackswap/web3-react-injected-connector": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:56.130010+00:00"
+      "exp": "2026-12-28T13:26:37.527598+00:00"
     },
     "MesonFi/merlin-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c40fcccc6c8c235fa09e4ef9",
-      "exp": "2026-12-25T11:47:52.116544+00:00"
+      "exp": "2026-12-28T13:26:35.367019+00:00"
     },
     "perpetual-protocol/perp-curie-periphery-contract": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3f1554478bf1d3995e46c859",
-      "exp": "2026-12-25T11:47:55.808231+00:00"
+      "exp": "2026-12-28T13:26:37.352512+00:00"
     },
     "yaxis-project/yaxis-audit": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "59b871b9f9a7839205dfc1de",
-      "exp": "2026-12-25T11:47:56.792675+00:00"
+      "exp": "2026-12-28T13:26:37.802377+00:00"
     },
     "ProvableHQ/dynamic-fee-uniswap-hook": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "261d2d3a35fa2c1469c8a953",
-      "exp": "2026-12-25T11:47:56.490848+00:00"
+      "exp": "2026-12-28T13:26:36.718646+00:00"
     },
     "papercliplabs/zero-ex-subgraph": {
       "ok": false,
@@ -13216,31 +13216,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "aa0b9d80de2d2864ac001c94",
-      "exp": "2026-12-25T11:47:56.513492+00:00"
+      "exp": "2026-12-28T13:26:36.706481+00:00"
     },
     "88mphapp/gov-multisig-txs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:58.186039+00:00"
+      "exp": "2026-12-28T13:26:38.066402+00:00"
     },
     "88mphapp/88mph-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:58.193459+00:00"
+      "exp": "2026-12-28T13:26:38.055989+00:00"
     },
     "88mphapp/88mph-gauge": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:58.368630+00:00"
+      "exp": "2026-12-28T13:26:38.124108+00:00"
     },
     "88mphapp/Phantasm": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:58.693846+00:00"
+      "exp": "2026-12-28T13:26:38.175394+00:00"
     },
     "BreadchainCoop/commonware-restaking": {
       "ok": false,
@@ -13252,19 +13252,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "111fc8f4c9ee0ee9cdc51ffa",
-      "exp": "2026-12-25T11:47:58.216624+00:00"
+      "exp": "2026-12-28T13:26:37.977994+00:00"
     },
     "jpegd/core": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T11:47:59.040806+00:00"
+      "exp": "2026-12-28T13:26:37.858558+00:00"
     },
     "BreadchainCoop/commonware-restaking-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "111fc8f4c9ee0ee9cdc51ffa",
-      "exp": "2026-12-25T11:47:57.957295+00:00"
+      "exp": "2026-12-28T13:26:37.966622+00:00"
     },
     "0xFortiFi/FortiFi-Foundry": {
       "ok": false,
@@ -14056,7 +14056,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "359418c6011f34cefc03ff68",
-      "exp": "2026-12-25T12:35:11.938166+00:00"
+      "exp": "2026-12-28T13:26:38.689157+00:00"
     },
     "warden-protocol/warden-mcp": {
       "ok": false,
@@ -18172,7 +18172,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:47:03.039508+00:00"
+      "exp": "2026-12-28T13:26:38.707631+00:00"
     },
     "Arafat128/primus-human-pass": {
       "ok": false,
@@ -18640,7 +18640,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "71e3f06dbbfa598cce36253e",
-      "exp": "2026-12-25T13:26:34.330554+00:00"
+      "exp": "2026-12-28T13:26:38.737561+00:00"
     },
     "DanielleAnnity/hourly-solana-bot-dec22": {
       "ok": false,
@@ -47849,6 +47849,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T13:21:41.348428+00:00"
+    },
+    "Sven-21/dota2-midway-vault": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "8af12a21d01f8e1b10193f4c",
+      "exp": "2026-12-28T13:26:38.598301+00:00"
+    },
+    "hardik-143/vault-mcp-setup": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:26:38.475016+00:00"
+    },
+    "frankdotdev/solidity-project": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:26:38.664864+00:00"
+    },
+    "Okpainmo/hardhat-fundMe_2024-fix": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:26:38.827709+00:00"
     }
   },
   "etags": {
@@ -55721,7 +55745,7 @@
     "flexahq": "2026-12-25T12:35:31.916969+00:00",
     "citycoins": "2026-12-25T12:35:31.916969+00:00",
     "blazeswap": "2026-12-25T12:35:31.916969+00:00",
-    "SquareRoot-Labs": "2026-12-25T01:15:43.502386+00:00",
+    "SquareRoot-Labs": "2026-12-25T13:25:33.090842+00:00",
     "bastionprotocol": "2026-12-25T12:35:31.916969+00:00",
     "mendi-finance": "2026-12-25T12:35:31.916969+00:00",
     "suzaku-network": "2026-12-25T12:35:31.916969+00:00",
@@ -55740,62 +55764,62 @@
     "InkySwap": "2026-12-25T12:35:31.916969+00:00",
     "src-company": "2026-12-25T12:35:31.916969+00:00",
     "10k-swap": "2026-12-25T13:20:41.897456+00:00",
-    "kublerxofficial": "2026-12-25T01:15:43.502386+00:00",
-    "bearn-defi": "2026-12-25T01:15:43.502386+00:00",
-    "xtokenmarket": "2026-12-25T01:15:43.502386+00:00",
-    "vetro-protocol": "2026-12-25T01:15:43.502386+00:00",
-    "teller-protocol": "2026-12-25T01:15:43.502386+00:00",
-    "swaylend": "2026-12-25T01:15:43.502386+00:00",
-    "Popcorn-Limited": "2026-12-25T01:15:43.502386+00:00",
-    "hegic": "2026-12-25T01:15:43.502386+00:00",
-    "keep-network": "2026-12-25T01:15:43.502386+00:00",
-    "1Hive": "2026-12-25T01:15:43.502386+00:00",
+    "kublerxofficial": "2026-12-25T13:25:33.090842+00:00",
+    "bearn-defi": "2026-12-25T13:25:33.090842+00:00",
+    "xtokenmarket": "2026-12-25T13:25:33.090842+00:00",
+    "vetro-protocol": "2026-12-25T13:25:33.090842+00:00",
+    "teller-protocol": "2026-12-25T13:25:33.090842+00:00",
+    "swaylend": "2026-12-25T13:25:33.090842+00:00",
+    "Popcorn-Limited": "2026-12-25T13:25:33.090842+00:00",
+    "hegic": "2026-12-25T13:25:33.090842+00:00",
+    "keep-network": "2026-12-25T13:25:33.090842+00:00",
+    "1Hive": "2026-12-25T13:25:33.090842+00:00",
     "True-AI-Labs": "2026-12-25T13:20:41.897456+00:00",
-    "alexgo-io": "2026-12-25T01:15:43.502386+00:00",
-    "Dinosaur-eggs": "2026-12-25T01:15:43.502386+00:00",
-    "Forest-Road-Company": "2026-12-25T01:15:43.502386+00:00",
-    "nomad-xyz": "2026-12-25T01:15:43.502386+00:00",
-    "Rings-Protocol": "2026-12-25T01:15:43.502386+00:00",
-    "Kaskad-Lending": "2026-12-25T01:15:43.502386+00:00",
-    "CoverProtocol": "2026-12-25T01:15:43.502386+00:00",
-    "laine-sa": "2026-12-25T01:15:43.502386+00:00",
-    "King-Protocol": "2026-12-25T01:15:43.502386+00:00",
-    "Turtle-DAO": "2026-12-25T01:15:43.502386+00:00",
-    "Nysa-Finance": "2026-12-25T01:15:43.502386+00:00",
-    "riserich": "2026-12-25T01:15:43.502386+00:00",
-    "ZunamiProtocol": "2026-12-25T01:15:43.502386+00:00",
-    "MesonFi": "2026-12-25T01:15:43.502386+00:00",
-    "wanswap": "2026-12-25T01:15:43.502386+00:00",
-    "Scopuly": "2026-12-25T01:15:43.502386+00:00",
+    "alexgo-io": "2026-12-25T13:25:33.090842+00:00",
+    "Dinosaur-eggs": "2026-12-25T13:25:33.090842+00:00",
+    "Forest-Road-Company": "2026-12-25T13:25:33.090842+00:00",
+    "nomad-xyz": "2026-12-25T13:25:33.090842+00:00",
+    "Rings-Protocol": "2026-12-25T13:25:33.090842+00:00",
+    "Kaskad-Lending": "2026-12-25T13:25:33.090842+00:00",
+    "CoverProtocol": "2026-12-25T13:25:33.090842+00:00",
+    "laine-sa": "2026-12-25T13:25:33.090842+00:00",
+    "King-Protocol": "2026-12-25T13:25:33.090842+00:00",
+    "Turtle-DAO": "2026-12-25T13:25:33.090842+00:00",
+    "Nysa-Finance": "2026-12-25T13:25:33.090842+00:00",
+    "riserich": "2026-12-25T13:25:33.090842+00:00",
+    "ZunamiProtocol": "2026-12-25T13:25:33.090842+00:00",
+    "MesonFi": "2026-12-25T13:25:33.090842+00:00",
+    "wanswap": "2026-12-25T13:25:33.090842+00:00",
+    "Scopuly": "2026-12-25T13:25:33.090842+00:00",
     "Tokenlabs-LLC": "2026-12-25T13:05:50.190646+00:00",
-    "Aurigami-Finance": "2026-12-25T01:15:43.502386+00:00",
-    "shipyard-software": "2026-12-25T01:15:43.502386+00:00",
-    "mithraiclabs": "2026-12-25T01:15:43.502386+00:00",
-    "WePiggy": "2026-12-25T01:15:43.502386+00:00",
-    "yfii": "2026-12-25T01:15:43.502386+00:00",
-    "stellaxyz": "2026-12-25T01:15:43.502386+00:00",
-    "hemilabs": "2026-12-25T01:15:43.502386+00:00",
-    "perpetual-protocol": "2026-12-25T01:15:43.502386+00:00",
-    "papercliplabs": "2026-12-25T01:15:43.502386+00:00",
-    "Airpuff": "2026-12-25T01:15:43.502386+00:00",
-    "tramplin-io": "2026-12-25T01:15:43.502386+00:00",
-    "ryze-protocol": "2026-12-25T01:15:43.502386+00:00",
-    "radioshackswap": "2026-12-25T01:15:43.502386+00:00",
-    "ParyonUSD": "2026-12-25T01:15:43.502386+00:00",
-    "ProvableHQ": "2026-12-25T01:15:43.502386+00:00",
-    "DefiboxTeam": "2026-12-25T01:15:43.502386+00:00",
-    "yaxis-project": "2026-12-25T01:15:43.502386+00:00",
-    "ScientixFinance": "2026-12-25T01:15:43.502386+00:00",
-    "1inch": "2026-12-25T01:15:43.502386+00:00",
-    "immutable": "2026-12-25T01:15:43.502386+00:00",
-    "BreadchainCoop": "2026-12-25T01:15:43.502386+00:00",
-    "88mphapp": "2026-12-25T01:15:43.502386+00:00",
-    "sofa-org": "2026-12-25T01:15:43.502386+00:00",
-    "jpegd": "2026-12-25T01:15:43.502386+00:00",
+    "Aurigami-Finance": "2026-12-25T13:25:33.090842+00:00",
+    "shipyard-software": "2026-12-25T13:25:33.090842+00:00",
+    "mithraiclabs": "2026-12-25T13:25:33.090842+00:00",
+    "WePiggy": "2026-12-25T13:25:33.090842+00:00",
+    "yfii": "2026-12-25T13:25:33.090842+00:00",
+    "stellaxyz": "2026-12-25T13:25:33.090842+00:00",
+    "hemilabs": "2026-12-25T13:25:33.090842+00:00",
+    "perpetual-protocol": "2026-12-25T13:25:33.090842+00:00",
+    "papercliplabs": "2026-12-25T13:25:33.090842+00:00",
+    "Airpuff": "2026-12-25T13:25:33.090842+00:00",
+    "tramplin-io": "2026-12-25T13:25:33.090842+00:00",
+    "ryze-protocol": "2026-12-25T13:25:33.090842+00:00",
+    "radioshackswap": "2026-12-25T13:25:33.090842+00:00",
+    "ParyonUSD": "2026-12-25T13:25:33.090842+00:00",
+    "ProvableHQ": "2026-12-25T13:25:33.090842+00:00",
+    "DefiboxTeam": "2026-12-25T13:25:33.090842+00:00",
+    "yaxis-project": "2026-12-25T13:25:33.090842+00:00",
+    "ScientixFinance": "2026-12-25T13:25:33.090842+00:00",
+    "1inch": "2026-12-25T13:25:33.090842+00:00",
+    "immutable": "2026-12-25T13:25:33.090842+00:00",
+    "BreadchainCoop": "2026-12-25T13:25:33.090842+00:00",
+    "88mphapp": "2026-12-25T13:25:33.090842+00:00",
+    "sofa-org": "2026-12-25T13:25:33.090842+00:00",
+    "jpegd": "2026-12-25T13:25:33.090842+00:00",
     "AggreLend": "2026-12-25T13:01:02.860469+00:00",
     "allstake": "2026-12-25T13:01:02.860469+00:00",
     "0xFortiFi": "2026-12-25T13:01:02.860469+00:00",
-    "nolus-protocol": "2026-12-25T01:15:43.502386+00:00",
+    "nolus-protocol": "2026-12-25T13:25:33.090842+00:00",
     "pinkmoonfinance": "2026-12-25T13:01:02.860469+00:00",
     "xSigmaLabs": "2026-12-25T13:01:02.860469+00:00",
     "rainlanguage": "2026-12-25T13:01:02.860469+00:00",
@@ -77359,9 +77383,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 280,
+  "defillama_offset": 360,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 1900
+  "query_cursor": 6,
+  "cycle": 1901
 }
