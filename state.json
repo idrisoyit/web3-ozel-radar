@@ -44795,6 +44795,42 @@
       "reason": "no_reward_signal",
       "hash": "b5c4699c95d85c0b999d7901",
       "exp": "2026-12-28T03:41:22.817809+00:00"
+    },
+    "megatopia73/megatopia73": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T03:46:27.071265+00:00"
+    },
+    "HsiaoL1/quant-platform": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T03:46:27.079216+00:00"
+    },
+    "xxinzian-ship-too/makefun-u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T03:46:27.078856+00:00"
+    },
+    "apm-fun/apm-cli": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b1d95f96312e170fe00a9a24",
+      "exp": "2026-12-28T03:46:27.078696+00:00"
+    },
+    "2Pump/aegis": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02b59df72589bd326f04faac",
+      "exp": "2026-12-28T03:46:27.087030+00:00"
+    },
+    "SaviaOS/savia-web3-lab": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1a83786a72d78dcdad588dfc",
+      "exp": "2026-12-28T03:46:27.070913+00:00"
     }
   },
   "etags": {
@@ -74305,9 +74341,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 331,
+  "defillama_offset": 22,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1784
+  "query_cursor": 14,
+  "cycle": 1785
 }
