@@ -21050,8 +21050,8 @@
     "devshaydez/scrub": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "e84fdec5c9d9e8b9d590ba84",
-      "exp": "2026-12-25T17:56:36.940305+00:00"
+      "hash": "99d7a24ead71bcdc34369592",
+      "exp": "2026-12-28T18:06:30.520432+00:00"
     },
     "bitcoderishi/KoraMediaVault---A-Media-Player": {
       "ok": false,
@@ -48987,6 +48987,36 @@
       "reason": "no_reward_signal",
       "hash": "4ca4dfdf81ab651c7389e7c7",
       "exp": "2026-12-28T18:01:46.559019+00:00"
+    },
+    "manu-sola/allwallets": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:06:30.515639+00:00"
+    },
+    "echohtp/blood-web3": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "02d326902628035ee73ae68e",
+      "exp": "2026-12-28T18:06:30.517865+00:00"
+    },
+    "by-calme/second-sight": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:06:30.512737+00:00"
+    },
+    "ALANDVO/orbit-foundry-146": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T18:06:30.506740+00:00"
+    },
+    "NexTechArchitect/OnChain-Automation-Protocol": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "dae6a5ce7b956ba8a773cd7b",
+      "exp": "2026-12-28T18:06:30.516473+00:00"
     }
   },
   "etags": {
@@ -78497,9 +78527,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 184,
+  "defillama_offset": 264,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1957
+  "query_cursor": 4,
+  "cycle": 1958
 }
