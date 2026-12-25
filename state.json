@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "reef-ster876935/aave-flash-loan-bot-tutorial@97b9d7df3ea6f56b177afdabc540a163d99ba444": "2026-12-22T03:26:23.340611+00:00",
     "Sonicfox94ys/how-to-configure-solidity-arbitrage-bot-contract-basics@0ff127af55b8219b1a94acaef5163ba18c4d0db7": "2026-12-22T03:26:23.349097+00:00",
     "cometbench33408/how-to-get-started-with-aave-arbitrage-bot-loan-execution@ed3a8cb16f817084656d3620fb278c5d509cfe46": "2026-12-22T03:26:23.654787+00:00",
     "loyalcog479207/how-to-prepare-arbitrage-bot-execution-parameters@99e3b5596bcae139a021ef63664ef55d7f08ad85": "2026-12-22T03:26:23.871994+00:00",
@@ -6001,7 +6000,8 @@
     "bolyra/bolyra@80061c41c60be6fac17426b498860671d4bfaa97": "2026-12-25T18:30:53.060304+00:00",
     "Veinium/veinium@a6df31a26dbf0b352ab113fd597727f1aa055856": "2026-12-25T18:35:33.213561+00:00",
     "joaquinbejar/matchbook@282e21e14bf8e3b608ed7f153f894bd8a1e86ffa": "2026-12-25T18:40:40.141418+00:00",
-    "joaquinbejar/matchbook@f3b2d1ca17d63291fee4aaacbbe0f5cce9b8f9ec": "2026-12-25T18:50:40.181129+00:00"
+    "joaquinbejar/matchbook@f3b2d1ca17d63291fee4aaacbbe0f5cce9b8f9ec": "2026-12-25T18:50:40.181129+00:00",
+    "qsdm-tech/QSDM@959a340192263781f13c9beed8f1ed62834def78": "2026-12-25T20:25:31.962460+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6614,7 +6614,7 @@
       "lang": "go",
       "stars": 4,
       "created_at": "2026-04-22T17:17:17Z",
-      "last_sha": "a61d587895ee10f352f2338989b169b9e05e0a48"
+      "last_sha": "959a340192263781f13c9beed8f1ed62834def78"
     },
     "otter-sec/anchor": {
       "branch": "master",
@@ -18665,8 +18665,8 @@
     "m3m3cryptos/M3M3-TRENCHER": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T13:26:34.319190+00:00"
+      "hash": "1d6f561867a940d05543f422",
+      "exp": "2026-12-28T20:26:18.528580+00:00"
     },
     "solanaleanapp/sollc-mainnet-observer": {
       "ok": false,
@@ -19115,8 +19115,8 @@
     "audren-xyz/.github": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "2b4c323500a9903211ae7a45",
-      "exp": "2026-12-25T14:22:00.797852+00:00"
+      "hash": "341f4959dd49a6c82c620197",
+      "exp": "2026-12-28T20:26:18.528458+00:00"
     },
     "luichengshuo-bit/luna-clean-hourly-solana-dec22": {
       "ok": false,
@@ -19807,7 +19807,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1cab32573e4a4c68ffd58f21",
-      "exp": "2026-12-25T15:32:17.278609+00:00"
+      "exp": "2026-12-28T20:26:18.538351+00:00"
     },
     "Misagh95/droperog": {
       "ok": false,
@@ -22160,7 +22160,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1bf26600abd11d61248028a1",
-      "exp": "2026-12-25T20:21:40.859515+00:00"
+      "exp": "2026-12-28T20:26:18.552670+00:00"
     },
     "Kevin737866/stellar-defi-toolkit": {
       "ok": false,
@@ -37206,7 +37206,7 @@
         "homepage": "https://qsdm.tech",
         "reward_snippet": "s, or accounts you do not own or have explicit permission to use.  ## Bug bounty and community review  The [bug bounty](QSDM/docs/docs/BUG_BOUNTY.md) sets out the scope,"
       },
-      "exp": "2026-12-25T15:26:36.465549+00:00"
+      "exp": "2026-12-27T08:25:32.220955+00:00"
     },
     "jlam000/solana-credit-stablecoins": {
       "ok": false,
@@ -57146,7 +57146,7 @@
     "commit:lifinance/widget:main": "\"127768ddd715cea8c0ab471945ffc760256222968fac0b557a607c8c04a89235\"",
     "commit:vectorialdata/terminal-mcp:main": "\"3bcdfe91233f28c0f4f6f3124dbc3857a7434a84e33fe1f18a8a65b5d809633e\"",
     "commit:Gloriachinedu/lumenflow-contracts:main": "\"b17a11469e914fa1944e5a8aa1cf61ae9b75f72c825f3891439f5e3c95da444e\"",
-    "commit:qsdm-tech/QSDM:main": "\"54489377cb34f22c9757cb47ac1c858d89947d694b3853ce31102d6b20f5dcf4\"",
+    "commit:qsdm-tech/QSDM:main": "\"2847e716c00d2e6bf01cc569764f7e124c83590462c475cd40eb2f3f404a5352\"",
     "rel:qsdm-tech/QSDM": "\"fcf46081d9af6cba5e7f0de20e03443ecd67b634999b5420545a91bf78851c2f\"",
     "commit:otter-sec/anchor:master": "\"81ff3d06b79eb4a2f0f1d24a4966881d200cbf41d52176980e297f47eb962301\"",
     "commit:koative/hyperliquid-go:main": "\"8181917529ad776459597a70d38e371a89f2a6265667f5c8d0bef259b8da7662\"",
@@ -78957,9 +78957,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 96,
+  "defillama_offset": 176,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1985
+  "query_cursor": 12,
+  "cycle": 1986
 }
