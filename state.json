@@ -16594,7 +16594,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a4bf3b2cbf911f030dc657b2",
-      "exp": "2026-12-25T12:40:42.636014+00:00"
+      "exp": "2026-12-28T13:51:25.456546+00:00"
     },
     "blinklabs-io/nview": {
       "ok": false,
@@ -16636,7 +16636,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a4bf3b2cbf911f030dc657b2",
-      "exp": "2026-12-25T12:40:42.666778+00:00"
+      "exp": "2026-12-28T13:51:25.456187+00:00"
     },
     "hella-labs/etherscan-tui-go": {
       "ok": false,
@@ -47963,6 +47963,18 @@
       "reason": "no_reward_signal",
       "hash": "ce5d4144aef8c656078a6b1f",
       "exp": "2026-12-28T13:46:42.731334+00:00"
+    },
+    "shoripanda/solana-info-jp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:51:25.426142+00:00"
+    },
+    "blinklabs-io/bluefin": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a4bf3b2cbf911f030dc657b2",
+      "exp": "2026-12-28T13:51:25.456400+00:00"
     }
   },
   "etags": {
@@ -77473,9 +77485,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 292,
+  "defillama_offset": 372,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 1905
+  "query_cursor": 12,
+  "cycle": 1906
 }
