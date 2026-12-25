@@ -14494,7 +14494,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6bb3c23c12436ccb928f8d9b",
-      "exp": "2026-12-25T12:40:16.096418+00:00"
+      "exp": "2026-12-28T14:21:27.395256+00:00"
     },
     "rickiey/sui_move_start": {
       "ok": false,
@@ -14530,7 +14530,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b4afea2be88573820ce33041",
-      "exp": "2026-12-25T12:40:16.096159+00:00"
+      "exp": "2026-12-28T14:21:27.395525+00:00"
     },
     "rickiey/sui-move-ft": {
       "ok": false,
@@ -17620,7 +17620,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ee7894a79daf5866d4d68a07",
-      "exp": "2026-12-25T12:46:58.669254+00:00"
+      "exp": "2026-12-28T14:21:27.419948+00:00"
     },
     "ConvergeStorekeeper/ktgwok": {
       "ok": false,
@@ -48137,6 +48137,18 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T14:16:24.611265+00:00"
+    },
+    "Tabassum-0/Cross-chain-message-gateway": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T14:21:27.398374+00:00"
+    },
+    "rainlanguage/rain.pyth.deploy": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "4f80a9bfbe60d9a987fa6e46",
+      "exp": "2026-12-28T14:21:27.399201+00:00"
     }
   },
   "etags": {
@@ -56163,14 +56175,14 @@
     "fomotsar-commits": "2026-12-25T13:05:50.190646+00:00",
     "mriusd": "2026-12-25T13:05:50.190646+00:00",
     "StableTechnologies": "2026-12-25T13:05:50.190646+00:00",
-    "asentz-org": "2026-12-25T02:10:48.391214+00:00",
-    "Sayed01740": "2026-12-25T02:10:48.391214+00:00",
-    "regents-ai": "2026-12-25T02:10:48.391214+00:00",
-    "MrNjordy": "2026-12-25T02:10:48.391214+00:00",
-    "Lotus-Protocol": "2026-12-25T02:10:48.391214+00:00",
-    "wealthy-org": "2026-12-25T02:10:48.391214+00:00",
-    "frontier-fi": "2026-12-25T02:10:48.391214+00:00",
-    "PUNZIWARS": "2026-12-25T02:10:48.391214+00:00",
+    "asentz-org": "2026-12-25T14:20:41.282409+00:00",
+    "Sayed01740": "2026-12-25T14:20:41.282409+00:00",
+    "regents-ai": "2026-12-25T14:20:41.282409+00:00",
+    "MrNjordy": "2026-12-25T14:20:41.282409+00:00",
+    "Lotus-Protocol": "2026-12-25T14:20:41.282409+00:00",
+    "wealthy-org": "2026-12-25T14:20:41.282409+00:00",
+    "frontier-fi": "2026-12-25T14:20:41.282409+00:00",
+    "PUNZIWARS": "2026-12-25T14:20:41.282409+00:00",
     "zlp-fi": "2026-12-25T13:55:44.685767+00:00",
     "deeakpan": "2026-12-25T13:55:44.685767+00:00",
     "tidewellfi": "2026-12-25T13:55:44.685767+00:00",
@@ -77647,9 +77659,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 384,
+  "defillama_offset": 76,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 2,
-  "cycle": 1911
+  "query_cursor": 0,
+  "cycle": 1912
 }
