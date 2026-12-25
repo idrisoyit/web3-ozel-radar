@@ -49601,6 +49601,18 @@
       "reason": "no_reward_signal",
       "hash": "933d05e21e5d5a0321d00e27",
       "exp": "2026-12-28T21:11:36.281766+00:00"
+    },
+    "protester420/sentinel-solana-js-sdk-tests": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:16:19.923630+00:00"
+    },
+    "anshitraj/stablecoin-launchpad": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T21:16:19.935108+00:00"
     }
   },
   "etags": {
@@ -79111,9 +79123,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 120,
+  "defillama_offset": 200,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 10,
-  "cycle": 1995
+  "query_cursor": 8,
+  "cycle": 1996
 }
