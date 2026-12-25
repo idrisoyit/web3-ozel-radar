@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "Violetse504340/how-to-get-started-with-web3-arbitrage-bot-offchain-components@37f0026c0e621bc0175f2b96c95502058ae1cd3f": "2026-12-22T03:26:22.097162+00:00",
     "Rustypinoyra7251/how-to-build-solidity-arbitrage-bot-contract-basics@8002de378af31ae5f3d82e35934e918d26f0a602": "2026-12-22T03:26:22.099669+00:00",
     "gatuhe968731/how-to-build-ethereum-arbitrage-bot-wallet-setup@3fba4de2c10ab1915e6df99b00cd659547fa92e2": "2026-12-22T03:26:22.153243+00:00",
     "keenpuma9i6rda/how-to-configure-aave-arbitrage-bot-loan-execution@f037897d412e70db75ad32155001ee90dfba0c41": "2026-12-22T03:26:22.166171+00:00",
@@ -6001,7 +6000,8 @@
     "joaquinbejar/matchbook@ecea11e2b4350935d4350b767760420e5378fa1e": "2026-12-25T08:40:38.579098+00:00",
     "corsur/swarm-tips@6f2371153a3e2d080072f2143ea1a95d6ecd163c": "2026-12-25T09:15:39.331039+00:00",
     "UnrigProtocol/unrig-contracts@81c7b5aacda54657cb50deed847991cb55d10fc9": "2026-12-25T09:35:33.490646+00:00",
-    "armanalabsai/arlcoin.io@cc612929dc89f11795c7146950d5eff787828be7": "2026-12-25T10:55:33.588666+00:00"
+    "armanalabsai/arlcoin.io@cc612929dc89f11795c7146950d5eff787828be7": "2026-12-25T10:55:33.588666+00:00",
+    "joaquinbejar/matchbook@df95f6b214b71a5d7a5d97041e3e51a6b2b28983": "2026-12-25T11:30:50.960510+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6407,7 +6407,7 @@
       "lang": "rust",
       "stars": 20,
       "created_at": "2026-01-30T12:11:16Z",
-      "last_sha": "ecea11e2b4350935d4350b767760420e5378fa1e"
+      "last_sha": "df95f6b214b71a5d7a5d97041e3e51a6b2b28983"
     },
     "Dargon789/coinbase-ethereum-smartcontracts": {
       "branch": "main",
@@ -47305,6 +47305,12 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-28T11:26:20.136216+00:00"
+    },
+    "ranipragathip/Decentralized-Ride-Sharing-System": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T11:31:34.852896+00:00"
     }
   },
   "etags": {
@@ -54448,7 +54454,7 @@
     "commit:JenjohnsJohn/awesome-solidity:main": "\"b0fbb72f8262ca45a9307189265d0edbb069d0c4f8b35665cfeecefbc0d1efc2\"",
     "commit:bji/shinobi-immortals:master": "\"fbfcaa0d632076ce6b261f97ce9bdbacc4a7334beb98dc989967c28cc6bdd095\"",
     "commit:cryptuon/nklave:main": "\"5b6d9fbd68fbd11e023ac4b117e29c563bcb9715e10f81ac83335f0abf6ae210\"",
-    "commit:joaquinbejar/matchbook:main": "\"3e8df8410eb55f1cfc5b80506f49457ecfdba888a23f8d3ea1915af0dd95512e\"",
+    "commit:joaquinbejar/matchbook:main": "\"03b1d26dce94c5499d15c9ae17d7d9740986835ab91840712c4a783a2a2c104e\"",
     "commit:33cn/chain33:master": "\"3dd62075fa1827edbb72e475e1a1744c95c0b9682a1f029fc05617dccfcd523f\"",
     "commit:pragmaticcs/blockchain:main": "\"191131aadb8f8c0d2962ab1990ffced60e1735488a2c542d7f8ad56246890fdc\"",
     "commit:Dargon789/coinbase-ethereum-smartcontracts:main": "\"9cb8c6747b5e24bc0f32ad227b2a7dde767788f9054df258af9d98a88a1a8485\"",
@@ -55396,18 +55402,19 @@
     "reserve-protocol": "2026-12-25T01:50:40.430065+00:00",
     "MakinaHQ": "2026-12-25T01:50:40.430065+00:00",
     "Rig-Labs": "2026-12-25T00:30:55.808659+00:00",
-    "NodeDAO": "2026-12-24T11:15:39.264093+00:00",
-    "iclighthouse": "2026-12-24T23:20:40.837709+00:00",
+    "NodeDAO": "2026-12-25T11:30:51.746571+00:00",
+    "iclighthouse": "2026-12-25T11:30:51.746571+00:00",
     "Snowball-Finance": "2026-12-25T00:30:55.808659+00:00",
     "CardBoxIO": "2026-12-25T00:10:40.125788+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-24T23:40:52.293748+00:00",
-    "UserVau1t": "2026-12-24T23:20:40.837709+00:00",
-    "signoswap": "2026-12-24T23:20:40.837709+00:00",
-    "Yutoritrade": "2026-12-24T23:20:40.837709+00:00",
-    "JupiterMetaLabs": "2026-12-24T23:20:40.837709+00:00",
-    "numofx": "2026-12-24T23:20:40.837709+00:00",
-    "rebasedag": "2026-12-24T23:20:40.837709+00:00"
+    "UserVau1t": "2026-12-25T11:30:51.746571+00:00",
+    "signoswap": "2026-12-25T11:30:51.746571+00:00",
+    "Yutoritrade": "2026-12-25T11:30:51.746571+00:00",
+    "JupiterMetaLabs": "2026-12-25T11:30:51.746571+00:00",
+    "numofx": "2026-12-25T11:30:51.746571+00:00",
+    "rebasedag": "2026-12-25T11:30:51.746571+00:00",
+    "Pools-Finance": "2026-12-25T11:30:51.746571+00:00"
   },
   "defillama_orgs": [
     "JupiterMetaLabs",
@@ -76814,9 +76821,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 380,
+  "defillama_offset": 72,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 6,
-  "cycle": 1877
+  "query_cursor": 4,
+  "cycle": 1878
 }
