@@ -45261,6 +45261,36 @@
       "reason": "no_reward_signal",
       "hash": "09a7e1e2621cde4982b94cb8",
       "exp": "2026-12-28T05:11:43.062972+00:00"
+    },
+    "qsc985/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "c125f20d2584a70822355b80",
+      "exp": "2026-12-28T05:16:32.002106+00:00"
+    },
+    "Spirittocrack/swhezh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "a16a31eb539e6b41816a8d16",
+      "exp": "2026-12-28T05:16:32.001324+00:00"
+    },
+    "rhythmanbusnips/niazkx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-28T05:16:32.001594+00:00"
+    },
+    "dynamousapp/dynamous": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ba489962df115a989d3ec166",
+      "exp": "2026-12-28T05:16:32.001228+00:00"
+    },
+    "ArcherStride/xxirnj": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "59fe8f48c0e5f3c50c2e8c22",
+      "exp": "2026-12-28T05:16:32.001711+00:00"
     }
   },
   "etags": {
@@ -74771,9 +74801,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 215,
+  "defillama_offset": 295,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 1802
+  "query_cursor": 10,
+  "cycle": 1803
 }
