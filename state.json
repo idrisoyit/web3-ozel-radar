@@ -44387,6 +44387,42 @@
       "reason": "no_reward_signal",
       "hash": "1e4155caa858bdb5e24cdc20",
       "exp": "2026-12-28T02:16:22.512161+00:00"
+    },
+    "fir09/makefun-investor-pitch-1225": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "589be05bb42e6504dc42586b",
+      "exp": "2026-12-28T02:26:18.957591+00:00"
+    },
+    "lisi359/solana-dec25w2": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1e4155caa858bdb5e24cdc20",
+      "exp": "2026-12-28T02:26:18.955674+00:00"
+    },
+    "bungkik85-arch/solana-ai-trading-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:26:18.954726+00:00"
+    },
+    "ijgc1020/n8n-nodes-ultrathink-data": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2ac66d75aff203ccc48a827b",
+      "exp": "2026-12-28T02:26:18.954863+00:00"
+    },
+    "Lucypigr/defi-game": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T02:26:18.977984+00:00"
+    },
+    "zynthlabsio/u-bryanphan-solana-1h-bar-paper-e74995a9-entry-codex": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2682b341a2238c1d9d61fa3b",
+      "exp": "2026-12-28T02:26:18.958538+00:00"
     }
   },
   "etags": {
@@ -73897,9 +73933,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 218,
+  "defillama_offset": 298,
   "last_defillama_sync": "2026-12-24T23:15:41.897475+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1768
+  "query_cursor": 14,
+  "cycle": 1769
 }
