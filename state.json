@@ -15622,7 +15622,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T12:40:28.694817+00:00"
+      "exp": "2026-12-28T13:46:42.741034+00:00"
     },
     "n15x/ticktock": {
       "ok": false,
@@ -18706,7 +18706,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "87828b37370f842f360043d2",
-      "exp": "2026-12-25T13:32:07.124737+00:00"
+      "exp": "2026-12-28T13:46:42.728504+00:00"
     },
     "aunatron/8thguard-open": {
       "ok": false,
@@ -18754,7 +18754,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "bf36341747f50cbb913e4c57",
-      "exp": "2026-12-25T13:32:07.128137+00:00"
+      "exp": "2026-12-28T13:46:42.729812+00:00"
     },
     "hirokazusawano3/tide-vault": {
       "ok": false,
@@ -18772,7 +18772,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T13:32:07.118777+00:00"
+      "exp": "2026-12-28T13:46:42.759056+00:00"
     },
     "Crossmint/crossmint-sdk": {
       "ok": false,
@@ -18832,7 +18832,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T13:42:09.775411+00:00"
+      "exp": "2026-12-28T13:46:42.752481+00:00"
     },
     "Aegoradefi/aegora-defi": {
       "ok": false,
@@ -47909,6 +47909,60 @@
       "reason": "no_reward_signal",
       "hash": "eac32e916321f5e2c322646d",
       "exp": "2026-12-28T13:41:28.094715+00:00"
+    },
+    "rayenmansouri-tek/ArtToken": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "547f88f8376eb383aafb301f",
+      "exp": "2026-12-28T13:46:42.741544+00:00"
+    },
+    "NureVysotskyiIhor/pz2-escrow": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:46:42.741183+00:00"
+    },
+    "Sanjay3005v/Portfolio": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "b92c11613c753063fdab3e5c",
+      "exp": "2026-12-28T13:46:42.755498+00:00"
+    },
+    "renprayoga/u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "5a448dcae2000a0f619f8ed5",
+      "exp": "2026-12-28T13:46:42.727736+00:00"
+    },
+    "ThomasHeim11/Foundry-DAO-Governance": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "f2e13e8bef22298b9ac3c984",
+      "exp": "2026-12-28T13:46:42.747305+00:00"
+    },
+    "Cand1d/eqm-dashboard": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:46:42.734353+00:00"
+    },
+    "samraddhsingh20/curtain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:46:42.740083+00:00"
+    },
+    "harry-sandhu/claudehands": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-28T13:46:42.759562+00:00"
+    },
+    "gbrazeth/HanumanWaterToken": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce5d4144aef8c656078a6b1f",
+      "exp": "2026-12-28T13:46:42.731334+00:00"
     }
   },
   "etags": {
@@ -77419,9 +77473,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 212,
+  "defillama_offset": 292,
   "last_defillama_sync": "2026-12-25T11:15:44.404129+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 1904
+  "query_cursor": 14,
+  "cycle": 1905
 }
