@@ -50233,6 +50233,30 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-29T00:56:44.842141+00:00"
+    },
+    "ChieftainDisconnect/qhqerc": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "bcca1e7d2ac678b8826b5bf6",
+      "exp": "2026-12-29T01:06:15.496116+00:00"
+    },
+    "RetsinaSoftware/RetsinaSoftware": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:06:15.496490+00:00"
+    },
+    "SAVER-Solana/.github": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:06:15.501978+00:00"
+    },
+    "alfaxblackhat826-cpu/solana-narrative-radar": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:06:15.506828+00:00"
     }
   },
   "etags": {
@@ -79729,9 +79753,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 10,
+  "defillama_offset": 90,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 2042
+  "query_cursor": 10,
+  "cycle": 2043
 }
