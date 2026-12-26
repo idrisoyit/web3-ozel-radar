@@ -23078,7 +23078,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T22:36:41.716866+00:00"
+      "exp": "2026-12-29T00:26:30.667127+00:00"
     },
     "Afar88/lattice-will": {
       "ok": false,
@@ -24177,31 +24177,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd498730564f50b91a94d2c4",
-      "exp": "2026-12-25T23:52:05.602941+00:00"
+      "exp": "2026-12-29T00:26:29.575558+00:00"
     },
     "superfluid-finance/web3-hooks": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd498730564f50b91a94d2c4",
-      "exp": "2026-12-25T23:52:05.563593+00:00"
+      "exp": "2026-12-29T00:26:29.575279+00:00"
     },
     "Gravity-Bridge/gravity-info-api": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "58bfb5ee6077a9e96f0a6c59",
-      "exp": "2026-12-25T23:52:06.072024+00:00"
+      "exp": "2026-12-29T00:26:29.575142+00:00"
     },
     "Gravity-Bridge/Gravity-Docs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "58bfb5ee6077a9e96f0a6c59",
-      "exp": "2026-12-25T23:52:05.980334+00:00"
+      "exp": "2026-12-29T00:26:29.574912+00:00"
     },
     "Gravity-Bridge/Gravity-Bridge": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "58bfb5ee6077a9e96f0a6c59",
-      "exp": "2026-12-25T23:52:05.883195+00:00"
+      "exp": "2026-12-29T00:26:29.574793+00:00"
     },
     "orbit-chain/bridge-launch-governance": {
       "ok": false,
@@ -24231,7 +24231,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "eab02d8b73757bcfdc6c7048",
-      "exp": "2026-12-25T23:52:05.863749+00:00"
+      "exp": "2026-12-29T00:26:29.575798+00:00"
     },
     "orbit-chain/bridge-token-image": {
       "ok": false,
@@ -24255,19 +24255,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd2468cf47ce8748fa841c6a",
-      "exp": "2026-12-25T23:52:06.700471+00:00"
+      "exp": "2026-12-29T00:26:29.581267+00:00"
     },
     "EaseDeFi/arNXMV2": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd2468cf47ce8748fa841c6a",
-      "exp": "2026-12-25T23:52:06.615690+00:00"
+      "exp": "2026-12-29T00:26:29.576261+00:00"
     },
     "EaseDeFi/ease-rca": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd2468cf47ce8748fa841c6a",
-      "exp": "2026-12-25T23:52:06.618508+00:00"
+      "exp": "2026-12-29T00:26:29.577993+00:00"
     },
     "GayaxOfficial/gayax": {
       "ok": false,
@@ -24303,25 +24303,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fd2468cf47ce8748fa841c6a",
-      "exp": "2026-12-25T23:52:06.646026+00:00"
+      "exp": "2026-12-29T00:26:29.578987+00:00"
     },
     "ichifarm/ichi-farming": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "736a2793ce8d57d76e899894",
-      "exp": "2026-12-25T23:52:07.600506+00:00"
+      "exp": "2026-12-29T00:26:29.603040+00:00"
     },
     "ichifarm/ichi-governance": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "736a2793ce8d57d76e899894",
-      "exp": "2026-12-25T23:52:07.599674+00:00"
+      "exp": "2026-12-29T00:26:29.602808+00:00"
     },
     "QuarryProtocol/carrara": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "882f8cd2bcb03cc8d2f29732",
-      "exp": "2026-12-25T23:52:07.476644+00:00"
+      "exp": "2026-12-29T00:26:29.586309+00:00"
     },
     "Ledova/ledova": {
       "ok": false,
@@ -50143,6 +50143,12 @@
       "reason": "no_reward_signal",
       "hash": "1370c8068ec18dcbd678e9fb",
       "exp": "2026-12-29T00:21:19.904031+00:00"
+    },
+    "MrBeliaev/pool-prices": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "315e3d517a8ff6872e52f9ac",
+      "exp": "2026-12-29T00:26:29.972505+00:00"
     }
   },
   "etags": {
@@ -57916,29 +57922,29 @@
     "tinymanorg": "2026-12-25T12:50:49.562995+00:00",
     "orbit-chain": "2026-12-25T12:50:49.562995+00:00",
     "bifrost-platform": "2026-12-25T12:50:49.562995+00:00",
-    "osmosis-labs": "2026-12-25T12:25:31.804198+00:00",
-    "KTON-IO": "2026-12-25T12:25:31.804198+00:00",
-    "BeltFi": "2026-12-25T12:25:31.804198+00:00",
-    "superfluid-finance": "2026-12-25T12:05:30.105005+00:00",
-    "thesis": "2026-12-25T12:25:31.804198+00:00",
-    "harmonixfi": "2026-12-25T12:05:30.105005+00:00",
-    "AlphaX-Protocol": "2026-12-25T12:25:31.804198+00:00",
-    "autofarmnetwork": "2026-12-25T12:25:31.804198+00:00",
-    "viresfinance": "2026-12-25T12:25:31.804198+00:00",
-    "Gravity-Bridge": "2026-12-25T12:05:30.105005+00:00",
-    "Mole-Fi": "2026-12-25T12:05:30.105005+00:00",
-    "NawaTeam": "2026-12-25T12:05:30.105005+00:00",
-    "EaseDeFi": "2026-12-25T12:05:30.105005+00:00",
-    "pickle-finance": "2026-12-25T12:05:30.105005+00:00",
-    "evaafi": "2026-12-25T12:05:30.105005+00:00",
-    "QuarryProtocol": "2026-12-25T12:05:30.105005+00:00",
-    "saberdao": "2026-12-25T12:05:30.105005+00:00",
-    "bumpin-exchange": "2026-12-25T12:05:30.105005+00:00",
-    "WaterNeuron": "2026-12-25T12:05:30.105005+00:00",
-    "ichifarm": "2026-12-25T12:05:30.105005+00:00",
-    "api3dao": "2026-12-25T12:05:30.105005+00:00",
-    "hakkafinance": "2026-12-25T12:05:30.105005+00:00",
-    "Stakingverse": "2026-12-25T12:05:30.105005+00:00",
+    "osmosis-labs": "2026-12-26T00:25:34.734223+00:00",
+    "KTON-IO": "2026-12-26T00:25:34.734223+00:00",
+    "BeltFi": "2026-12-26T00:25:34.734223+00:00",
+    "superfluid-finance": "2026-12-26T00:25:34.734223+00:00",
+    "thesis": "2026-12-26T00:25:34.734223+00:00",
+    "harmonixfi": "2026-12-26T00:25:34.734223+00:00",
+    "AlphaX-Protocol": "2026-12-26T00:25:34.734223+00:00",
+    "autofarmnetwork": "2026-12-26T00:25:34.734223+00:00",
+    "viresfinance": "2026-12-26T00:25:34.734223+00:00",
+    "Gravity-Bridge": "2026-12-26T00:25:34.734223+00:00",
+    "Mole-Fi": "2026-12-26T00:25:34.734223+00:00",
+    "NawaTeam": "2026-12-26T00:25:34.734223+00:00",
+    "EaseDeFi": "2026-12-26T00:25:34.734223+00:00",
+    "pickle-finance": "2026-12-26T00:25:34.734223+00:00",
+    "evaafi": "2026-12-26T00:25:34.734223+00:00",
+    "QuarryProtocol": "2026-12-26T00:25:34.734223+00:00",
+    "saberdao": "2026-12-26T00:25:34.734223+00:00",
+    "bumpin-exchange": "2026-12-26T00:25:34.734223+00:00",
+    "WaterNeuron": "2026-12-26T00:25:34.734223+00:00",
+    "ichifarm": "2026-12-26T00:25:34.734223+00:00",
+    "api3dao": "2026-12-26T00:25:34.734223+00:00",
+    "hakkafinance": "2026-12-26T00:25:34.734223+00:00",
+    "Stakingverse": "2026-12-26T00:25:34.734223+00:00",
     "trovesfi": "2026-12-25T12:50:49.562995+00:00",
     "multiversx": "2026-12-25T12:50:49.562995+00:00",
     "stafiprotocol": "2026-12-25T12:55:34.517087+00:00",
@@ -79639,9 +79645,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 142,
+  "defillama_offset": 222,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 12,
-  "cycle": 2034
+  "query_cursor": 10,
+  "cycle": 2035
 }
