@@ -8706,13 +8706,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "28aed12c359db70f24e6e608",
-      "exp": "2026-12-25T11:37:10.162171+00:00"
+      "exp": "2026-12-29T00:46:20.585788+00:00"
     },
     "40-Acres/ace": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5adae0248abc5a57dd981b36",
-      "exp": "2026-12-25T11:37:10.154463+00:00"
+      "exp": "2026-12-29T00:46:20.582373+00:00"
     },
     "yieldnest/rail-vault": {
       "ok": false,
@@ -23474,97 +23474,97 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:47:18.352920+00:00"
+      "exp": "2026-12-29T00:46:19.609785+00:00"
     },
     "anyswap/multichain-smart-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:47:18.352531+00:00"
+      "exp": "2026-12-29T00:46:19.606907+00:00"
     },
     "AladdinDAO/fx-sdk-skill": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "e395c9ac1028514400a7b79e",
-      "exp": "2026-12-25T23:47:18.357409+00:00"
+      "exp": "2026-12-29T00:46:19.622201+00:00"
     },
     "anyswap/CrossChain-Bridge": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-25T23:47:18.352746+00:00"
+      "exp": "2026-12-29T00:46:19.607158+00:00"
     },
     "AladdinDAO/fx-sdk": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "5429854e5ff0f362af07a4ee",
-      "exp": "2026-12-25T23:47:18.356744+00:00"
+      "exp": "2026-12-29T00:46:19.621834+00:00"
     },
     "linear-protocol/linear-subgraph": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "166f3d779dc8309807a5b9ae",
-      "exp": "2026-12-25T23:47:18.365652+00:00"
+      "exp": "2026-12-29T00:46:19.616775+00:00"
     },
     "linear-protocol/LiNEAR": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "166f3d779dc8309807a5b9ae",
-      "exp": "2026-12-25T23:47:18.360706+00:00"
+      "exp": "2026-12-29T00:46:19.611740+00:00"
     },
     "SOL-Strategies/solana-validator-failover": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f2efefc9588c645b05f06c2e",
-      "exp": "2026-12-25T23:47:18.347017+00:00"
+      "exp": "2026-12-29T00:46:19.600201+00:00"
     },
     "SOL-Strategies/solana-validator-version-sync": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f2efefc9588c645b05f06c2e",
-      "exp": "2026-12-25T23:47:18.347266+00:00"
+      "exp": "2026-12-29T00:46:19.600413+00:00"
     },
     "SOL-Strategies/solana-validator-snapshot-keeper": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f2efefc9588c645b05f06c2e",
-      "exp": "2026-12-25T23:47:18.347495+00:00"
+      "exp": "2026-12-29T00:46:19.600675+00:00"
     },
     "AladdinDAO/morpho-oracle-adapters": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "069a6e9f0953659a55c66dc4",
-      "exp": "2026-12-25T23:47:18.359099+00:00"
+      "exp": "2026-12-29T00:46:19.624326+00:00"
     },
     "AladdinDAO/fx-protocol-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "069a6e9f0953659a55c66dc4",
-      "exp": "2026-12-25T23:47:18.355101+00:00"
+      "exp": "2026-12-29T00:46:19.620799+00:00"
     },
     "linear-protocol/linear-bos-components": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0751e4560fd62a2bea70478a",
-      "exp": "2026-12-25T23:47:18.363538+00:00"
+      "exp": "2026-12-29T00:46:19.614793+00:00"
     },
     "SOL-Strategies/solana-validator-ha": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f2efefc9588c645b05f06c2e",
-      "exp": "2026-12-25T23:47:18.346812+00:00"
+      "exp": "2026-12-29T00:46:19.599985+00:00"
     },
     "linear-protocol/phoenix-bonds": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "1b7ea3aa1f7fd41711c37795",
-      "exp": "2026-12-25T23:47:18.365910+00:00"
+      "exp": "2026-12-29T00:46:19.618321+00:00"
     },
     "SOL-Strategies/solana-validator-exporter": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "f2efefc9588c645b05f06c2e",
-      "exp": "2026-12-25T23:47:18.350623+00:00"
+      "exp": "2026-12-29T00:46:19.600983+00:00"
     },
     "0xfreak0/sui-mcp": {
       "ok": false,
@@ -23606,13 +23606,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7062fd16f2f07b5495fa8da9",
-      "exp": "2026-12-25T23:51:56.472781+00:00"
+      "exp": "2026-12-29T00:46:20.474460+00:00"
     },
     "bitwaylabs/bitway-earn": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7062fd16f2f07b5495fa8da9",
-      "exp": "2026-12-25T23:51:56.475135+00:00"
+      "exp": "2026-12-29T00:46:20.576498+00:00"
     },
     "dolomite-exchange/dolomite-subgraph": {
       "ok": false,
@@ -23642,19 +23642,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "90ea9072916a443fd7be7d30",
-      "exp": "2026-12-25T23:51:56.471141+00:00"
+      "exp": "2026-12-29T00:46:20.437407+00:00"
     },
     "Tokemak/v2-core-ctf": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "90ea9072916a443fd7be7d30",
-      "exp": "2026-12-25T23:51:56.470328+00:00"
+      "exp": "2026-12-29T00:46:19.633331+00:00"
     },
     "Tokemak/v2-core-pub": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "90ea9072916a443fd7be7d30",
-      "exp": "2026-12-25T23:51:56.470514+00:00"
+      "exp": "2026-12-29T00:46:19.634791+00:00"
     },
     "DAMM-Cap/UniswapV4-Zodiac-Roles": {
       "ok": false,
@@ -23666,13 +23666,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "90ea9072916a443fd7be7d30",
-      "exp": "2026-12-25T23:51:56.470872+00:00"
+      "exp": "2026-12-29T00:46:20.376114+00:00"
     },
     "GoldFingerRWA/token-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a661c596977570c5b904200c",
-      "exp": "2026-12-25T23:51:56.475291+00:00"
+      "exp": "2026-12-29T00:46:20.659226+00:00"
     },
     "DAMM-Cap/metadex-relay-fee-poc": {
       "ok": false,
@@ -23696,7 +23696,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "90ea9072916a443fd7be7d30",
-      "exp": "2026-12-25T23:51:56.470677+00:00"
+      "exp": "2026-12-29T00:46:20.356401+00:00"
     },
     "project-serum/serum-dex-ui": {
       "ok": false,
@@ -25528,7 +25528,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "eaf032609bf4c6c7a734bc3d",
-      "exp": "2026-12-26T00:41:29.265546+00:00"
+      "exp": "2026-12-29T00:46:20.676073+00:00"
     },
     "mikeytenji/u-bryanphan-solana-1h-bar-paper-1071b92d": {
       "ok": false,
@@ -25552,7 +25552,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "39ca69c50b9f9cc21f4a16c1",
-      "exp": "2026-12-26T00:41:29.287969+00:00"
+      "exp": "2026-12-29T00:46:20.896845+00:00"
     },
     "mulle-protocol/mulle-contracts": {
       "ok": false,
@@ -50179,6 +50179,36 @@
       "reason": "no_reward_signal",
       "hash": "03371bc8db964bd1caa54e88",
       "exp": "2026-12-29T00:36:10.181775+00:00"
+    },
+    "khalidsaidi/sourcemint": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "61d9cd84c53b9bc76070d6f6",
+      "exp": "2026-12-29T00:46:20.661841+00:00"
+    },
+    "mtskf/coladaybooking": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T00:46:20.717921+00:00"
+    },
+    "NishantHire/CredChain": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T00:46:20.784071+00:00"
+    },
+    "tanakatsu33/solana-hourly-dec23": {
+      "ok": false,
+      "reason": "platform",
+      "hash": "1df223f1c99f6203ec4c605f",
+      "exp": "2027-01-02T00:46:20.825987+00:00"
+    },
+    "forcescreenconceal83/eugvtx": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "edae6f806cbc44cecc610188",
+      "exp": "2026-12-29T00:46:20.692264+00:00"
     }
   },
   "etags": {
@@ -57886,19 +57916,19 @@
     "commit:zouvier/CryptoAllowance:main": "\"5bba90c9762e51ce087c9b2bb2e20141f936e0e354ab6ff17cf5ec74931627d9\""
   },
   "org_checked": {
-    "AquaToken": "2026-12-25T12:45:40.265722+00:00",
-    "communityV3": "2026-12-25T12:45:40.265722+00:00",
-    "SOL-Strategies": "2026-12-25T12:45:40.265722+00:00",
-    "anyswap": "2026-12-25T12:45:40.265722+00:00",
-    "resupplyfi": "2026-12-25T12:45:40.265722+00:00",
-    "AladdinDAO": "2026-12-25T12:45:40.265722+00:00",
-    "linear-protocol": "2026-12-25T12:45:40.265722+00:00",
-    "yoprotocol": "2026-12-25T12:45:40.265722+00:00",
-    "bitwaylabs": "2026-12-25T12:45:40.265722+00:00",
-    "Tokemak": "2026-12-25T12:45:40.265722+00:00",
-    "GoldFingerRWA": "2026-12-25T12:45:40.265722+00:00",
+    "AquaToken": "2026-12-26T00:45:40.387824+00:00",
+    "communityV3": "2026-12-26T00:45:40.387824+00:00",
+    "SOL-Strategies": "2026-12-26T00:45:40.387824+00:00",
+    "anyswap": "2026-12-26T00:45:40.387824+00:00",
+    "resupplyfi": "2026-12-26T00:45:40.387824+00:00",
+    "AladdinDAO": "2026-12-26T00:45:40.387824+00:00",
+    "linear-protocol": "2026-12-26T00:45:40.387824+00:00",
+    "yoprotocol": "2026-12-26T00:45:40.387824+00:00",
+    "bitwaylabs": "2026-12-26T00:45:40.387824+00:00",
+    "Tokemak": "2026-12-26T00:45:40.387824+00:00",
+    "GoldFingerRWA": "2026-12-26T00:45:40.387824+00:00",
     "piku-co": "2026-12-25T12:50:49.562995+00:00",
-    "40-Acres": "2026-12-25T12:45:40.265722+00:00",
+    "40-Acres": "2026-12-26T00:45:40.387824+00:00",
     "b2network": "2026-12-25T12:50:49.562995+00:00",
     "DawnLabsTech": "2026-12-25T12:50:49.562995+00:00",
     "dolomite-exchange": "2026-12-25T12:50:49.562995+00:00",
@@ -79675,9 +79705,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 76,
+  "defillama_offset": 156,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2038
+  "query_cursor": 2,
+  "cycle": 2039
 }
