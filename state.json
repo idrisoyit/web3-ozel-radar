@@ -23324,31 +23324,31 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "628e1465772af5979dffb9bd",
-      "exp": "2026-12-25T23:16:39.089957+00:00"
+      "exp": "2026-12-29T01:01:53.900212+00:00"
     },
     "Snowball-Finance/snowball-protocol": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b52329ce4c678e9c339b5ee1",
-      "exp": "2026-12-25T23:16:39.097602+00:00"
+      "exp": "2026-12-29T01:01:53.903323+00:00"
     },
     "Snowball-Finance/axial-protocol": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b52329ce4c678e9c339b5ee1",
-      "exp": "2026-12-25T23:16:39.095472+00:00"
+      "exp": "2026-12-29T01:01:53.900280+00:00"
     },
     "Snowball-Finance/axial-staking": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b52329ce4c678e9c339b5ee1",
-      "exp": "2026-12-25T23:16:39.095650+00:00"
+      "exp": "2026-12-29T01:01:53.903222+00:00"
     },
     "Snowball-Finance/NFTs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b52329ce4c678e9c339b5ee1",
-      "exp": "2026-12-25T23:16:39.099471+00:00"
+      "exp": "2026-12-29T01:01:53.903470+00:00"
     },
     "jweezy119/Pabandi": {
       "ok": false,
@@ -24951,25 +24951,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:21.616649+00:00"
+      "exp": "2026-12-29T01:01:53.892833+00:00"
     },
     "AggreLend/drift-cpi-integration": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:21.762507+00:00"
+      "exp": "2026-12-29T01:01:53.893109+00:00"
     },
     "AggreLend/solend-protocol-cpi": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:21.640936+00:00"
+      "exp": "2026-12-29T01:01:53.892884+00:00"
     },
     "AggreLend/kamino-finance-cpi-integration": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:21.790117+00:00"
+      "exp": "2026-12-29T01:01:53.896220+00:00"
     },
     "tempoxyz/tempo-go": {
       "ok": false,
@@ -24981,13 +24981,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a048fded5b0d7cc038f58bf4",
-      "exp": "2026-12-26T00:02:21.812660+00:00"
+      "exp": "2026-12-29T01:01:53.892335+00:00"
     },
     "blockroad-doo/coffer-marketplace": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c9104194535ce12380b63361",
-      "exp": "2026-12-26T00:02:21.920949+00:00"
+      "exp": "2026-12-29T01:01:53.892519+00:00"
     },
     "circuit-sol/Circuit-": {
       "ok": false,
@@ -25053,7 +25053,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "2f78750ab4e5d5d753e493c5",
-      "exp": "2026-12-26T00:02:21.930874+00:00"
+      "exp": "2026-12-29T01:01:53.898316+00:00"
     },
     "BLNT-Protocol/blnt-contracts-v3": {
       "ok": false,
@@ -58102,7 +58102,7 @@
     "ellipsis-finance": "2026-12-26T00:55:48.722526+00:00",
     "thales-markets": "2026-12-26T00:55:48.722526+00:00",
     "Rari-Capital": "2026-12-26T00:55:48.722526+00:00",
-    "kunalabs-io": "2026-12-25T13:01:02.860469+00:00",
+    "kunalabs-io": "2026-12-26T01:01:03.265181+00:00",
     "flexahq": "2026-12-26T00:55:48.722526+00:00",
     "citycoins": "2026-12-26T00:55:48.722526+00:00",
     "blazeswap": "2026-12-26T00:55:48.722526+00:00",
@@ -58177,24 +58177,24 @@
     "88mphapp": "2026-12-25T13:25:33.090842+00:00",
     "sofa-org": "2026-12-25T13:25:33.090842+00:00",
     "jpegd": "2026-12-25T13:25:33.090842+00:00",
-    "AggreLend": "2026-12-25T13:01:02.860469+00:00",
-    "allstake": "2026-12-25T13:01:02.860469+00:00",
-    "0xFortiFi": "2026-12-25T13:01:02.860469+00:00",
+    "AggreLend": "2026-12-26T01:01:03.265181+00:00",
+    "allstake": "2026-12-26T01:01:03.265181+00:00",
+    "0xFortiFi": "2026-12-26T01:01:03.265181+00:00",
     "nolus-protocol": "2026-12-25T13:25:33.090842+00:00",
-    "pinkmoonfinance": "2026-12-25T13:01:02.860469+00:00",
-    "xSigmaLabs": "2026-12-25T13:01:02.860469+00:00",
+    "pinkmoonfinance": "2026-12-26T01:01:03.265181+00:00",
+    "xSigmaLabs": "2026-12-26T01:01:03.265181+00:00",
     "rainlanguage": "2026-12-25T13:01:02.860469+00:00",
-    "antefinance": "2026-12-25T13:01:02.860469+00:00",
-    "Singularity-DAO": "2026-12-25T13:01:02.860469+00:00",
-    "prestolabs": "2026-12-25T13:01:02.860469+00:00",
-    "blockroad-doo": "2026-12-25T13:01:02.860469+00:00",
-    "sirenmarkets": "2026-12-25T13:01:02.860469+00:00",
-    "Geodefi": "2026-12-25T13:01:02.860469+00:00",
-    "cadabra-finance": "2026-12-25T13:01:02.860469+00:00",
+    "antefinance": "2026-12-26T01:01:03.265181+00:00",
+    "Singularity-DAO": "2026-12-26T01:01:03.265181+00:00",
+    "prestolabs": "2026-12-26T01:01:03.265181+00:00",
+    "blockroad-doo": "2026-12-26T01:01:03.265181+00:00",
+    "sirenmarkets": "2026-12-26T01:01:03.265181+00:00",
+    "Geodefi": "2026-12-26T01:01:03.265181+00:00",
+    "cadabra-finance": "2026-12-26T01:01:03.265181+00:00",
     "SwerveFinance": "2026-12-25T13:05:50.190646+00:00",
-    "dfyn": "2026-12-25T13:01:02.860469+00:00",
+    "dfyn": "2026-12-26T01:01:03.265181+00:00",
     "ponderfinance": "2026-12-25T13:05:50.190646+00:00",
-    "uniclyNFT": "2026-12-25T13:01:02.860469+00:00",
+    "uniclyNFT": "2026-12-26T01:01:03.265181+00:00",
     "tarot-finance": "2026-12-25T13:05:50.190646+00:00",
     "alanxxzero": "2026-12-25T13:05:50.190646+00:00",
     "sprintertech": "2026-12-25T13:05:50.190646+00:00",
@@ -58324,10 +58324,10 @@
     "team-finance": "2026-12-25T14:01:02.611849+00:00",
     "reserve-protocol": "2026-12-25T14:01:02.611849+00:00",
     "MakinaHQ": "2026-12-25T14:01:02.611849+00:00",
-    "Rig-Labs": "2026-12-25T12:40:46.066485+00:00",
+    "Rig-Labs": "2026-12-26T01:01:03.265181+00:00",
     "NodeDAO": "2026-12-25T23:30:58.656469+00:00",
     "iclighthouse": "2026-12-25T23:30:58.656469+00:00",
-    "Snowball-Finance": "2026-12-25T12:40:46.066485+00:00",
+    "Snowball-Finance": "2026-12-26T01:01:03.265181+00:00",
     "CardBoxIO": "2026-12-26T00:16:00.036621+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-25T23:55:30.996783+00:00",
@@ -79729,9 +79729,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 316,
+  "defillama_offset": 10,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 2041
+  "query_cursor": 12,
+  "cycle": 2042
 }
