@@ -2,7 +2,6 @@
   "schema_version": 9,
   "initialized": true,
   "seen_events": {
-    "humanbased-ai/xny-agent-benchmark@273db59107b7a4b234809be60bf36074017f5554": "2026-12-22T04:16:26.851526+00:00",
     "TPPKN2000/eth-speedrun@963eee50707fe42d2ff165bbc7b260440df93725": "2026-12-22T04:16:26.852979+00:00",
     "ThaiHongHoa/Merrily@4ac8c23df3e741aeba8390d1ecfe1fd2a9ad489a": "2026-12-22T04:16:26.916168+00:00",
     "pq-app-demo/pq-contracts@8742bd90d077ce9c5831bc9a5c5e91d68055dec7": "2026-12-22T04:16:26.997226+00:00",
@@ -6001,7 +6000,8 @@
     "zouvier/CryptoAllowance@ef88c59a3824a83270f191f84b7ba2ad4ae2b0e3": "2026-12-25T23:01:04.176073+00:00",
     "qwid-org/qwid-node@4caa068ff00f853848346fd73e7fd867e57de317": "2026-12-25T23:15:42.306351+00:00",
     "routerhouse/routerhouse-sdk@94ca5a676a4b2936095178e503b86abd474f40b8": "2026-12-25T23:26:19.812506+00:00",
-    "routerhouse/routerhouse-sdk@dc1e75a81cc7a39d8523c70499ed7d7d427f8f25": "2026-12-25T23:41:46.360262+00:00"
+    "routerhouse/routerhouse-sdk@dc1e75a81cc7a39d8523c70499ed7d7d427f8f25": "2026-12-25T23:41:46.360262+00:00",
+    "bolyra/bolyra@fbeb1a08e030cfe9cc7db2707a80d89993238a14": "2026-12-26T00:20:42.623444+00:00"
   },
   "verified_watched": {
     "blazephoenixxyz-crypto/Blaze-Phoenix-Dex": {
@@ -6263,7 +6263,7 @@
       "lang": "typescript",
       "stars": 0,
       "created_at": "2026-04-21T01:29:28Z",
-      "last_sha": "80061c41c60be6fac17426b498860671d4bfaa97"
+      "last_sha": "fbeb1a08e030cfe9cc7db2707a80d89993238a14"
     },
     "solana-program/stake": {
       "branch": "main",
@@ -25389,7 +25389,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:16:59.229426+00:00"
+      "exp": "2026-12-29T00:21:19.910643+00:00"
     },
     "medialane-io/medialane-docs": {
       "ok": false,
@@ -50125,6 +50125,24 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-29T00:16:43.121823+00:00"
+    },
+    "Spirittocrack/abgmyh": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-29T00:21:19.894175+00:00"
+    },
+    "emotionoximagine/tmnepu": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-29T00:21:19.893831+00:00"
+    },
+    "pulsight-xyz/pulsight-go": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "1370c8068ec18dcbd678e9fb",
+      "exp": "2026-12-29T00:21:19.904031+00:00"
     }
   },
   "etags": {
@@ -55269,7 +55287,7 @@
     "commit:Mattbusel/weekend-gap:main": "\"c6434fc9388f10a4a8113789bbb3d3e939a686d0b7b370105c752971e61ccd7f\"",
     "commit:JordanChand85/writeups:main": "\"0e1d40b68d8325eb97809912cb58ee07709eff0023f216cee74ab646731b8a82\"",
     "commit:lumio-it/jjskin-contracts:main": "\"0fdaddb52362979511d6c03fc0931b20316e935e9a650776771d3e80183ba035\"",
-    "commit:bolyra/bolyra:main": "\"4ae7c4d83935ad306515290fc6db5c45edfed46de184a264eca30a4c6b7f01ef\"",
+    "commit:bolyra/bolyra:main": "\"f526d4df61c2ce9ecc006a92c72656fab17e125e142201957e4f54ca87db9944\"",
     "commit:poolser-app/web:main": "\"81d7774da19643eec9182a47514c1927791f5ee8f2d926a42be13d571f342885\"",
     "rel:bolyra/bolyra": "\"2976c429844f7dfb843c7b2f596140b3f1650dd9e15c13ac2925284d8fc1ac0f\"",
     "commit:fanhuihong64-tech/CodexVault:main": "\"1f9c0ba64b8011cadfec9a38e2fe19701bae97898effa217caf5d29a0ba2dd98\"",
@@ -79621,9 +79639,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 62,
+  "defillama_offset": 142,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 14,
-  "cycle": 2033
+  "query_cursor": 12,
+  "cycle": 2034
 }
