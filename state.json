@@ -25299,13 +25299,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:58.112278+00:00"
+      "exp": "2026-12-29T00:16:43.116464+00:00"
     },
     "azraelshene/automation-tool-67": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:58.218191+00:00"
+      "hash": "818f0837792b7866f0435ef1",
+      "exp": "2026-12-29T00:16:43.116352+00:00"
     },
     "dev091/solana-gem-wallet-tracker": {
       "ok": false,
@@ -50113,6 +50113,18 @@
       "reason": "no_reward_signal",
       "hash": "80f63ff77fb602e9d3a951fa",
       "exp": "2026-12-29T00:06:07.814334+00:00"
+    },
+    "bsports123/x402-quant-mcp": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "45992ebc91f34cab077c28d1",
+      "exp": "2026-12-29T00:16:43.111406+00:00"
+    },
+    "themartiancompany/death-contracts": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T00:16:43.121823+00:00"
     }
   },
   "etags": {
@@ -58208,7 +58220,7 @@
     "NodeDAO": "2026-12-25T23:30:58.656469+00:00",
     "iclighthouse": "2026-12-25T23:30:58.656469+00:00",
     "Snowball-Finance": "2026-12-25T12:40:46.066485+00:00",
-    "CardBoxIO": "2026-12-25T12:15:40.684443+00:00",
+    "CardBoxIO": "2026-12-26T00:16:00.036621+00:00",
     "staccDOTsol": "2026-12-24T11:20:40.026582+00:00",
     "bounce-tech": "2026-12-25T23:55:30.996783+00:00",
     "UserVau1t": "2026-12-25T23:30:58.656469+00:00",
@@ -79609,9 +79621,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 368,
+  "defillama_offset": 62,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 0,
-  "cycle": 2032
+  "query_cursor": 14,
+  "cycle": 2033
 }
