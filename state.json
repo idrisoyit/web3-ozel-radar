@@ -16404,7 +16404,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "42a520a054d592931b16cda5",
-      "exp": "2026-12-25T12:40:37.495717+00:00"
+      "exp": "2026-12-29T00:06:07.806943+00:00"
     },
     "taikoxyz/alethia-reth": {
       "ok": false,
@@ -18330,7 +18330,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "068f57aaf7b9c6abe6eb84cd",
-      "exp": "2026-12-25T12:51:38.038890+00:00"
+      "exp": "2026-12-29T00:06:07.818992+00:00"
     },
     "cp0x-org/defi-dna-data": {
       "ok": false,
@@ -21494,7 +21494,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "61e69d5da36bb2941fb8cd64",
-      "exp": "2026-12-25T18:41:41.752499+00:00"
+      "exp": "2026-12-29T00:06:07.818669+00:00"
     },
     "qavvi/qavvi-agent-kit": {
       "ok": false,
@@ -24999,7 +24999,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:22.850860+00:00"
+      "exp": "2026-12-29T00:06:07.804479+00:00"
     },
     "BreadchainCoop/coopstable-contracts": {
       "ok": false,
@@ -50101,6 +50101,18 @@
       "reason": "no_reward_signal",
       "hash": "31b41d7deadb0cf4ed17cf99",
       "exp": "2026-12-29T00:01:55.084908+00:00"
+    },
+    "speedalchemistremain/ppmihd": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-29T00:06:07.814062+00:00"
+    },
+    "UltraNecromancer/nkhiro": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "80f63ff77fb602e9d3a951fa",
+      "exp": "2026-12-29T00:06:07.814334+00:00"
     }
   },
   "etags": {
@@ -79597,9 +79609,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 208,
+  "defillama_offset": 288,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2030
+  "query_cursor": 2,
+  "cycle": 2031
 }
