@@ -7123,7 +7123,7 @@
     },
     "code-payments/code-timelock-explorer": {
       "open": false,
-      "exp": "2026-12-25T07:46:58.371479+00:00"
+      "exp": "2026-12-28T01:26:50.132287+00:00"
     },
     "joaquinbejar/matchbook": {
       "open": false,
@@ -7511,7 +7511,7 @@
         "homepage": "https://flipcash.com/",
         "reward_snippet": "monstration or a valid bug report is all that's necessary to submit a bug bounty. A patch to fix the issue isn't required.  <a name=\"process\"></a> ## Process  If you do n"
       },
-      "exp": "2026-12-26T00:56:41.618999+00:00"
+      "exp": "2026-12-27T13:26:50.013922+00:00"
     },
     "code-payments/ocp-server": {
       "ok": true,
@@ -7805,7 +7805,7 @@
         "homepage": "https://nolus.io/",
         "reward_snippet": "policy Security policy How to report a Nolus vulnerability, what the bug bounty covers, the public audit reports, and how researchers request access to private source co"
       },
-      "exp": "2026-12-26T00:52:03.760174+00:00"
+      "exp": "2026-12-27T13:26:50.008930+00:00"
     },
     "abex-finance/sui": {
       "ok": true,
@@ -8608,7 +8608,7 @@
         "homepage": "https://flipcash.com/",
         "reward_snippet": "monstration or a valid bug report is all that's necessary to submit a bug bounty. A patch to fix the issue isn't required.  <a name=\"scope\"></a> ## Scope  If you discover"
       },
-      "exp": "2026-12-26T00:56:41.619133+00:00"
+      "exp": "2026-12-27T13:26:50.016312+00:00"
     },
     "joaquinbejar/matchbook": {
       "ok": true,
@@ -25047,7 +25047,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:02:23.434845+00:00"
+      "exp": "2026-12-29T01:26:52.040369+00:00"
     },
     "Singularity-DAO/v1-dynaset-contracts": {
       "ok": false,
@@ -25059,43 +25059,43 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "29214991f544d554583d74ec",
-      "exp": "2026-12-26T00:06:54.984546+00:00"
+      "exp": "2026-12-29T01:26:50.013701+00:00"
     },
     "thesixnetwork/six-oracle": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6322da75098a8b29980477b8",
-      "exp": "2026-12-26T00:06:54.991539+00:00"
+      "exp": "2026-12-29T01:26:50.022807+00:00"
     },
     "thesixnetwork/six-protocol": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6322da75098a8b29980477b8",
-      "exp": "2026-12-26T00:06:54.986019+00:00"
+      "exp": "2026-12-29T01:26:50.022478+00:00"
     },
     "FastLane-Labs/blockchain-rpc-go": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:55.018502+00:00"
+      "exp": "2026-12-29T01:26:50.041007+00:00"
     },
     "FastLane-Labs/fastlane-sidecar": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7811831f13defb0a2c234be0",
-      "exp": "2026-12-26T00:06:55.021008+00:00"
+      "exp": "2026-12-29T01:26:50.043052+00:00"
     },
     "FastLane-Labs/monad-auction": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a5e8f13af69a9dd88c3f7181",
-      "exp": "2026-12-26T00:06:55.021635+00:00"
+      "exp": "2026-12-29T01:26:50.654005+00:00"
     },
     "KadenaNexus/rosen-bridge-public": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:55.018359+00:00"
+      "exp": "2026-12-29T01:26:50.039860+00:00"
     },
     "starkware-libs/starknet-l1": {
       "ok": false,
@@ -25107,61 +25107,61 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "49872891f1f0f0febc9d339c",
-      "exp": "2026-12-26T00:06:54.978132+00:00"
+      "exp": "2026-12-29T01:26:50.013523+00:00"
     },
     "starkware-libs/cairo": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "81c9acff45a00a61969e95a5",
-      "exp": "2026-12-26T00:06:56.239846+00:00"
+      "exp": "2026-12-29T01:26:50.844410+00:00"
     },
     "FastLane-Labs/atlas-on-monad": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:55.453580+00:00"
+      "exp": "2026-12-29T01:26:50.813628+00:00"
     },
     "tizimoney/Tizi-contract": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6b65113daaa13cbb66c25306",
-      "exp": "2026-12-26T00:06:54.998233+00:00"
+      "exp": "2026-12-29T01:26:50.030971+00:00"
     },
     "FastLane-Labs/atlas-dex-backrun": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:55.513343+00:00"
+      "exp": "2026-12-29T01:26:50.836239+00:00"
     },
     "starkware-libs/starknet-privacy": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "aeb59a841cfd0df9d3cc42af",
-      "exp": "2026-12-26T00:06:56.431820+00:00"
+      "exp": "2026-12-29T01:26:51.003059+00:00"
     },
     "FastLane-Labs/fastlane-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "7d771a173bf8d6cfcdfdb207",
-      "exp": "2026-12-26T00:06:55.018733+00:00"
+      "exp": "2026-12-29T01:26:50.041086+00:00"
     },
     "sprintertech/deploy-safersafes": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "388303ff364981818a00f0af",
-      "exp": "2026-12-26T00:06:54.975139+00:00"
+      "exp": "2026-12-29T01:26:50.010018+00:00"
     },
     "unioncredit/union-v2-contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "c2d58240ab841195a0392a91",
-      "exp": "2026-12-26T00:06:54.976461+00:00"
+      "exp": "2026-12-29T01:26:50.013314+00:00"
     },
     "EZManagerCL/EZManagerContracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "fe6028955cd1478127f1545f",
-      "exp": "2026-12-26T00:06:54.985697+00:00"
+      "exp": "2026-12-29T01:26:50.022230+00:00"
     },
     "BulmoLabs/bulmo-multisend-contracts": {
       "ok": false,
@@ -25173,73 +25173,73 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6f3a137c070af15a14945358",
-      "exp": "2026-12-26T00:06:56.330639+00:00"
+      "exp": "2026-12-29T01:26:50.871911+00:00"
     },
     "starkware-libs/sequencer": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.241996+00:00"
+      "exp": "2026-12-29T01:26:50.850458+00:00"
     },
     "starkware-libs/cairo-lang": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.487648+00:00"
+      "exp": "2026-12-29T01:26:51.113742+00:00"
     },
     "starkware-libs/cairo_native": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "6807dffaaa500ed5dfd4d7c1",
-      "exp": "2026-12-26T00:06:56.373263+00:00"
+      "exp": "2026-12-29T01:26:50.899993+00:00"
     },
     "code-payments/vm-timelock-explorer": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "250f16da7cfb94ceddfe823d",
-      "exp": "2026-12-26T00:06:54.981004+00:00"
+      "exp": "2026-12-29T01:26:50.016222+00:00"
     },
     "starkware-libs/starknet-specs": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.668910+00:00"
+      "exp": "2026-12-29T01:26:51.266580+00:00"
     },
     "KadenaNexus/quantum-vault": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "293ad192ed1255626f93bf61",
-      "exp": "2026-12-26T00:06:55.018264+00:00"
+      "exp": "2026-12-29T01:26:50.039387+00:00"
     },
     "starkware-libs/starknet-replay": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.628102+00:00"
+      "exp": "2026-12-29T01:26:51.236168+00:00"
     },
     "hermes-xyz/elysium-hypercore": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.775822+00:00"
+      "exp": "2026-12-29T01:26:51.468582+00:00"
     },
     "taoshidev/vanta-network": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "0763381867b97151a9d70e7e",
-      "exp": "2026-12-26T00:06:56.214449+00:00"
+      "exp": "2026-12-29T01:26:50.841686+00:00"
     },
     "Plether-Fi/plether-app": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.731459+00:00"
+      "exp": "2026-12-29T01:26:51.340501+00:00"
     },
     "hermes-xyz/hermescore": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
-      "exp": "2026-12-26T00:06:56.771706+00:00"
+      "exp": "2026-12-29T01:26:51.429901+00:00"
     },
     "L2PASS/contracts": {
       "ok": false,
@@ -25257,13 +25257,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "65e70d4858c9e67d496acdd5",
-      "exp": "2026-12-26T00:06:55.004908+00:00"
+      "exp": "2026-12-29T01:26:50.038814+00:00"
     },
     "Goton-Labs/launchpad": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "05417ba4a9ccaf16f0449399",
-      "exp": "2026-12-26T00:06:56.813244+00:00"
+      "exp": "2026-12-29T01:26:51.485689+00:00"
     },
     "StableTechnologies/ETHtz": {
       "ok": false,
@@ -25275,19 +25275,19 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a9c8ad4f7a46daae4f745d48",
-      "exp": "2026-12-26T00:06:54.975587+00:00"
+      "exp": "2026-12-29T01:26:50.009832+00:00"
     },
     "SpinOnRH/contracts": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "d2082351b37b1aebc5c1437b",
-      "exp": "2026-12-26T00:06:56.690996+00:00"
+      "exp": "2026-12-29T01:26:51.277458+00:00"
     },
     "lindy-labs/loops": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "a9c8ad4f7a46daae4f745d48",
-      "exp": "2026-12-26T00:06:54.975493+00:00"
+      "exp": "2026-12-29T01:26:50.009750+00:00"
     },
     "StableTechnologies/tezoracle": {
       "ok": false,
@@ -25317,7 +25317,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "29bb935bdf7c79b11d8dfd4c",
-      "exp": "2026-12-26T00:06:56.758737+00:00"
+      "exp": "2026-12-29T01:26:51.424113+00:00"
     },
     "logicencoder/sol-pump-app-overview": {
       "ok": false,
@@ -50299,6 +50299,48 @@
       "reason": "no_reward_signal",
       "hash": "cbe5cfdf7c2118a9c3d78ef1",
       "exp": "2026-12-29T01:21:22.346143+00:00"
+    },
+    "ArcherStride/gabtfn": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "ce6133f2b1010ffb4321a901",
+      "exp": "2026-12-29T01:26:51.690486+00:00"
+    },
+    "tianshanghong/miuagent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "23a8f17da2e6e92c93747e90",
+      "exp": "2026-12-29T01:26:51.706150+00:00"
+    },
+    "FRBLabs/rpc-wss-latency-bench": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "9964448dcec990fb69993f87",
+      "exp": "2026-12-29T01:26:51.911393+00:00"
+    },
+    "EONFI/pumpfun-paper-bot": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:26:51.910348+00:00"
+    },
+    "BackerVacuum/rtxggb": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "66ff1e28c3daacd02db47dda",
+      "exp": "2026-12-29T01:26:51.904718+00:00"
+    },
+    "FarnazNK/defi-self-healing-agent": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:26:51.953079+00:00"
+    },
+    "liakh10/ia": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "fec4b1b5637977ed8a39d512",
+      "exp": "2026-12-29T01:26:52.035633+00:00"
     }
   },
   "etags": {
@@ -58218,7 +58260,7 @@
     "MesonFi": "2026-12-25T13:25:33.090842+00:00",
     "wanswap": "2026-12-25T13:25:33.090842+00:00",
     "Scopuly": "2026-12-25T13:25:33.090842+00:00",
-    "Tokenlabs-LLC": "2026-12-25T13:05:50.190646+00:00",
+    "Tokenlabs-LLC": "2026-12-26T01:25:36.001976+00:00",
     "Aurigami-Finance": "2026-12-25T13:25:33.090842+00:00",
     "shipyard-software": "2026-12-25T13:25:33.090842+00:00",
     "mithraiclabs": "2026-12-25T13:25:33.090842+00:00",
@@ -58240,13 +58282,13 @@
     "1inch": "2026-12-25T13:25:33.090842+00:00",
     "immutable": "2026-12-25T13:25:33.090842+00:00",
     "BreadchainCoop": "2026-12-25T13:25:33.090842+00:00",
-    "88mphapp": "2026-12-25T13:25:33.090842+00:00",
+    "88mphapp": "2026-12-26T01:25:36.001976+00:00",
     "sofa-org": "2026-12-25T13:25:33.090842+00:00",
     "jpegd": "2026-12-25T13:25:33.090842+00:00",
     "AggreLend": "2026-12-26T01:01:03.265181+00:00",
     "allstake": "2026-12-26T01:01:03.265181+00:00",
     "0xFortiFi": "2026-12-26T01:01:03.265181+00:00",
-    "nolus-protocol": "2026-12-25T13:25:33.090842+00:00",
+    "nolus-protocol": "2026-12-26T01:25:36.001976+00:00",
     "pinkmoonfinance": "2026-12-26T01:01:03.265181+00:00",
     "xSigmaLabs": "2026-12-26T01:01:03.265181+00:00",
     "rainlanguage": "2026-12-26T01:20:44.640340+00:00",
@@ -58257,61 +58299,61 @@
     "sirenmarkets": "2026-12-26T01:01:03.265181+00:00",
     "Geodefi": "2026-12-26T01:01:03.265181+00:00",
     "cadabra-finance": "2026-12-26T01:01:03.265181+00:00",
-    "SwerveFinance": "2026-12-25T13:05:50.190646+00:00",
+    "SwerveFinance": "2026-12-26T01:25:36.001976+00:00",
     "dfyn": "2026-12-26T01:01:03.265181+00:00",
-    "ponderfinance": "2026-12-25T13:05:50.190646+00:00",
+    "ponderfinance": "2026-12-26T01:25:36.001976+00:00",
     "uniclyNFT": "2026-12-26T01:01:03.265181+00:00",
-    "tarot-finance": "2026-12-25T13:05:50.190646+00:00",
-    "alanxxzero": "2026-12-25T13:05:50.190646+00:00",
-    "sprintertech": "2026-12-25T13:05:50.190646+00:00",
-    "lindy-labs": "2026-12-25T13:05:50.190646+00:00",
-    "AbstraDex": "2026-12-25T13:05:50.190646+00:00",
-    "BoringDAO": "2026-12-25T13:05:50.190646+00:00",
-    "narwhalswap": "2026-12-25T13:05:50.190646+00:00",
-    "swopfi": "2026-12-25T13:05:50.190646+00:00",
-    "unioncredit": "2026-12-25T13:05:50.190646+00:00",
-    "anon-real": "2026-12-25T13:05:50.190646+00:00",
-    "code-payments": "2026-12-25T13:05:50.190646+00:00",
-    "BLNT-Protocol": "2026-12-25T13:05:50.190646+00:00",
-    "goosedefi": "2026-12-25T13:05:50.190646+00:00",
-    "pie-dao": "2026-12-25T13:05:50.190646+00:00",
+    "tarot-finance": "2026-12-26T01:25:36.001976+00:00",
+    "alanxxzero": "2026-12-26T01:25:36.001976+00:00",
+    "sprintertech": "2026-12-26T01:25:36.001976+00:00",
+    "lindy-labs": "2026-12-26T01:25:36.001976+00:00",
+    "AbstraDex": "2026-12-26T01:25:36.001976+00:00",
+    "BoringDAO": "2026-12-26T01:25:36.001976+00:00",
+    "narwhalswap": "2026-12-26T01:25:36.001976+00:00",
+    "swopfi": "2026-12-26T01:25:36.001976+00:00",
+    "unioncredit": "2026-12-26T01:25:36.001976+00:00",
+    "anon-real": "2026-12-26T01:25:36.001976+00:00",
+    "code-payments": "2026-12-26T01:25:36.001976+00:00",
+    "BLNT-Protocol": "2026-12-26T01:25:36.001976+00:00",
+    "goosedefi": "2026-12-26T01:25:36.001976+00:00",
+    "pie-dao": "2026-12-26T01:25:36.001976+00:00",
     "gfx-labs": "2026-12-25T00:55:46.730913+00:00",
-    "EZManagerCL": "2026-12-25T13:05:50.190646+00:00",
-    "bob-collective": "2026-12-25T13:05:50.190646+00:00",
-    "thesixnetwork": "2026-12-25T13:05:50.190646+00:00",
+    "EZManagerCL": "2026-12-26T01:25:36.001976+00:00",
+    "bob-collective": "2026-12-26T01:25:36.001976+00:00",
+    "thesixnetwork": "2026-12-26T01:25:36.001976+00:00",
     "gnoswap-labs": "2026-12-23T12:25:55.920756+00:00",
-    "bosonprotocol": "2026-12-25T13:05:50.190646+00:00",
-    "tizimoney": "2026-12-25T13:05:50.190646+00:00",
-    "ClearContracts": "2026-12-25T13:05:50.190646+00:00",
-    "sherlock-protocol": "2026-12-25T13:05:50.190646+00:00",
-    "newswap": "2026-12-25T13:05:50.190646+00:00",
-    "Wardenswap": "2026-12-25T13:05:50.190646+00:00",
-    "almanak-co": "2026-12-25T13:05:50.190646+00:00",
-    "abelfinance": "2026-12-25T13:05:50.190646+00:00",
-    "CoinSwap-Space": "2026-12-25T13:05:50.190646+00:00",
-    "karnotxyz": "2026-12-25T13:05:50.190646+00:00",
-    "Basis-Cash": "2026-12-25T13:05:50.190646+00:00",
-    "inshallah-network": "2026-12-25T13:05:50.190646+00:00",
-    "OolongSwap": "2026-12-25T13:05:50.190646+00:00",
-    "HydroProtocol": "2026-12-25T13:05:50.190646+00:00",
-    "KadenaNexus": "2026-12-25T13:05:50.190646+00:00",
-    "FastLane-Labs": "2026-12-25T13:05:50.190646+00:00",
-    "qwoopfun": "2026-12-25T13:05:50.190646+00:00",
-    "SaabFi": "2026-12-25T13:05:50.190646+00:00",
-    "taoshidev": "2026-12-25T13:05:50.190646+00:00",
-    "jpretak": "2026-12-25T13:05:50.190646+00:00",
-    "erdemsaikhan-718": "2026-12-25T13:05:50.190646+00:00",
-    "madebyshun": "2026-12-25T13:05:50.190646+00:00",
-    "Supro-Finance": "2026-12-25T13:05:50.190646+00:00",
-    "apexl4": "2026-12-25T13:05:50.190646+00:00",
-    "starkware-libs": "2026-12-25T13:05:50.190646+00:00",
-    "SpinOnRH": "2026-12-25T13:05:50.190646+00:00",
-    "Plether-Fi": "2026-12-25T13:05:50.190646+00:00",
-    "hermes-xyz": "2026-12-25T13:05:50.190646+00:00",
-    "mintterminal": "2026-12-25T13:05:50.190646+00:00",
-    "MeritSwap": "2026-12-25T13:05:50.190646+00:00",
-    "Goton-Labs": "2026-12-25T13:05:50.190646+00:00",
-    "retain-count": "2026-12-25T13:05:50.190646+00:00",
+    "bosonprotocol": "2026-12-26T01:25:36.001976+00:00",
+    "tizimoney": "2026-12-26T01:25:36.001976+00:00",
+    "ClearContracts": "2026-12-26T01:25:36.001976+00:00",
+    "sherlock-protocol": "2026-12-26T01:25:36.001976+00:00",
+    "newswap": "2026-12-26T01:25:36.001976+00:00",
+    "Wardenswap": "2026-12-26T01:25:36.001976+00:00",
+    "almanak-co": "2026-12-26T01:25:36.001976+00:00",
+    "abelfinance": "2026-12-26T01:25:36.001976+00:00",
+    "CoinSwap-Space": "2026-12-26T01:25:36.001976+00:00",
+    "karnotxyz": "2026-12-26T01:25:36.001976+00:00",
+    "Basis-Cash": "2026-12-26T01:25:36.001976+00:00",
+    "inshallah-network": "2026-12-26T01:25:36.001976+00:00",
+    "OolongSwap": "2026-12-26T01:25:36.001976+00:00",
+    "HydroProtocol": "2026-12-26T01:25:36.001976+00:00",
+    "KadenaNexus": "2026-12-26T01:25:36.001976+00:00",
+    "FastLane-Labs": "2026-12-26T01:25:36.001976+00:00",
+    "qwoopfun": "2026-12-26T01:25:36.001976+00:00",
+    "SaabFi": "2026-12-26T01:25:36.001976+00:00",
+    "taoshidev": "2026-12-26T01:25:36.001976+00:00",
+    "jpretak": "2026-12-26T01:25:36.001976+00:00",
+    "erdemsaikhan-718": "2026-12-26T01:25:36.001976+00:00",
+    "madebyshun": "2026-12-26T01:25:36.001976+00:00",
+    "Supro-Finance": "2026-12-26T01:25:36.001976+00:00",
+    "apexl4": "2026-12-26T01:25:36.001976+00:00",
+    "starkware-libs": "2026-12-26T01:25:36.001976+00:00",
+    "SpinOnRH": "2026-12-26T01:25:36.001976+00:00",
+    "Plether-Fi": "2026-12-26T01:25:36.001976+00:00",
+    "hermes-xyz": "2026-12-26T01:25:36.001976+00:00",
+    "mintterminal": "2026-12-26T01:25:36.001976+00:00",
+    "MeritSwap": "2026-12-26T01:25:36.001976+00:00",
+    "Goton-Labs": "2026-12-26T01:25:36.001976+00:00",
+    "retain-count": "2026-12-26T01:25:36.001976+00:00",
     "bower-stake": "2026-12-25T13:05:50.190646+00:00",
     "prigo1977": "2026-12-25T13:05:50.190646+00:00",
     "BulmoLabs": "2026-12-25T13:05:50.190646+00:00",
@@ -79795,9 +79837,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 330,
+  "defillama_offset": 24,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 4,
-  "cycle": 2046
+  "query_cursor": 2,
+  "cycle": 2047
 }
