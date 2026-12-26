@@ -10847,8 +10847,8 @@
     "W0lfyo/spillway": {
       "ok": false,
       "reason": "no_reward_signal",
-      "hash": "1f0fc33f375b47519157c4ca",
-      "exp": "2026-12-25T11:38:13.447512+00:00"
+      "hash": "af24bfc533a203f9166511fe",
+      "exp": "2026-12-29T01:16:24.735582+00:00"
     },
     "matthew-pot/obsidian-feedian": {
       "ok": false,
@@ -12102,7 +12102,7 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "55e07bd10b67f2830ad50523",
-      "exp": "2026-12-25T11:41:59.495651+00:00"
+      "exp": "2026-12-29T01:16:24.722780+00:00"
     },
     "hop-protocol/contracts": {
       "ok": false,
@@ -24351,25 +24351,25 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "9b1928b6eb026864ae79d71f",
-      "exp": "2026-12-25T23:56:50.621775+00:00"
+      "exp": "2026-12-29T01:16:24.717863+00:00"
     },
     "multiversx/mx-chain-proxy-go": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "b06b8a60478acbd82a448c38",
-      "exp": "2026-12-25T23:56:50.626373+00:00"
+      "exp": "2026-12-29T01:16:24.721001+00:00"
     },
     "multiversx/mx-sdk-js-core": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "ef8ba67e6caf95a978fb60c8",
-      "exp": "2026-12-25T23:56:50.625261+00:00"
+      "exp": "2026-12-29T01:16:24.717637+00:00"
     },
     "multiversx/mx-explorer-dapp": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "3dc3586b7107f3130e3bc5fe",
-      "exp": "2026-12-25T23:56:50.621634+00:00"
+      "exp": "2026-12-29T01:16:24.717786+00:00"
     },
     "oroswap/oroswap-deployments": {
       "ok": false,
@@ -24405,13 +24405,13 @@
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "dcdf6c4e37848837dfcaa2da",
-      "exp": "2026-12-25T23:56:50.621973+00:00"
+      "exp": "2026-12-29T01:16:24.717503+00:00"
     },
     "multiversx/mx-assets": {
       "ok": false,
       "reason": "no_reward_signal",
       "hash": "dcdf6c4e37848837dfcaa2da",
-      "exp": "2026-12-25T23:56:50.622100+00:00"
+      "exp": "2026-12-29T01:16:24.718165+00:00"
     },
     "sunnyside-io/privacy-boost-protocol": {
       "ok": false,
@@ -50275,6 +50275,18 @@
       "reason": "no_reward_signal",
       "hash": "c0b7b22f7120717bb1ce9d34",
       "exp": "2026-12-29T01:11:36.516053+00:00"
+    },
+    "msyahirmahmud/fractional-property-nft": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "cbe5cfdf7c2118a9c3d78ef1",
+      "exp": "2026-12-29T01:16:24.738277+00:00"
+    },
+    "Charlotte-973/hourly-solana-rotation-1226": {
+      "ok": false,
+      "reason": "no_reward_signal",
+      "hash": "2876afa6614f1d0908c8f94c",
+      "exp": "2026-12-29T01:16:24.737937+00:00"
     }
   },
   "etags": {
@@ -58071,11 +58083,11 @@
     "api3dao": "2026-12-26T00:25:34.734223+00:00",
     "hakkafinance": "2026-12-26T00:25:34.734223+00:00",
     "Stakingverse": "2026-12-26T00:25:34.734223+00:00",
-    "trovesfi": "2026-12-25T12:50:49.562995+00:00",
-    "multiversx": "2026-12-25T12:50:49.562995+00:00",
-    "stafiprotocol": "2026-12-25T12:55:34.517087+00:00",
-    "youves-com": "2026-12-25T12:50:49.562995+00:00",
-    "PancakeBunny-finance": "2026-12-25T12:50:49.562995+00:00",
+    "trovesfi": "2026-12-26T01:15:40.029742+00:00",
+    "multiversx": "2026-12-26T01:15:40.029742+00:00",
+    "stafiprotocol": "2026-12-26T01:15:40.029742+00:00",
+    "youves-com": "2026-12-26T01:15:40.029742+00:00",
+    "PancakeBunny-finance": "2026-12-26T01:15:40.029742+00:00",
     "hop-protocol": "2026-12-25T13:15:42.313590+00:00",
     "SplashingStaking": "2026-12-25T13:15:42.313590+00:00",
     "layerbank": "2026-12-25T13:15:42.313590+00:00",
@@ -79771,9 +79783,9 @@
       "url": ""
     }
   },
-  "defillama_offset": 170,
+  "defillama_offset": 250,
   "last_defillama_sync": "2026-12-25T23:15:44.707921+00:00",
   "watch_cursor": 0,
-  "query_cursor": 8,
-  "cycle": 2044
+  "query_cursor": 6,
+  "cycle": 2045
 }
